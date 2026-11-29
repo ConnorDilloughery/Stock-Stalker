@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:59:40.007638+00:00",
+  "generatedAt": "2026-11-29T22:01:49.874507+00:00",
   "source": "U.S. Senate (efdsearch.senate.gov) + U.S. House (disclosures-clerk.house.gov) + President Trump's PTRs (whitehouse.gov)",
   "count": 5000,
   "trades": [
@@ -29,6 +29,20 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+      "source": "senate"
+    },
+    {
+      "politician": "John W Hickenlooper",
+      "office": "Hickenlooper, John (Senator)",
+      "transactionDate": "11/09/2026",
+      "filedDate": "11/29/2026",
+      "owner": "Spouse",
+      "ticker": "FWONK",
+      "assetName": "Liberty Media Corporation - Series C Common Stock",
+      "type": "Stock",
+      "amountRange": "$100,001 - $250,000",
+      "sourceId": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
       "source": "senate"
     },
     {
@@ -71,6 +85,34 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "9d3510cc-b11b-4777-a8a8-f0a58e886290",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
+      "source": "senate"
+    },
+    {
+      "politician": "John W Hickenlooper",
+      "office": "Hickenlooper, John (Senator)",
+      "transactionDate": "11/04/2026",
+      "filedDate": "11/29/2026",
+      "owner": "Spouse",
+      "ticker": "SIRI",
+      "assetName": "SiriusXM Holdings Inc. - Common Stock",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+      "source": "senate"
+    },
+    {
+      "politician": "John W Hickenlooper",
+      "office": "Hickenlooper, John (Senator)",
+      "transactionDate": "10/29/2026",
+      "filedDate": "11/29/2026",
+      "owner": "Spouse",
+      "ticker": "SIRI",
+      "assetName": "SiriusXM Holdings Inc. - Common Stock",
+      "type": "Stock",
+      "amountRange": "$100,001 - $250,000",
+      "sourceId": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
       "source": "senate"
     },
     {
@@ -69960,48 +70002,6 @@
       "sourceId": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
       "source": "house"
-    },
-    {
-      "politician": "Shreve, Jefferson",
-      "office": "IN06",
-      "transactionDate": "04/07/2025",
-      "filedDate": null,
-      "owner": null,
-      "ticker": "MTCH",
-      "assetName": null,
-      "type": "Purchase",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "source": "house"
-    },
-    {
-      "politician": "Shreve, Jefferson",
-      "office": "IN06",
-      "transactionDate": "04/07/2025",
-      "filedDate": null,
-      "owner": null,
-      "ticker": "META",
-      "assetName": null,
-      "type": "Sale",
-      "amountRange": "$100,001 - $250,000",
-      "sourceId": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "source": "house"
-    },
-    {
-      "politician": "Shreve, Jefferson",
-      "office": "IN06",
-      "transactionDate": "04/07/2025",
-      "filedDate": null,
-      "owner": null,
-      "ticker": "MU",
-      "assetName": null,
-      "type": "Sale",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "source": "house"
     }
   ],
   "politicians": {
@@ -70063,6 +70063,266 @@
         }
       },
       "tradeCount": 3
+    },
+    "John W Hickenlooper": {
+      "office": "Hickenlooper, John (Senator)",
+      "tickers": {
+        "FWONK": {
+          "trades": [
+            {
+              "transactionDate": "11/09/2026",
+              "filedDate": "11/29/2026",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "12/10/2025",
+              "filedDate": "01/06/2026",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "12/10/2025",
+              "filedDate": "01/06/2026",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$250,001 - $500,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "11/09/2026"
+        },
+        "SIRI": {
+          "trades": [
+            {
+              "transactionDate": "11/04/2026",
+              "filedDate": "11/29/2026",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "10/29/2026",
+              "filedDate": "11/29/2026",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "02/05/2026",
+              "filedDate": "03/04/2026",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "04/25/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "11/04/2026"
+        },
+        "LOW": {
+          "trades": [
+            {
+              "transactionDate": "01/14/2026",
+              "filedDate": "02/06/2026",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "01/14/2026"
+        },
+        "TJX": {
+          "trades": [
+            {
+              "transactionDate": "01/14/2026",
+              "filedDate": "02/06/2026",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "01/14/2026"
+        },
+        "ETN": {
+          "trades": [
+            {
+              "transactionDate": "01/14/2026",
+              "filedDate": "02/06/2026",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "01/14/2026"
+        },
+        "UBER": {
+          "trades": [
+            {
+              "transactionDate": "01/14/2026",
+              "filedDate": "02/06/2026",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "01/14/2026"
+        },
+        "INTU": {
+          "trades": [
+            {
+              "transactionDate": "09/02/2025",
+              "filedDate": "10/06/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "09/02/2025"
+        },
+        "PEP": {
+          "trades": [
+            {
+              "transactionDate": "09/02/2025",
+              "filedDate": "10/06/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "09/02/2025"
+        },
+        "PANW": {
+          "trades": [
+            {
+              "transactionDate": "09/02/2025",
+              "filedDate": "10/06/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "09/02/2025"
+        },
+        "CMG": {
+          "trades": [
+            {
+              "transactionDate": "06/12/2025",
+              "filedDate": "07/07/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "06/12/2025"
+        },
+        "PLTR": {
+          "trades": [
+            {
+              "transactionDate": "06/03/2025",
+              "filedDate": "05/05/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Child"
+            },
+            {
+              "transactionDate": "04/16/2025",
+              "filedDate": "05/05/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Child"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "06/03/2025"
+        },
+        "LBRDK": {
+          "trades": [
+            {
+              "transactionDate": "05/19/2025",
+              "filedDate": "05/05/2026",
+              "type": "Stock",
+              "amountRange": "$500,001 - $1,000,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/19/2025",
+              "filedDate": "06/13/2025",
+              "type": "Stock",
+              "amountRange": "$250,001 - $500,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$250,001 - $500,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$250,001 - $500,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/09/2025",
+              "filedDate": "05/26/2025",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "05/19/2025"
+        }
+      },
+      "tradeCount": 26
     },
     "Richard Blumenthal": {
       "office": "Blumenthal, Richard (Senator)",
@@ -114454,245 +114714,6 @@
       },
       "tradeCount": 658
     },
-    "John W Hickenlooper": {
-      "office": "Hickenlooper, John (Senator)",
-      "tickers": {
-        "SIRI": {
-          "trades": [
-            {
-              "transactionDate": "02/05/2026",
-              "filedDate": "03/04/2026",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "04/25/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "02/05/2026"
-        },
-        "LOW": {
-          "trades": [
-            {
-              "transactionDate": "01/14/2026",
-              "filedDate": "02/06/2026",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "01/14/2026"
-        },
-        "TJX": {
-          "trades": [
-            {
-              "transactionDate": "01/14/2026",
-              "filedDate": "02/06/2026",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "01/14/2026"
-        },
-        "ETN": {
-          "trades": [
-            {
-              "transactionDate": "01/14/2026",
-              "filedDate": "02/06/2026",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "01/14/2026"
-        },
-        "UBER": {
-          "trades": [
-            {
-              "transactionDate": "01/14/2026",
-              "filedDate": "02/06/2026",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "01/14/2026"
-        },
-        "FWONK": {
-          "trades": [
-            {
-              "transactionDate": "12/10/2025",
-              "filedDate": "01/06/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "12/10/2025",
-              "filedDate": "01/06/2026",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$250,001 - $500,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "12/10/2025"
-        },
-        "INTU": {
-          "trades": [
-            {
-              "transactionDate": "09/02/2025",
-              "filedDate": "10/06/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "09/02/2025"
-        },
-        "PEP": {
-          "trades": [
-            {
-              "transactionDate": "09/02/2025",
-              "filedDate": "10/06/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "09/02/2025"
-        },
-        "PANW": {
-          "trades": [
-            {
-              "transactionDate": "09/02/2025",
-              "filedDate": "10/06/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "09/02/2025"
-        },
-        "CMG": {
-          "trades": [
-            {
-              "transactionDate": "06/12/2025",
-              "filedDate": "07/07/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "06/12/2025"
-        },
-        "PLTR": {
-          "trades": [
-            {
-              "transactionDate": "06/03/2025",
-              "filedDate": "05/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Child"
-            },
-            {
-              "transactionDate": "04/16/2025",
-              "filedDate": "05/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Child"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "06/03/2025"
-        },
-        "LBRDK": {
-          "trades": [
-            {
-              "transactionDate": "05/19/2025",
-              "filedDate": "05/05/2026",
-              "type": "Stock",
-              "amountRange": "$500,001 - $1,000,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/19/2025",
-              "filedDate": "06/13/2025",
-              "type": "Stock",
-              "amountRange": "$250,001 - $500,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$250,001 - $500,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$250,001 - $500,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "05/09/2025",
-              "filedDate": "05/26/2025",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "05/19/2025"
-        }
-      },
-      "tradeCount": 23
-    },
     "Dunn, Neal Patrick MD, Facs": {
       "office": "FL02",
       "tickers": {
@@ -122334,48 +122355,9 @@
           ],
           "lastAction": "Purchase",
           "lastDate": "04/07/2025"
-        },
-        "MTCH": {
-          "trades": [
-            {
-              "transactionDate": "04/07/2025",
-              "filedDate": null,
-              "type": "Purchase",
-              "amountRange": "$15,001 - $50,000",
-              "owner": null
-            }
-          ],
-          "lastAction": "Purchase",
-          "lastDate": "04/07/2025"
-        },
-        "META": {
-          "trades": [
-            {
-              "transactionDate": "04/07/2025",
-              "filedDate": null,
-              "type": "Sale",
-              "amountRange": "$100,001 - $250,000",
-              "owner": null
-            }
-          ],
-          "lastAction": "Sale",
-          "lastDate": "04/07/2025"
-        },
-        "MU": {
-          "trades": [
-            {
-              "transactionDate": "04/07/2025",
-              "filedDate": null,
-              "type": "Sale",
-              "amountRange": "$15,001 - $50,000",
-              "owner": null
-            }
-          ],
-          "lastAction": "Sale",
-          "lastDate": "04/07/2025"
         }
       },
-      "tradeCount": 166
+      "tradeCount": 163
     },
     "Landsman, Greg": {
       "office": "OH01",
@@ -123273,6 +123255,7 @@
       "1d3a7fe5-fb35-4229-8ec2-f2caac84bb02",
       "1d4c2a70-18ec-4a6a-a524-707e6c937aca",
       "1d6d6efd-3e8b-4702-b437-20dd08c9bce0",
+      "1d75cb4e-2c07-44bc-b985-ef13e1142388",
       "1d84ad6b-1e5f-45b7-a95a-a9cdcb46c69b",
       "1dae4e2c-0fe3-46d5-9ab3-78454252da12",
       "1dc29bd3-4a8b-4561-baf5-abf38843b96e",
