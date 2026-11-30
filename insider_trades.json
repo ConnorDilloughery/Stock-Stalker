@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:01:11.762551+00:00",
+  "generatedAt": "2026-11-30T14:00:53.375108+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -664,6 +664,26 @@
       "transactionDate": "2026-11-25"
     },
     {
+      "ticker": "LUMN",
+      "issuerName": "Lumen Technologies, Inc.",
+      "insiderName": "Hinshaw John M",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 30000.0,
+      "pricePerShare": 3.5,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "ADAG",
+      "issuerName": "Adagene Inc.",
+      "insiderName": "Luo Peter",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 12000.0,
+      "pricePerShare": 1.5091,
+      "transactionDate": "2026-11-25"
+    },
+    {
       "ticker": "ENOV",
       "issuerName": "Enovis CORP",
       "insiderName": "Singleton Laura Lee",
@@ -891,6 +911,16 @@
       "type": "Purchase",
       "shares": 3150.0,
       "pricePerShare": 0.7819,
+      "transactionDate": "2026-11-24"
+    },
+    {
+      "ticker": "SCWO",
+      "issuerName": "374Water Inc.",
+      "insiderName": "McKnight Stephen H.",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 7500.0,
+      "pricePerShare": 1.95,
       "transactionDate": "2026-11-24"
     },
     {
@@ -29972,36 +30002,6 @@
       "shares": 2225.0,
       "pricePerShare": 521.71,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "SL SPV-2, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1490.0,
-      "pricePerShare": 522.65,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "SL SPV-2, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2273.0,
-      "pricePerShare": 523.81,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "SL SPV-2, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2676.0,
-      "pricePerShare": 524.63,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -31440,6 +31440,56 @@
         }
       ]
     },
+    "LUMN": {
+      "issuerName": "Lumen Technologies, Inc.",
+      "trades": [
+        {
+          "ticker": "LUMN",
+          "issuerName": "Lumen Technologies, Inc.",
+          "insiderName": "Hinshaw John M",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 30000.0,
+          "pricePerShare": 3.5,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "ADAG": {
+      "issuerName": "Adagene Inc.",
+      "trades": [
+        {
+          "ticker": "ADAG",
+          "issuerName": "Adagene Inc.",
+          "insiderName": "Luo Peter",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 12000.0,
+          "pricePerShare": 1.5091,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "ADAG",
+          "issuerName": "Adagene Inc.",
+          "insiderName": "Tam Man Kin",
+          "title": "Director, Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 3.0,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "ADAG",
+          "issuerName": "Adagene Inc.",
+          "insiderName": "Luo Peter",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 20290.0,
+          "pricePerShare": 3.1533,
+          "transactionDate": "2026-09-16"
+        }
+      ]
+    },
     "ENOV": {
       "issuerName": "Enovis CORP",
       "trades": [
@@ -31571,6 +31621,21 @@
           "type": "Sale",
           "shares": 2917.0,
           "pricePerShare": 57.21,
+          "transactionDate": "2026-11-24"
+        }
+      ]
+    },
+    "SCWO": {
+      "issuerName": "374Water Inc.",
+      "trades": [
+        {
+          "ticker": "SCWO",
+          "issuerName": "374Water Inc.",
+          "insiderName": "McKnight Stephen H.",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 7500.0,
+          "pricePerShare": 1.95,
           "transactionDate": "2026-11-24"
         }
       ]
@@ -39032,31 +39097,6 @@
           "shares": 3000.0,
           "pricePerShare": 241.25,
           "transactionDate": "2026-09-21"
-        }
-      ]
-    },
-    "ADAG": {
-      "issuerName": "Adagene Inc.",
-      "trades": [
-        {
-          "ticker": "ADAG",
-          "issuerName": "Adagene Inc.",
-          "insiderName": "Tam Man Kin",
-          "title": "Director, Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 3.0,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "ADAG",
-          "issuerName": "Adagene Inc.",
-          "insiderName": "Luo Peter",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 20290.0,
-          "pricePerShare": 3.1533,
-          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -55047,36 +55087,6 @@
           "shares": 2225.0,
           "pricePerShare": 521.71,
           "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "SL SPV-2, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1490.0,
-          "pricePerShare": 522.65,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "SL SPV-2, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2273.0,
-          "pricePerShare": 523.81,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "SL SPV-2, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2676.0,
-          "pricePerShare": 524.63,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -63540,6 +63550,7 @@
       "0000014930-26-000105",
       "0000014930-26-000106",
       "0000017313-26-000140",
+      "0000018926-26-000080",
       "0000020430-26-000035",
       "0000020430-26-000040",
       "0000021344-26-000154",
@@ -63621,6 +63632,7 @@
       "0000030146-26-000416",
       "0000030146-26-000417",
       "0000030146-26-000418",
+      "0000030146-26-000513",
       "0000030697-26-000117",
       "0000030697-26-000118",
       "0000030697-26-000119",
@@ -69040,6 +69052,7 @@
       "0001104659-26-132575",
       "0001104659-26-132589",
       "0001104659-26-132621",
+      "0001104659-26-132623",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -70170,6 +70183,7 @@
       "0001140361-26-037690",
       "0001140361-26-045925",
       "0001140361-26-045931",
+      "0001140361-26-045967",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -75173,6 +75187,11 @@
       "0001193125-26-480804",
       "0001193125-26-480806",
       "0001193125-26-480843",
+      "0001193125-26-480952",
+      "0001193125-26-480973",
+      "0001193125-26-480975",
+      "0001193125-26-480986",
+      "0001193125-26-480987",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77140,6 +77159,7 @@
       "0001213900-26-124633",
       "0001213900-26-124635",
       "0001213900-26-124653",
+      "0001213900-26-124703",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -78338,6 +78358,7 @@
       "0001326598-26-000003",
       "0001327749-26-000005",
       "0001327749-26-000006",
+      "0001327749-26-000007",
       "0001328600-26-000002",
       "0001329154-26-000003",
       "0001331210-26-000002",
@@ -80921,6 +80942,7 @@
       "0001526622-26-000060",
       "0001526849-26-000007",
       "0001527106-26-000005",
+      "0001527106-26-000007",
       "0001527541-26-000265",
       "0001527541-26-000267",
       "0001527541-26-000269",
@@ -83132,6 +83154,7 @@
       "0001654954-26-008127",
       "0001654954-26-008138",
       "0001654954-26-008365",
+      "0001654954-26-010200",
       "0001655148-26-000004",
       "0001655400-26-000007",
       "0001655589-26-000970",
@@ -84387,6 +84410,7 @@
       "0001810477-26-000002",
       "0001810673-26-000004",
       "0001810673-26-000006",
+      "0001810673-26-000007",
       "0001810680-26-000003",
       "0001811061-26-000002",
       "0001811389-26-000002",
@@ -93215,6 +93239,11 @@
       "0001918704-26-037422",
       "0001918704-26-037423",
       "0001918704-26-037424",
+      "0001918704-26-037427",
+      "0001918704-26-037428",
+      "0001918704-26-037429",
+      "0001918704-26-037430",
+      "0001918704-26-037431",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -94278,6 +94307,8 @@
       "0001999371-26-026451",
       "0001999371-26-026452",
       "0001999371-26-026453",
+      "0001999371-26-026470",
+      "0001999371-26-026473",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
@@ -94577,6 +94608,7 @@
       "0002041625-26-000004",
       "0002041944-26-000005",
       "0002041944-26-000006",
+      "0002041944-26-000007",
       "0002042007-26-000002",
       "0002042056-26-000008",
       "0002042934-26-000008",
