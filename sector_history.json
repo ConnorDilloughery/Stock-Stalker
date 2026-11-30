@@ -1,25 +1,21 @@
 {
-  "generatedAt": "2026-09-27T01:08:26.117592+00:00",
+  "generatedAt": "2026-11-30T02:10:13.317402+00:00",
   "source": "Nasdaq public chart API (api.nasdaq.com) \u2014 sector-representative SPDR ETFs, plus sub-industry SPDR ETFs within each sector",
   "sectors": {
     "Technology": {
       "ticker": "XLK",
-      "latestPrice": 196.27,
-      "latestDate": "2026-09-25",
+      "latestPrice": 160.15,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": 0.8,
-        "oneWeek": 3.52,
-        "oneMonth": 7.35,
-        "threeMonth": 8.37,
-        "oneYear": 41.2,
-        "fiveYear": 150.49,
-        "ytd": 36.33
+        "oneDay": 2.8,
+        "oneWeek": 7.48,
+        "oneMonth": -16.15,
+        "threeMonth": -13.75,
+        "oneYear": 12.87,
+        "fiveYear": 92.96,
+        "ytd": 11.24
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 11.0
-        },
         {
           "quarter": "2006-Q4",
           "close": 11.63
@@ -338,22 +334,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 196.27
+          "close": 195.75
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 160.15
         }
       ],
       "subsectors": {
         "Semiconductors": {
           "ticker": "XSD",
-          "latestPrice": 540.74,
-          "latestDate": "2026-09-25",
+          "latestPrice": 400.99,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 2.67,
-            "oneWeek": 6.73,
-            "oneMonth": 10.2,
-            "threeMonth": -5.45,
-            "oneYear": 70.09,
-            "fiveYear": 159.55,
-            "ytd": 68.14
+            "oneDay": 5.04,
+            "oneWeek": 9.06,
+            "oneMonth": -18.07,
+            "threeMonth": -16.78,
+            "oneYear": 26.96,
+            "fiveYear": 70.78,
+            "ytd": 24.69
           },
           "quarterly": [
             {
@@ -662,22 +662,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 540.74
+              "close": 529.62
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 400.99
             }
           ]
         },
         "Software": {
           "ticker": "XSW",
-          "latestPrice": 195.64,
-          "latestDate": "2026-09-25",
+          "latestPrice": 204.31,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -1.71,
-            "oneWeek": -0.76,
-            "oneMonth": -2.12,
-            "threeMonth": 16.76,
-            "oneYear": -1.17,
-            "fiveYear": 9.27,
-            "ytd": 4.54
+            "oneDay": 2.28,
+            "oneWeek": 8.16,
+            "oneMonth": -5.05,
+            "threeMonth": -2.34,
+            "oneYear": 11.1,
+            "fiveYear": 22.39,
+            "ytd": 9.17
           },
           "quarterly": [
             {
@@ -922,28 +926,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 195.64
+              "close": 194.54
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 204.31
             }
           ]
         },
         "Internet": {
           "ticker": "FDN",
-          "latestPrice": 291.61,
-          "latestDate": "2026-09-25",
+          "latestPrice": 256.79,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.32,
-            "oneWeek": 1.2,
-            "oneMonth": 1.17,
-            "threeMonth": 12.84,
-            "oneYear": 3.91,
-            "fiveYear": 17.48,
-            "ytd": 8.33
+            "oneDay": 2.51,
+            "oneWeek": 6.53,
+            "oneMonth": -9.08,
+            "threeMonth": -12.78,
+            "oneYear": -3.76,
+            "fiveYear": 9.26,
+            "ytd": -4.6
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 20.98
-            },
             {
               "quarter": "2006-Q4",
               "close": 22.58
@@ -1262,22 +1266,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 291.61
+              "close": 288.45
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 256.79
             }
           ]
         },
         "Telecom": {
           "ticker": "XTL",
-          "latestPrice": 205.57,
-          "latestDate": "2026-09-25",
+          "latestPrice": 177.26,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.25,
-            "oneWeek": 0.04,
-            "oneMonth": -3.71,
-            "threeMonth": -5.12,
-            "oneYear": 48.31,
-            "fiveYear": 112.27,
-            "ytd": 34.17
+            "oneDay": 3.39,
+            "oneWeek": 6.73,
+            "oneMonth": -9.18,
+            "threeMonth": -15.52,
+            "oneYear": 21.64,
+            "fiveYear": 81.09,
+            "ytd": 15.69
           },
           "quarterly": [
             {
@@ -1530,22 +1538,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 205.57
+              "close": 202.99
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 177.26
             }
           ]
         },
         "Cybersecurity": {
           "ticker": "CIBR",
-          "latestPrice": 100.95,
-          "latestDate": "2026-09-25",
+          "latestPrice": 97.69,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -2.17,
-            "oneWeek": 1.08,
-            "oneMonth": 7.78,
-            "threeMonth": 18.26,
+            "oneDay": 3.02,
+            "oneWeek": 6.85,
+            "oneMonth": -9.48,
+            "threeMonth": -0.88,
             "oneYear": 33.9,
-            "fiveYear": 97.55,
-            "ytd": 41.29
+            "fiveYear": 86.68,
+            "ytd": 36.72
           },
           "quarterly": [
             {
@@ -1726,22 +1738,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 100.95
+              "close": 103.09
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 97.69
             }
           ]
         },
         "Cloud Computing": {
           "ticker": "SKYY",
-          "latestPrice": 164.68,
-          "latestDate": "2026-09-25",
+          "latestPrice": 146.4,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -1.34,
-            "oneWeek": 1.64,
-            "oneMonth": 3.01,
-            "threeMonth": 27.1,
-            "oneYear": 22.87,
-            "fiveYear": 49.03,
-            "ytd": 26.6
+            "oneDay": 2.96,
+            "oneWeek": 7.24,
+            "oneMonth": -15.04,
+            "threeMonth": -11.35,
+            "oneYear": 14.54,
+            "fiveYear": 33.7,
+            "ytd": 12.55
           },
           "quarterly": [
             {
@@ -1986,22 +2002,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 164.68
+              "close": 163.99
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 146.4
             }
           ]
         },
         "Robotics & AI": {
           "ticker": "BOTZ",
-          "latestPrice": 35.4,
-          "latestDate": "2026-09-25",
+          "latestPrice": 30.26,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.51,
-            "oneWeek": 0.83,
-            "oneMonth": -0.65,
-            "threeMonth": -1.69,
-            "oneYear": 1.46,
-            "fiveYear": -8.69,
-            "ytd": -2.29
+            "oneDay": 3.52,
+            "oneWeek": 10.68,
+            "oneMonth": -11.08,
+            "threeMonth": -15.36,
+            "oneYear": -13.22,
+            "fiveYear": -16.69,
+            "ytd": -16.48
           },
           "quarterly": [
             {
@@ -2166,7 +2186,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 35.4
+              "close": 35.23
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 30.26
             }
           ]
         }
@@ -2174,22 +2198,18 @@
     },
     "Healthcare": {
       "ticker": "XLV",
-      "latestPrice": 170.7,
-      "latestDate": "2026-09-25",
+      "latestPrice": 184.2,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": 0.49,
-        "oneWeek": 1.37,
-        "oneMonth": -1.64,
-        "threeMonth": 6.46,
-        "oneYear": 27.26,
-        "fiveYear": 29.34,
-        "ytd": 10.27
+        "oneDay": 0.28,
+        "oneWeek": 3.93,
+        "oneMonth": 2.49,
+        "threeMonth": 7.62,
+        "oneYear": 16.27,
+        "fiveYear": 39.58,
+        "ytd": 18.99
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 33.19
-        },
         {
           "quarter": "2006-Q4",
           "close": 33.49
@@ -2508,22 +2528,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 170.7
+          "close": 168.42
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 184.2
         }
       ],
       "subsectors": {
         "Biotech": {
           "ticker": "XBI",
-          "latestPrice": 155.03,
-          "latestDate": "2026-09-25",
+          "latestPrice": 158.5,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.65,
-            "oneWeek": -1.08,
-            "oneMonth": -7.93,
-            "threeMonth": -0.23,
-            "oneYear": 61.73,
-            "fiveYear": 18.92,
-            "ytd": 27.15
+            "oneDay": 1.21,
+            "oneWeek": 13.07,
+            "oneMonth": 0.63,
+            "threeMonth": -2.39,
+            "oneYear": 29.02,
+            "fiveYear": 35.73,
+            "ytd": 29.99
           },
           "quarterly": [
             {
@@ -2832,22 +2856,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 155.03
+              "close": 157.68
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 158.5
             }
           ]
         },
         "Pharmaceuticals": {
           "ticker": "XPH",
-          "latestPrice": 66.09,
-          "latestDate": "2026-09-25",
+          "latestPrice": 67.51,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.47,
-            "oneWeek": -1.27,
-            "oneMonth": -9.23,
-            "threeMonth": 0.26,
-            "oneYear": 44.24,
-            "fiveYear": 36.83,
-            "ytd": 18.0
+            "oneDay": 1.29,
+            "oneWeek": 8.62,
+            "oneMonth": 4.59,
+            "threeMonth": -4.63,
+            "oneYear": 23.24,
+            "fiveYear": 43.36,
+            "ytd": 20.53
           },
           "quarterly": [
             {
@@ -3156,22 +3184,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 66.09
+              "close": 65.0
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 67.51
             }
           ]
         },
         "Health Care Services": {
           "ticker": "XHS",
-          "latestPrice": 134.8172,
-          "latestDate": "2026-09-25",
+          "latestPrice": 140.77,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 1.19,
-            "oneWeek": -0.94,
-            "oneMonth": -2.04,
-            "threeMonth": 2.95,
-            "oneYear": 35.6,
-            "fiveYear": 26.36,
-            "ytd": 26.16
+            "oneDay": 1.16,
+            "oneWeek": 3.96,
+            "oneMonth": -1.37,
+            "threeMonth": 4.43,
+            "oneYear": 26.83,
+            "fiveYear": 38.66,
+            "ytd": 31.73
           },
           "quarterly": [
             {
@@ -3416,22 +3448,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 134.82
+              "close": 132.29
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 140.77
             }
           ]
         },
         "Health Care Equipment": {
           "ticker": "XHE",
-          "latestPrice": 91.3466,
-          "latestDate": "2026-09-25",
+          "latestPrice": 95.07,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.39,
-            "oneWeek": 0.34,
-            "oneMonth": -4.61,
-            "threeMonth": 5.84,
-            "oneYear": 17.91,
-            "fiveYear": -29.69,
-            "ytd": 3.53
+            "oneDay": 0.74,
+            "oneWeek": 6.4,
+            "oneMonth": 1.1,
+            "threeMonth": 0.13,
+            "oneYear": 6.76,
+            "fiveYear": -18.04,
+            "ytd": 7.75
           },
           "quarterly": [
             {
@@ -3684,28 +3720,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 91.35
+              "close": 90.72
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 95.07
             }
           ]
         },
         "Medical Devices": {
           "ticker": "IHI",
-          "latestPrice": 51.6,
-          "latestDate": "2026-09-25",
+          "latestPrice": 57.91,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.51,
-            "oneWeek": -0.33,
-            "oneMonth": -6.84,
-            "threeMonth": 1.12,
-            "oneYear": -12.97,
-            "fiveYear": -21.92,
-            "ytd": -16.98
+            "oneDay": 0.16,
+            "oneWeek": 4.57,
+            "oneMonth": 5.98,
+            "threeMonth": 4.93,
+            "oneYear": -9.98,
+            "fiveYear": -8.11,
+            "ytd": -6.82
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 7.77
-            },
             {
               "quarter": "2006-Q4",
               "close": 8.51
@@ -4024,28 +4060,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 51.6
+              "close": 51.15
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 57.91
             }
           ]
         },
         "Biotech (Large Cap)": {
           "ticker": "IBB",
-          "latestPrice": 209.77,
-          "latestDate": "2026-09-25",
+          "latestPrice": 219.6,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.25,
-            "oneWeek": 2.55,
-            "oneMonth": -2.54,
-            "threeMonth": 11.96,
-            "oneYear": 50.84,
-            "fiveYear": 23.04,
-            "ytd": 24.29
+            "oneDay": 0.61,
+            "oneWeek": 10.05,
+            "oneMonth": 1.5,
+            "threeMonth": 5.1,
+            "oneYear": 26.45,
+            "fiveYear": 41.77,
+            "ytd": 30.12
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 24.59
-            },
             {
               "quarter": "2006-Q4",
               "close": 25.92
@@ -4364,22 +4400,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 209.77
+              "close": 210.53
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 219.6
             }
           ]
         },
         "Genomics": {
           "ticker": "ARKG",
-          "latestPrice": 53.36,
-          "latestDate": "2026-09-25",
+          "latestPrice": 41.79,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.32,
-            "oneWeek": 3.33,
-            "oneMonth": 7.91,
-            "threeMonth": 28.8,
-            "oneYear": 100.07,
-            "fiveYear": -32.16,
-            "ytd": 84.19
+            "oneDay": 2.0,
+            "oneWeek": 9.97,
+            "oneMonth": -23.77,
+            "threeMonth": -12.28,
+            "oneYear": 35.42,
+            "fiveYear": -35.32,
+            "ytd": 44.25
           },
           "quarterly": [
             {
@@ -4572,7 +4612,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 53.36
+              "close": 54.22
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 41.79
             }
           ]
         }
@@ -4580,22 +4624,18 @@
     },
     "Industrials": {
       "ticker": "XLI",
-      "latestPrice": 170.43,
-      "latestDate": "2026-09-25",
+      "latestPrice": 165.56,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": 0.95,
-        "oneWeek": 0.4,
-        "oneMonth": -5.5,
-        "threeMonth": -5.94,
-        "oneYear": 12.7,
-        "fiveYear": 68.99,
-        "ytd": 9.87
+        "oneDay": 1.6,
+        "oneWeek": 5.88,
+        "oneMonth": -1.74,
+        "threeMonth": -6.54,
+        "oneYear": 8.35,
+        "fiveYear": 60.41,
+        "ytd": 6.73
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 33.34
-        },
         {
           "quarter": "2006-Q4",
           "close": 35.01
@@ -4914,22 +4954,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 170.43
+          "close": 166.98
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 165.56
         }
       ],
       "subsectors": {
         "Aerospace & Defense": {
           "ticker": "XAR",
-          "latestPrice": 239.46,
-          "latestDate": "2026-09-25",
+          "latestPrice": 220.03,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.0,
-            "oneWeek": -0.17,
-            "oneMonth": -10.2,
-            "threeMonth": -12.63,
-            "oneYear": 5.93,
-            "fiveYear": 99.72,
-            "ytd": -0.74
+            "oneDay": 2.86,
+            "oneWeek": 7.03,
+            "oneMonth": -2.2,
+            "threeMonth": -15.95,
+            "oneYear": -4.04,
+            "fiveYear": 92.59,
+            "ytd": -8.79
           },
           "quarterly": [
             {
@@ -5174,22 +5218,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 239.46
+              "close": 231.25
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 220.03
             }
           ]
         },
         "Transportation": {
           "ticker": "XTN",
-          "latestPrice": 98.94,
-          "latestDate": "2026-09-25",
+          "latestPrice": 101.61,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.4,
-            "oneWeek": -1.79,
-            "oneMonth": -8.24,
-            "threeMonth": -14.66,
-            "oneYear": 17.93,
-            "fiveYear": 12.13,
-            "ytd": 8.29
+            "oneDay": 1.39,
+            "oneWeek": 5.77,
+            "oneMonth": 3.54,
+            "threeMonth": -4.65,
+            "oneYear": 17.73,
+            "fiveYear": 10.1,
+            "ytd": 11.21
           },
           "quarterly": [
             {
@@ -5442,22 +5490,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 98.94
+              "close": 97.92
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 101.61
             }
           ]
         },
         "Airlines": {
           "ticker": "JETS",
-          "latestPrice": 28.98,
-          "latestDate": "2026-09-25",
+          "latestPrice": 28.71,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 1.83,
-            "oneWeek": 2.69,
-            "oneMonth": -2.62,
-            "threeMonth": -12.92,
-            "oneYear": 17.04,
-            "fiveYear": 19.31,
-            "ytd": 3.24
+            "oneDay": 2.06,
+            "oneWeek": 5.86,
+            "oneMonth": 6.45,
+            "threeMonth": -1.61,
+            "oneYear": 9.33,
+            "fiveYear": 39.84,
+            "ytd": 2.28
           },
           "quarterly": [
             {
@@ -5642,22 +5694,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 28.98
+              "close": 28.22
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 28.71
             }
           ]
         },
         "Infrastructure": {
           "ticker": "PAVE",
-          "latestPrice": 53.47,
-          "latestDate": "2026-09-25",
+          "latestPrice": 52.3,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.75,
-            "oneWeek": 0.96,
-            "oneMonth": -4.87,
-            "threeMonth": -9.13,
-            "oneYear": 15.24,
-            "fiveYear": 105.18,
-            "ytd": 11.89
+            "oneDay": 1.79,
+            "oneWeek": 6.65,
+            "oneMonth": -1.95,
+            "threeMonth": -5.44,
+            "oneYear": 8.28,
+            "fiveYear": 86.05,
+            "ytd": 9.44
           },
           "quarterly": [
             {
@@ -5814,22 +5870,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 53.47
+              "close": 52.5
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 52.3
             }
           ]
         },
         "Robotics & Automation": {
           "ticker": "ROBO",
-          "latestPrice": 81.06,
-          "latestDate": "2026-09-25",
+          "latestPrice": 67.54,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.85,
-            "oneWeek": 3.26,
-            "oneMonth": -0.15,
-            "threeMonth": -1.15,
-            "oneYear": 23.89,
-            "fiveYear": 18.82,
-            "ytd": 16.95
+            "oneDay": 3.37,
+            "oneWeek": 7.96,
+            "oneMonth": -13.52,
+            "threeMonth": -16.25,
+            "oneYear": 0.33,
+            "fiveYear": -0.09,
+            "ytd": -2.55
           },
           "quarterly": [
             {
@@ -6038,7 +6098,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 81.06
+              "close": 80.46
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 67.54
             }
           ]
         }
@@ -6046,22 +6110,18 @@
     },
     "Energy": {
       "ticker": "XLE",
-      "latestPrice": 62.04,
-      "latestDate": "2026-09-25",
+      "latestPrice": 61.67,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": -0.89,
-        "oneWeek": -3.53,
-        "oneMonth": -0.62,
-        "threeMonth": 15.23,
-        "oneYear": 36.13,
-        "fiveYear": 143.77,
-        "ytd": 38.76
+        "oneDay": 1.26,
+        "oneWeek": 1.92,
+        "oneMonth": -9.91,
+        "threeMonth": -1.61,
+        "oneYear": 38.15,
+        "fiveYear": 121.91,
+        "ytd": 37.93
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 26.73
-        },
         {
           "quarter": "2006-Q4",
           "close": 29.32
@@ -6380,22 +6440,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 62.04
+          "close": 61.5
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 61.67
         }
       ],
       "subsectors": {
         "Oil & Gas E&P": {
           "ticker": "XOP",
-          "latestPrice": 181.5,
-          "latestDate": "2026-09-25",
+          "latestPrice": 169.88,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -1.39,
-            "oneWeek": -4.78,
-            "oneMonth": -1.6,
-            "threeMonth": 17.34,
-            "oneYear": 33.37,
-            "fiveYear": 97.18,
-            "ytd": 43.75
+            "oneDay": 1.16,
+            "oneWeek": 1.08,
+            "oneMonth": -15.22,
+            "threeMonth": -8.64,
+            "oneYear": 29.01,
+            "fiveYear": 71.94,
+            "ytd": 34.55
           },
           "quarterly": [
             {
@@ -6704,22 +6768,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 181.5
+              "close": 179.33
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 169.88
             }
           ]
         },
         "Oil & Gas Equipment & Services": {
           "ticker": "XES",
-          "latestPrice": 112.57,
-          "latestDate": "2026-09-25",
+          "latestPrice": 97.54,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.16,
-            "oneWeek": -2.81,
-            "oneMonth": -3.43,
-            "threeMonth": -0.45,
-            "oneYear": 53.43,
-            "fiveYear": 114.01,
-            "ytd": 37.33
+            "oneDay": 3.3,
+            "oneWeek": 8.73,
+            "oneMonth": -15.06,
+            "threeMonth": -18.51,
+            "oneYear": 21.89,
+            "fiveYear": 97.97,
+            "ytd": 18.99
           },
           "quarterly": [
             {
@@ -7028,22 +7096,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 112.57
+              "close": 107.52
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 97.54
             }
           ]
         },
         "MLP / Midstream": {
           "ticker": "AMLP",
-          "latestPrice": 53.05,
-          "latestDate": "2026-09-25",
+          "latestPrice": 49.27,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.66,
-            "oneWeek": -3.51,
-            "oneMonth": -4.38,
-            "threeMonth": 3.13,
-            "oneYear": 11.92,
-            "fiveYear": 61.49,
-            "ytd": 12.82
+            "oneDay": 0.8,
+            "oneWeek": 1.52,
+            "oneMonth": -7.46,
+            "threeMonth": -10.81,
+            "oneYear": 3.97,
+            "fiveYear": 48.49,
+            "ytd": 4.79
           },
           "quarterly": [
             {
@@ -7304,22 +7376,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 53.05
+              "close": 51.87
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 49.27
             }
           ]
         },
         "Uranium": {
           "ticker": "URA",
-          "latestPrice": 40.91,
-          "latestDate": "2026-09-25",
+          "latestPrice": 29.17,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.12,
-            "oneWeek": -1.78,
-            "oneMonth": -14.86,
-            "threeMonth": -6.15,
-            "oneYear": -16.8,
-            "fiveYear": 77.1,
-            "ytd": -4.26
+            "oneDay": 5.27,
+            "oneWeek": 8.88,
+            "oneMonth": -20.19,
+            "threeMonth": -35.99,
+            "oneYear": -34.87,
+            "fiveYear": 12.63,
+            "ytd": -31.73
           },
           "quarterly": [
             {
@@ -7576,22 +7652,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 40.91
+              "close": 39.85
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 29.17
             }
           ]
         },
         "Solar": {
           "ticker": "TAN",
-          "latestPrice": 44.06,
-          "latestDate": "2026-09-25",
+          "latestPrice": 37.05,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 1.36,
-            "oneWeek": -3.5,
-            "oneMonth": -9.68,
-            "threeMonth": -22.5,
-            "oneYear": 0.8,
-            "fiveYear": -45.29,
-            "ytd": -10.3
+            "oneDay": 5.38,
+            "oneWeek": 9.07,
+            "oneMonth": -9.59,
+            "threeMonth": -23.84,
+            "oneYear": -22.65,
+            "fiveYear": -59.14,
+            "ytd": -24.57
           },
           "quarterly": [
             {
@@ -7888,22 +7968,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 44.06
+              "close": 43.97
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 37.05
             }
           ]
         },
         "Clean Energy": {
           "ticker": "ICLN",
-          "latestPrice": 17.23,
-          "latestDate": "2026-09-25",
+          "latestPrice": 14.75,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 1.53,
-            "oneWeek": -1.88,
-            "oneMonth": -2.55,
-            "threeMonth": -11.64,
-            "oneYear": 13.65,
-            "fiveYear": -22.56,
-            "ytd": 4.87
+            "oneDay": 3.87,
+            "oneWeek": 6.58,
+            "oneMonth": -6.35,
+            "threeMonth": -15.62,
+            "oneYear": -12.2,
+            "fiveYear": -37.5,
+            "ytd": -10.23
           },
           "quarterly": [
             {
@@ -8200,22 +8284,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 17.23
+              "close": 17.0
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 14.75
             }
           ]
         },
         "Natural Gas": {
           "ticker": "FCG",
-          "latestPrice": 29.2,
-          "latestDate": "2026-09-25",
+          "latestPrice": 28.23,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -2.14,
-            "oneWeek": -4.07,
-            "oneMonth": -4.58,
-            "threeMonth": 9.22,
-            "oneYear": 21.77,
-            "fiveYear": 83.88,
-            "ytd": 24.73
+            "oneDay": 0.97,
+            "oneWeek": 3.14,
+            "oneMonth": -12.6,
+            "threeMonth": -8.28,
+            "oneYear": 17.19,
+            "fiveYear": 61.5,
+            "ytd": 20.59
           },
           "quarterly": [
             {
@@ -8528,7 +8616,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 29.2
+              "close": 28.52
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 28.23
             }
           ]
         }
@@ -8536,22 +8628,18 @@
     },
     "Consumer": {
       "ticker": "XLY",
-      "latestPrice": 110.56,
-      "latestDate": "2026-09-25",
+      "latestPrice": 119.97,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": 0.22,
-        "oneWeek": -0.42,
-        "oneMonth": -5.63,
-        "threeMonth": -3.33,
-        "oneYear": -6.39,
-        "fiveYear": 19.59,
-        "ytd": -7.41
+        "oneDay": 2.11,
+        "oneWeek": 6.68,
+        "oneMonth": 4.02,
+        "threeMonth": 2.35,
+        "oneYear": 2.1,
+        "fiveYear": 17.58,
+        "ytd": 0.47
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 17.48
-        },
         {
           "quarter": "2006-Q4",
           "close": 19.18
@@ -8870,22 +8958,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 110.56
+          "close": 108.84
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 119.97
         }
       ],
       "subsectors": {
         "Retail": {
           "ticker": "XRT",
-          "latestPrice": 82.47,
-          "latestDate": "2026-09-25",
+          "latestPrice": 90.69,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.45,
-            "oneWeek": 0.54,
-            "oneMonth": -6.53,
-            "threeMonth": -7.04,
-            "oneYear": -3.74,
-            "fiveYear": -13.15,
-            "ytd": -3.31
+            "oneDay": 1.15,
+            "oneWeek": 4.86,
+            "oneMonth": 4.55,
+            "threeMonth": 4.37,
+            "oneYear": 7.43,
+            "fiveYear": -6.68,
+            "ytd": 6.33
           },
           "quarterly": [
             {
@@ -9194,22 +9286,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 82.47
+              "close": 82.15
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 90.69
             }
           ]
         },
         "Homebuilders": {
           "ticker": "XHB",
-          "latestPrice": 98.32,
-          "latestDate": "2026-09-25",
+          "latestPrice": 104.52,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 1.57,
-            "oneWeek": 2.0,
-            "oneMonth": -7.25,
-            "threeMonth": -14.98,
-            "oneYear": -9.9,
-            "fiveYear": 31.04,
-            "ytd": -4.51
+            "oneDay": 0.82,
+            "oneWeek": 8.2,
+            "oneMonth": 6.69,
+            "threeMonth": -0.08,
+            "oneYear": -4.27,
+            "fiveYear": 26.98,
+            "ytd": 1.52
           },
           "quarterly": [
             {
@@ -9518,22 +9614,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 98.32
+              "close": 96.03
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 104.52
             }
           ]
         },
         "Online Retail": {
           "ticker": "IBUY",
-          "latestPrice": 66.8074,
-          "latestDate": "2026-09-25",
+          "latestPrice": 68.85,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.86,
-            "oneWeek": -1.16,
-            "oneMonth": -9.53,
-            "threeMonth": -3.99,
-            "oneYear": -12.03,
-            "fiveYear": -41.77,
-            "ytd": -10.25
+            "oneDay": 1.87,
+            "oneWeek": 6.83,
+            "oneMonth": -1.93,
+            "threeMonth": -6.52,
+            "oneYear": -5.72,
+            "fiveYear": -32.7,
+            "ytd": -7.51
           },
           "quarterly": [
             {
@@ -9702,28 +9802,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 66.81
+              "close": 66.77
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 68.85
             }
           ]
         },
         "Leisure & Entertainment": {
           "ticker": "PEJ",
-          "latestPrice": 62.29,
-          "latestDate": "2026-09-25",
+          "latestPrice": 68.1737,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.47,
-            "oneWeek": 0.84,
-            "oneMonth": -8.56,
-            "threeMonth": -7.88,
-            "oneYear": 1.8,
-            "fiveYear": 21.19,
-            "ytd": 1.57
+            "oneDay": 1.04,
+            "oneWeek": 5.76,
+            "oneMonth": 3.94,
+            "threeMonth": 1.9,
+            "oneYear": 16.28,
+            "fiveYear": 45.05,
+            "ytd": 11.16
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 16.52
-            },
             {
               "quarter": "2006-Q4",
               "close": 17.97
@@ -10042,22 +10142,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 62.29
+              "close": 61.98
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 68.17
             }
           ]
         },
         "Autos & Future Vehicles": {
           "ticker": "CARZ",
-          "latestPrice": 109.5989,
-          "latestDate": "2026-09-25",
+          "latestPrice": 85.9848,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.64,
-            "oneWeek": 3.01,
-            "oneMonth": 4.14,
-            "threeMonth": -2.39,
-            "oneYear": 51.78,
-            "fiveYear": 88.28,
-            "ytd": 40.68
+            "oneDay": 3.23,
+            "oneWeek": 7.41,
+            "oneMonth": -15.47,
+            "threeMonth": -18.7,
+            "oneYear": 14.35,
+            "fiveYear": 37.77,
+            "ytd": 10.37
           },
           "quarterly": [
             {
@@ -10306,22 +10410,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 109.6
+              "close": 107.69
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 85.98
             }
           ]
         },
         "Sports Betting & iGaming": {
           "ticker": "BETZ",
-          "latestPrice": 17.38,
-          "latestDate": "2026-09-25",
+          "latestPrice": 15.7588,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.31,
-            "oneWeek": -4.61,
-            "oneMonth": -11.21,
-            "threeMonth": -7.45,
-            "oneYear": -28.51,
-            "fiveYear": -45.21,
-            "ytd": -17.16
+            "oneDay": 1.55,
+            "oneWeek": 6.57,
+            "oneMonth": -5.13,
+            "threeMonth": -19.77,
+            "oneYear": -24.53,
+            "fiveYear": -36.64,
+            "ytd": -24.89
           },
           "quarterly": [
             {
@@ -10426,7 +10534,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 17.38
+              "close": 16.26
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 15.76
             }
           ]
         }
@@ -10434,22 +10546,18 @@
     },
     "Financials": {
       "ticker": "XLF",
-      "latestPrice": 54.84,
-      "latestDate": "2026-09-25",
+      "latestPrice": 57.16,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": 0.57,
-        "oneWeek": -1.83,
-        "oneMonth": -5.87,
-        "threeMonth": 2.37,
-        "oneYear": 2.56,
-        "fiveYear": 43.49,
-        "ytd": 0.13
+        "oneDay": 1.15,
+        "oneWeek": 4.75,
+        "oneMonth": 1.84,
+        "threeMonth": -1.62,
+        "oneYear": 7.95,
+        "fiveYear": 47.43,
+        "ytd": 4.36
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 28.36
-        },
         {
           "quarter": "2006-Q4",
           "close": 30.1
@@ -10768,22 +10876,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 54.84
+          "close": 53.4
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 57.16
         }
       ],
       "subsectors": {
         "Regional Banks": {
           "ticker": "KRE",
-          "latestPrice": 71.55,
-          "latestDate": "2026-09-25",
+          "latestPrice": 70.35,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.86,
-            "oneWeek": -1.65,
-            "oneMonth": -4.06,
-            "threeMonth": -4.82,
-            "oneYear": 11.99,
-            "fiveYear": 8.56,
-            "ytd": 10.4
+            "oneDay": 0.74,
+            "oneWeek": 2.97,
+            "oneMonth": -2.44,
+            "threeMonth": -5.32,
+            "oneYear": 11.37,
+            "fiveYear": -1.59,
+            "ytd": 8.55
           },
           "quarterly": [
             {
@@ -11092,22 +11204,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 71.55
+              "close": 69.44
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 70.35
             }
           ]
         },
         "Insurance": {
           "ticker": "KIE",
-          "latestPrice": 59.71,
-          "latestDate": "2026-09-25",
+          "latestPrice": 66.29,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.07,
-            "oneWeek": -3.62,
-            "oneMonth": -6.88,
-            "threeMonth": -2.19,
-            "oneYear": 2.09,
-            "fiveYear": 56.23,
-            "ytd": -0.73
+            "oneDay": 0.35,
+            "oneWeek": 3.46,
+            "oneMonth": 6.46,
+            "threeMonth": 3.72,
+            "oneYear": 10.45,
+            "fiveYear": 68.25,
+            "ytd": 10.21
           },
           "quarterly": [
             {
@@ -11416,22 +11532,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 59.71
+              "close": 58.5
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 66.29
             }
           ]
         },
         "Capital Markets": {
           "ticker": "KCE",
-          "latestPrice": 156.8887,
-          "latestDate": "2026-09-25",
+          "latestPrice": 152.63,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.3,
-            "oneWeek": -1.22,
-            "oneMonth": -8.17,
-            "threeMonth": 6.34,
-            "oneYear": 3.14,
-            "fiveYear": 60.88,
-            "ytd": 4.64
+            "oneDay": 1.44,
+            "oneWeek": 5.47,
+            "oneMonth": -0.95,
+            "threeMonth": -10.95,
+            "oneYear": 5.36,
+            "fiveYear": 46.41,
+            "ytd": 1.8
           },
           "quarterly": [
             {
@@ -11740,28 +11860,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 156.89
+              "close": 154.14
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 152.63
             }
           ]
         },
         "Broker-Dealers": {
           "ticker": "IAI",
-          "latestPrice": 180.88,
-          "latestDate": "2026-09-25",
+          "latestPrice": 172.57,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.11,
-            "oneWeek": -2.12,
-            "oneMonth": -7.22,
-            "threeMonth": 2.88,
-            "oneYear": 4.05,
-            "fiveYear": 68.4,
-            "ytd": 0.84
+            "oneDay": 1.33,
+            "oneWeek": 4.11,
+            "oneMonth": -3.48,
+            "threeMonth": -11.57,
+            "oneYear": -1.09,
+            "fiveYear": 57.74,
+            "ytd": -3.79
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 49.37
-            },
             {
               "quarter": "2006-Q4",
               "close": 53.81
@@ -12080,22 +12200,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 180.88
+              "close": 176.14
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 172.57
             }
           ]
         },
         "Banks": {
           "ticker": "KBWB",
-          "latestPrice": 89.97,
-          "latestDate": "2026-09-25",
+          "latestPrice": 85.49,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 1.06,
-            "oneWeek": -2.3,
-            "oneMonth": -6.79,
-            "threeMonth": -3.73,
-            "oneYear": 14.68,
-            "fiveYear": 34.5,
-            "ytd": 6.74
+            "oneDay": 1.45,
+            "oneWeek": 4.63,
+            "oneMonth": -4.12,
+            "threeMonth": -11.21,
+            "oneYear": 8.49,
+            "fiveYear": 22.99,
+            "ytd": 1.42
           },
           "quarterly": [
             {
@@ -12336,28 +12460,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 89.97
+              "close": 87.23
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 85.49
             }
           ]
         },
         "Financial Services": {
           "ticker": "IYG",
-          "latestPrice": 92.57,
-          "latestDate": "2026-09-25",
+          "latestPrice": 94.5,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.6,
-            "oneWeek": -1.38,
-            "oneMonth": -5.48,
-            "threeMonth": 2.56,
-            "oneYear": 3.7,
-            "fiveYear": 44.65,
-            "ytd": 0.35
+            "oneDay": 1.24,
+            "oneWeek": 4.78,
+            "oneMonth": 0.68,
+            "threeMonth": -3.38,
+            "oneYear": 6.39,
+            "fiveYear": 47.66,
+            "ytd": 2.44
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 42.21
-            },
             {
               "quarter": "2006-Q4",
               "close": 44.56
@@ -12676,22 +12800,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 92.57
+              "close": 89.92
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 94.5
             }
           ]
         },
         "FinTech": {
           "ticker": "FINX",
-          "latestPrice": 25.3589,
-          "latestDate": "2026-09-25",
+          "latestPrice": 22.72,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.33,
-            "oneWeek": -1.58,
-            "oneMonth": -8.21,
-            "threeMonth": 1.84,
-            "oneYear": -23.85,
-            "fiveYear": -50.09,
-            "ytd": -13.83
+            "oneDay": 2.25,
+            "oneWeek": 8.3,
+            "oneMonth": -5.86,
+            "threeMonth": -16.19,
+            "oneYear": -24.29,
+            "fiveYear": -50.81,
+            "ytd": -22.8
           },
           "quarterly": [
             {
@@ -12856,7 +12984,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 25.36
+              "close": 24.26
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 22.72
             }
           ]
         }
@@ -12864,22 +12996,18 @@
     },
     "Materials": {
       "ticker": "XLB",
-      "latestPrice": 49.8,
-      "latestDate": "2026-09-25",
+      "latestPrice": 52.15,
+      "latestDate": "2026-11-27",
       "changes": {
-        "oneDay": 0.24,
-        "oneWeek": -0.38,
-        "oneMonth": -7.21,
-        "threeMonth": -3.49,
-        "oneYear": 13.41,
-        "fiveYear": 22.86,
-        "ytd": 9.81
+        "oneDay": 1.84,
+        "oneWeek": 7.88,
+        "oneMonth": 0.56,
+        "threeMonth": -1.94,
+        "oneYear": 17.34,
+        "fiveYear": 20.72,
+        "ytd": 14.99
       },
       "quarterly": [
-        {
-          "quarter": "2006-Q3",
-          "close": 15.82
-        },
         {
           "quarter": "2006-Q4",
           "close": 17.41
@@ -13198,22 +13326,26 @@
         },
         {
           "quarter": "2026-Q3",
-          "close": 49.8
+          "close": 48.7
+        },
+        {
+          "quarter": "2026-Q4",
+          "close": 52.15
         }
       ],
       "subsectors": {
         "Metals & Mining": {
           "ticker": "XME",
-          "latestPrice": 108.33,
-          "latestDate": "2026-09-25",
+          "latestPrice": 88.5,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.34,
-            "oneWeek": -0.32,
-            "oneMonth": -9.96,
-            "threeMonth": 0.3,
-            "oneYear": 18.14,
-            "fiveYear": 161.92,
-            "ytd": 4.56
+            "oneDay": 4.25,
+            "oneWeek": 10.21,
+            "oneMonth": -12.64,
+            "threeMonth": -25.47,
+            "oneYear": -7.17,
+            "fiveYear": 106.29,
+            "ytd": -14.58
           },
           "quarterly": [
             {
@@ -13522,28 +13654,28 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 108.33
+              "close": 103.56
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 88.5
             }
           ]
         },
         "Gold Miners": {
           "ticker": "GDX",
-          "latestPrice": 92.87,
-          "latestDate": "2026-09-25",
+          "latestPrice": 79.18,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.56,
-            "oneWeek": -2.73,
-            "oneMonth": -9.32,
-            "threeMonth": 20.61,
-            "oneYear": 26.99,
-            "fiveYear": 212.9,
-            "ytd": 8.28
+            "oneDay": 7.16,
+            "oneWeek": 15.76,
+            "oneMonth": -5.68,
+            "threeMonth": -20.54,
+            "oneYear": -2.91,
+            "fiveYear": 146.51,
+            "ytd": -7.68
           },
           "quarterly": [
-            {
-              "quarter": "2006-Q3",
-              "close": 35.65
-            },
             {
               "quarter": "2006-Q4",
               "close": 39.91
@@ -13862,22 +13994,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 92.87
+              "close": 87.8
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 79.18
             }
           ]
         },
         "Steel": {
           "ticker": "SLX",
-          "latestPrice": 104.7982,
-          "latestDate": "2026-09-25",
+          "latestPrice": 93.1221,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.03,
-            "oneWeek": -1.22,
-            "oneMonth": -3.5,
-            "threeMonth": 5.71,
-            "oneYear": 45.69,
-            "fiveYear": 87.64,
-            "ytd": 23.5
+            "oneDay": 2.99,
+            "oneWeek": 6.84,
+            "oneMonth": -8.19,
+            "threeMonth": -14.32,
+            "oneYear": 15.06,
+            "fiveYear": 73.12,
+            "ytd": 9.74
           },
           "quarterly": [
             {
@@ -14198,22 +14334,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 104.8
+              "close": 102.26
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 93.12
             }
           ]
         },
         "Lithium & Battery Tech": {
           "ticker": "LIT",
-          "latestPrice": 69.02,
-          "latestDate": "2026-09-25",
+          "latestPrice": 55.27,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.29,
-            "oneWeek": -2.1,
-            "oneMonth": -9.09,
-            "threeMonth": -9.1,
-            "oneYear": 23.36,
-            "fiveYear": -16.93,
-            "ytd": 6.41
+            "oneDay": 4.56,
+            "oneWeek": 6.33,
+            "oneMonth": -11.84,
+            "threeMonth": -27.34,
+            "oneYear": -12.0,
+            "fiveYear": -39.96,
+            "ytd": -14.79
           },
           "quarterly": [
             {
@@ -14474,22 +14614,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 69.02
+              "close": 68.42
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 55.27
             }
           ]
         },
         "Copper Miners": {
           "ticker": "COPX",
-          "latestPrice": 86.73,
-          "latestDate": "2026-09-25",
+          "latestPrice": 61.34,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.56,
-            "oneWeek": -0.63,
-            "oneMonth": -9.22,
-            "threeMonth": 13.85,
-            "oneYear": 54.27,
-            "fiveYear": 151.17,
-            "ytd": 20.81
+            "oneDay": 4.57,
+            "oneWeek": 8.89,
+            "oneMonth": -20.16,
+            "threeMonth": -35.03,
+            "oneYear": -1.48,
+            "fiveYear": 76.32,
+            "ytd": -14.56
           },
           "quarterly": [
             {
@@ -14754,22 +14898,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 86.73
+              "close": 84.7
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 61.34
             }
           ]
         },
         "Agribusiness": {
           "ticker": "MOO",
-          "latestPrice": 83.27,
-          "latestDate": "2026-09-25",
+          "latestPrice": 81.01,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": -0.08,
-            "oneWeek": -1.62,
-            "oneMonth": -2.12,
-            "threeMonth": 5.11,
-            "oneYear": 14.02,
-            "fiveYear": -10.7,
-            "ytd": 14.4
+            "oneDay": 1.48,
+            "oneWeek": 3.21,
+            "oneMonth": 0.93,
+            "threeMonth": -4.68,
+            "oneYear": 11.26,
+            "fiveYear": -12.61,
+            "ytd": 11.29
           },
           "quarterly": [
             {
@@ -15078,22 +15226,26 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 83.27
+              "close": 81.47
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 81.01
             }
           ]
         },
         "Timber": {
           "ticker": "WOOD",
-          "latestPrice": 69.3145,
-          "latestDate": "2026-09-25",
+          "latestPrice": 64.9,
+          "latestDate": "2026-11-27",
           "changes": {
-            "oneDay": 0.08,
-            "oneWeek": -1.84,
-            "oneMonth": -4.27,
-            "threeMonth": 3.76,
-            "oneYear": -4.57,
-            "fiveYear": -20.82,
-            "ytd": -3.74
+            "oneDay": 1.69,
+            "oneWeek": 5.92,
+            "oneMonth": 0.12,
+            "threeMonth": -10.03,
+            "oneYear": -7.13,
+            "fiveYear": -24.29,
+            "ytd": -9.87
           },
           "quarterly": [
             {
@@ -15390,7 +15542,11 @@
             },
             {
               "quarter": "2026-Q3",
-              "close": 69.31
+              "close": 67.22
+            },
+            {
+              "quarter": "2026-Q4",
+              "close": 64.9
             }
           ]
         }
