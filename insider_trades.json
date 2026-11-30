@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:04:25.790159+00:00",
+  "generatedAt": "2026-11-30T19:04:27.012819+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -281,6 +281,26 @@
       "type": "Sale",
       "shares": 696.8905,
       "pricePerShare": 44.1741,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "XBIT",
+      "issuerName": "XBiotech Inc.",
+      "insiderName": "Kuendig Thomas Martin",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 6940.0,
+      "pricePerShare": 1.9473,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "VANI",
+      "issuerName": "Vivani Medical, Inc.",
+      "insiderName": "Williams Gregg",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 1670.0,
+      "pricePerShare": 1.32,
       "transactionDate": "2026-11-27"
     },
     {
@@ -904,6 +924,46 @@
       "transactionDate": "2026-11-25"
     },
     {
+      "ticker": "XBIT",
+      "issuerName": "XBiotech Inc.",
+      "insiderName": "Kuendig Thomas Martin",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 18964.0,
+      "pricePerShare": 1.928,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "REPX",
+      "issuerName": "Riley Exploration Permian, Inc.",
+      "insiderName": "Riley Bobby",
+      "title": "Director, CEO",
+      "type": "Sale",
+      "shares": 25000.0,
+      "pricePerShare": 39.8608,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "TBI",
+      "issuerName": "TrueBlue, Inc.",
+      "insiderName": "Ferencz Garrett",
+      "title": "EVP, Chief Legal Officer",
+      "type": "Sale",
+      "shares": 11814.0,
+      "pricePerShare": 11.81,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "VANI",
+      "issuerName": "Vivani Medical, Inc.",
+      "insiderName": "Williams Gregg",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 20104.0,
+      "pricePerShare": 1.32,
+      "transactionDate": "2026-11-25"
+    },
+    {
       "ticker": "ENOV",
       "issuerName": "Enovis CORP",
       "insiderName": "Singleton Laura Lee",
@@ -1151,6 +1211,16 @@
       "type": "Purchase",
       "shares": 5.0,
       "pricePerShare": 0.57,
+      "transactionDate": "2026-11-24"
+    },
+    {
+      "ticker": "XBIT",
+      "issuerName": "XBiotech Inc.",
+      "insiderName": "Kuendig Thomas Martin",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 1.8761,
       "transactionDate": "2026-11-24"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 968.0,
       "pricePerShare": 533.85,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 982.0,
-      "pricePerShare": 534.94,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 803.0,
-      "pricePerShare": 535.73,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 648.0,
-      "pricePerShare": 536.4,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 16.0,
-      "pricePerShare": 516.27,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 60.0,
-      "pricePerShare": 517.42,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 52.0,
-      "pricePerShare": 518.36,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 32.0,
-      "pricePerShare": 519.31,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -31095,6 +31095,66 @@
         }
       ]
     },
+    "XBIT": {
+      "issuerName": "XBiotech Inc.",
+      "trades": [
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 6940.0,
+          "pricePerShare": 1.9473,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 18964.0,
+          "pricePerShare": 1.928,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 1.8761,
+          "transactionDate": "2026-11-24"
+        }
+      ]
+    },
+    "VANI": {
+      "issuerName": "Vivani Medical, Inc.",
+      "trades": [
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 1670.0,
+          "pricePerShare": 1.32,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 20104.0,
+          "pricePerShare": 1.32,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
     "IOT": {
       "issuerName": "Samsara Inc.",
       "trades": [
@@ -32161,6 +32221,36 @@
           "type": "Sale",
           "shares": 30000.0,
           "pricePerShare": 57.62,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "REPX": {
+      "issuerName": "Riley Exploration Permian, Inc.",
+      "trades": [
+        {
+          "ticker": "REPX",
+          "issuerName": "Riley Exploration Permian, Inc.",
+          "insiderName": "Riley Bobby",
+          "title": "Director, CEO",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 39.8608,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "TBI": {
+      "issuerName": "TrueBlue, Inc.",
+      "trades": [
+        {
+          "ticker": "TBI",
+          "issuerName": "TrueBlue, Inc.",
+          "insiderName": "Ferencz Garrett",
+          "title": "EVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 11814.0,
+          "pricePerShare": 11.81,
           "transactionDate": "2026-11-25"
         }
       ]
@@ -55067,76 +55157,6 @@
           "shares": 968.0,
           "pricePerShare": 533.85,
           "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 982.0,
-          "pricePerShare": 534.94,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 803.0,
-          "pricePerShare": 535.73,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 648.0,
-          "pricePerShare": 536.4,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 16.0,
-          "pricePerShare": 516.27,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 60.0,
-          "pricePerShare": 517.42,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 52.0,
-          "pricePerShare": 518.36,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 32.0,
-          "pricePerShare": 519.31,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -63684,6 +63704,7 @@
       "0000030146-26-000418",
       "0000030146-26-000513",
       "0000030146-26-000514",
+      "0000030146-26-000515",
       "0000030697-26-000117",
       "0000030697-26-000118",
       "0000030697-26-000119",
@@ -63750,6 +63771,7 @@
       "0000040417-26-000049",
       "0000040417-26-000050",
       "0000040417-26-000051",
+      "0000041719-26-000093",
       "0000043920-26-000105",
       "0000043920-26-000107",
       "0000043920-26-000109",
@@ -65372,6 +65394,10 @@
       "0000912282-26-001299",
       "0000912282-26-001301",
       "0000912282-26-001303",
+      "0000912282-26-001572",
+      "0000912282-26-001574",
+      "0000912282-26-001576",
+      "0000912282-26-001578",
       "0000912562-26-000149",
       "0000912593-26-000252",
       "0000912869-26-000064",
@@ -67207,6 +67233,16 @@
       "0000950103-26-018455",
       "0000950103-26-018456",
       "0000950103-26-018457",
+      "0000950103-26-018460",
+      "0000950103-26-018461",
+      "0000950103-26-018462",
+      "0000950103-26-018463",
+      "0000950103-26-018464",
+      "0000950103-26-018465",
+      "0000950103-26-018466",
+      "0000950103-26-018467",
+      "0000950103-26-018468",
+      "0000950103-26-018469",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -70287,6 +70323,8 @@
       "0001140361-26-045993",
       "0001140361-26-045996",
       "0001140361-26-046008",
+      "0001140361-26-046013",
+      "0001140361-26-046021",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -75330,6 +75368,13 @@
       "0001193125-26-481333",
       "0001193125-26-481348",
       "0001193125-26-481350",
+      "0001193125-26-481376",
+      "0001193125-26-481391",
+      "0001193125-26-481412",
+      "0001193125-26-481428",
+      "0001193125-26-481435",
+      "0001193125-26-481480",
+      "0001193125-26-481484",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77310,6 +77355,26 @@
       "0001213900-26-124777",
       "0001213900-26-124778",
       "0001213900-26-124789",
+      "0001213900-26-124802",
+      "0001213900-26-124805",
+      "0001213900-26-124808",
+      "0001213900-26-124813",
+      "0001213900-26-124814",
+      "0001213900-26-124815",
+      "0001213900-26-124816",
+      "0001213900-26-124817",
+      "0001213900-26-124818",
+      "0001213900-26-124819",
+      "0001213900-26-124820",
+      "0001213900-26-124821",
+      "0001213900-26-124822",
+      "0001213900-26-124823",
+      "0001213900-26-124824",
+      "0001213900-26-124825",
+      "0001213900-26-124826",
+      "0001213900-26-124827",
+      "0001213900-26-124830",
+      "0001213900-26-124831",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -77739,6 +77804,8 @@
       "0001214659-26-014834",
       "0001214659-26-014835",
       "0001214659-26-014836",
+      "0001214659-26-014844",
+      "0001214659-26-014848",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -80870,6 +80937,7 @@
       "0001493152-26-054569",
       "0001493152-26-054589",
       "0001493152-26-054611",
+      "0001493152-26-054627",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -81883,6 +81951,9 @@
       "0001592900-26-005267",
       "0001592900-26-005270",
       "0001592900-26-005271",
+      "0001592900-26-005275",
+      "0001592900-26-005276",
+      "0001592900-26-005277",
       "0001592970-26-000012",
       "0001593040-26-000002",
       "0001593516-26-000004",
@@ -83167,6 +83238,7 @@
       "0001628280-26-063638",
       "0001628280-26-076150",
       "0001628280-26-076172",
+      "0001628280-26-076179",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -84102,6 +84174,7 @@
       "0001753926-26-001771",
       "0001753926-26-001843",
       "0001753926-26-001863",
+      "0001753926-26-002260",
       "0001753958-26-000002",
       "0001754154-26-000014",
       "0001754371-26-000004",
@@ -84647,6 +84720,7 @@
       "0001814777-26-000023",
       "0001815202-26-000002",
       "0001815638-26-000011",
+      "0001816171-26-000015",
       "0001816299-26-000019",
       "0001816299-26-000023",
       "0001816321-26-000003",
@@ -85054,6 +85128,9 @@
       "0001829126-26-010413",
       "0001829126-26-010414",
       "0001829126-26-010424",
+      "0001829126-26-012957",
+      "0001829126-26-012958",
+      "0001829126-26-012959",
       "0001829962-26-000006",
       "0001830043-26-000094",
       "0001830165-26-000026",
@@ -88603,6 +88680,12 @@
       "0001839882-26-058634",
       "0001839882-26-058637",
       "0001839882-26-058638",
+      "0001839882-26-058646",
+      "0001839882-26-058650",
+      "0001839882-26-058652",
+      "0001839882-26-058654",
+      "0001839882-26-058655",
+      "0001839882-26-058657",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -93533,6 +93616,16 @@
       "0001918704-26-037508",
       "0001918704-26-037509",
       "0001918704-26-037510",
+      "0001918704-26-037512",
+      "0001918704-26-037513",
+      "0001918704-26-037515",
+      "0001918704-26-037516",
+      "0001918704-26-037519",
+      "0001918704-26-037521",
+      "0001918704-26-037522",
+      "0001918704-26-037523",
+      "0001918704-26-037524",
+      "0001918704-26-037525",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -94616,6 +94709,8 @@
       "0001999371-26-026501",
       "0001999371-26-026517",
       "0001999371-26-026520",
+      "0001999371-26-026523",
+      "0001999371-26-026526",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
