@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:05:14.352674+00:00",
+  "generatedAt": "2026-11-30T17:04:45.801585+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -211,6 +211,56 @@
       "type": "Sale",
       "shares": 300.0,
       "pricePerShare": 559.43,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "AUGO",
+      "issuerName": "Aura Minerals Inc.",
+      "insiderName": "Sousa Mauad Bruno",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 800.0,
+      "pricePerShare": 67.9888,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "AUGO",
+      "issuerName": "Aura Minerals Inc.",
+      "insiderName": "Sousa Mauad Bruno",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 29200.0,
+      "pricePerShare": 67.4106,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "WVVI",
+      "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+      "insiderName": "BERNAU JAMES W",
+      "title": "Director, President",
+      "type": "Purchase",
+      "shares": 747.0,
+      "pricePerShare": 1.6,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "NYAX",
+      "issuerName": "Nayax Ltd.",
+      "insiderName": "Aharon Yaron",
+      "title": "COO",
+      "type": "Sale",
+      "shares": 2000.0,
+      "pricePerShare": 50.0,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "NYAX",
+      "issuerName": "Nayax Ltd.",
+      "insiderName": "Omer Gal",
+      "title": "CLO",
+      "type": "Sale",
+      "shares": 6687.0,
+      "pricePerShare": 49.3,
       "transactionDate": "2026-11-27"
     },
     {
@@ -771,6 +821,26 @@
       "type": "Purchase",
       "shares": 4.0,
       "pricePerShare": 0.56,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "EL",
+      "issuerName": "ESTEE LAUDER COMPANIES INC",
+      "insiderName": "Nunez Arturo",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 5000.0,
+      "pricePerShare": 109.81,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "SRTS",
+      "issuerName": "Sensus Healthcare, Inc.",
+      "insiderName": "Sachetta Eric",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 44272.0,
+      "pricePerShare": 2.028,
       "transactionDate": "2026-11-25"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 81.0,
       "pricePerShare": 525.75,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 65.0,
-      "pricePerShare": 526.68,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 102.0,
-      "pricePerShare": 527.7,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 68.0,
-      "pricePerShare": 528.68,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 121.0,
-      "pricePerShare": 529.83,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 51.0,
-      "pricePerShare": 530.66,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 87.0,
-      "pricePerShare": 531.92,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 42.0,
-      "pricePerShare": 532.85,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -30897,6 +30897,161 @@
           "shares": 2000.0,
           "pricePerShare": 501.4,
           "transactionDate": "2026-09-18"
+        }
+      ]
+    },
+    "AUGO": {
+      "issuerName": "Aura Minerals Inc.",
+      "trades": [
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 800.0,
+          "pricePerShare": 67.9888,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 29200.0,
+          "pricePerShare": 67.4106,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 107472.0,
+          "pricePerShare": 90.3699,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 58528.0,
+          "pricePerShare": 91.1534,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 53627.0,
+          "pricePerShare": 86.605,
+          "transactionDate": "2026-09-09"
+        }
+      ]
+    },
+    "WVVI": {
+      "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+      "trades": [
+        {
+          "ticker": "WVVI",
+          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+          "insiderName": "BERNAU JAMES W",
+          "title": "Director, President",
+          "type": "Purchase",
+          "shares": 747.0,
+          "pricePerShare": 1.6,
+          "transactionDate": "2026-11-27"
+        }
+      ]
+    },
+    "NYAX": {
+      "issuerName": "Nayax Ltd.",
+      "trades": [
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Aharon Yaron",
+          "title": "COO",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 50.0,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Omer Gal",
+          "title": "CLO",
+          "type": "Sale",
+          "shares": 6687.0,
+          "pricePerShare": 49.3,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Nechmad Yair",
+          "title": "CEO, Co Founder & Chairman",
+          "type": "Purchase",
+          "shares": 104511.0,
+          "pricePerShare": 44.0884,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Ben-Avi David",
+          "title": "Director, CTO and Co Founder",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 42.0906,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Ben-Avi David",
+          "title": "Director, CTO and Co Founder",
+          "type": "Purchase",
+          "shares": 700.0,
+          "pricePerShare": 43.0726,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Ben-Avi David",
+          "title": "Director, CTO and Co Founder",
+          "type": "Purchase",
+          "shares": 1554.0,
+          "pricePerShare": 43.182,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Omer Gal",
+          "title": "CLO",
+          "type": "Sale",
+          "shares": 1500.0,
+          "pricePerShare": 45.1698,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Tepper Oren",
+          "title": "CRO",
+          "type": "Sale",
+          "shares": 65.0,
+          "pricePerShare": 51.81,
+          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -31891,6 +32046,36 @@
           "type": "Purchase",
           "shares": 7000.0,
           "pricePerShare": 2.955,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "EL": {
+      "issuerName": "ESTEE LAUDER COMPANIES INC",
+      "trades": [
+        {
+          "ticker": "EL",
+          "issuerName": "ESTEE LAUDER COMPANIES INC",
+          "insiderName": "Nunez Arturo",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 5000.0,
+          "pricePerShare": 109.81,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "SRTS": {
+      "issuerName": "Sensus Healthcare, Inc.",
+      "trades": [
+        {
+          "ticker": "SRTS",
+          "issuerName": "Sensus Healthcare, Inc.",
+          "insiderName": "Sachetta Eric",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 44272.0,
+          "pricePerShare": 2.028,
           "transactionDate": "2026-11-25"
         }
       ]
@@ -32922,71 +33107,6 @@
           "shares": 55794.0,
           "pricePerShare": 60.0,
           "transactionDate": "2026-09-21"
-        }
-      ]
-    },
-    "NYAX": {
-      "issuerName": "Nayax Ltd.",
-      "trades": [
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Nechmad Yair",
-          "title": "CEO, Co Founder & Chairman",
-          "type": "Purchase",
-          "shares": 104511.0,
-          "pricePerShare": 44.0884,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Ben-Avi David",
-          "title": "Director, CTO and Co Founder",
-          "type": "Purchase",
-          "shares": 100.0,
-          "pricePerShare": 42.0906,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Ben-Avi David",
-          "title": "Director, CTO and Co Founder",
-          "type": "Purchase",
-          "shares": 700.0,
-          "pricePerShare": 43.0726,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Ben-Avi David",
-          "title": "Director, CTO and Co Founder",
-          "type": "Purchase",
-          "shares": 1554.0,
-          "pricePerShare": 43.182,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Omer Gal",
-          "title": "CLO",
-          "type": "Sale",
-          "shares": 1500.0,
-          "pricePerShare": 45.1698,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Tepper Oren",
-          "title": "CRO",
-          "type": "Sale",
-          "shares": 65.0,
-          "pricePerShare": 51.81,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -40642,41 +40762,6 @@
           "shares": 1000.0,
           "pricePerShare": 289.16,
           "transactionDate": "2026-09-08"
-        }
-      ]
-    },
-    "AUGO": {
-      "issuerName": "Aura Minerals Inc.",
-      "trades": [
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 107472.0,
-          "pricePerShare": 90.3699,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 58528.0,
-          "pricePerShare": 91.1534,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 53627.0,
-          "pricePerShare": 86.605,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -55027,76 +55112,6 @@
           "shares": 81.0,
           "pricePerShare": 525.75,
           "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 65.0,
-          "pricePerShare": 526.68,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 102.0,
-          "pricePerShare": 527.7,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 68.0,
-          "pricePerShare": 528.68,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 121.0,
-          "pricePerShare": 529.83,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 51.0,
-          "pricePerShare": 530.66,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 87.0,
-          "pricePerShare": 531.92,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 42.0,
-          "pricePerShare": 532.85,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -63769,6 +63784,13 @@
       "0000051931-26-000889",
       "0000051931-26-000891",
       "0000051931-26-000893",
+      "0000051931-26-001181",
+      "0000051931-26-001183",
+      "0000051931-26-001184",
+      "0000051931-26-001186",
+      "0000051931-26-001189",
+      "0000051931-26-001190",
+      "0000051931-26-001192",
       "0000052848-26-000831",
       "0000052848-26-000832",
       "0000052848-26-000965",
@@ -65726,6 +65748,9 @@
       "0000947871-26-000887",
       "0000947871-26-000888",
       "0000947871-26-000889",
+      "0000947871-26-001056",
+      "0000947871-26-001057",
+      "0000947871-26-001058",
       "0000948443-26-000013",
       "0000950103-26-010819",
       "0000950103-26-010823",
@@ -67141,6 +67166,12 @@
       "0000950103-26-018440",
       "0000950103-26-018441",
       "0000950103-26-018442",
+      "0000950103-26-018445",
+      "0000950103-26-018446",
+      "0000950103-26-018447",
+      "0000950103-26-018448",
+      "0000950103-26-018449",
+      "0000950103-26-018450",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -70214,6 +70245,8 @@
       "0001140361-26-045979",
       "0001140361-26-045983",
       "0001140361-26-045985",
+      "0001140361-26-045993",
+      "0001140361-26-045996",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -75243,6 +75276,14 @@
       "0001193125-26-481183",
       "0001193125-26-481184",
       "0001193125-26-481185",
+      "0001193125-26-481197",
+      "0001193125-26-481211",
+      "0001193125-26-481232",
+      "0001193125-26-481241",
+      "0001193125-26-481250",
+      "0001193125-26-481251",
+      "0001193125-26-481271",
+      "0001193125-26-481280",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -75277,6 +75318,7 @@
       "0001199835-26-000312",
       "0001199835-26-000314",
       "0001199835-26-000316",
+      "0001199835-26-000420",
       "0001199930-26-000007",
       "0001200244-26-000005",
       "0001200244-26-000006",
@@ -77216,6 +77258,11 @@
       "0001213900-26-124725",
       "0001213900-26-124744",
       "0001213900-26-124757",
+      "0001213900-26-124770",
+      "0001213900-26-124774",
+      "0001213900-26-124776",
+      "0001213900-26-124777",
+      "0001213900-26-124778",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -77937,6 +77984,7 @@
       "0001225208-26-007951",
       "0001225208-26-007952",
       "0001225208-26-007953",
+      "0001225208-26-009181",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -81766,6 +81814,16 @@
       "0001592900-26-005236",
       "0001592900-26-005237",
       "0001592900-26-005238",
+      "0001592900-26-005248",
+      "0001592900-26-005249",
+      "0001592900-26-005250",
+      "0001592900-26-005251",
+      "0001592900-26-005252",
+      "0001592900-26-005253",
+      "0001592900-26-005258",
+      "0001592900-26-005259",
+      "0001592900-26-005260",
+      "0001592900-26-005262",
       "0001592970-26-000012",
       "0001593040-26-000002",
       "0001593516-26-000004",
@@ -84940,6 +84998,7 @@
       "0001830165-26-000026",
       "0001830165-26-000028",
       "0001830165-26-000032",
+      "0001830165-26-000048",
       "0001830532-26-000008",
       "0001830911-26-000002",
       "0001831410-26-000008",
@@ -88472,6 +88531,8 @@
       "0001839882-26-058586",
       "0001839882-26-058588",
       "0001839882-26-058593",
+      "0001839882-26-058605",
+      "0001839882-26-058606",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -93380,6 +93441,17 @@
       "0001918704-26-037478",
       "0001918704-26-037479",
       "0001918704-26-037480",
+      "0001918704-26-037483",
+      "0001918704-26-037484",
+      "0001918704-26-037485",
+      "0001918704-26-037486",
+      "0001918704-26-037487",
+      "0001918704-26-037488",
+      "0001918704-26-037489",
+      "0001918704-26-037490",
+      "0001918704-26-037491",
+      "0001918704-26-037492",
+      "0001918704-26-037493",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -93401,6 +93473,7 @@
       "0001923149-26-000008",
       "0001923149-26-000010",
       "0001923231-26-000009",
+      "0001923467-26-000010",
       "0001924412-26-000004",
       "0001924613-26-000037",
       "0001924613-26-000039",
@@ -93738,6 +93811,8 @@
       "0001976408-26-000983",
       "0001976408-26-000984",
       "0001976408-26-000985",
+      "0001976408-26-000986",
+      "0001976408-26-000987",
       "0001976572-26-000005",
       "0001976672-26-000057",
       "0001976672-26-000059",
@@ -94453,6 +94528,11 @@
       "0001999371-26-026481",
       "0001999371-26-026490",
       "0001999371-26-026492",
+      "0001999371-26-026496",
+      "0001999371-26-026497",
+      "0001999371-26-026498",
+      "0001999371-26-026499",
+      "0001999371-26-026501",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
@@ -95229,6 +95309,7 @@
       "0002097259-26-000002",
       "0002097345-26-000012",
       "0002097345-26-000016",
+      "0002097345-26-000020",
       "0002097390-26-000008",
       "0002097504-26-000004",
       "0002097955-26-000004",
@@ -95338,6 +95419,7 @@
       "0002117905-26-000040",
       "0002117905-26-000041",
       "0002117905-26-000042",
+      "0002117905-26-000054",
       "0002118015-26-000004",
       "0002118769-26-000002",
       "0002119220-26-000004",
