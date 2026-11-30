@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:04:45.801585+00:00",
+  "generatedAt": "2026-11-30T18:04:25.790159+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -261,6 +261,26 @@
       "type": "Sale",
       "shares": 6687.0,
       "pricePerShare": 49.3,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "BBCI",
+      "issuerName": "Bradbury Capital Inc.",
+      "insiderName": "LOO SEE YUEN",
+      "title": "Director, Chief Executive Officer, 10% Owner",
+      "type": "Purchase",
+      "shares": 41800.0,
+      "pricePerShare": 2.91,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "FUNC",
+      "issuerName": "FIRST UNITED CORP/MD/",
+      "insiderName": "Sturm Tonya K.",
+      "title": "EVP & CFO",
+      "type": "Sale",
+      "shares": 696.8905,
+      "pricePerShare": 44.1741,
       "transactionDate": "2026-11-27"
     },
     {
@@ -841,6 +861,46 @@
       "type": "Purchase",
       "shares": 44272.0,
       "pricePerShare": 2.028,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "CSAI",
+      "issuerName": "CLOUDASTRUCTURE, INC.",
+      "insiderName": "Bentley Sheldon Richard",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1500.0,
+      "pricePerShare": 0.38,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "LEGH",
+      "issuerName": "Legacy Housing Corp",
+      "insiderName": "Hodgson 2015 Grandchild Trust",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 11588.0,
+      "pricePerShare": 29.0,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "BBCI",
+      "issuerName": "Bradbury Capital Inc.",
+      "insiderName": "LOO SEE YUEN",
+      "title": "Director, Chief Executive Officer, 10% Owner",
+      "type": "Purchase",
+      "shares": 45495.0,
+      "pricePerShare": 1.99,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "TEX",
+      "issuerName": "TEREX CORP",
+      "insiderName": "CARROLL PATRICK S",
+      "title": "Pres., Environmental Solutions",
+      "type": "Sale",
+      "shares": 30000.0,
+      "pricePerShare": 57.62,
       "transactionDate": "2026-11-25"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 32.0,
       "pricePerShare": 519.31,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 16.0,
-      "pricePerShare": 520.47,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 50.0,
-      "pricePerShare": 521.71,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 33.0,
-      "pricePerShare": 522.65,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 51.0,
-      "pricePerShare": 523.81,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 60.0,
-      "pricePerShare": 524.63,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Technology Investors IV, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 81.0,
-      "pricePerShare": 525.75,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -31055,6 +31055,46 @@
         }
       ]
     },
+    "BBCI": {
+      "issuerName": "Bradbury Capital Inc.",
+      "trades": [
+        {
+          "ticker": "BBCI",
+          "issuerName": "Bradbury Capital Inc.",
+          "insiderName": "LOO SEE YUEN",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 41800.0,
+          "pricePerShare": 2.91,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "BBCI",
+          "issuerName": "Bradbury Capital Inc.",
+          "insiderName": "LOO SEE YUEN",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 45495.0,
+          "pricePerShare": 1.99,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "FUNC": {
+      "issuerName": "FIRST UNITED CORP/MD/",
+      "trades": [
+        {
+          "ticker": "FUNC",
+          "issuerName": "FIRST UNITED CORP/MD/",
+          "insiderName": "Sturm Tonya K.",
+          "title": "EVP & CFO",
+          "type": "Sale",
+          "shares": 696.8905,
+          "pricePerShare": 44.1741,
+          "transactionDate": "2026-11-27"
+        }
+      ]
+    },
     "IOT": {
       "issuerName": "Samsara Inc.",
       "trades": [
@@ -32076,6 +32116,51 @@
           "type": "Purchase",
           "shares": 44272.0,
           "pricePerShare": 2.028,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "CSAI": {
+      "issuerName": "CLOUDASTRUCTURE, INC.",
+      "trades": [
+        {
+          "ticker": "CSAI",
+          "issuerName": "CLOUDASTRUCTURE, INC.",
+          "insiderName": "Bentley Sheldon Richard",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1500.0,
+          "pricePerShare": 0.38,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "LEGH": {
+      "issuerName": "Legacy Housing Corp",
+      "trades": [
+        {
+          "ticker": "LEGH",
+          "issuerName": "Legacy Housing Corp",
+          "insiderName": "Hodgson 2015 Grandchild Trust",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 11588.0,
+          "pricePerShare": 29.0,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "TEX": {
+      "issuerName": "TEREX CORP",
+      "trades": [
+        {
+          "ticker": "TEX",
+          "issuerName": "TEREX CORP",
+          "insiderName": "CARROLL PATRICK S",
+          "title": "Pres., Environmental Solutions",
+          "type": "Sale",
+          "shares": 30000.0,
+          "pricePerShare": 57.62,
           "transactionDate": "2026-11-25"
         }
       ]
@@ -55052,66 +55137,6 @@
           "shares": 32.0,
           "pricePerShare": 519.31,
           "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 16.0,
-          "pricePerShare": 520.47,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 50.0,
-          "pricePerShare": 521.71,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 33.0,
-          "pricePerShare": 522.65,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 51.0,
-          "pricePerShare": 523.81,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 60.0,
-          "pricePerShare": 524.63,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Technology Investors IV, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 81.0,
-          "pricePerShare": 525.75,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -65751,6 +65776,9 @@
       "0000947871-26-001056",
       "0000947871-26-001057",
       "0000947871-26-001058",
+      "0000947871-26-001064",
+      "0000947871-26-001065",
+      "0000947871-26-001066",
       "0000948443-26-000013",
       "0000950103-26-010819",
       "0000950103-26-010823",
@@ -67172,6 +67200,13 @@
       "0000950103-26-018448",
       "0000950103-26-018449",
       "0000950103-26-018450",
+      "0000950103-26-018451",
+      "0000950103-26-018452",
+      "0000950103-26-018453",
+      "0000950103-26-018454",
+      "0000950103-26-018455",
+      "0000950103-26-018456",
+      "0000950103-26-018457",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -67270,6 +67305,7 @@
       "0001014100-26-000023",
       "0001014100-26-000024",
       "0001014100-26-000025",
+      "0001014100-26-000034",
       "0001014108-26-000044",
       "0001014108-26-000045",
       "0001014108-26-000046",
@@ -69109,6 +69145,9 @@
       "0001104659-26-132623",
       "0001104659-26-132665",
       "0001104659-26-132677",
+      "0001104659-26-132712",
+      "0001104659-26-132717",
+      "0001104659-26-132718",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -70247,6 +70286,7 @@
       "0001140361-26-045985",
       "0001140361-26-045993",
       "0001140361-26-045996",
+      "0001140361-26-046008",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -75284,6 +75324,12 @@
       "0001193125-26-481251",
       "0001193125-26-481271",
       "0001193125-26-481280",
+      "0001193125-26-481317",
+      "0001193125-26-481323",
+      "0001193125-26-481328",
+      "0001193125-26-481333",
+      "0001193125-26-481348",
+      "0001193125-26-481350",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77263,6 +77309,7 @@
       "0001213900-26-124776",
       "0001213900-26-124777",
       "0001213900-26-124778",
+      "0001213900-26-124789",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -77985,6 +78032,10 @@
       "0001225208-26-007952",
       "0001225208-26-007953",
       "0001225208-26-009181",
+      "0001225208-26-009186",
+      "0001225208-26-009187",
+      "0001225208-26-009188",
+      "0001225208-26-009189",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -79924,6 +79975,8 @@
       "0001445546-26-008988",
       "0001445546-26-008989",
       "0001445546-26-008990",
+      "0001445546-26-008993",
+      "0001445546-26-008994",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -80816,6 +80869,7 @@
       "0001493152-26-054567",
       "0001493152-26-054569",
       "0001493152-26-054589",
+      "0001493152-26-054611",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -81707,6 +81761,7 @@
       "0001580642-26-006512",
       "0001580642-26-006513",
       "0001580642-26-006514",
+      "0001580642-26-007968",
       "0001581754-26-000006",
       "0001581760-26-000148",
       "0001581760-26-000150",
@@ -81824,6 +81879,10 @@
       "0001592900-26-005259",
       "0001592900-26-005260",
       "0001592900-26-005262",
+      "0001592900-26-005266",
+      "0001592900-26-005267",
+      "0001592900-26-005270",
+      "0001592900-26-005271",
       "0001592970-26-000012",
       "0001593040-26-000002",
       "0001593516-26-000004",
@@ -83107,6 +83166,7 @@
       "0001628280-26-063636",
       "0001628280-26-063638",
       "0001628280-26-076150",
+      "0001628280-26-076172",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -83632,6 +83692,7 @@
       "0001683168-26-007427",
       "0001683168-26-009167",
       "0001683168-26-009170",
+      "0001683168-26-009179",
       "0001684532-26-000009",
       "0001684532-26-000013",
       "0001684713-26-000003",
@@ -88533,6 +88594,15 @@
       "0001839882-26-058593",
       "0001839882-26-058605",
       "0001839882-26-058606",
+      "0001839882-26-058627",
+      "0001839882-26-058628",
+      "0001839882-26-058629",
+      "0001839882-26-058630",
+      "0001839882-26-058632",
+      "0001839882-26-058633",
+      "0001839882-26-058634",
+      "0001839882-26-058637",
+      "0001839882-26-058638",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -93452,6 +93522,17 @@
       "0001918704-26-037491",
       "0001918704-26-037492",
       "0001918704-26-037493",
+      "0001918704-26-037500",
+      "0001918704-26-037501",
+      "0001918704-26-037502",
+      "0001918704-26-037503",
+      "0001918704-26-037504",
+      "0001918704-26-037505",
+      "0001918704-26-037506",
+      "0001918704-26-037507",
+      "0001918704-26-037508",
+      "0001918704-26-037509",
+      "0001918704-26-037510",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -94533,6 +94614,8 @@
       "0001999371-26-026498",
       "0001999371-26-026499",
       "0001999371-26-026501",
+      "0001999371-26-026517",
+      "0001999371-26-026520",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
@@ -94895,6 +94978,7 @@
       "0002051460-26-000002",
       "0002051485-26-000008",
       "0002051619-26-000018",
+      "0002051619-26-000024",
       "0002051813-26-000010",
       "0002051813-26-000011",
       "0002052077-26-000012",
