@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:02:07.830118+00:00",
+  "generatedAt": "2026-11-30T13:01:11.762551+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -641,6 +641,26 @@
       "type": "Purchase",
       "shares": 12000.0,
       "pricePerShare": 2.2861,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "CRGO",
+      "issuerName": "Freightos Ltd",
+      "insiderName": "OBERLANDER MICHAEL I",
+      "title": "General Counsel",
+      "type": "Purchase",
+      "shares": 30000.0,
+      "pricePerShare": 0.6025,
+      "transactionDate": "2026-11-25"
+    },
+    {
+      "ticker": "SHMD",
+      "issuerName": "SCHMID Group N.V.",
+      "insiderName": "Speth Ralf",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 63689.0,
+      "pricePerShare": 1.81,
       "transactionDate": "2026-11-25"
     },
     {
@@ -29982,26 +30002,6 @@
       "shares": 2676.0,
       "pricePerShare": 524.63,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "SL SPV-2, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3608.0,
-      "pricePerShare": 525.75,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "SL SPV-2, L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2906.0,
-      "pricePerShare": 526.68,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -31407,6 +31407,36 @@
           "shares": 17121.0,
           "pricePerShare": 5.7899,
           "transactionDate": "2026-09-08"
+        }
+      ]
+    },
+    "CRGO": {
+      "issuerName": "Freightos Ltd",
+      "trades": [
+        {
+          "ticker": "CRGO",
+          "issuerName": "Freightos Ltd",
+          "insiderName": "OBERLANDER MICHAEL I",
+          "title": "General Counsel",
+          "type": "Purchase",
+          "shares": 30000.0,
+          "pricePerShare": 0.6025,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "SHMD": {
+      "issuerName": "SCHMID Group N.V.",
+      "trades": [
+        {
+          "ticker": "SHMD",
+          "issuerName": "SCHMID Group N.V.",
+          "insiderName": "Speth Ralf",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 63689.0,
+          "pricePerShare": 1.81,
+          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -55047,26 +55077,6 @@
           "shares": 2676.0,
           "pricePerShare": 524.63,
           "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "SL SPV-2, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3608.0,
-          "pricePerShare": 525.75,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "SL SPV-2, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2906.0,
-          "pricePerShare": 526.68,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -69029,6 +69039,7 @@
       "0001104659-26-132557",
       "0001104659-26-132575",
       "0001104659-26-132589",
+      "0001104659-26-132621",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -75161,6 +75172,7 @@
       "0001193125-26-480801",
       "0001193125-26-480804",
       "0001193125-26-480806",
+      "0001193125-26-480843",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -88621,6 +88633,7 @@
       "0001880864-26-000026",
       "0001880990-26-000005",
       "0001881975-26-000004",
+      "0001881975-26-000005",
       "0001882285-26-000014",
       "0001882375-26-000008",
       "0001882764-26-000006",
