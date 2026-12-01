@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:02:33.474533+00:00",
+  "generatedAt": "2026-12-01T21:03:00.493993+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -41,6 +41,26 @@
       "type": "Purchase",
       "shares": 1000.0,
       "pricePerShare": 3.9,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "CZFS",
+      "issuerName": "CITIZENS FINANCIAL SERVICES INC",
+      "insiderName": "Painter John P II",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 200.0,
+      "pricePerShare": 80.47,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "VIAV",
+      "issuerName": "VIAVI SOLUTIONS INC.",
+      "insiderName": "Petrucci Anthony Michael",
+      "title": "SVP, Chief Operations Officer",
+      "type": "Sale",
+      "shares": 11000.0,
+      "pricePerShare": 32.0,
       "transactionDate": "2026-12-01"
     },
     {
@@ -551,6 +571,56 @@
       "type": "Purchase",
       "shares": 1000.0,
       "pricePerShare": 3.55,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "CRML",
+      "issuerName": "Critical Metals Corp.",
+      "insiderName": "Sage Antony William Paul",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 134907.0,
+      "pricePerShare": 2.9,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "PGC",
+      "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
+      "insiderName": "KENNEDY DOUGLAS L",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 0.3848,
+      "pricePerShare": 44.35,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "WTRG",
+      "issuerName": "Essential Utilities, Inc.",
+      "insiderName": "Arnold Colleen",
+      "title": "President - Aqua",
+      "type": "Sale",
+      "shares": 3250.0,
+      "pricePerShare": 46.4,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "FSTR",
+      "issuerName": "FOSTER L B CO",
+      "insiderName": "LIPPARD GREGORY W",
+      "title": "SVP -Special Rail Projects",
+      "type": "Sale",
+      "shares": 11807.0,
+      "pricePerShare": 38.8,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "FSTR",
+      "issuerName": "FOSTER L B CO",
+      "insiderName": "LIPPARD GREGORY W",
+      "title": "SVP -Special Rail Projects",
+      "type": "Sale",
+      "shares": 210.0,
+      "pricePerShare": 40.03,
       "transactionDate": "2026-11-30"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 50000.0,
       "pricePerShare": 9.9,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "RXT",
-      "issuerName": "Rackspace Technology, Inc.",
-      "insiderName": "TEAL-GUESS KELLIE",
-      "title": "Chief Human Resources Officer",
-      "type": "Sale",
-      "shares": 33558.0,
-      "pricePerShare": 3.13,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "BULL",
-      "issuerName": "Webull Corp",
-      "insiderName": "Denier Anthony Michael",
-      "title": "Director, President",
-      "type": "Sale",
-      "shares": 53846.0,
-      "pricePerShare": 9.5774,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1713.0,
-      "pricePerShare": 272.41,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2428.0,
-      "pricePerShare": 273.09,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2202.0,
-      "pricePerShare": 274.39,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1387.0,
-      "pricePerShare": 276.58,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 4823.0,
-      "pricePerShare": 277.53,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -30107,6 +30107,36 @@
           "shares": 1701.0,
           "pricePerShare": 3.75,
           "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "CZFS": {
+      "issuerName": "CITIZENS FINANCIAL SERVICES INC",
+      "trades": [
+        {
+          "ticker": "CZFS",
+          "issuerName": "CITIZENS FINANCIAL SERVICES INC",
+          "insiderName": "Painter John P II",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 200.0,
+          "pricePerShare": 80.47,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "VIAV": {
+      "issuerName": "VIAVI SOLUTIONS INC.",
+      "trades": [
+        {
+          "ticker": "VIAV",
+          "issuerName": "VIAVI SOLUTIONS INC.",
+          "insiderName": "Petrucci Anthony Michael",
+          "title": "SVP, Chief Operations Officer",
+          "type": "Sale",
+          "shares": 11000.0,
+          "pricePerShare": 32.0,
+          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -32177,6 +32207,116 @@
           "shares": 1000.0,
           "pricePerShare": 3.55,
           "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "CRML": {
+      "issuerName": "Critical Metals Corp.",
+      "trades": [
+        {
+          "ticker": "CRML",
+          "issuerName": "Critical Metals Corp.",
+          "insiderName": "Sage Antony William Paul",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 134907.0,
+          "pricePerShare": 2.9,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "PGC": {
+      "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
+      "trades": [
+        {
+          "ticker": "PGC",
+          "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
+          "insiderName": "KENNEDY DOUGLAS L",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 0.3848,
+          "pricePerShare": 44.35,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "PGC",
+          "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
+          "insiderName": "Hemhauser Maureen",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2297.0,
+          "pricePerShare": 45.3241,
+          "transactionDate": "2026-09-21"
+        }
+      ]
+    },
+    "WTRG": {
+      "issuerName": "Essential Utilities, Inc.",
+      "trades": [
+        {
+          "ticker": "WTRG",
+          "issuerName": "Essential Utilities, Inc.",
+          "insiderName": "Arnold Colleen",
+          "title": "President - Aqua",
+          "type": "Sale",
+          "shares": 3250.0,
+          "pricePerShare": 46.4,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "FSTR": {
+      "issuerName": "FOSTER L B CO",
+      "trades": [
+        {
+          "ticker": "FSTR",
+          "issuerName": "FOSTER L B CO",
+          "insiderName": "LIPPARD GREGORY W",
+          "title": "SVP -Special Rail Projects",
+          "type": "Sale",
+          "shares": 11807.0,
+          "pricePerShare": 38.8,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "FSTR",
+          "issuerName": "FOSTER L B CO",
+          "insiderName": "LIPPARD GREGORY W",
+          "title": "SVP -Special Rail Projects",
+          "type": "Sale",
+          "shares": 210.0,
+          "pricePerShare": 40.03,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "FSTR",
+          "issuerName": "FOSTER L B CO",
+          "insiderName": "KASEL JOHN F",
+          "title": "Director, President & Chief Exec Officer",
+          "type": "Sale",
+          "shares": 846.0,
+          "pricePerShare": 36.02,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "FSTR",
+          "issuerName": "FOSTER L B CO",
+          "insiderName": "KASEL JOHN F",
+          "title": "Director, President & Chief Exec Officer",
+          "type": "Sale",
+          "shares": 1300.0,
+          "pricePerShare": 36.65,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "FSTR",
+          "issuerName": "FOSTER L B CO",
+          "insiderName": "KASEL JOHN F",
+          "title": "Director, President & Chief Exec Officer",
+          "type": "Sale",
+          "shares": 2854.0,
+          "pricePerShare": 37.65,
+          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -37971,41 +38111,6 @@
           "type": "Purchase",
           "shares": 13695.0,
           "pricePerShare": 7.23,
-          "transactionDate": "2026-11-25"
-        }
-      ]
-    },
-    "FSTR": {
-      "issuerName": "FOSTER L B CO",
-      "trades": [
-        {
-          "ticker": "FSTR",
-          "issuerName": "FOSTER L B CO",
-          "insiderName": "KASEL JOHN F",
-          "title": "Director, President & Chief Exec Officer",
-          "type": "Sale",
-          "shares": 846.0,
-          "pricePerShare": 36.02,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "FSTR",
-          "issuerName": "FOSTER L B CO",
-          "insiderName": "KASEL JOHN F",
-          "title": "Director, President & Chief Exec Officer",
-          "type": "Sale",
-          "shares": 1300.0,
-          "pricePerShare": 36.65,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "FSTR",
-          "issuerName": "FOSTER L B CO",
-          "insiderName": "KASEL JOHN F",
-          "title": "Director, President & Chief Exec Officer",
-          "type": "Sale",
-          "shares": 2854.0,
-          "pricePerShare": 37.65,
           "transactionDate": "2026-11-25"
         }
       ]
@@ -45532,56 +45637,6 @@
           "shares": 1200.0,
           "pricePerShare": 313.7096,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1713.0,
-          "pricePerShare": 272.41,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2428.0,
-          "pricePerShare": 273.09,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2202.0,
-          "pricePerShare": 274.39,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1387.0,
-          "pricePerShare": 276.58,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 4823.0,
-          "pricePerShare": 277.53,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -47705,21 +47760,6 @@
         }
       ]
     },
-    "PGC": {
-      "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
-      "trades": [
-        {
-          "ticker": "PGC",
-          "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
-          "insiderName": "Hemhauser Maureen",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2297.0,
-          "pricePerShare": 45.3241,
-          "transactionDate": "2026-09-21"
-        }
-      ]
-    },
     "NSLR": {
       "issuerName": "Neostellar Capital Corp.",
       "trades": [
@@ -47952,16 +47992,6 @@
           "shares": 55000.0,
           "pricePerShare": 8.9772,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "BULL",
-          "issuerName": "Webull Corp",
-          "insiderName": "Denier Anthony Michael",
-          "title": "Director, President",
-          "type": "Sale",
-          "shares": 53846.0,
-          "pricePerShare": 9.5774,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -63629,21 +63659,6 @@
           "transactionDate": "2026-09-08"
         }
       ]
-    },
-    "RXT": {
-      "issuerName": "Rackspace Technology, Inc.",
-      "trades": [
-        {
-          "ticker": "RXT",
-          "issuerName": "Rackspace Technology, Inc.",
-          "insiderName": "TEAL-GUESS KELLIE",
-          "title": "Chief Human Resources Officer",
-          "type": "Sale",
-          "shares": 33558.0,
-          "pricePerShare": 3.13,
-          "transactionDate": "2026-09-08"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64149,6 +64164,7 @@
       "0000074260-26-000098",
       "0000075288-26-000089",
       "0000077543-26-000200",
+      "0000078128-26-000082",
       "0000079879-26-000260",
       "0000079879-26-000261",
       "0000079879-26-000262",
@@ -64727,6 +64743,7 @@
       "0000739421-26-000085",
       "0000739421-26-000086",
       "0000739421-26-000087",
+      "0000739421-26-000093",
       "0000741313-26-000110",
       "0000744822-26-000071",
       "0000744822-26-000075",
@@ -65059,6 +65076,11 @@
       "0000891103-26-000137",
       "0000891103-26-000138",
       "0000891839-26-000359",
+      "0000891839-26-000517",
+      "0000891839-26-000518",
+      "0000891839-26-000519",
+      "0000891839-26-000520",
+      "0000891839-26-000521",
       "0000892251-26-000135",
       "0000892251-26-000137",
       "0000892251-26-000139",
@@ -65520,6 +65542,7 @@
       "0000912093-26-000074",
       "0000912093-26-000076",
       "0000912093-26-000078",
+      "0000912093-26-000118",
       "0000912282-26-000993",
       "0000912282-26-000995",
       "0000912282-26-000998",
@@ -65881,6 +65904,7 @@
       "0000939057-26-000238",
       "0000939057-26-000239",
       "0000939057-26-000241",
+      "0000939057-26-000317",
       "0000939767-26-000101",
       "0000940420-26-000019",
       "0000940420-26-000021",
@@ -67455,6 +67479,8 @@
       "0000950103-26-018569",
       "0000950103-26-018570",
       "0000950103-26-018571",
+      "0000950103-26-018573",
+      "0000950103-26-018574",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -69473,6 +69499,10 @@
       "0001104659-26-133239",
       "0001104659-26-133240",
       "0001104659-26-133241",
+      "0001104659-26-133312",
+      "0001104659-26-133316",
+      "0001104659-26-133317",
+      "0001104659-26-133320",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -70678,6 +70708,7 @@
       "0001140361-26-046363",
       "0001140361-26-046365",
       "0001140361-26-046367",
+      "0001140361-26-046372",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -75880,6 +75911,19 @@
       "0001193125-26-483535",
       "0001193125-26-483550",
       "0001193125-26-483562",
+      "0001193125-26-483608",
+      "0001193125-26-483614",
+      "0001193125-26-483622",
+      "0001193125-26-483640",
+      "0001193125-26-483641",
+      "0001193125-26-483642",
+      "0001193125-26-483643",
+      "0001193125-26-483644",
+      "0001193125-26-483645",
+      "0001193125-26-483646",
+      "0001193125-26-483647",
+      "0001193125-26-483648",
+      "0001193125-26-483650",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77961,6 +78005,14 @@
       "0001213900-26-125398",
       "0001213900-26-125405",
       "0001213900-26-125412",
+      "0001213900-26-125450",
+      "0001213900-26-125452",
+      "0001213900-26-125454",
+      "0001213900-26-125455",
+      "0001213900-26-125456",
+      "0001213900-26-125459",
+      "0001213900-26-125460",
+      "0001213900-26-125461",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -78416,11 +78468,13 @@
       "0001214659-26-014932",
       "0001214659-26-014933",
       "0001214659-26-014938",
+      "0001214659-26-014947",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
       "0001215315-26-000038",
       "0001215315-26-000040",
+      "0001215503-26-000020",
       "0001216055-26-000006",
       "0001216055-26-000007",
       "0001216055-26-000012",
@@ -80328,6 +80382,8 @@
       "0001437749-26-038510",
       "0001437749-26-038523",
       "0001437749-26-038525",
+      "0001437749-26-038559",
+      "0001437749-26-038562",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -81620,6 +81676,7 @@
       "0001493152-26-054803",
       "0001493152-26-054827",
       "0001493152-26-054829",
+      "0001493152-26-054833",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -82527,6 +82584,7 @@
       "0001580642-26-007993",
       "0001580642-26-007994",
       "0001580642-26-007997",
+      "0001580642-26-008006",
       "0001581754-26-000006",
       "0001581760-26-000148",
       "0001581760-26-000150",
@@ -83957,6 +84015,7 @@
       "0001628280-26-076349",
       "0001628280-26-076356",
       "0001628280-26-076420",
+      "0001628280-26-076449",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -84825,6 +84884,7 @@
       "0001739473-26-000003",
       "0001739515-26-000011",
       "0001739527-26-000005",
+      "0001739774-26-000004",
       "0001740393-26-000006",
       "0001741273-26-000017",
       "0001741344-26-000021",
@@ -89507,6 +89567,10 @@
       "0001839882-26-058873",
       "0001839882-26-058890",
       "0001839882-26-058892",
+      "0001839882-26-058897",
+      "0001839882-26-058898",
+      "0001839882-26-058899",
+      "0001839882-26-058900",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -94575,6 +94639,17 @@
       "0001918704-26-037803",
       "0001918704-26-037804",
       "0001918704-26-037805",
+      "0001918704-26-037809",
+      "0001918704-26-037812",
+      "0001918704-26-037813",
+      "0001918704-26-037814",
+      "0001918704-26-037815",
+      "0001918704-26-037816",
+      "0001918704-26-037817",
+      "0001918704-26-037818",
+      "0001918704-26-037819",
+      "0001918704-26-037820",
+      "0001918704-26-037821",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -96090,6 +96165,7 @@
       "0002057692-26-000004",
       "0002058079-26-000011",
       "0002058080-26-000010",
+      "0002058080-26-000014",
       "0002058231-26-000008",
       "0002058309-26-000016",
       "0002058353-26-000011",
