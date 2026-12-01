@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:02:46.669748+00:00",
+  "generatedAt": "2026-12-01T14:04:42.727118+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -261,6 +261,46 @@
       "type": "Purchase",
       "shares": 10000.0,
       "pricePerShare": 1.822,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "PHVS",
+      "issuerName": "Pharvaris N.V.",
+      "insiderName": "Glassman Robert",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 15000.0,
+      "pricePerShare": 34.5436,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "PLUG",
+      "issuerName": "PLUG POWER INC",
+      "insiderName": "Crespo Jose Luis",
+      "title": "CEO & President",
+      "type": "Purchase",
+      "shares": 100000.0,
+      "pricePerShare": 1.085,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "SRTA",
+      "issuerName": "Strata Critical Medical, Inc.",
+      "insiderName": "LAUCK ANDREW",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 5000.0,
+      "pricePerShare": 4.77,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "RDCM",
+      "issuerName": "RADCOM LTD",
+      "insiderName": "AMIT RAM",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 6000.0,
+      "pricePerShare": 11.3,
       "transactionDate": "2026-11-30"
     },
     {
@@ -1481,6 +1521,46 @@
       "type": "Sale",
       "shares": 100.0,
       "pricePerShare": 15.31,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "AFL",
+      "issuerName": "AFLAC INC",
+      "insiderName": "Japan Post Holdings Co., Ltd.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 10415.0,
+      "pricePerShare": 127.47,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "AFL",
+      "issuerName": "AFLAC INC",
+      "insiderName": "Japan Post Holdings Co., Ltd.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 4585.0,
+      "pricePerShare": 127.76,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "SRTA",
+      "issuerName": "Strata Critical Medical, Inc.",
+      "insiderName": "Tomkiel Melissa M.",
+      "title": "Director, Co-CEO and General Counsel",
+      "type": "Purchase",
+      "shares": 5250.0,
+      "pricePerShare": 4.705,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "SRTA",
+      "issuerName": "Strata Critical Medical, Inc.",
+      "insiderName": "Heyburn William A.",
+      "title": "Director, Co-CEO and CFO",
+      "type": "Purchase",
+      "shares": 20879.0,
+      "pricePerShare": 4.7893,
       "transactionDate": "2026-11-27"
     },
     {
@@ -29922,86 +30002,6 @@
       "shares": 6667.0,
       "pricePerShare": 47.0164,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "VZ",
-      "issuerName": "VERIZON COMMUNICATIONS INC",
-      "insiderName": "Malady Kyle",
-      "title": "EVP and Group CEO-VZ Business",
-      "type": "Sale",
-      "shares": 1100.0,
-      "pricePerShare": 49.98,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "SEI",
-      "issuerName": "Solaris Energy Infrastructure, Inc.",
-      "insiderName": "TEAGUE AJ",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 3900.0,
-      "pricePerShare": 64.21,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "SEI",
-      "issuerName": "Solaris Energy Infrastructure, Inc.",
-      "insiderName": "TEAGUE AJ",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 3900.0,
-      "pricePerShare": 64.25,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "URGN",
-      "issuerName": "UroGen Pharma Ltd.",
-      "insiderName": "Schoenberg Mark",
-      "title": "Chief Medical Officer",
-      "type": "Sale",
-      "shares": 871.0,
-      "pricePerShare": 42.92,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "URGN",
-      "issuerName": "UroGen Pharma Ltd.",
-      "insiderName": "Smith Jason Drew",
-      "title": "General Counsel",
-      "type": "Sale",
-      "shares": 1519.0,
-      "pricePerShare": 42.54,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "CDE",
-      "issuerName": "Coeur Mining, Inc.",
-      "insiderName": "Nault Casey M.",
-      "title": "EVP,  GC & Secretary",
-      "type": "Sale",
-      "shares": 10000.0,
-      "pricePerShare": 21.06,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "Asmerom Amine",
-      "title": "Chief Accounting Officer",
-      "type": "Sale",
-      "shares": 10000.0,
-      "pricePerShare": 32.5428,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "Asmerom Amine",
-      "title": "Chief Accounting Officer",
-      "type": "Sale",
-      "shares": 9505.0,
-      "pricePerShare": 33.3615,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -31330,6 +31330,226 @@
         }
       ]
     },
+    "PHVS": {
+      "issuerName": "Pharvaris N.V.",
+      "trades": [
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Glassman Robert",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 15000.0,
+          "pricePerShare": 34.5436,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Monges Viviane",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 11969.0,
+          "pricePerShare": 33.0457,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Schikan Johannes Gerardus Christiaan Petrus",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 800.0,
+          "pricePerShare": 36.19,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Nassif David W.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6000.0,
+          "pricePerShare": 36.4668,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Bjork Elisabeth",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 52500.0,
+          "pricePerShare": 37.8935,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Glassman Robert",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 14493.0,
+          "pricePerShare": 38.5574,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Lesage Anne",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20000.0,
+          "pricePerShare": 38.2733,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Souverijns Wim",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6090.0,
+          "pricePerShare": 38.99,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Abele Stefan Andreas",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 45000.0,
+          "pricePerShare": 38.1375,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Abele Stefan Andreas",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1400.0,
+          "pricePerShare": 39.2411,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Souverijns Wim",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20000.0,
+          "pricePerShare": 39.3063,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Lu Peng",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 15000.0,
+          "pricePerShare": 40.1298,
+          "transactionDate": "2026-09-11"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Glassman Robert",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8000.0,
+          "pricePerShare": 37.5495,
+          "transactionDate": "2026-09-09"
+        },
+        {
+          "ticker": "PHVS",
+          "issuerName": "Pharvaris N.V.",
+          "insiderName": "Lu Peng",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 15000.0,
+          "pricePerShare": 40.6756,
+          "transactionDate": "2026-09-08"
+        }
+      ]
+    },
+    "PLUG": {
+      "issuerName": "PLUG POWER INC",
+      "trades": [
+        {
+          "ticker": "PLUG",
+          "issuerName": "PLUG POWER INC",
+          "insiderName": "Crespo Jose Luis",
+          "title": "CEO & President",
+          "type": "Purchase",
+          "shares": 100000.0,
+          "pricePerShare": 1.085,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "SRTA": {
+      "issuerName": "Strata Critical Medical, Inc.",
+      "trades": [
+        {
+          "ticker": "SRTA",
+          "issuerName": "Strata Critical Medical, Inc.",
+          "insiderName": "LAUCK ANDREW",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 4.77,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "SRTA",
+          "issuerName": "Strata Critical Medical, Inc.",
+          "insiderName": "Tomkiel Melissa M.",
+          "title": "Director, Co-CEO and General Counsel",
+          "type": "Purchase",
+          "shares": 5250.0,
+          "pricePerShare": 4.705,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "SRTA",
+          "issuerName": "Strata Critical Medical, Inc.",
+          "insiderName": "Heyburn William A.",
+          "title": "Director, Co-CEO and CFO",
+          "type": "Purchase",
+          "shares": 20879.0,
+          "pricePerShare": 4.7893,
+          "transactionDate": "2026-11-27"
+        }
+      ]
+    },
+    "RDCM": {
+      "issuerName": "RADCOM LTD",
+      "trades": [
+        {
+          "ticker": "RDCM",
+          "issuerName": "RADCOM LTD",
+          "insiderName": "AMIT RAM",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6000.0,
+          "pricePerShare": 11.3,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "RDCM",
+          "issuerName": "RADCOM LTD",
+          "insiderName": "Totah Sami",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 11.0261,
+          "transactionDate": "2026-11-27"
+        }
+      ]
+    },
     "TPST": {
       "issuerName": "Tempest Therapeutics, Inc.",
       "trades": [
@@ -31831,21 +32051,6 @@
           "type": "Purchase",
           "shares": 10000.0,
           "pricePerShare": 6.499,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "RDCM": {
-      "issuerName": "RADCOM LTD",
-      "trades": [
-        {
-          "ticker": "RDCM",
-          "issuerName": "RADCOM LTD",
-          "insiderName": "Totah Sami",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 11.0261,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -36141,6 +36346,191 @@
           "type": "Sale",
           "shares": 270.0,
           "pricePerShare": 18.08,
+          "transactionDate": "2026-09-10"
+        }
+      ]
+    },
+    "AFL": {
+      "issuerName": "AFLAC INC",
+      "trades": [
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 10415.0,
+          "pricePerShare": 127.47,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4585.0,
+          "pricePerShare": 127.76,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 3542.0,
+          "pricePerShare": 114.93,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 9958.0,
+          "pricePerShare": 115.3,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 10373.0,
+          "pricePerShare": 115.36,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1827.0,
+          "pricePerShare": 116.22,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 11745.0,
+          "pricePerShare": 116.54,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1155.0,
+          "pricePerShare": 116.97,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 2986.0,
+          "pricePerShare": 116.89,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 10814.0,
+          "pricePerShare": 117.66,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4019.0,
+          "pricePerShare": 116.84,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 9581.0,
+          "pricePerShare": 117.55,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 9545.0,
+          "pricePerShare": 116.62,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4055.0,
+          "pricePerShare": 117.02,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 13173.0,
+          "pricePerShare": 115.12,
+          "transactionDate": "2026-09-11"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 827.0,
+          "pricePerShare": 115.41,
+          "transactionDate": "2026-09-11"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 11765.0,
+          "pricePerShare": 114.21,
+          "transactionDate": "2026-09-10"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1535.0,
+          "pricePerShare": 115.16,
           "transactionDate": "2026-09-10"
         }
       ]
@@ -43045,171 +43435,6 @@
         }
       ]
     },
-    "AFL": {
-      "issuerName": "AFLAC INC",
-      "trades": [
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 3542.0,
-          "pricePerShare": 114.93,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9958.0,
-          "pricePerShare": 115.3,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 10373.0,
-          "pricePerShare": 115.36,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1827.0,
-          "pricePerShare": 116.22,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 11745.0,
-          "pricePerShare": 116.54,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1155.0,
-          "pricePerShare": 116.97,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 2986.0,
-          "pricePerShare": 116.89,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 10814.0,
-          "pricePerShare": 117.66,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 4019.0,
-          "pricePerShare": 116.84,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9581.0,
-          "pricePerShare": 117.55,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9545.0,
-          "pricePerShare": 116.62,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 4055.0,
-          "pricePerShare": 117.02,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 13173.0,
-          "pricePerShare": 115.12,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 827.0,
-          "pricePerShare": 115.41,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 11765.0,
-          "pricePerShare": 114.21,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1535.0,
-          "pricePerShare": 115.16,
-          "transactionDate": "2026-09-10"
-        }
-      ]
-    },
     "ANIX": {
       "issuerName": "Anixa Biosciences Inc",
       "trades": [
@@ -43252,141 +43477,6 @@
           "shares": 10000.0,
           "pricePerShare": 2.73,
           "transactionDate": "2026-09-10"
-        }
-      ]
-    },
-    "PHVS": {
-      "issuerName": "Pharvaris N.V.",
-      "trades": [
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Monges Viviane",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 11969.0,
-          "pricePerShare": 33.0457,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Schikan Johannes Gerardus Christiaan Petrus",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 800.0,
-          "pricePerShare": 36.19,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Nassif David W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6000.0,
-          "pricePerShare": 36.4668,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Bjork Elisabeth",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 52500.0,
-          "pricePerShare": 37.8935,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Glassman Robert",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 14493.0,
-          "pricePerShare": 38.5574,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Lesage Anne",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 38.2733,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Souverijns Wim",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6090.0,
-          "pricePerShare": 38.99,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Abele Stefan Andreas",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 45000.0,
-          "pricePerShare": 38.1375,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Abele Stefan Andreas",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1400.0,
-          "pricePerShare": 39.2411,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Souverijns Wim",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 39.3063,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Lu Peng",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 15000.0,
-          "pricePerShare": 40.1298,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Glassman Robert",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8000.0,
-          "pricePerShare": 37.5495,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "PHVS",
-          "issuerName": "Pharvaris N.V.",
-          "insiderName": "Lu Peng",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 15000.0,
-          "pricePerShare": 40.6756,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -44782,16 +44872,6 @@
           "shares": 1100.0,
           "pricePerShare": 51.19,
           "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "VZ",
-          "issuerName": "VERIZON COMMUNICATIONS INC",
-          "insiderName": "Malady Kyle",
-          "title": "EVP and Group CEO-VZ Business",
-          "type": "Sale",
-          "shares": 1100.0,
-          "pricePerShare": 49.98,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -52342,26 +52422,6 @@
           "shares": 42421.0,
           "pricePerShare": 35.1476,
           "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "Asmerom Amine",
-          "title": "Chief Accounting Officer",
-          "type": "Sale",
-          "shares": 10000.0,
-          "pricePerShare": 32.5428,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "Asmerom Amine",
-          "title": "Chief Accounting Officer",
-          "type": "Sale",
-          "shares": 9505.0,
-          "pricePerShare": 33.3615,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -63574,71 +63634,6 @@
           "transactionDate": "2026-09-08"
         }
       ]
-    },
-    "SEI": {
-      "issuerName": "Solaris Energy Infrastructure, Inc.",
-      "trades": [
-        {
-          "ticker": "SEI",
-          "issuerName": "Solaris Energy Infrastructure, Inc.",
-          "insiderName": "TEAGUE AJ",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3900.0,
-          "pricePerShare": 64.21,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "SEI",
-          "issuerName": "Solaris Energy Infrastructure, Inc.",
-          "insiderName": "TEAGUE AJ",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3900.0,
-          "pricePerShare": 64.25,
-          "transactionDate": "2026-09-08"
-        }
-      ]
-    },
-    "URGN": {
-      "issuerName": "UroGen Pharma Ltd.",
-      "trades": [
-        {
-          "ticker": "URGN",
-          "issuerName": "UroGen Pharma Ltd.",
-          "insiderName": "Schoenberg Mark",
-          "title": "Chief Medical Officer",
-          "type": "Sale",
-          "shares": 871.0,
-          "pricePerShare": 42.92,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "URGN",
-          "issuerName": "UroGen Pharma Ltd.",
-          "insiderName": "Smith Jason Drew",
-          "title": "General Counsel",
-          "type": "Sale",
-          "shares": 1519.0,
-          "pricePerShare": 42.54,
-          "transactionDate": "2026-09-08"
-        }
-      ]
-    },
-    "CDE": {
-      "issuerName": "Coeur Mining, Inc.",
-      "trades": [
-        {
-          "ticker": "CDE",
-          "issuerName": "Coeur Mining, Inc.",
-          "insiderName": "Nault Casey M.",
-          "title": "EVP,  GC & Secretary",
-          "type": "Sale",
-          "shares": 10000.0,
-          "pricePerShare": 21.06,
-          "transactionDate": "2026-09-08"
-        }
-      ]
     }
   },
   "_meta": {
@@ -63828,6 +63823,10 @@
       "0000030146-26-000515",
       "0000030146-26-000516",
       "0000030146-26-000517",
+      "0000030146-26-000523",
+      "0000030146-26-000524",
+      "0000030146-26-000525",
+      "0000030146-26-000526",
       "0000030697-26-000117",
       "0000030697-26-000118",
       "0000030697-26-000119",
@@ -65767,6 +65766,7 @@
       "0000930413-26-002987",
       "0000930413-26-003601",
       "0000930413-26-003602",
+      "0000930413-26-003603",
       "0000931148-26-000077",
       "0000932781-26-000045",
       "0000932781-26-000047",
@@ -67402,6 +67402,8 @@
       "0000950103-26-018483",
       "0000950103-26-018498",
       "0000950103-26-018523",
+      "0000950103-26-018541",
+      "0000950103-26-018542",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -67940,6 +67942,7 @@
       "0001081400-26-000465",
       "0001081400-26-000467",
       "0001081400-26-000472",
+      "0001081400-26-000610",
       "0001081402-26-000019",
       "0001081402-26-000021",
       "0001081402-26-000023",
@@ -69395,6 +69398,10 @@
       "0001104659-26-133020",
       "0001104659-26-133062",
       "0001104659-26-133064",
+      "0001104659-26-133106",
+      "0001104659-26-133110",
+      "0001104659-26-133114",
+      "0001104659-26-133116",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -69806,6 +69813,7 @@
       "0001133228-26-012848",
       "0001133228-26-014573",
       "0001133228-26-014575",
+      "0001133228-26-014647",
       "0001133416-26-000065",
       "0001134261-26-000005",
       "0001134261-26-000007",
@@ -75679,6 +75687,17 @@
       "0001193125-26-482920",
       "0001193125-26-482928",
       "0001193125-26-482962",
+      "0001193125-26-483029",
+      "0001193125-26-483032",
+      "0001193125-26-483035",
+      "0001193125-26-483036",
+      "0001193125-26-483037",
+      "0001193125-26-483038",
+      "0001193125-26-483039",
+      "0001193125-26-483046",
+      "0001193125-26-483048",
+      "0001193125-26-483058",
+      "0001193125-26-483061",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77737,6 +77756,8 @@
       "0001213900-26-125173",
       "0001213900-26-125180",
       "0001213900-26-125197",
+      "0001213900-26-125211",
+      "0001213900-26-125231",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -80087,6 +80108,7 @@
       "0001437749-26-038438",
       "0001437749-26-038451",
       "0001437749-26-038482",
+      "0001437749-26-038510",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -83688,6 +83710,9 @@
       "0001628280-26-076312",
       "0001628280-26-076313",
       "0001628280-26-076314",
+      "0001628280-26-076347",
+      "0001628280-26-076348",
+      "0001628280-26-076349",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -94159,6 +94184,8 @@
       "0001918704-26-037673",
       "0001918704-26-037674",
       "0001918704-26-037681",
+      "0001918704-26-037682",
+      "0001918704-26-037683",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -94627,6 +94654,9 @@
       "0001992104-26-000547",
       "0001992104-26-000562",
       "0001992104-26-000563",
+      "0001992104-26-000564",
+      "0001992104-26-000565",
+      "0001992104-26-000566",
       "0001992312-26-000012",
       "0001992394-26-000011",
       "0001993147-26-000002",
