@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:03:57.403398+00:00",
+  "generatedAt": "2026-12-01T20:02:33.474533+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -31,6 +31,16 @@
       "type": "Sale",
       "shares": 5750.0,
       "pricePerShare": 43.61,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "FATN",
+      "issuerName": "Fatpipe Inc/UT",
+      "insiderName": "Ragula Kanishka",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 3.9,
       "transactionDate": "2026-12-01"
     },
     {
@@ -491,6 +501,56 @@
       "type": "Purchase",
       "shares": 200.0,
       "pricePerShare": 33.15,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "FATN",
+      "issuerName": "Fatpipe Inc/UT",
+      "insiderName": "Ragula Kanishka",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 199.0,
+      "pricePerShare": 3.64,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "FATN",
+      "issuerName": "Fatpipe Inc/UT",
+      "insiderName": "Ragula Kanishka",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 100.0,
+      "pricePerShare": 3.74,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "FATN",
+      "issuerName": "Fatpipe Inc/UT",
+      "insiderName": "Ragula Kanishka",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 1701.0,
+      "pricePerShare": 3.75,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "ARCO",
+      "issuerName": "Arcos Dorados Holdings Inc.",
+      "insiderName": "Velez Cadavid Jose Alberto",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 4677.0,
+      "pricePerShare": 7.09,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "YPF",
+      "issuerName": "YPF SOCIEDAD ANONIMA",
+      "insiderName": "Alvarez Jose Daniel",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 3.55,
       "transactionDate": "2026-11-30"
     },
     {
@@ -1781,6 +1841,16 @@
       "type": "Sale",
       "shares": 55500.0,
       "pricePerShare": 97.3928,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "LEVI",
+      "issuerName": "LEVI STRAUSS & CO",
+      "insiderName": "Haas Robert D.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 200000.0,
+      "pricePerShare": 24.6121,
       "transactionDate": "2026-11-27"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 4823.0,
       "pricePerShare": 277.53,
       "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 14961.0,
-      "pricePerShare": 278.48,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "NET",
-      "issuerName": "Cloudflare, Inc.",
-      "insiderName": "Zatlyn Michelle",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 5489.0,
-      "pricePerShare": 279.41,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Shek Bernard",
-      "title": "Chief Legal Officer & Secty",
-      "type": "Sale",
-      "shares": 2308.0,
-      "pricePerShare": 1767.33,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "MDRR",
-      "issuerName": "Medalist Diversified, Inc.",
-      "insiderName": "Winn Charles Brent Jr.",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 270.0,
-      "pricePerShare": 12.0,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "BWFG",
-      "issuerName": "Bankwell Financial Group, Inc.",
-      "insiderName": "Dale Eric J",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 530.0,
-      "pricePerShare": 67.11,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "BWFG",
-      "issuerName": "Bankwell Financial Group, Inc.",
-      "insiderName": "Dunne Jeffrey R",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 261.0,
-      "pricePerShare": 67.11,
-      "transactionDate": "2026-09-08"
-    },
-    {
-      "ticker": "BWFG",
-      "issuerName": "Bankwell Financial Group, Inc.",
-      "insiderName": "Drexler Blake S",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 116.0,
-      "pricePerShare": 67.11,
-      "transactionDate": "2026-09-08"
     }
   ],
   "byTicker": {
@@ -30062,6 +30062,51 @@
           "shares": 5750.0,
           "pricePerShare": 43.61,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "FATN": {
+      "issuerName": "Fatpipe Inc/UT",
+      "trades": [
+        {
+          "ticker": "FATN",
+          "issuerName": "Fatpipe Inc/UT",
+          "insiderName": "Ragula Kanishka",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 3.9,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "FATN",
+          "issuerName": "Fatpipe Inc/UT",
+          "insiderName": "Ragula Kanishka",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 199.0,
+          "pricePerShare": 3.64,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "FATN",
+          "issuerName": "Fatpipe Inc/UT",
+          "insiderName": "Ragula Kanishka",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 3.74,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "FATN",
+          "issuerName": "Fatpipe Inc/UT",
+          "insiderName": "Ragula Kanishka",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 1701.0,
+          "pricePerShare": 3.75,
+          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -32105,6 +32150,36 @@
         }
       ]
     },
+    "ARCO": {
+      "issuerName": "Arcos Dorados Holdings Inc.",
+      "trades": [
+        {
+          "ticker": "ARCO",
+          "issuerName": "Arcos Dorados Holdings Inc.",
+          "insiderName": "Velez Cadavid Jose Alberto",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4677.0,
+          "pricePerShare": 7.09,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "YPF": {
+      "issuerName": "YPF SOCIEDAD ANONIMA",
+      "trades": [
+        {
+          "ticker": "YPF",
+          "issuerName": "YPF SOCIEDAD ANONIMA",
+          "insiderName": "Alvarez Jose Daniel",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 3.55,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
     "TPST": {
       "issuerName": "Tempest Therapeutics, Inc.",
       "trades": [
@@ -33982,16 +34057,6 @@
           "shares": 360.0,
           "pricePerShare": 1541.8811,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Shek Bernard",
-          "title": "Chief Legal Officer & Secty",
-          "type": "Sale",
-          "shares": 2308.0,
-          "pricePerShare": 1767.33,
-          "transactionDate": "2026-09-08"
         }
       ]
     },
@@ -36761,6 +36826,21 @@
           "type": "Sale",
           "shares": 55500.0,
           "pricePerShare": 97.3928,
+          "transactionDate": "2026-11-27"
+        }
+      ]
+    },
+    "LEVI": {
+      "issuerName": "LEVI STRAUSS & CO",
+      "trades": [
+        {
+          "ticker": "LEVI",
+          "issuerName": "LEVI STRAUSS & CO",
+          "insiderName": "Haas Robert D.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 200000.0,
+          "pricePerShare": 24.6121,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -45501,26 +45581,6 @@
           "type": "Sale",
           "shares": 4823.0,
           "pricePerShare": 277.53,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 14961.0,
-          "pricePerShare": 278.48,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "NET",
-          "issuerName": "Cloudflare, Inc.",
-          "insiderName": "Zatlyn Michelle",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 5489.0,
-          "pricePerShare": 279.41,
           "transactionDate": "2026-09-08"
         }
       ]
@@ -63584,56 +63644,6 @@
           "transactionDate": "2026-09-08"
         }
       ]
-    },
-    "MDRR": {
-      "issuerName": "Medalist Diversified, Inc.",
-      "trades": [
-        {
-          "ticker": "MDRR",
-          "issuerName": "Medalist Diversified, Inc.",
-          "insiderName": "Winn Charles Brent Jr.",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 270.0,
-          "pricePerShare": 12.0,
-          "transactionDate": "2026-09-08"
-        }
-      ]
-    },
-    "BWFG": {
-      "issuerName": "Bankwell Financial Group, Inc.",
-      "trades": [
-        {
-          "ticker": "BWFG",
-          "issuerName": "Bankwell Financial Group, Inc.",
-          "insiderName": "Dale Eric J",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 530.0,
-          "pricePerShare": 67.11,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "BWFG",
-          "issuerName": "Bankwell Financial Group, Inc.",
-          "insiderName": "Dunne Jeffrey R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 261.0,
-          "pricePerShare": 67.11,
-          "transactionDate": "2026-09-08"
-        },
-        {
-          "ticker": "BWFG",
-          "issuerName": "Bankwell Financial Group, Inc.",
-          "insiderName": "Drexler Blake S",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 116.0,
-          "pricePerShare": 67.11,
-          "transactionDate": "2026-09-08"
-        }
-      ]
     }
   },
   "_meta": {
@@ -67439,6 +67449,12 @@
       "0000950103-26-018563",
       "0000950103-26-018564",
       "0000950103-26-018565",
+      "0000950103-26-018566",
+      "0000950103-26-018567",
+      "0000950103-26-018568",
+      "0000950103-26-018569",
+      "0000950103-26-018570",
+      "0000950103-26-018571",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -67668,6 +67684,7 @@
       "0001040674-26-000125",
       "0001040674-26-000132",
       "0001040674-26-000146",
+      "0001040674-26-000229",
       "0001041061-26-000153",
       "0001041061-26-000155",
       "0001041061-26-000167",
@@ -67829,6 +67846,7 @@
       "0001062993-26-006338",
       "0001062993-26-006340",
       "0001062993-26-006342",
+      "0001062993-26-006355",
       "0001063463-26-000004",
       "0001063946-26-000042",
       "0001065088-26-000188",
@@ -67981,6 +67999,7 @@
       "0001081400-26-000467",
       "0001081400-26-000472",
       "0001081400-26-000610",
+      "0001081400-26-000612",
       "0001081402-26-000019",
       "0001081402-26-000021",
       "0001081402-26-000023",
@@ -70652,6 +70671,13 @@
       "0001140361-26-046335",
       "0001140361-26-046341",
       "0001140361-26-046343",
+      "0001140361-26-046352",
+      "0001140361-26-046355",
+      "0001140361-26-046357",
+      "0001140361-26-046362",
+      "0001140361-26-046363",
+      "0001140361-26-046365",
+      "0001140361-26-046367",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -70898,6 +70924,7 @@
       "0001185992-26-000004",
       "0001186173-26-000001",
       "0001186276-26-000012",
+      "0001186276-26-000015",
       "0001186284-26-000011",
       "0001186827-26-000013",
       "0001186827-26-000014",
@@ -75847,6 +75874,12 @@
       "0001193125-26-483499",
       "0001193125-26-483503",
       "0001193125-26-483504",
+      "0001193125-26-483514",
+      "0001193125-26-483524",
+      "0001193125-26-483527",
+      "0001193125-26-483535",
+      "0001193125-26-483550",
+      "0001193125-26-483562",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77925,6 +77958,9 @@
       "0001213900-26-125342",
       "0001213900-26-125376",
       "0001213900-26-125380",
+      "0001213900-26-125398",
+      "0001213900-26-125405",
+      "0001213900-26-125412",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -78379,6 +78415,7 @@
       "0001214659-26-014931",
       "0001214659-26-014932",
       "0001214659-26-014933",
+      "0001214659-26-014938",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -78686,6 +78723,9 @@
       "0001225208-26-009224",
       "0001225208-26-009225",
       "0001225208-26-009226",
+      "0001225208-26-009238",
+      "0001225208-26-009239",
+      "0001225208-26-009242",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -79063,6 +79103,7 @@
       "0001292814-26-004701",
       "0001292814-26-004703",
       "0001292814-26-004705",
+      "0001292814-26-005436",
       "0001293167-26-000004",
       "0001293171-26-000012",
       "0001294172-26-000019",
@@ -80665,6 +80706,8 @@
       "0001445546-26-009086",
       "0001445546-26-009094",
       "0001445546-26-009096",
+      "0001445546-26-009100",
+      "0001445546-26-009102",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -81575,6 +81618,8 @@
       "0001493152-26-054767",
       "0001493152-26-054797",
       "0001493152-26-054803",
+      "0001493152-26-054827",
+      "0001493152-26-054829",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -82481,6 +82526,7 @@
       "0001580642-26-007984",
       "0001580642-26-007993",
       "0001580642-26-007994",
+      "0001580642-26-007997",
       "0001581754-26-000006",
       "0001581760-26-000148",
       "0001581760-26-000150",
@@ -83910,6 +83956,7 @@
       "0001628280-26-076348",
       "0001628280-26-076349",
       "0001628280-26-076356",
+      "0001628280-26-076420",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -85834,6 +85881,13 @@
       "0001829126-26-012975",
       "0001829126-26-012976",
       "0001829126-26-012977",
+      "0001829126-26-012988",
+      "0001829126-26-012989",
+      "0001829126-26-012990",
+      "0001829126-26-012991",
+      "0001829126-26-012992",
+      "0001829126-26-012993",
+      "0001829126-26-012994",
       "0001829962-26-000006",
       "0001830043-26-000094",
       "0001830165-26-000026",
@@ -89451,6 +89505,8 @@
       "0001839882-26-058866",
       "0001839882-26-058872",
       "0001839882-26-058873",
+      "0001839882-26-058890",
+      "0001839882-26-058892",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -94508,6 +94564,17 @@
       "0001918704-26-037784",
       "0001918704-26-037785",
       "0001918704-26-037786",
+      "0001918704-26-037789",
+      "0001918704-26-037790",
+      "0001918704-26-037791",
+      "0001918704-26-037792",
+      "0001918704-26-037796",
+      "0001918704-26-037800",
+      "0001918704-26-037801",
+      "0001918704-26-037802",
+      "0001918704-26-037803",
+      "0001918704-26-037804",
+      "0001918704-26-037805",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -95611,6 +95678,7 @@
       "0001999371-26-026554",
       "0001999371-26-026557",
       "0001999371-26-026596",
+      "0001999371-26-026607",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
