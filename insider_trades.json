@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:04:25.351827+00:00",
+  "generatedAt": "2026-12-02T03:04:48.393096+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -341,6 +341,16 @@
       "type": "Sale",
       "shares": 22575.0,
       "pricePerShare": 3.1526,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "BLKB",
+      "issuerName": "BLACKBAUD INC",
+      "insiderName": "CLEARLAKE CAPITAL GROUP, L.P.",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 8000000.0,
+      "pricePerShare": 51.77,
       "transactionDate": "2026-12-01"
     },
     {
@@ -1381,6 +1391,16 @@
       "type": "Sale",
       "shares": 432.0,
       "pricePerShare": 70.22,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Salvucci Joseph V Sr",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 186587.0,
+      "pricePerShare": 0.2231,
       "transactionDate": "2026-11-30"
     },
     {
@@ -3141,6 +3161,26 @@
       "type": "Sale",
       "shares": 2512.0,
       "pricePerShare": 48.2305,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Salvucci Joseph V Jr",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 70000.0,
+      "pricePerShare": 0.23,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Salvucci Joseph V Sr",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 178988.0,
+      "pricePerShare": 0.2265,
       "transactionDate": "2026-11-27"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 1370.0,
       "pricePerShare": 540.56,
       "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 725.0,
-      "pricePerShare": 541.33,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2481.0,
-      "pricePerShare": 542.47,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1930.0,
-      "pricePerShare": 543.5,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3999.0,
-      "pricePerShare": 544.42,
-      "transactionDate": "2026-09-09"
     }
   ],
   "byTicker": {
@@ -30871,6 +30871,21 @@
           "type": "Sale",
           "shares": 22575.0,
           "pricePerShare": 3.1526,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "BLKB": {
+      "issuerName": "BLACKBAUD INC",
+      "trades": [
+        {
+          "ticker": "BLKB",
+          "issuerName": "BLACKBAUD INC",
+          "insiderName": "CLEARLAKE CAPITAL GROUP, L.P.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8000000.0,
+          "pricePerShare": 51.77,
           "transactionDate": "2026-12-01"
         }
       ]
@@ -35052,6 +35067,41 @@
           "shares": 36.0,
           "pricePerShare": 111.36,
           "transactionDate": "2026-09-09"
+        }
+      ]
+    },
+    "EONR": {
+      "issuerName": "EON Resources Inc.",
+      "trades": [
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
+          "insiderName": "Salvucci Joseph V Sr",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 186587.0,
+          "pricePerShare": 0.2231,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
+          "insiderName": "Salvucci Joseph V Jr",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 70000.0,
+          "pricePerShare": 0.23,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
+          "insiderName": "Salvucci Joseph V Sr",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 178988.0,
+          "pricePerShare": 0.2265,
+          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -57977,46 +58027,6 @@
           "shares": 1370.0,
           "pricePerShare": 540.56,
           "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 725.0,
-          "pricePerShare": 541.33,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2481.0,
-          "pricePerShare": 542.47,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1930.0,
-          "pricePerShare": 543.5,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3999.0,
-          "pricePerShare": 544.42,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -65621,6 +65631,7 @@
       "0000905148-26-004208",
       "0000905148-26-004222",
       "0000905148-26-004246",
+      "0000905148-26-005194",
       "0000906107-26-000049",
       "0000906107-26-000050",
       "0000906107-26-000051",
@@ -67764,6 +67775,7 @@
       "0001016274-26-000039",
       "0001016274-26-000040",
       "0001016274-26-000042",
+      "0001016817-26-000014",
       "0001017475-26-000008",
       "0001017475-26-000010",
       "0001017963-26-000031",
@@ -71107,6 +71119,7 @@
       "0001183429-26-000003",
       "0001183768-26-000012",
       "0001183967-26-000007",
+      "0001184158-26-000018",
       "0001184176-26-000002",
       "0001184237-26-000008",
       "0001184592-26-000005",
@@ -78252,6 +78265,8 @@
       "0001213900-26-125557",
       "0001213900-26-125561",
       "0001213900-26-125584",
+      "0001213900-26-125646",
+      "0001213900-26-125654",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -78748,6 +78763,7 @@
       "0001221359-26-000048",
       "0001222287-26-000017",
       "0001222287-26-000021",
+      "0001222287-26-000035",
       "0001222371-26-000009",
       "0001222801-26-000012",
       "0001222835-26-000005",
@@ -79035,6 +79051,7 @@
       "0001228621-26-000003",
       "0001229055-26-000002",
       "0001229310-26-000012",
+      "0001230057-26-000006",
       "0001230117-26-000004",
       "0001230427-26-000007",
       "0001230584-26-000008",
@@ -81127,10 +81144,12 @@
       "0001470831-26-000904",
       "0001471436-26-000002",
       "0001471619-26-000002",
+      "0001472457-26-000012",
       "0001473289-26-000021",
       "0001473289-26-000027",
       "0001473289-26-000029",
       "0001473955-26-000008",
+      "0001474056-26-000009",
       "0001474432-26-000080",
       "0001474627-26-000046",
       "0001474627-26-000054",
@@ -84442,6 +84461,7 @@
       "0001650164-26-000166",
       "0001650164-26-000180",
       "0001650664-26-000076",
+      "0001650988-26-000012",
       "0001651887-26-000003",
       "0001651981-26-000061",
       "0001651981-26-000062",
@@ -84697,6 +84717,7 @@
       "0001679788-26-000091",
       "0001680115-26-000034",
       "0001680691-26-000003",
+      "0001680739-26-000016",
       "0001680767-26-000007",
       "0001680979-26-000008",
       "0001680979-26-000014",
@@ -84941,6 +84962,7 @@
       "0001700836-26-000003",
       "0001701764-26-000043",
       "0001701764-26-000046",
+      "0001702176-26-000006",
       "0001702386-26-000006",
       "0001702455-26-000010",
       "0001703388-26-000021",
@@ -85422,6 +85444,7 @@
       "0001770071-26-000010",
       "0001770152-26-000009",
       "0001770310-26-000012",
+      "0001770419-26-000012",
       "0001770686-26-000012",
       "0001771146-26-001463",
       "0001771146-26-001465",
@@ -85674,6 +85697,7 @@
       "0001785907-26-000008",
       "0001786065-26-000003",
       "0001786240-26-000007",
+      "0001786240-26-000008",
       "0001786299-26-000009",
       "0001786612-26-000009",
       "0001786728-26-000002",
@@ -86327,8 +86351,10 @@
       "0001838028-26-000012",
       "0001838315-26-000004",
       "0001838360-26-000007",
+      "0001838630-26-000016",
       "0001838733-26-000028",
       "0001838841-26-000002",
+      "0001838868-26-000012",
       "0001839066-26-000045",
       "0001839410-26-000004",
       "0001839414-26-000002",
@@ -90115,6 +90141,7 @@
       "0001866581-26-000147",
       "0001866710-26-000007",
       "0001867173-26-000020",
+      "0001867204-26-000010",
       "0001867305-26-000014",
       "0001867852-26-000004",
       "0001867888-26-000008",
@@ -96169,6 +96196,7 @@
       "0002010019-26-000024",
       "0002010019-26-000028",
       "0002010019-26-000029",
+      "0002010019-26-000039",
       "0002010135-26-000016",
       "0002010135-26-000019",
       "0002010135-26-000020",
@@ -96925,6 +96953,7 @@
       "0002104444-26-000011",
       "0002104631-26-000016",
       "0002104848-26-000012",
+      "0002104848-26-000014",
       "0002104954-26-000002",
       "0002105171-26-000010",
       "0002105540-26-000007",
