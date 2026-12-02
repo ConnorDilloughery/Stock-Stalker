@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:03:12.108276+00:00",
+  "generatedAt": "2026-12-02T21:02:49.355868+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -651,6 +651,46 @@
       "type": "Sale",
       "shares": 100.0,
       "pricePerShare": 94.54,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "ORBS",
+      "issuerName": "Eightco Holdings Inc.",
+      "insiderName": "Lee Thomas Jong",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 178571.0,
+      "pricePerShare": 0.5676,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "IBKR",
+      "issuerName": "Interactive Brokers Group, Inc.",
+      "insiderName": "Conkling Lori A",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 25.0,
+      "pricePerShare": 81.2,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "HGBL",
+      "issuerName": "Heritage Global Inc.",
+      "insiderName": "Sklar James Edward",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 2500.0,
+      "pricePerShare": 1.06,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "CBLL",
+      "issuerName": "Ceribell, Inc.",
+      "insiderName": "Parvizi Josef",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 3849.0,
+      "pricePerShare": 29.64,
       "transactionDate": "2026-12-01"
     },
     {
@@ -1901,6 +1941,36 @@
       "type": "Purchase",
       "shares": 700.0,
       "pricePerShare": 3.6975,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "CRTO",
+      "issuerName": "Criteo S.A.",
+      "insiderName": "Komasinski Michael",
+      "title": "Director, CEO",
+      "type": "Sale",
+      "shares": 1655.0,
+      "pricePerShare": 19.5,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "CARL",
+      "issuerName": "CARLSMED, INC.",
+      "insiderName": "Bertolini Jeffrey",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 242.0,
+      "pricePerShare": 19.87,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "CBLL",
+      "issuerName": "Ceribell, Inc.",
+      "insiderName": "Parvizi Josef",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 21151.0,
+      "pricePerShare": 29.45,
       "transactionDate": "2026-11-30"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 9001.0,
       "pricePerShare": 109.23,
       "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Chen Jingye",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2000.0,
-      "pricePerShare": 110.59,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Chen Jingye",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 700.0,
-      "pricePerShare": 111.42,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Ye Gang",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 12000.0,
-      "pricePerShare": 108.41,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Ye Gang",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 6300.0,
-      "pricePerShare": 109.21,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Ye Gang",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1200.0,
-      "pricePerShare": 110.57,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Ye Gang",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 500.0,
-      "pricePerShare": 111.39,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Wang Yanjun",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 795.0,
-      "pricePerShare": 108.41,
-      "transactionDate": "2026-09-09"
     }
   ],
   "byTicker": {
@@ -31772,6 +31772,136 @@
           "shares": 100.0,
           "pricePerShare": 94.54,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "ORBS": {
+      "issuerName": "Eightco Holdings Inc.",
+      "trades": [
+        {
+          "ticker": "ORBS",
+          "issuerName": "Eightco Holdings Inc.",
+          "insiderName": "Lee Thomas Jong",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 178571.0,
+          "pricePerShare": 0.5676,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "IBKR": {
+      "issuerName": "Interactive Brokers Group, Inc.",
+      "trades": [
+        {
+          "ticker": "IBKR",
+          "issuerName": "Interactive Brokers Group, Inc.",
+          "insiderName": "Conkling Lori A",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 25.0,
+          "pricePerShare": 81.2,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "HGBL": {
+      "issuerName": "Heritage Global Inc.",
+      "trades": [
+        {
+          "ticker": "HGBL",
+          "issuerName": "Heritage Global Inc.",
+          "insiderName": "Sklar James Edward",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2500.0,
+          "pricePerShare": 1.06,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "CBLL": {
+      "issuerName": "Ceribell, Inc.",
+      "trades": [
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Parvizi Josef",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 3849.0,
+          "pricePerShare": 29.64,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Chao Xingjuan",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 100.0,
+          "pricePerShare": 30.0,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Parvizi Josef",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 21151.0,
+          "pricePerShare": 29.45,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Woo Raymond",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 3827.0,
+          "pricePerShare": 30.0,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Blumberg Scott",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1235.0,
+          "pricePerShare": 30.0,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Chao Xingjuan",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 3235.0,
+          "pricePerShare": 30.0,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Chao Xingjuan",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20846.0,
+          "pricePerShare": 25.03,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "CBLL",
+          "issuerName": "Ceribell, Inc.",
+          "insiderName": "Blumberg Scott",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 846.0,
+          "pricePerShare": 25.0,
+          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -34410,71 +34540,6 @@
         }
       ]
     },
-    "CBLL": {
-      "issuerName": "Ceribell, Inc.",
-      "trades": [
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Chao Xingjuan",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 100.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Woo Raymond",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3827.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Blumberg Scott",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1235.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Chao Xingjuan",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3235.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Chao Xingjuan",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20846.0,
-          "pricePerShare": 25.03,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Blumberg Scott",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 846.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-09-15"
-        }
-      ]
-    },
     "WD": {
       "issuerName": "Walker & Dunlop, Inc.",
       "trades": [
@@ -35492,76 +35557,6 @@
           "shares": 9001.0,
           "pricePerShare": 109.23,
           "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Chen Jingye",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 110.59,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Chen Jingye",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 700.0,
-          "pricePerShare": 111.42,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Ye Gang",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 12000.0,
-          "pricePerShare": 108.41,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Ye Gang",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6300.0,
-          "pricePerShare": 109.21,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Ye Gang",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1200.0,
-          "pricePerShare": 110.57,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Ye Gang",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 500.0,
-          "pricePerShare": 111.39,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Wang Yanjun",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 795.0,
-          "pricePerShare": 108.41,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -35991,6 +35986,36 @@
           "type": "Sale",
           "shares": 2733.0,
           "pricePerShare": 236.22,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "CRTO": {
+      "issuerName": "Criteo S.A.",
+      "trades": [
+        {
+          "ticker": "CRTO",
+          "issuerName": "Criteo S.A.",
+          "insiderName": "Komasinski Michael",
+          "title": "Director, CEO",
+          "type": "Sale",
+          "shares": 1655.0,
+          "pricePerShare": 19.5,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "CARL": {
+      "issuerName": "CARLSMED, INC.",
+      "trades": [
+        {
+          "ticker": "CARL",
+          "issuerName": "CARLSMED, INC.",
+          "insiderName": "Bertolini Jeffrey",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 242.0,
+          "pricePerShare": 19.87,
           "transactionDate": "2026-11-30"
         }
       ]
@@ -64129,6 +64154,7 @@
       "0000043920-26-000117",
       "0000043920-26-000119",
       "0000043920-26-000124",
+      "0000043920-26-000168",
       "0000047111-26-000230",
       "0000047111-26-000245",
       "0000047111-26-000246",
@@ -65291,6 +65317,10 @@
       "0000891839-26-000520",
       "0000891839-26-000521",
       "0000891839-26-000523",
+      "0000891839-26-000528",
+      "0000891839-26-000529",
+      "0000891839-26-000530",
+      "0000891839-26-000531",
       "0000892251-26-000135",
       "0000892251-26-000137",
       "0000892251-26-000139",
@@ -67752,6 +67782,18 @@
       "0000950103-26-018688",
       "0000950103-26-018689",
       "0000950103-26-018690",
+      "0000950103-26-018705",
+      "0000950103-26-018706",
+      "0000950103-26-018707",
+      "0000950103-26-018708",
+      "0000950103-26-018709",
+      "0000950103-26-018710",
+      "0000950103-26-018711",
+      "0000950103-26-018712",
+      "0000950103-26-018713",
+      "0000950103-26-018714",
+      "0000950103-26-018715",
+      "0000950103-26-018716",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -69816,6 +69858,8 @@
       "0001104659-26-133736",
       "0001104659-26-133738",
       "0001104659-26-133742",
+      "0001104659-26-133760",
+      "0001104659-26-133762",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71036,6 +71080,7 @@
       "0001140361-26-046526",
       "0001140361-26-046544",
       "0001140361-26-046546",
+      "0001140361-26-046618",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -76336,6 +76381,16 @@
       "0001193125-26-485050",
       "0001193125-26-485051",
       "0001193125-26-485056",
+      "0001193125-26-485117",
+      "0001193125-26-485120",
+      "0001193125-26-485123",
+      "0001193125-26-485131",
+      "0001193125-26-485132",
+      "0001193125-26-485148",
+      "0001193125-26-485156",
+      "0001193125-26-485162",
+      "0001193125-26-485163",
+      "0001193125-26-485164",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -78477,6 +78532,8 @@
       "0001213900-26-125918",
       "0001213900-26-125920",
       "0001213900-26-125921",
+      "0001213900-26-125977",
+      "0001213900-26-125979",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -78940,6 +78997,7 @@
       "0001214659-26-014989",
       "0001214659-26-014990",
       "0001214659-26-014991",
+      "0001214659-26-015004",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -79255,6 +79313,10 @@
       "0001225208-26-009250",
       "0001225208-26-009251",
       "0001225208-26-009257",
+      "0001225208-26-009287",
+      "0001225208-26-009288",
+      "0001225208-26-009289",
+      "0001225208-26-009290",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -79940,6 +80002,7 @@
       "0001380659-26-000014",
       "0001380762-26-000004",
       "0001381197-26-000140",
+      "0001381197-26-000165",
       "0001382452-26-000002",
       "0001383360-26-000005",
       "0001383954-26-000001",
@@ -80198,6 +80261,7 @@
       "0001398344-26-020925",
       "0001398344-26-020932",
       "0001398344-26-021008",
+      "0001398344-26-021078",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -81290,6 +81354,7 @@
       "0001452681-26-000041",
       "0001453018-26-000007",
       "0001453524-26-000002",
+      "0001453687-26-000114",
       "0001454309-26-000005",
       "0001454513-26-000004",
       "0001454708-26-000010",
@@ -82193,6 +82258,7 @@
       "0001493152-26-054924",
       "0001493152-26-054932",
       "0001493152-26-054949",
+      "0001493152-26-054988",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -83124,6 +83190,7 @@
       "0001582328-26-000012",
       "0001582473-26-000008",
       "0001582473-26-000012",
+      "0001582883-26-000008",
       "0001584145-26-000009",
       "0001584218-26-000010",
       "0001585521-26-000111",
@@ -85126,6 +85193,7 @@
       "0001683168-26-009220",
       "0001683168-26-009232",
       "0001683168-26-009233",
+      "0001683168-26-009236",
       "0001684532-26-000009",
       "0001684532-26-000013",
       "0001684713-26-000003",
@@ -90247,6 +90315,18 @@
       "0001839882-26-059187",
       "0001839882-26-059188",
       "0001839882-26-059189",
+      "0001839882-26-059204",
+      "0001839882-26-059205",
+      "0001839882-26-059206",
+      "0001839882-26-059207",
+      "0001839882-26-059208",
+      "0001839882-26-059209",
+      "0001839882-26-059210",
+      "0001839882-26-059211",
+      "0001839882-26-059212",
+      "0001839882-26-059213",
+      "0001839882-26-059214",
+      "0001839882-26-059215",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -95482,6 +95562,14 @@
       "0001918704-26-038178",
       "0001918704-26-038179",
       "0001918704-26-038180",
+      "0001918704-26-038207",
+      "0001918704-26-038208",
+      "0001918704-26-038209",
+      "0001918704-26-038210",
+      "0001918704-26-038211",
+      "0001918704-26-038212",
+      "0001918704-26-038213",
+      "0001918704-26-038214",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -97013,6 +97101,7 @@
       "0002055817-26-000003",
       "0002055888-26-000002",
       "0002056381-26-000004",
+      "0002056554-26-000012",
       "0002056622-26-000003",
       "0002056794-26-000006",
       "0002056949-26-000005",
