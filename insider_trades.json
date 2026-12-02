@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:04:00.964620+00:00",
+  "generatedAt": "2026-12-02T18:05:29.901871+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -461,6 +461,56 @@
       "type": "Sale",
       "shares": 282.0,
       "pricePerShare": 164.1,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "MKSI",
+      "issuerName": "MKS INC",
+      "insiderName": "Mora Elizabeth",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 300.0,
+      "pricePerShare": 204.02,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "RDWR",
+      "issuerName": "RADWARE LTD",
+      "insiderName": "Tauman Yair",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 408.0,
+      "pricePerShare": 37.75,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "VIR",
+      "issuerName": "Vir Biotechnology, Inc.",
+      "insiderName": "de Verneuil Vanina",
+      "title": "EVP, General Counsel, Corp Sec",
+      "type": "Sale",
+      "shares": 666.0,
+      "pricePerShare": 10.08,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "VIR",
+      "issuerName": "Vir Biotechnology, Inc.",
+      "insiderName": "Sabatini Brent",
+      "title": "SVP,  Chief Accounting Officer",
+      "type": "Sale",
+      "shares": 518.0,
+      "pricePerShare": 10.08,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "BBCI",
+      "issuerName": "Bradbury Capital Inc.",
+      "insiderName": "LOO SEE YUEN",
+      "title": "Director, Chief Executive Officer, 10% Owner",
+      "type": "Purchase",
+      "shares": 45000.0,
+      "pricePerShare": 3.51,
       "transactionDate": "2026-12-01"
     },
     {
@@ -1681,6 +1731,16 @@
       "type": "Sale",
       "shares": 2733.0,
       "pricePerShare": 236.22,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "BBCI",
+      "issuerName": "Bradbury Capital Inc.",
+      "insiderName": "LOO SEE YUEN",
+      "title": "Director, Chief Executive Officer, 10% Owner",
+      "type": "Purchase",
+      "shares": 40000.0,
+      "pricePerShare": 3.29,
       "transactionDate": "2026-11-30"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 1500.0,
       "pricePerShare": 67.62,
       "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DC",
-      "issuerName": "Dakota Gold Corp.",
-      "insiderName": "CAMPBELL SHAWN",
-      "title": "CHIEF DEVELOPMENT OFFICER",
-      "type": "Sale",
-      "shares": 1906.0,
-      "pricePerShare": 6.0301,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SAFE",
-      "issuerName": "Safehold Inc.",
-      "insiderName": "JOSEPHS ROBIN",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 9500.0,
-      "pricePerShare": 14.5629,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "MDGL",
-      "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-      "insiderName": "Sibold William John",
-      "title": "Director, President and CEO",
-      "type": "Sale",
-      "shares": 131.0,
-      "pricePerShare": 527.8783,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "MDGL",
-      "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-      "insiderName": "Sibold William John",
-      "title": "Director, President and CEO",
-      "type": "Sale",
-      "shares": 347.0,
-      "pricePerShare": 529.2671,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "MDGL",
-      "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-      "insiderName": "Sibold William John",
-      "title": "Director, President and CEO",
-      "type": "Sale",
-      "shares": 522.0,
-      "pricePerShare": 530.2311,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "MDGL",
-      "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-      "insiderName": "Sibold William John",
-      "title": "Director, President and CEO",
-      "type": "Sale",
-      "shares": 368.0,
-      "pricePerShare": 531.9897,
-      "transactionDate": "2026-09-09"
     }
   ],
   "byTicker": {
@@ -31227,6 +31227,136 @@
           "shares": 282.0,
           "pricePerShare": 164.1,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "MKSI": {
+      "issuerName": "MKS INC",
+      "trades": [
+        {
+          "ticker": "MKSI",
+          "issuerName": "MKS INC",
+          "insiderName": "Mora Elizabeth",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 300.0,
+          "pricePerShare": 204.02,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "RDWR": {
+      "issuerName": "RADWARE LTD",
+      "trades": [
+        {
+          "ticker": "RDWR",
+          "issuerName": "RADWARE LTD",
+          "insiderName": "Tauman Yair",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 408.0,
+          "pricePerShare": 37.75,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "RDWR",
+          "issuerName": "RADWARE LTD",
+          "insiderName": "Moshe Meir",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 26612.0,
+          "pricePerShare": 37.8476,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "RDWR",
+          "issuerName": "RADWARE LTD",
+          "insiderName": "Moshe Meir",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3388.0,
+          "pricePerShare": 38.2359,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "RDWR",
+          "issuerName": "RADWARE LTD",
+          "insiderName": "Aviv David Meleh",
+          "title": "Chief Technology Officer",
+          "type": "Sale",
+          "shares": 15000.0,
+          "pricePerShare": 30.71,
+          "transactionDate": "2026-09-17"
+        }
+      ]
+    },
+    "VIR": {
+      "issuerName": "Vir Biotechnology, Inc.",
+      "trades": [
+        {
+          "ticker": "VIR",
+          "issuerName": "Vir Biotechnology, Inc.",
+          "insiderName": "de Verneuil Vanina",
+          "title": "EVP, General Counsel, Corp Sec",
+          "type": "Sale",
+          "shares": 666.0,
+          "pricePerShare": 10.08,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "VIR",
+          "issuerName": "Vir Biotechnology, Inc.",
+          "insiderName": "Sabatini Brent",
+          "title": "SVP,  Chief Accounting Officer",
+          "type": "Sale",
+          "shares": 518.0,
+          "pricePerShare": 10.08,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "BBCI": {
+      "issuerName": "Bradbury Capital Inc.",
+      "trades": [
+        {
+          "ticker": "BBCI",
+          "issuerName": "Bradbury Capital Inc.",
+          "insiderName": "LOO SEE YUEN",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 45000.0,
+          "pricePerShare": 3.51,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "BBCI",
+          "issuerName": "Bradbury Capital Inc.",
+          "insiderName": "LOO SEE YUEN",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 40000.0,
+          "pricePerShare": 3.29,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "BBCI",
+          "issuerName": "Bradbury Capital Inc.",
+          "insiderName": "LOO SEE YUEN",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 41800.0,
+          "pricePerShare": 2.91,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "BBCI",
+          "issuerName": "Bradbury Capital Inc.",
+          "insiderName": "LOO SEE YUEN",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 45495.0,
+          "pricePerShare": 1.99,
+          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -32907,41 +33037,6 @@
           "shares": 1200.0,
           "pricePerShare": 77.67,
           "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "RDWR": {
-      "issuerName": "RADWARE LTD",
-      "trades": [
-        {
-          "ticker": "RDWR",
-          "issuerName": "RADWARE LTD",
-          "insiderName": "Moshe Meir",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 26612.0,
-          "pricePerShare": 37.8476,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "RDWR",
-          "issuerName": "RADWARE LTD",
-          "insiderName": "Moshe Meir",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3388.0,
-          "pricePerShare": 38.2359,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "RDWR",
-          "issuerName": "RADWARE LTD",
-          "insiderName": "Aviv David Meleh",
-          "title": "Chief Technology Officer",
-          "type": "Sale",
-          "shares": 15000.0,
-          "pricePerShare": 30.71,
-          "transactionDate": "2026-09-17"
         }
       ]
     },
@@ -36412,31 +36507,6 @@
           "shares": 53627.0,
           "pricePerShare": 86.605,
           "transactionDate": "2026-09-09"
-        }
-      ]
-    },
-    "BBCI": {
-      "issuerName": "Bradbury Capital Inc.",
-      "trades": [
-        {
-          "ticker": "BBCI",
-          "issuerName": "Bradbury Capital Inc.",
-          "insiderName": "LOO SEE YUEN",
-          "title": "Director, Chief Executive Officer, 10% Owner",
-          "type": "Purchase",
-          "shares": 41800.0,
-          "pricePerShare": 2.91,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "BBCI",
-          "issuerName": "Bradbury Capital Inc.",
-          "insiderName": "LOO SEE YUEN",
-          "title": "Director, Chief Executive Officer, 10% Owner",
-          "type": "Purchase",
-          "shares": 45495.0,
-          "pricePerShare": 1.99,
-          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -60757,46 +60827,6 @@
           "shares": 120.0,
           "pricePerShare": 546.3767,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "MDGL",
-          "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-          "insiderName": "Sibold William John",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 131.0,
-          "pricePerShare": 527.8783,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "MDGL",
-          "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-          "insiderName": "Sibold William John",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 347.0,
-          "pricePerShare": 529.2671,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "MDGL",
-          "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-          "insiderName": "Sibold William John",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 522.0,
-          "pricePerShare": 530.2311,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "MDGL",
-          "issuerName": "MADRIGAL PHARMACEUTICALS, INC.",
-          "insiderName": "Sibold William John",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 368.0,
-          "pricePerShare": 531.9897,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -63819,36 +63849,6 @@
           "transactionDate": "2026-09-09"
         }
       ]
-    },
-    "DC": {
-      "issuerName": "Dakota Gold Corp.",
-      "trades": [
-        {
-          "ticker": "DC",
-          "issuerName": "Dakota Gold Corp.",
-          "insiderName": "CAMPBELL SHAWN",
-          "title": "CHIEF DEVELOPMENT OFFICER",
-          "type": "Sale",
-          "shares": 1906.0,
-          "pricePerShare": 6.0301,
-          "transactionDate": "2026-09-09"
-        }
-      ]
-    },
-    "SAFE": {
-      "issuerName": "Safehold Inc.",
-      "trades": [
-        {
-          "ticker": "SAFE",
-          "issuerName": "Safehold Inc.",
-          "insiderName": "JOSEPHS ROBIN",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 9500.0,
-          "pricePerShare": 14.5629,
-          "transactionDate": "2026-09-09"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65275,6 +65275,7 @@
       "0000887340-26-000110",
       "0000887340-26-000111",
       "0000887343-26-000178",
+      "0000887936-26-000101",
       "0000890339-26-000010",
       "0000890926-26-000138",
       "0000890926-26-000140",
@@ -67724,6 +67725,16 @@
       "0000950103-26-018649",
       "0000950103-26-018650",
       "0000950103-26-018651",
+      "0000950103-26-018653",
+      "0000950103-26-018654",
+      "0000950103-26-018655",
+      "0000950103-26-018656",
+      "0000950103-26-018657",
+      "0000950103-26-018658",
+      "0000950103-26-018659",
+      "0000950103-26-018660",
+      "0000950103-26-018661",
+      "0000950103-26-018662",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -67766,6 +67777,7 @@
       "0000950157-26-001028",
       "0000950157-26-001303",
       "0000950157-26-001304",
+      "0000950157-26-001308",
       "0001002910-26-000026",
       "0001003078-26-000088",
       "0001003078-26-000098",
@@ -68065,6 +68077,7 @@
       "0001047059-26-000009",
       "0001049502-26-000111",
       "0001049502-26-000119",
+      "0001049502-26-000130",
       "0001049521-26-000034",
       "0001049521-26-000054",
       "0001049521-26-000060",
@@ -70998,6 +71011,8 @@
       "0001140361-26-046483",
       "0001140361-26-046486",
       "0001140361-26-046488",
+      "0001140361-26-046522",
+      "0001140361-26-046526",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -71178,6 +71193,7 @@
       "0001180610-26-000007",
       "0001180610-26-000009",
       "0001180645-26-000001",
+      "0001180656-26-000010",
       "0001181540-26-000002",
       "0001181664-26-000004",
       "0001181672-26-000004",
@@ -76270,6 +76286,12 @@
       "0001193125-26-484602",
       "0001193125-26-484619",
       "0001193125-26-484621",
+      "0001193125-26-484670",
+      "0001193125-26-484689",
+      "0001193125-26-484702",
+      "0001193125-26-484740",
+      "0001193125-26-484754",
+      "0001193125-26-484763",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79561,6 +79583,8 @@
       "0001292814-26-004703",
       "0001292814-26-004705",
       "0001292814-26-005436",
+      "0001292814-26-005446",
+      "0001292814-26-005448",
       "0001293167-26-000004",
       "0001293171-26-000012",
       "0001294172-26-000019",
@@ -79781,6 +79805,7 @@
       "0001361091-26-000017",
       "0001361091-26-000019",
       "0001361096-26-000005",
+      "0001361555-26-000005",
       "0001362674-26-000004",
       "0001363249-26-000058",
       "0001363249-26-000063",
@@ -80127,6 +80152,7 @@
       "0001402348-26-000016",
       "0001402348-26-000017",
       "0001402348-26-000018",
+      "0001402419-26-000009",
       "0001403051-26-000006",
       "0001403161-26-000112",
       "0001403246-26-000003",
@@ -81181,6 +81207,8 @@
       "0001445546-26-009102",
       "0001445546-26-009103",
       "0001445546-26-009104",
+      "0001445546-26-009112",
+      "0001445546-26-009113",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -82107,6 +82135,7 @@
       "0001493152-26-054896",
       "0001493152-26-054913",
       "0001493152-26-054924",
+      "0001493152-26-054932",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -83403,6 +83432,7 @@
       "0001626240-26-000012",
       "0001626259-26-000012",
       "0001626260-26-000014",
+      "0001626845-26-000009",
       "0001626850-26-000001",
       "0001627301-26-000003",
       "0001627534-26-000004",
@@ -84474,6 +84504,9 @@
       "0001628280-26-076573",
       "0001628280-26-076574",
       "0001628280-26-076601",
+      "0001628280-26-076637",
+      "0001628280-26-076638",
+      "0001628280-26-076654",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -84778,6 +84811,7 @@
       "0001658918-26-000014",
       "0001658918-26-000016",
       "0001659774-26-000014",
+      "0001660111-26-000008",
       "0001660112-26-000011",
       "0001660120-26-000003",
       "0001662210-26-000011",
@@ -84874,6 +84908,7 @@
       "0001679788-26-000089",
       "0001679788-26-000091",
       "0001680115-26-000034",
+      "0001680184-26-000004",
       "0001680691-26-000003",
       "0001680739-26-000016",
       "0001680767-26-000007",
@@ -85098,6 +85133,7 @@
       "0001696841-26-000014",
       "0001696923-26-000007",
       "0001697157-26-000007",
+      "0001697225-26-000006",
       "0001697362-26-000014",
       "0001697362-26-000017",
       "0001697422-26-000002",
@@ -90133,6 +90169,14 @@
       "0001839882-26-059080",
       "0001839882-26-059081",
       "0001839882-26-059082",
+      "0001839882-26-059116",
+      "0001839882-26-059119",
+      "0001839882-26-059120",
+      "0001839882-26-059122",
+      "0001839882-26-059123",
+      "0001839882-26-059125",
+      "0001839882-26-059128",
+      "0001839882-26-059133",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -90579,6 +90623,7 @@
       "0001913920-26-000013",
       "0001913953-26-000009",
       "0001914157-26-000005",
+      "0001914490-26-000005",
       "0001914620-26-000013",
       "0001914807-26-000008",
       "0001915414-26-000020",
@@ -95316,6 +95361,16 @@
       "0001918704-26-038045",
       "0001918704-26-038046",
       "0001918704-26-038047",
+      "0001918704-26-038059",
+      "0001918704-26-038060",
+      "0001918704-26-038061",
+      "0001918704-26-038062",
+      "0001918704-26-038063",
+      "0001918704-26-038064",
+      "0001918704-26-038065",
+      "0001918704-26-038066",
+      "0001918704-26-038067",
+      "0001918704-26-038068",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -95689,6 +95744,7 @@
       "0001976408-26-000992",
       "0001976408-26-000993",
       "0001976408-26-000994",
+      "0001976408-26-001000",
       "0001976572-26-000005",
       "0001976672-26-000057",
       "0001976672-26-000059",
@@ -95727,6 +95783,7 @@
       "0001981599-26-000124",
       "0001981599-26-000127",
       "0001981864-26-000008",
+      "0001982520-26-000008",
       "0001983112-26-000010",
       "0001983441-26-000016",
       "0001983489-26-000016",
@@ -96668,6 +96725,7 @@
       "0002030650-26-000008",
       "0002030738-26-000002",
       "0002031256-26-000002",
+      "0002031312-26-000004",
       "0002031596-26-000006",
       "0002031695-26-000011",
       "0002031697-26-000006",
