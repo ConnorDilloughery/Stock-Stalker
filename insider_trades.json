@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:05:45.066194+00:00",
+  "generatedAt": "2026-12-02T13:00:53.425778+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -1461,6 +1461,36 @@
       "type": "Sale",
       "shares": 7056.0,
       "pricePerShare": 285.0,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Trotter Mitchell",
+      "title": "Director, Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 35616.0,
+      "pricePerShare": 0.2349,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Bulpitt Kyle",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 22680.0,
+      "pricePerShare": 0.2205,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Williams Mark",
+      "title": "VP of Finance and Admin",
+      "type": "Purchase",
+      "shares": 10000.0,
+      "pricePerShare": 0.2119,
       "transactionDate": "2026-11-30"
     },
     {
@@ -3241,6 +3271,16 @@
       "type": "Purchase",
       "shares": 178988.0,
       "pricePerShare": 0.2265,
+      "transactionDate": "2026-11-27"
+    },
+    {
+      "ticker": "EONR",
+      "issuerName": "EON Resources Inc.",
+      "insiderName": "Trotter Mitchell",
+      "title": "Director, Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 0.22,
       "transactionDate": "2026-11-27"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 1493.0,
       "pricePerShare": 69.687,
       "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "RNG",
-      "issuerName": "RingCentral, Inc.",
-      "insiderName": "Arora Tarun",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2679.0,
-      "pricePerShare": 70.738,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "SNAP",
-      "issuerName": "Snap Inc",
-      "insiderName": "Morrow Rebecca",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 20000.0,
-      "pricePerShare": 5.3492,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Robinson Elliott",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 0.0,
-      "pricePerShare": 0.0,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 130.0,
-      "pricePerShare": 534.09,
-      "transactionDate": "2026-09-09"
     }
   ],
   "byTicker": {
@@ -35236,6 +35236,36 @@
         {
           "ticker": "EONR",
           "issuerName": "EON Resources Inc.",
+          "insiderName": "Trotter Mitchell",
+          "title": "Director, Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 35616.0,
+          "pricePerShare": 0.2349,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
+          "insiderName": "Bulpitt Kyle",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 22680.0,
+          "pricePerShare": 0.2205,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
+          "insiderName": "Williams Mark",
+          "title": "VP of Finance and Admin",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 0.2119,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
           "insiderName": "Salvucci Joseph V Jr",
           "title": "Director",
           "type": "Purchase",
@@ -35251,6 +35281,16 @@
           "type": "Purchase",
           "shares": 178988.0,
           "pricePerShare": 0.2265,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "EONR",
+          "issuerName": "EON Resources Inc.",
+          "insiderName": "Trotter Mitchell",
+          "title": "Director, Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 0.22,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -55072,16 +55112,6 @@
           "shares": 6797.0,
           "pricePerShare": 5.8225,
           "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "SNAP",
-          "issuerName": "Snap Inc",
-          "insiderName": "Morrow Rebecca",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 5.3492,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -58022,16 +58052,6 @@
           "shares": 1900.0,
           "pricePerShare": 560.87,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 130.0,
-          "pricePerShare": 534.09,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -59447,16 +59467,6 @@
           "shares": 1630.0,
           "pricePerShare": 91.5997,
           "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Robinson Elliott",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 0.0,
-          "pricePerShare": 0.0,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -60141,16 +60151,6 @@
           "type": "Sale",
           "shares": 1493.0,
           "pricePerShare": 69.687,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "RNG",
-          "issuerName": "RingCentral, Inc.",
-          "insiderName": "Arora Tarun",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2679.0,
-          "pricePerShare": 70.738,
           "transactionDate": "2026-09-09"
         }
       ]
@@ -63918,6 +63918,7 @@
       "0000018926-26-000080",
       "0000020430-26-000035",
       "0000020430-26-000040",
+      "0000020430-26-000059",
       "0000021344-26-000154",
       "0000021344-26-000156",
       "0000021344-26-000158",
@@ -76181,6 +76182,7 @@
       "0001193125-26-484081",
       "0001193125-26-484276",
       "0001193125-26-484279",
+      "0001193125-26-484343",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80684,6 +80686,9 @@
       "0001437749-26-038525",
       "0001437749-26-038559",
       "0001437749-26-038562",
+      "0001437749-26-038612",
+      "0001437749-26-038613",
+      "0001437749-26-038614",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -95068,6 +95073,17 @@
       "0001918704-26-037935",
       "0001918704-26-037938",
       "0001918704-26-037945",
+      "0001918704-26-037962",
+      "0001918704-26-037963",
+      "0001918704-26-037964",
+      "0001918704-26-037965",
+      "0001918704-26-037966",
+      "0001918704-26-037967",
+      "0001918704-26-037968",
+      "0001918704-26-037969",
+      "0001918704-26-037970",
+      "0001918704-26-037971",
+      "0001918704-26-037972",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
