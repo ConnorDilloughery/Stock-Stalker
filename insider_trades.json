@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:01:20.904895+00:00",
+  "generatedAt": "2026-12-02T12:05:45.066194+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -351,6 +351,26 @@
       "type": "Sale",
       "shares": 8000000.0,
       "pricePerShare": 51.77,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "ELTK",
+      "issuerName": "ELTEK LTD",
+      "insiderName": "Nissan Yitzhak",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 170.0,
+      "pricePerShare": 5.4764,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "BZUN",
+      "issuerName": "Baozun Inc.",
+      "insiderName": "Qiu Wenbin",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 6700.0,
+      "pricePerShare": 2.98,
       "transactionDate": "2026-12-01"
     },
     {
@@ -1401,6 +1421,46 @@
       "type": "Purchase",
       "shares": 186587.0,
       "pricePerShare": 0.2231,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "STXS",
+      "issuerName": "Stereotaxis, Inc.",
+      "insiderName": "SHAMIR NACHUM",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 47750.0,
+      "pricePerShare": 0.0959,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "ELTK",
+      "issuerName": "ELTEK LTD",
+      "insiderName": "Nissan Yitzhak",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1452.0,
+      "pricePerShare": 5.4807,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "BZUN",
+      "issuerName": "Baozun Inc.",
+      "insiderName": "Qiu Wenbin",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 6800.0,
+      "pricePerShare": 2.93,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "KEYS",
+      "issuerName": "Keysight Technologies, Inc.",
+      "insiderName": "NARAYANAN KAILASH",
+      "title": "SVP",
+      "type": "Sale",
+      "shares": 7056.0,
+      "pricePerShare": 285.0,
       "transactionDate": "2026-11-30"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 130.0,
       "pricePerShare": 534.09,
       "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 4447.0,
-      "pricePerShare": 535.13,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3827.0,
-      "pricePerShare": 535.97,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2832.0,
-      "pricePerShare": 536.89,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1239.0,
-      "pricePerShare": 538.03,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 390.0,
-      "pricePerShare": 538.63,
-      "transactionDate": "2026-09-09"
-    },
-    {
-      "ticker": "DELL",
-      "issuerName": "Dell Technologies Inc.",
-      "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1370.0,
-      "pricePerShare": 540.56,
-      "transactionDate": "2026-09-09"
     }
   ],
   "byTicker": {
@@ -30887,6 +30887,156 @@
           "shares": 8000000.0,
           "pricePerShare": 51.77,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "ELTK": {
+      "issuerName": "ELTEK LTD",
+      "trades": [
+        {
+          "ticker": "ELTK",
+          "issuerName": "ELTEK LTD",
+          "insiderName": "Nissan Yitzhak",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 170.0,
+          "pricePerShare": 5.4764,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "ELTK",
+          "issuerName": "ELTEK LTD",
+          "insiderName": "Nissan Yitzhak",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1452.0,
+          "pricePerShare": 5.4807,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "ELTK",
+          "issuerName": "ELTEK LTD",
+          "insiderName": "Dovev Gad",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 852.0,
+          "pricePerShare": 8.52,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "ELTK",
+          "issuerName": "ELTEK LTD",
+          "insiderName": "Dovev Gad",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4260.0,
+          "pricePerShare": 8.52,
+          "transactionDate": "2026-09-17"
+        }
+      ]
+    },
+    "BZUN": {
+      "issuerName": "Baozun Inc.",
+      "trades": [
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6700.0,
+          "pricePerShare": 2.98,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6800.0,
+          "pricePerShare": 2.93,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Wu Junhua",
+          "title": "Director, Chief Strategy Officer",
+          "type": "Purchase",
+          "shares": 28000.0,
+          "pricePerShare": 2.76,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6900.0,
+          "pricePerShare": 2.85,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 7000.0,
+          "pricePerShare": 2.88,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 7100.0,
+          "pricePerShare": 2.84,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 7300.0,
+          "pricePerShare": 2.74,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 7300.0,
+          "pricePerShare": 2.72,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Wu Junhua",
+          "title": "Director, Chief Strategy Officer",
+          "type": "Purchase",
+          "shares": 13900.0,
+          "pricePerShare": 2.73,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 7300.0,
+          "pricePerShare": 2.74,
+          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -35105,6 +35255,76 @@
         }
       ]
     },
+    "STXS": {
+      "issuerName": "Stereotaxis, Inc.",
+      "trades": [
+        {
+          "ticker": "STXS",
+          "issuerName": "Stereotaxis, Inc.",
+          "insiderName": "SHAMIR NACHUM",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 47750.0,
+          "pricePerShare": 0.0959,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "KEYS": {
+      "issuerName": "Keysight Technologies, Inc.",
+      "trades": [
+        {
+          "ticker": "KEYS",
+          "issuerName": "Keysight Technologies, Inc.",
+          "insiderName": "NARAYANAN KAILASH",
+          "title": "SVP",
+          "type": "Sale",
+          "shares": 7056.0,
+          "pricePerShare": 285.0,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "KEYS",
+          "issuerName": "Keysight Technologies, Inc.",
+          "insiderName": "Estrada Ingrid A",
+          "title": "SVP",
+          "type": "Sale",
+          "shares": 8654.0,
+          "pricePerShare": 275.0,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "KEYS",
+          "issuerName": "Keysight Technologies, Inc.",
+          "insiderName": "Dhanasekaran Satish",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 14890.0,
+          "pricePerShare": 258.89,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "KEYS",
+          "issuerName": "Keysight Technologies, Inc.",
+          "insiderName": "POOLE LISA M.",
+          "title": "VP and Controller",
+          "type": "Sale",
+          "shares": 200.0,
+          "pricePerShare": 348.01,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "KEYS",
+          "issuerName": "Keysight Technologies, Inc.",
+          "insiderName": "Dougherty Neil",
+          "title": "EVP and CFO",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 340.785,
+          "transactionDate": "2026-09-21"
+        }
+      ]
+    },
     "TPST": {
       "issuerName": "Tempest Therapeutics, Inc.",
       "trades": [
@@ -38947,136 +39167,6 @@
           "shares": 10000.0,
           "pricePerShare": 51.395,
           "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "KEYS": {
-      "issuerName": "Keysight Technologies, Inc.",
-      "trades": [
-        {
-          "ticker": "KEYS",
-          "issuerName": "Keysight Technologies, Inc.",
-          "insiderName": "Estrada Ingrid A",
-          "title": "SVP",
-          "type": "Sale",
-          "shares": 8654.0,
-          "pricePerShare": 275.0,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "KEYS",
-          "issuerName": "Keysight Technologies, Inc.",
-          "insiderName": "Dhanasekaran Satish",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 14890.0,
-          "pricePerShare": 258.89,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "KEYS",
-          "issuerName": "Keysight Technologies, Inc.",
-          "insiderName": "POOLE LISA M.",
-          "title": "VP and Controller",
-          "type": "Sale",
-          "shares": 200.0,
-          "pricePerShare": 348.01,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "KEYS",
-          "issuerName": "Keysight Technologies, Inc.",
-          "insiderName": "Dougherty Neil",
-          "title": "EVP and CFO",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 340.785,
-          "transactionDate": "2026-09-21"
-        }
-      ]
-    },
-    "BZUN": {
-      "issuerName": "Baozun Inc.",
-      "trades": [
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Wu Junhua",
-          "title": "Director, Chief Strategy Officer",
-          "type": "Purchase",
-          "shares": 28000.0,
-          "pricePerShare": 2.76,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6900.0,
-          "pricePerShare": 2.85,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 7000.0,
-          "pricePerShare": 2.88,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 7100.0,
-          "pricePerShare": 2.84,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 7300.0,
-          "pricePerShare": 2.74,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 7300.0,
-          "pricePerShare": 2.72,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Wu Junhua",
-          "title": "Director, Chief Strategy Officer",
-          "type": "Purchase",
-          "shares": 13900.0,
-          "pricePerShare": 2.73,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 7300.0,
-          "pricePerShare": 2.74,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -46812,31 +46902,6 @@
           "shares": 3749.0,
           "pricePerShare": 6.72,
           "transactionDate": "2026-09-21"
-        }
-      ]
-    },
-    "ELTK": {
-      "issuerName": "ELTEK LTD",
-      "trades": [
-        {
-          "ticker": "ELTK",
-          "issuerName": "ELTEK LTD",
-          "insiderName": "Dovev Gad",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 852.0,
-          "pricePerShare": 8.52,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "ELTK",
-          "issuerName": "ELTEK LTD",
-          "insiderName": "Dovev Gad",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 4260.0,
-          "pricePerShare": 8.52,
-          "transactionDate": "2026-09-17"
         }
       ]
     },
@@ -57967,66 +58032,6 @@
           "shares": 130.0,
           "pricePerShare": 534.09,
           "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 4447.0,
-          "pricePerShare": 535.13,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3827.0,
-          "pricePerShare": 535.97,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2832.0,
-          "pricePerShare": 536.89,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1239.0,
-          "pricePerShare": 538.03,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 390.0,
-          "pricePerShare": 538.63,
-          "transactionDate": "2026-09-09"
-        },
-        {
-          "ticker": "DELL",
-          "issuerName": "Dell Technologies Inc.",
-          "insiderName": "Silver Lake Partners V DE (AIV), L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1370.0,
-          "pricePerShare": 540.56,
-          "transactionDate": "2026-09-09"
         }
       ]
     },
@@ -67654,6 +67659,8 @@
       "0000950103-26-018596",
       "0000950103-26-018610",
       "0000950103-26-018613",
+      "0000950103-26-018628",
+      "0000950103-26-018630",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -69705,6 +69712,9 @@
       "0001104659-26-133488",
       "0001104659-26-133491",
       "0001104659-26-133496",
+      "0001104659-26-133535",
+      "0001104659-26-133536",
+      "0001104659-26-133568",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71088,6 +71098,7 @@
       "0001178913-26-004583",
       "0001178913-26-005415",
       "0001178913-26-005429",
+      "0001178913-26-005452",
       "0001179684-26-000013",
       "0001180008-26-000012",
       "0001180017-26-000016",
@@ -76167,6 +76178,9 @@
       "0001193125-26-484039",
       "0001193125-26-484051",
       "0001193125-26-484054",
+      "0001193125-26-484081",
+      "0001193125-26-484276",
+      "0001193125-26-484279",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -78267,6 +78281,20 @@
       "0001213900-26-125584",
       "0001213900-26-125646",
       "0001213900-26-125654",
+      "0001213900-26-125656",
+      "0001213900-26-125661",
+      "0001213900-26-125662",
+      "0001213900-26-125663",
+      "0001213900-26-125664",
+      "0001213900-26-125672",
+      "0001213900-26-125675",
+      "0001213900-26-125684",
+      "0001213900-26-125685",
+      "0001213900-26-125686",
+      "0001213900-26-125687",
+      "0001213900-26-125690",
+      "0001213900-26-125692",
+      "0001213900-26-125693",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81958,6 +81986,7 @@
       "0001493152-26-054863",
       "0001493152-26-054876",
       "0001493152-26-054877",
+      "0001493152-26-054896",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -84318,6 +84347,7 @@
       "0001628280-26-076572",
       "0001628280-26-076573",
       "0001628280-26-076574",
+      "0001628280-26-076601",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -89919,6 +89949,7 @@
       "0001839882-26-058917",
       "0001839882-26-058918",
       "0001839882-26-058919",
+      "0001839882-26-058958",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -90253,6 +90284,7 @@
       "0001891027-26-000093",
       "0001891533-26-000002",
       "0001891553-26-000006",
+      "0001891656-26-000008",
       "0001891661-26-000002",
       "0001891707-26-000001",
       "0001891792-26-000002",
@@ -95013,6 +95045,29 @@
       "0001918704-26-037854",
       "0001918704-26-037855",
       "0001918704-26-037856",
+      "0001918704-26-037883",
+      "0001918704-26-037884",
+      "0001918704-26-037885",
+      "0001918704-26-037886",
+      "0001918704-26-037887",
+      "0001918704-26-037888",
+      "0001918704-26-037889",
+      "0001918704-26-037890",
+      "0001918704-26-037891",
+      "0001918704-26-037892",
+      "0001918704-26-037893",
+      "0001918704-26-037894",
+      "0001918704-26-037895",
+      "0001918704-26-037896",
+      "0001918704-26-037897",
+      "0001918704-26-037898",
+      "0001918704-26-037899",
+      "0001918704-26-037926",
+      "0001918704-26-037931",
+      "0001918704-26-037932",
+      "0001918704-26-037935",
+      "0001918704-26-037938",
+      "0001918704-26-037945",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
