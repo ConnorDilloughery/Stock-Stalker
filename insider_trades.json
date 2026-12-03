@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:01:58.468217+00:00",
+  "generatedAt": "2026-12-03T13:02:25.201824+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -391,6 +391,36 @@
       "type": "Sale",
       "shares": 645.0,
       "pricePerShare": 69.84,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "OXBR",
+      "issuerName": "OXBRIDGE RE HOLDINGS Ltd",
+      "insiderName": "TIMOTHY WRENDON",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 79250.0,
+      "pricePerShare": 0.5347,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "WVVI",
+      "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+      "insiderName": "BERNAU JAMES W",
+      "title": "Director, President",
+      "type": "Purchase",
+      "shares": 5606.0,
+      "pricePerShare": 1.6,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "OXBR",
+      "issuerName": "OXBRIDGE RE HOLDINGS Ltd",
+      "insiderName": "Madhu Sanjay",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 100000.0,
+      "pricePerShare": 0.4922,
       "transactionDate": "2026-12-02"
     },
     {
@@ -1841,6 +1871,46 @@
       "type": "Sale",
       "shares": 224.0,
       "pricePerShare": 70.42,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "NBIS",
+      "issuerName": "Nebius Group N.V.",
+      "insiderName": "Alonso Sanchez Maria del Dado",
+      "title": "CFO",
+      "type": "Sale",
+      "shares": 404.0,
+      "pricePerShare": 103.61,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "NBIS",
+      "issuerName": "Nebius Group N.V.",
+      "insiderName": "Boynton John Wilson IV",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 8306.0,
+      "pricePerShare": 100.0,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "MMSI",
+      "issuerName": "MERIT MEDICAL SYSTEMS INC",
+      "insiderName": "Voigt Michel J.",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 7682.0,
+      "pricePerShare": 84.8393,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "SKY",
+      "issuerName": "Champion Homes, Inc.",
+      "insiderName": "Helgren Erin Claire",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 650.0,
+      "pricePerShare": 98.58,
       "transactionDate": "2026-12-01"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 571.0,
       "pricePerShare": 222.7342,
       "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "NHC",
-      "issuerName": "NATIONAL HEALTHCARE CORP",
-      "insiderName": "McCreary Josh A",
-      "title": "Senior VP & General Counsel",
-      "type": "Sale",
-      "shares": 789.0,
-      "pricePerShare": 223.778,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "NHC",
-      "issuerName": "NATIONAL HEALTHCARE CORP",
-      "insiderName": "McCreary Josh A",
-      "title": "Senior VP & General Counsel",
-      "type": "Sale",
-      "shares": 1291.0,
-      "pricePerShare": 225.087,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "NHC",
-      "issuerName": "NATIONAL HEALTHCARE CORP",
-      "insiderName": "McCreary Josh A",
-      "title": "Senior VP & General Counsel",
-      "type": "Sale",
-      "shares": 68.0,
-      "pricePerShare": 225.5863,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "HOOD",
-      "issuerName": "Robinhood Markets, Inc.",
-      "insiderName": "Bhatt Baiju",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 2400.0,
-      "pricePerShare": 112.7717,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "HOOD",
-      "issuerName": "Robinhood Markets, Inc.",
-      "insiderName": "Bhatt Baiju",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 15984.0,
-      "pricePerShare": 113.7372,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "HOOD",
-      "issuerName": "Robinhood Markets, Inc.",
-      "insiderName": "Bhatt Baiju",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 18889.0,
-      "pricePerShare": 114.5114,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "HOOD",
-      "issuerName": "Robinhood Markets, Inc.",
-      "insiderName": "Bhatt Baiju",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 6000.0,
-      "pricePerShare": 115.5387,
-      "transactionDate": "2026-09-10"
     }
   ],
   "byTicker": {
@@ -31172,6 +31172,16 @@
           "shares": 3000.0,
           "pricePerShare": 98.29,
           "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "SKY",
+          "issuerName": "Champion Homes, Inc.",
+          "insiderName": "Helgren Erin Claire",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 650.0,
+          "pricePerShare": 98.58,
+          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -32302,6 +32312,76 @@
           "shares": 255.0,
           "pricePerShare": 108.5,
           "transactionDate": "2026-09-10"
+        }
+      ]
+    },
+    "OXBR": {
+      "issuerName": "OXBRIDGE RE HOLDINGS Ltd",
+      "trades": [
+        {
+          "ticker": "OXBR",
+          "issuerName": "OXBRIDGE RE HOLDINGS Ltd",
+          "insiderName": "TIMOTHY WRENDON",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 79250.0,
+          "pricePerShare": 0.5347,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "OXBR",
+          "issuerName": "OXBRIDGE RE HOLDINGS Ltd",
+          "insiderName": "Madhu Sanjay",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 100000.0,
+          "pricePerShare": 0.4922,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "WVVI": {
+      "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+      "trades": [
+        {
+          "ticker": "WVVI",
+          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+          "insiderName": "BERNAU JAMES W",
+          "title": "Director, President",
+          "type": "Purchase",
+          "shares": 5606.0,
+          "pricePerShare": 1.6,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "WVVI",
+          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+          "insiderName": "BERNAU JAMES W",
+          "title": "Director, President",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 1.6279,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "WVVI",
+          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+          "insiderName": "RICCARDI CHRIS",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 9959.0,
+          "pricePerShare": 1.6,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "WVVI",
+          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
+          "insiderName": "BERNAU JAMES W",
+          "title": "Director, President",
+          "type": "Purchase",
+          "shares": 747.0,
+          "pricePerShare": 1.6,
+          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -37655,6 +37735,66 @@
         }
       ]
     },
+    "NBIS": {
+      "issuerName": "Nebius Group N.V.",
+      "trades": [
+        {
+          "ticker": "NBIS",
+          "issuerName": "Nebius Group N.V.",
+          "insiderName": "Alonso Sanchez Maria del Dado",
+          "title": "CFO",
+          "type": "Sale",
+          "shares": 404.0,
+          "pricePerShare": 103.61,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "NBIS",
+          "issuerName": "Nebius Group N.V.",
+          "insiderName": "Boynton John Wilson IV",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 8306.0,
+          "pricePerShare": 100.0,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "NBIS",
+          "issuerName": "Nebius Group N.V.",
+          "insiderName": "Boroditsky Marc",
+          "title": "Chief Revenue Officer",
+          "type": "Sale",
+          "shares": 5000.0,
+          "pricePerShare": 209.26,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "NBIS",
+          "issuerName": "Nebius Group N.V.",
+          "insiderName": "Boroditsky Marc",
+          "title": "Chief Revenue Officer",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 208.63,
+          "transactionDate": "2026-09-14"
+        }
+      ]
+    },
+    "MMSI": {
+      "issuerName": "MERIT MEDICAL SYSTEMS INC",
+      "trades": [
+        {
+          "ticker": "MMSI",
+          "issuerName": "MERIT MEDICAL SYSTEMS INC",
+          "insiderName": "Voigt Michel J.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 7682.0,
+          "pricePerShare": 84.8393,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
     "AVA": {
       "issuerName": "AVISTA CORP",
       "trades": [
@@ -38272,41 +38412,6 @@
           "shares": 16000.0,
           "pricePerShare": 22593.6,
           "transactionDate": "2026-09-17"
-        }
-      ]
-    },
-    "WVVI": {
-      "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
-      "trades": [
-        {
-          "ticker": "WVVI",
-          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
-          "insiderName": "BERNAU JAMES W",
-          "title": "Director, President",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 1.6279,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "WVVI",
-          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
-          "insiderName": "RICCARDI CHRIS",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 9959.0,
-          "pricePerShare": 1.6,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "WVVI",
-          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
-          "insiderName": "BERNAU JAMES W",
-          "title": "Director, President",
-          "type": "Purchase",
-          "shares": 747.0,
-          "pricePerShare": 1.6,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -49837,36 +49942,6 @@
           "shares": 571.0,
           "pricePerShare": 222.7342,
           "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "NHC",
-          "issuerName": "NATIONAL HEALTHCARE CORP",
-          "insiderName": "McCreary Josh A",
-          "title": "Senior VP & General Counsel",
-          "type": "Sale",
-          "shares": 789.0,
-          "pricePerShare": 223.778,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "NHC",
-          "issuerName": "NATIONAL HEALTHCARE CORP",
-          "insiderName": "McCreary Josh A",
-          "title": "Senior VP & General Counsel",
-          "type": "Sale",
-          "shares": 1291.0,
-          "pricePerShare": 225.087,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "NHC",
-          "issuerName": "NATIONAL HEALTHCARE CORP",
-          "insiderName": "McCreary Josh A",
-          "title": "Senior VP & General Counsel",
-          "type": "Sale",
-          "shares": 68.0,
-          "pricePerShare": 225.5863,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -51907,46 +51982,6 @@
           "shares": 11030.0,
           "pricePerShare": 126.1489,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "HOOD",
-          "issuerName": "Robinhood Markets, Inc.",
-          "insiderName": "Bhatt Baiju",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 2400.0,
-          "pricePerShare": 112.7717,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "HOOD",
-          "issuerName": "Robinhood Markets, Inc.",
-          "insiderName": "Bhatt Baiju",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 15984.0,
-          "pricePerShare": 113.7372,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "HOOD",
-          "issuerName": "Robinhood Markets, Inc.",
-          "insiderName": "Bhatt Baiju",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 18889.0,
-          "pricePerShare": 114.5114,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "HOOD",
-          "issuerName": "Robinhood Markets, Inc.",
-          "insiderName": "Bhatt Baiju",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 6000.0,
-          "pricePerShare": 115.5387,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -61630,31 +61665,6 @@
         }
       ]
     },
-    "NBIS": {
-      "issuerName": "Nebius Group N.V.",
-      "trades": [
-        {
-          "ticker": "NBIS",
-          "issuerName": "Nebius Group N.V.",
-          "insiderName": "Boroditsky Marc",
-          "title": "Chief Revenue Officer",
-          "type": "Sale",
-          "shares": 5000.0,
-          "pricePerShare": 209.26,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "NBIS",
-          "issuerName": "Nebius Group N.V.",
-          "insiderName": "Boroditsky Marc",
-          "title": "Chief Revenue Officer",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 208.63,
-          "transactionDate": "2026-09-14"
-        }
-      ]
-    },
     "THC": {
       "issuerName": "TENET HEALTHCARE CORP",
       "trades": [
@@ -65561,6 +65571,8 @@
       "0000897069-26-002018",
       "0000897069-26-002020",
       "0000897069-26-002022",
+      "0000897069-26-002024",
+      "0000897069-26-002027",
       "0000897077-26-000098",
       "0000897101-26-000338",
       "0000898243-26-000015",
@@ -76455,6 +76467,7 @@
       "0001193125-26-485878",
       "0001193125-26-485881",
       "0001193125-26-485912",
+      "0001193125-26-485913",
       "0001193125-26-485914",
       "0001193125-26-485915",
       "0001193125-26-485916",
@@ -76466,6 +76479,7 @@
       "0001193125-26-485922",
       "0001193125-26-485923",
       "0001193125-26-485924",
+      "0001193125-26-485925",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -76506,6 +76520,7 @@
       "0001199835-26-000420",
       "0001199835-26-000422",
       "0001199835-26-000424",
+      "0001199835-26-000426",
       "0001199930-26-000007",
       "0001200244-26-000005",
       "0001200244-26-000006",
@@ -78621,6 +78636,7 @@
       "0001213900-26-126146",
       "0001213900-26-126169",
       "0001213900-26-126173",
+      "0001213900-26-126199",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82586,6 +82602,8 @@
       "0001513845-26-000094",
       "0001513845-26-000110",
       "0001513845-26-000112",
+      "0001513845-26-000158",
+      "0001513845-26-000160",
       "0001513957-26-000002",
       "0001514114-26-000013",
       "0001514225-26-000010",
@@ -84802,6 +84820,8 @@
       "0001628280-26-076858",
       "0001628280-26-076860",
       "0001628280-26-076881",
+      "0001628280-26-076904",
+      "0001628280-26-076906",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -86876,6 +86896,7 @@
       "0001835966-26-000006",
       "0001836440-26-000002",
       "0001836951-26-000008",
+      "0001836958-26-000010",
       "0001837209-26-000012",
       "0001837336-26-000039",
       "0001837478-26-000017",
@@ -95788,6 +95809,7 @@
       "0001918704-26-038239",
       "0001918704-26-038240",
       "0001918704-26-038241",
+      "0001918704-26-038273",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -97727,6 +97749,7 @@
       "0002094859-26-000002",
       "0002095068-26-000002",
       "0002095785-26-000002",
+      "0002095942-26-000004",
       "0002096196-26-000006",
       "0002096532-26-000002",
       "0002097042-26-000004",
