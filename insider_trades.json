@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:01:38.216886+00:00",
+  "generatedAt": "2026-12-03T02:02:36.940682+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -291,6 +291,16 @@
       "type": "Purchase",
       "shares": 6554.0,
       "pricePerShare": 22.8869,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "LAB",
+      "issuerName": "STANDARD BIOTOOLS INC.",
+      "insiderName": "Casdin Partners Master Fund, L.P.",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 35000.0,
+      "pricePerShare": 21.3661,
       "transactionDate": "2026-12-02"
     },
     {
@@ -1551,6 +1561,36 @@
       "type": "Sale",
       "shares": 18300.0,
       "pricePerShare": 67.53,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "LAB",
+      "issuerName": "STANDARD BIOTOOLS INC.",
+      "insiderName": "Casdin Partners Master Fund, L.P.",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 15000.0,
+      "pricePerShare": 23.0912,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "RNTX",
+      "issuerName": "Rein Therapeutics, Inc.",
+      "insiderName": "WINDSOR JAMES BRIAN",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 40314.0,
+      "pricePerShare": 0.496,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "MRVL",
+      "issuerName": "Marvell Technology, Inc.",
+      "insiderName": "Koopmans Chris",
+      "title": "President and COO",
+      "type": "Sale",
+      "shares": 10000.0,
+      "pricePerShare": 150.44,
       "transactionDate": "2026-12-01"
     },
     {
@@ -3281,6 +3321,36 @@
       "type": "Sale",
       "shares": 300000.0,
       "pricePerShare": 8.31,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "ONEW",
+      "issuerName": "OneWater Marine Inc.",
+      "insiderName": "Troiano John",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 17313.0,
+      "pricePerShare": 9.4204,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "ONEW",
+      "issuerName": "OneWater Marine Inc.",
+      "insiderName": "Troiano John",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 5243.0,
+      "pricePerShare": 9.4204,
+      "transactionDate": "2026-11-30"
+    },
+    {
+      "ticker": "LAB",
+      "issuerName": "STANDARD BIOTOOLS INC.",
+      "insiderName": "Casdin Partners Master Fund, L.P.",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 10000.0,
+      "pricePerShare": 23.3721,
       "transactionDate": "2026-11-30"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 22800.0,
       "pricePerShare": 0.1857,
       "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "ONMD",
-      "issuerName": "OneMedNet Corp",
-      "insiderName": "Yu Jeffrey",
-      "title": "Director, Chief Medical Officer, 10% Owner",
-      "type": "Purchase",
-      "shares": 142857.0,
-      "pricePerShare": 0.63,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "PCOR",
-      "issuerName": "PROCORE TECHNOLOGIES, INC.",
-      "insiderName": "Courtemanche Craig F. Jr.",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 46419.0,
-      "pricePerShare": 53.41,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "PCOR",
-      "issuerName": "PROCORE TECHNOLOGIES, INC.",
-      "insiderName": "Courtemanche Craig F. Jr.",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 9703.0,
-      "pricePerShare": 53.81,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "VHC",
-      "issuerName": "VirnetX Holding Corp",
-      "insiderName": "Larsen Kendall",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 8000.0,
-      "pricePerShare": 11.483,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "CAROLAN SHAWN T",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 297318.0,
-      "pricePerShare": 33.2051,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "CAROLAN SHAWN T",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3023.0,
-      "pricePerShare": 33.2051,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "CAROLAN SHAWN T",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1965.0,
-      "pricePerShare": 33.2051,
-      "transactionDate": "2026-09-10"
     }
   ],
   "byTicker": {
@@ -30572,6 +30572,71 @@
           "shares": 6554.0,
           "pricePerShare": 22.8869,
           "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "LAB": {
+      "issuerName": "STANDARD BIOTOOLS INC.",
+      "trades": [
+        {
+          "ticker": "LAB",
+          "issuerName": "STANDARD BIOTOOLS INC.",
+          "insiderName": "Casdin Partners Master Fund, L.P.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 35000.0,
+          "pricePerShare": 21.3661,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "LAB",
+          "issuerName": "STANDARD BIOTOOLS INC.",
+          "insiderName": "Casdin Partners Master Fund, L.P.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 15000.0,
+          "pricePerShare": 23.0912,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "LAB",
+          "issuerName": "STANDARD BIOTOOLS INC.",
+          "insiderName": "Casdin Partners Master Fund, L.P.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 23.3721,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "LAB",
+          "issuerName": "STANDARD BIOTOOLS INC.",
+          "insiderName": "Casdin Partners Master Fund, L.P.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 85000.0,
+          "pricePerShare": 0.6395,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "LAB",
+          "issuerName": "STANDARD BIOTOOLS INC.",
+          "insiderName": "Casdin Partners Master Fund, L.P.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 100000.0,
+          "pricePerShare": 0.6217,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "LAB",
+          "issuerName": "STANDARD BIOTOOLS INC.",
+          "insiderName": "Casdin Partners Master Fund, L.P.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 3361393.0,
+          "pricePerShare": 0.5908,
+          "transactionDate": "2026-11-24"
         }
       ]
     },
@@ -35620,6 +35685,46 @@
         }
       ]
     },
+    "RNTX": {
+      "issuerName": "Rein Therapeutics, Inc.",
+      "trades": [
+        {
+          "ticker": "RNTX",
+          "issuerName": "Rein Therapeutics, Inc.",
+          "insiderName": "WINDSOR JAMES BRIAN",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 40314.0,
+          "pricePerShare": 0.496,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "MRVL": {
+      "issuerName": "Marvell Technology, Inc.",
+      "trades": [
+        {
+          "ticker": "MRVL",
+          "issuerName": "Marvell Technology, Inc.",
+          "insiderName": "Koopmans Chris",
+          "title": "President and COO",
+          "type": "Sale",
+          "shares": 10000.0,
+          "pricePerShare": 150.44,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "MRVL",
+          "issuerName": "Marvell Technology, Inc.",
+          "insiderName": "MURPHY MATTHEW J",
+          "title": "Director, Chairman of the Board and CEO",
+          "type": "Sale",
+          "shares": 7500.0,
+          "pricePerShare": 223.39,
+          "transactionDate": "2026-09-15"
+        }
+      ]
+    },
     "AVA": {
       "issuerName": "AVISTA CORP",
       "trades": [
@@ -39870,6 +39975,31 @@
         }
       ]
     },
+    "ONEW": {
+      "issuerName": "OneWater Marine Inc.",
+      "trades": [
+        {
+          "ticker": "ONEW",
+          "issuerName": "OneWater Marine Inc.",
+          "insiderName": "Troiano John",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 17313.0,
+          "pricePerShare": 9.4204,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "ONEW",
+          "issuerName": "OneWater Marine Inc.",
+          "insiderName": "Troiano John",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 5243.0,
+          "pricePerShare": 9.4204,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
     "TPST": {
       "issuerName": "Tempest Therapeutics, Inc.",
       "trades": [
@@ -39987,41 +40117,6 @@
           "shares": 288.0,
           "pricePerShare": 63.95,
           "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "LAB": {
-      "issuerName": "STANDARD BIOTOOLS INC.",
-      "trades": [
-        {
-          "ticker": "LAB",
-          "issuerName": "STANDARD BIOTOOLS INC.",
-          "insiderName": "Casdin Partners Master Fund, L.P.",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 85000.0,
-          "pricePerShare": 0.6395,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "LAB",
-          "issuerName": "STANDARD BIOTOOLS INC.",
-          "insiderName": "Casdin Partners Master Fund, L.P.",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 100000.0,
-          "pricePerShare": 0.6217,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "LAB",
-          "issuerName": "STANDARD BIOTOOLS INC.",
-          "insiderName": "Casdin Partners Master Fund, L.P.",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 3361393.0,
-          "pricePerShare": 0.5908,
-          "transactionDate": "2026-11-24"
         }
       ]
     },
@@ -55702,36 +55797,6 @@
           "shares": 93492.0,
           "pricePerShare": 33.1476,
           "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "CAROLAN SHAWN T",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 297318.0,
-          "pricePerShare": 33.2051,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "CAROLAN SHAWN T",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3023.0,
-          "pricePerShare": 33.2051,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "CAROLAN SHAWN T",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1965.0,
-          "pricePerShare": 33.2051,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -57312,21 +57377,6 @@
           "shares": 5556.0,
           "pricePerShare": 3.6,
           "transactionDate": "2026-09-11"
-        }
-      ]
-    },
-    "MRVL": {
-      "issuerName": "Marvell Technology, Inc.",
-      "trades": [
-        {
-          "ticker": "MRVL",
-          "issuerName": "Marvell Technology, Inc.",
-          "insiderName": "MURPHY MATTHEW J",
-          "title": "Director, Chairman of the Board and CEO",
-          "type": "Sale",
-          "shares": 7500.0,
-          "pricePerShare": 223.39,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -60067,16 +60117,6 @@
           "shares": 8000.0,
           "pricePerShare": 11.373,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "VHC",
-          "issuerName": "VirnetX Holding Corp",
-          "insiderName": "Larsen Kendall",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8000.0,
-          "pricePerShare": 11.483,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -63814,46 +63854,6 @@
           "transactionDate": "2026-09-10"
         }
       ]
-    },
-    "ONMD": {
-      "issuerName": "OneMedNet Corp",
-      "trades": [
-        {
-          "ticker": "ONMD",
-          "issuerName": "OneMedNet Corp",
-          "insiderName": "Yu Jeffrey",
-          "title": "Director, Chief Medical Officer, 10% Owner",
-          "type": "Purchase",
-          "shares": 142857.0,
-          "pricePerShare": 0.63,
-          "transactionDate": "2026-09-10"
-        }
-      ]
-    },
-    "PCOR": {
-      "issuerName": "PROCORE TECHNOLOGIES, INC.",
-      "trades": [
-        {
-          "ticker": "PCOR",
-          "issuerName": "PROCORE TECHNOLOGIES, INC.",
-          "insiderName": "Courtemanche Craig F. Jr.",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 46419.0,
-          "pricePerShare": 53.41,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "PCOR",
-          "issuerName": "PROCORE TECHNOLOGIES, INC.",
-          "insiderName": "Courtemanche Craig F. Jr.",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 9703.0,
-          "pricePerShare": 53.81,
-          "transactionDate": "2026-09-10"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65931,6 +65931,7 @@
       "0000919574-26-008286",
       "0000919574-26-008296",
       "0000919574-26-008320",
+      "0000919574-26-008336",
       "0000920148-26-000172",
       "0000920148-26-000176",
       "0000920148-26-000177",
@@ -71395,6 +71396,7 @@
       "0001192482-26-000440",
       "0001192482-26-000442",
       "0001192482-26-000451",
+      "0001192482-26-000515",
       "0001192890-26-000006",
       "0001192982-26-000008",
       "0001193004-26-000004",
@@ -76444,6 +76446,8 @@
       "0001193125-26-485643",
       "0001193125-26-485647",
       "0001193125-26-485650",
+      "0001193125-26-485669",
+      "0001193125-26-485692",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -76503,6 +76507,7 @@
       "0001202094-26-000004",
       "0001202094-26-000006",
       "0001202557-26-000005",
+      "0001202557-26-000009",
       "0001202722-26-000010",
       "0001203302-26-000012",
       "0001203535-26-000002",
@@ -79791,6 +79796,7 @@
       "0001294600-26-000014",
       "0001294600-26-000016",
       "0001294735-26-000004",
+      "0001295031-26-000014",
       "0001295727-26-000002",
       "0001296479-26-000009",
       "0001296479-26-000011",
@@ -80062,6 +80068,7 @@
       "0001371285-26-000283",
       "0001371285-26-000284",
       "0001371285-26-000285",
+      "0001372397-26-000001",
       "0001372514-26-000085",
       "0001373161-26-000008",
       "0001373794-26-000002",
@@ -82361,6 +82368,12 @@
       "0001493152-26-054949",
       "0001493152-26-054988",
       "0001493152-26-055077",
+      "0001493152-26-055087",
+      "0001493152-26-055089",
+      "0001493152-26-055091",
+      "0001493152-26-055093",
+      "0001493152-26-055095",
+      "0001493152-26-055097",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -83035,6 +83048,7 @@
       "0001563458-26-000014",
       "0001564533-26-000011",
       "0001564606-26-000013",
+      "0001564606-26-000021",
       "0001564633-26-000002",
       "0001564675-26-000004",
       "0001564954-26-000012",
@@ -84755,6 +84769,7 @@
       "0001628280-26-076838",
       "0001628280-26-076858",
       "0001628280-26-076860",
+      "0001628280-26-076881",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -84974,6 +84989,7 @@
       "0001654954-26-008365",
       "0001654954-26-010200",
       "0001654954-26-010291",
+      "0001654954-26-010313",
       "0001655148-26-000004",
       "0001655400-26-000007",
       "0001655589-26-000970",
@@ -85133,6 +85149,7 @@
       "0001674332-26-000007",
       "0001674335-26-000111",
       "0001674621-26-000008",
+      "0001674730-26-000002",
       "0001674797-26-000006",
       "0001675163-26-000008",
       "0001675476-26-000010",
@@ -86183,6 +86200,7 @@
       "0001786951-26-000018",
       "0001786951-26-000020",
       "0001786951-26-000023",
+      "0001786951-26-000032",
       "0001789317-26-000007",
       "0001789617-26-000004",
       "0001789719-26-000008",
@@ -95978,6 +95996,7 @@
       "0001968915-26-000147",
       "0001968915-26-000148",
       "0001968915-26-000149",
+      "0001968919-26-000002",
       "0001968951-26-000004",
       "0001968977-26-000012",
       "0001968977-26-000014",
@@ -97260,6 +97279,7 @@
       "0002052363-26-000050",
       "0002052363-26-000052",
       "0002052363-26-000054",
+      "0002052363-26-000070",
       "0002052896-26-000001",
       "0002052994-26-000003",
       "0002053100-26-000010",
@@ -97615,6 +97635,7 @@
       "0002087127-26-000009",
       "0002087127-26-000011",
       "0002087376-26-000012",
+      "0002087576-26-000002",
       "0002087850-26-000008",
       "0002087925-26-000006",
       "0002088410-26-000008",
@@ -97715,6 +97736,7 @@
       "0002107369-26-000012",
       "0002107370-26-000012",
       "0002107497-26-000002",
+      "0002108066-26-000008",
       "0002109142-26-000003",
       "0002109272-26-000010",
       "0002109337-26-000010",
@@ -97967,6 +97989,7 @@
       "0002147189-26-000006",
       "0002147232-26-000006",
       "0002147247-26-000004",
+      "0002147247-26-000008",
       "0002147248-26-000003",
       "0002147429-26-000003",
       "0002147819-26-000005",
