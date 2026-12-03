@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:04:56.098185+00:00",
+  "generatedAt": "2026-12-03T15:04:08.808233+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -511,6 +511,26 @@
       "type": "Purchase",
       "shares": 272.0,
       "pricePerShare": 10.5,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "FLNT",
+      "issuerName": "Fluent, Inc.",
+      "insiderName": "Schulke Ryan",
+      "title": "Director, Chief Strategy Officer, 10% Owner",
+      "type": "Purchase",
+      "shares": 4000.0,
+      "pricePerShare": 3.248,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "LH",
+      "issuerName": "LABCORP HOLDINGS INC.",
+      "insiderName": "Vaughn Bryan T",
+      "title": "EVP and President, Diagnostics",
+      "type": "Sale",
+      "shares": 248.0,
+      "pricePerShare": 373.42,
       "transactionDate": "2026-12-02"
     },
     {
@@ -2021,6 +2041,46 @@
       "type": "Purchase",
       "shares": 43.0,
       "pricePerShare": 10.5,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "AFL",
+      "issuerName": "AFLAC INC",
+      "insiderName": "Japan Post Holdings Co., Ltd.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 13075.0,
+      "pricePerShare": 124.75,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "AFL",
+      "issuerName": "AFLAC INC",
+      "insiderName": "Japan Post Holdings Co., Ltd.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 725.0,
+      "pricePerShare": 125.88,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "AFL",
+      "issuerName": "AFLAC INC",
+      "insiderName": "Japan Post Holdings Co., Ltd.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 200.0,
+      "pricePerShare": 126.47,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "PKOH",
+      "issuerName": "PARK OHIO HOLDINGS CORP",
+      "insiderName": "FOGARTY PATRICK W",
+      "title": "VP & CFO",
+      "type": "Sale",
+      "shares": 3.0,
+      "pricePerShare": 45.0,
       "transactionDate": "2026-12-01"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 60000.0,
       "pricePerShare": 7.57,
       "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "NMAX",
-      "issuerName": "Newsmax Inc.",
-      "insiderName": "CONYERS INVESTMENTS LLC",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 24448.0,
-      "pricePerShare": 11.03,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "ECVT",
-      "issuerName": "Ecovyst Inc.",
-      "insiderName": "Humble Patti A.",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 24875.0,
-      "pricePerShare": 10.05,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "AMLX",
-      "issuerName": "Amylyx Pharmaceuticals, Inc.",
-      "insiderName": "Bedrosian Camille L",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 7947.0,
-      "pricePerShare": 32.2139,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "AMLX",
-      "issuerName": "Amylyx Pharmaceuticals, Inc.",
-      "insiderName": "Bedrosian Camille L",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2081.0,
-      "pricePerShare": 33.0919,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "AMLX",
-      "issuerName": "Amylyx Pharmaceuticals, Inc.",
-      "insiderName": "FRATES JAMES M",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 9768.0,
-      "pricePerShare": 32.2681,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "AMLX",
-      "issuerName": "Amylyx Pharmaceuticals, Inc.",
-      "insiderName": "FRATES JAMES M",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1042.0,
-      "pricePerShare": 33.2302,
-      "transactionDate": "2026-09-10"
     }
   ],
   "byTicker": {
@@ -32637,6 +32637,56 @@
           "shares": 43.0,
           "pricePerShare": 10.5,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "FLNT": {
+      "issuerName": "Fluent, Inc.",
+      "trades": [
+        {
+          "ticker": "FLNT",
+          "issuerName": "Fluent, Inc.",
+          "insiderName": "Schulke Ryan",
+          "title": "Director, Chief Strategy Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 4000.0,
+          "pricePerShare": 3.248,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "FLNT",
+          "issuerName": "Fluent, Inc.",
+          "insiderName": "GLOBAL VALUE INVESTMENT CORP.",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 12376.0,
+          "pricePerShare": 3.38,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "FLNT",
+          "issuerName": "Fluent, Inc.",
+          "insiderName": "GEYGAN JAMES",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 12376.0,
+          "pricePerShare": 3.38,
+          "transactionDate": "2026-09-14"
+        }
+      ]
+    },
+    "LH": {
+      "issuerName": "LABCORP HOLDINGS INC.",
+      "trades": [
+        {
+          "ticker": "LH",
+          "issuerName": "LABCORP HOLDINGS INC.",
+          "insiderName": "Vaughn Bryan T",
+          "title": "EVP and President, Diagnostics",
+          "type": "Sale",
+          "shares": 248.0,
+          "pricePerShare": 373.42,
+          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -37990,6 +38040,286 @@
         }
       ]
     },
+    "AFL": {
+      "issuerName": "AFLAC INC",
+      "trades": [
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 13075.0,
+          "pricePerShare": 124.75,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 725.0,
+          "pricePerShare": 125.88,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 200.0,
+          "pricePerShare": 126.47,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 14220.0,
+          "pricePerShare": 126.44,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 280.0,
+          "pricePerShare": 127.74,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 10415.0,
+          "pricePerShare": 127.47,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4585.0,
+          "pricePerShare": 127.76,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 3542.0,
+          "pricePerShare": 114.93,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 9958.0,
+          "pricePerShare": 115.3,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 10373.0,
+          "pricePerShare": 115.36,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1827.0,
+          "pricePerShare": 116.22,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 11745.0,
+          "pricePerShare": 116.54,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1155.0,
+          "pricePerShare": 116.97,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 2986.0,
+          "pricePerShare": 116.89,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 10814.0,
+          "pricePerShare": 117.66,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4019.0,
+          "pricePerShare": 116.84,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 9581.0,
+          "pricePerShare": 117.55,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 9545.0,
+          "pricePerShare": 116.62,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4055.0,
+          "pricePerShare": 117.02,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 13173.0,
+          "pricePerShare": 115.12,
+          "transactionDate": "2026-09-11"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 827.0,
+          "pricePerShare": 115.41,
+          "transactionDate": "2026-09-11"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 11765.0,
+          "pricePerShare": 114.21,
+          "transactionDate": "2026-09-10"
+        },
+        {
+          "ticker": "AFL",
+          "issuerName": "AFLAC INC",
+          "insiderName": "Japan Post Holdings Co., Ltd.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1535.0,
+          "pricePerShare": 115.16,
+          "transactionDate": "2026-09-10"
+        }
+      ]
+    },
+    "PKOH": {
+      "issuerName": "PARK OHIO HOLDINGS CORP",
+      "trades": [
+        {
+          "ticker": "PKOH",
+          "issuerName": "PARK OHIO HOLDINGS CORP",
+          "insiderName": "FOGARTY PATRICK W",
+          "title": "VP & CFO",
+          "type": "Sale",
+          "shares": 3.0,
+          "pricePerShare": 45.0,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "PKOH",
+          "issuerName": "PARK OHIO HOLDINGS CORP",
+          "insiderName": "WERT JAMES W",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 47.0,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "PKOH",
+          "issuerName": "PARK OHIO HOLDINGS CORP",
+          "insiderName": "WERT JAMES W",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 46.5,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "PKOH",
+          "issuerName": "PARK OHIO HOLDINGS CORP",
+          "insiderName": "WERT JAMES W",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 46.2133,
+          "transactionDate": "2026-09-11"
+        }
+      ]
+    },
     "AVA": {
       "issuerName": "AVISTA CORP",
       "trades": [
@@ -39887,211 +40217,6 @@
           "shares": 12500.0,
           "pricePerShare": 3.63,
           "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "AFL": {
-      "issuerName": "AFLAC INC",
-      "trades": [
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 14220.0,
-          "pricePerShare": 126.44,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 280.0,
-          "pricePerShare": 127.74,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 10415.0,
-          "pricePerShare": 127.47,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 4585.0,
-          "pricePerShare": 127.76,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 3542.0,
-          "pricePerShare": 114.93,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9958.0,
-          "pricePerShare": 115.3,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 10373.0,
-          "pricePerShare": 115.36,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1827.0,
-          "pricePerShare": 116.22,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 11745.0,
-          "pricePerShare": 116.54,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1155.0,
-          "pricePerShare": 116.97,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 2986.0,
-          "pricePerShare": 116.89,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 10814.0,
-          "pricePerShare": 117.66,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 4019.0,
-          "pricePerShare": 116.84,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9581.0,
-          "pricePerShare": 117.55,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9545.0,
-          "pricePerShare": 116.62,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 4055.0,
-          "pricePerShare": 117.02,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 13173.0,
-          "pricePerShare": 115.12,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 827.0,
-          "pricePerShare": 115.41,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 11765.0,
-          "pricePerShare": 114.21,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1535.0,
-          "pricePerShare": 115.16,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -47017,16 +47142,6 @@
           "shares": 288.5,
           "pricePerShare": 11.7,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "NMAX",
-          "issuerName": "Newsmax Inc.",
-          "insiderName": "CONYERS INVESTMENTS LLC",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 24448.0,
-          "pricePerShare": 11.03,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -49647,41 +49762,6 @@
           "shares": 3749.0,
           "pricePerShare": 6.72,
           "transactionDate": "2026-09-21"
-        }
-      ]
-    },
-    "PKOH": {
-      "issuerName": "PARK OHIO HOLDINGS CORP",
-      "trades": [
-        {
-          "ticker": "PKOH",
-          "issuerName": "PARK OHIO HOLDINGS CORP",
-          "insiderName": "WERT JAMES W",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 47.0,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "PKOH",
-          "issuerName": "PARK OHIO HOLDINGS CORP",
-          "insiderName": "WERT JAMES W",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 46.5,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "PKOH",
-          "issuerName": "PARK OHIO HOLDINGS CORP",
-          "insiderName": "WERT JAMES W",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 46.2133,
-          "transactionDate": "2026-09-11"
         }
       ]
     },
@@ -61905,31 +61985,6 @@
         }
       ]
     },
-    "FLNT": {
-      "issuerName": "Fluent, Inc.",
-      "trades": [
-        {
-          "ticker": "FLNT",
-          "issuerName": "Fluent, Inc.",
-          "insiderName": "GLOBAL VALUE INVESTMENT CORP.",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 12376.0,
-          "pricePerShare": 3.38,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "FLNT",
-          "issuerName": "Fluent, Inc.",
-          "insiderName": "GEYGAN JAMES",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 12376.0,
-          "pricePerShare": 3.38,
-          "transactionDate": "2026-09-14"
-        }
-      ]
-    },
     "KMDA": {
       "issuerName": "KAMADA LTD",
       "trades": [
@@ -63794,66 +63849,6 @@
           "transactionDate": "2026-09-10"
         }
       ]
-    },
-    "ECVT": {
-      "issuerName": "Ecovyst Inc.",
-      "trades": [
-        {
-          "ticker": "ECVT",
-          "issuerName": "Ecovyst Inc.",
-          "insiderName": "Humble Patti A.",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 24875.0,
-          "pricePerShare": 10.05,
-          "transactionDate": "2026-09-10"
-        }
-      ]
-    },
-    "AMLX": {
-      "issuerName": "Amylyx Pharmaceuticals, Inc.",
-      "trades": [
-        {
-          "ticker": "AMLX",
-          "issuerName": "Amylyx Pharmaceuticals, Inc.",
-          "insiderName": "Bedrosian Camille L",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 7947.0,
-          "pricePerShare": 32.2139,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "AMLX",
-          "issuerName": "Amylyx Pharmaceuticals, Inc.",
-          "insiderName": "Bedrosian Camille L",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2081.0,
-          "pricePerShare": 33.0919,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "AMLX",
-          "issuerName": "Amylyx Pharmaceuticals, Inc.",
-          "insiderName": "FRATES JAMES M",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 9768.0,
-          "pricePerShare": 32.2681,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "AMLX",
-          "issuerName": "Amylyx Pharmaceuticals, Inc.",
-          "insiderName": "FRATES JAMES M",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1042.0,
-          "pricePerShare": 33.2302,
-          "transactionDate": "2026-09-10"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64505,6 +64500,12 @@
       "0000088053-26-000763",
       "0000088053-26-000764",
       "0000088053-26-000765",
+      "0000088053-26-000924",
+      "0000088053-26-000925",
+      "0000088053-26-000926",
+      "0000088053-26-000927",
+      "0000088053-26-000928",
+      "0000088053-26-000929",
       "0000088808-26-000029",
       "0000091419-26-000081",
       "0000091440-26-000146",
@@ -65520,6 +65521,9 @@
       "0000894189-26-032277",
       "0000894189-26-032278",
       "0000894189-26-032279",
+      "0000894189-26-032295",
+      "0000894189-26-032296",
+      "0000894189-26-032297",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -65947,6 +65951,7 @@
       "0000920148-26-000193",
       "0000920148-26-000233",
       "0000920148-26-000234",
+      "0000920148-26-000235",
       "0000921895-26-001848",
       "0000921895-26-001852",
       "0000921895-26-001917",
@@ -67806,6 +67811,10 @@
       "0000950103-26-018755",
       "0000950103-26-018757",
       "0000950103-26-018758",
+      "0000950103-26-018761",
+      "0000950103-26-018762",
+      "0000950103-26-018763",
+      "0000950103-26-018764",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -69887,6 +69896,7 @@
       "0001104659-26-134035",
       "0001104659-26-134037",
       "0001104659-26-134115",
+      "0001104659-26-134141",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -70334,6 +70344,7 @@
       "0001137360-26-000903",
       "0001137360-26-000907",
       "0001137360-26-000909",
+      "0001137360-26-001101",
       "0001137774-26-000193",
       "0001137774-26-000204",
       "0001137789-26-000173",
@@ -71116,6 +71127,8 @@
       "0001140361-26-046618",
       "0001140361-26-046685",
       "0001140361-26-046709",
+      "0001140361-26-046752",
+      "0001140361-26-046755",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -76488,6 +76501,25 @@
       "0001193125-26-485997",
       "0001193125-26-486034",
       "0001193125-26-486041",
+      "0001193125-26-486104",
+      "0001193125-26-486107",
+      "0001193125-26-486111",
+      "0001193125-26-486114",
+      "0001193125-26-486117",
+      "0001193125-26-486118",
+      "0001193125-26-486122",
+      "0001193125-26-486126",
+      "0001193125-26-486131",
+      "0001193125-26-486134",
+      "0001193125-26-486140",
+      "0001193125-26-486145",
+      "0001193125-26-486149",
+      "0001193125-26-486152",
+      "0001193125-26-486156",
+      "0001193125-26-486159",
+      "0001193125-26-486161",
+      "0001193125-26-486165",
+      "0001193125-26-486167",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -78645,6 +78677,9 @@
       "0001213900-26-126169",
       "0001213900-26-126173",
       "0001213900-26-126199",
+      "0001213900-26-126231",
+      "0001213900-26-126247",
+      "0001213900-26-126253",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81099,6 +81134,7 @@
       "0001437749-26-038723",
       "0001437749-26-038725",
       "0001437749-26-038727",
+      "0001437749-26-038748",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -84846,6 +84882,7 @@
       "0001628280-26-076933",
       "0001628280-26-076934",
       "0001628280-26-076937",
+      "0001628280-26-076941",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -90580,6 +90617,9 @@
       "0001839882-26-059214",
       "0001839882-26-059215",
       "0001839882-26-059254",
+      "0001839882-26-059300",
+      "0001839882-26-059306",
+      "0001839882-26-059308",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -95842,6 +95882,18 @@
       "0001918704-26-038278",
       "0001918704-26-038279",
       "0001918704-26-038280",
+      "0001918704-26-038285",
+      "0001918704-26-038286",
+      "0001918704-26-038287",
+      "0001918704-26-038288",
+      "0001918704-26-038289",
+      "0001918704-26-038290",
+      "0001918704-26-038291",
+      "0001918704-26-038292",
+      "0001918704-26-038293",
+      "0001918704-26-038294",
+      "0001918704-26-038295",
+      "0001918704-26-038296",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -96982,6 +97034,9 @@
       "0001999371-26-026845",
       "0001999371-26-026846",
       "0001999371-26-026847",
+      "0001999371-26-026850",
+      "0001999371-26-026853",
+      "0001999371-26-026856",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
@@ -97357,6 +97412,7 @@
       "0002048467-26-000007",
       "0002048497-26-000016",
       "0002048951-26-000022",
+      "0002048951-26-000060",
       "0002049001-26-000007",
       "0002049395-26-000013",
       "0002049774-26-000004",
