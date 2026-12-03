@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:05:29.379863+00:00",
+  "generatedAt": "2026-12-03T19:01:35.724336+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -691,6 +691,36 @@
       "type": "Sale",
       "shares": 13800.0,
       "pricePerShare": 19.34,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "LSCC",
+      "issuerName": "LATTICE SEMICONDUCTOR CORP",
+      "insiderName": "Jensen Mark Edwin",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 4193.0,
+      "pricePerShare": 122.0,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "BWA",
+      "issuerName": "BORGWARNER INC",
+      "insiderName": "CALAWAY TONIT M",
+      "title": "EVP, CAO, Gen Counsel & Sec",
+      "type": "Sale",
+      "shares": 3900.0,
+      "pricePerShare": 51.8601,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "ESP",
+      "issuerName": "ESPEY MFG & ELECTRONICS CORP",
+      "insiderName": "HELMETAG CARL",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 1600.0,
+      "pricePerShare": 42.95,
       "transactionDate": "2026-12-02"
     },
     {
@@ -2281,6 +2311,46 @@
       "type": "Sale",
       "shares": 6667.0,
       "pricePerShare": 4.2311,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "NMCO",
+      "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+      "insiderName": "BANK OF AMERICA CORP /DE/",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 4091.0,
+      "pricePerShare": 8.65,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "NMCO",
+      "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+      "insiderName": "BANK OF AMERICA CORP /DE/",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 8.65,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "NMCO",
+      "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+      "insiderName": "BANK OF AMERICA CORP /DE/",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 4591.0,
+      "pricePerShare": 8.7135,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "SECZ",
+      "issuerName": "Securitize Corp.",
+      "insiderName": "Domingo Soriano Carlos Francisco",
+      "title": "Director, Executive Chairman and CEO",
+      "type": "Sale",
+      "shares": 511183.0,
+      "pricePerShare": 6.85,
       "transactionDate": "2026-12-01"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 548.0,
       "pricePerShare": 64.6,
       "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "DOCU",
-      "issuerName": "DOCUSIGN, INC.",
-      "insiderName": "Solvik Peter",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 30000.0,
-      "pricePerShare": 65.25,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "DOCU",
-      "issuerName": "DOCUSIGN, INC.",
-      "insiderName": "Solvik Peter",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 16000.0,
-      "pricePerShare": 65.22,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "ALHC",
-      "issuerName": "Alignment Healthcare, Inc.",
-      "insiderName": "KAO JOHN E",
-      "title": "Director, Chief Executive Officer",
-      "type": "Sale",
-      "shares": 172600.0,
-      "pricePerShare": 12.9574,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "HALO",
-      "issuerName": "HALOZYME THERAPEUTICS, INC.",
-      "insiderName": "Torley Helen",
-      "title": "Director, PRESIDENT AND CEO",
-      "type": "Sale",
-      "shares": 14588.0,
-      "pricePerShare": 107.012,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "HALO",
-      "issuerName": "HALOZYME THERAPEUTICS, INC.",
-      "insiderName": "Torley Helen",
-      "title": "Director, PRESIDENT AND CEO",
-      "type": "Sale",
-      "shares": 5412.0,
-      "pricePerShare": 107.581,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "WBD",
-      "issuerName": "Warner Bros. Discovery, Inc.",
-      "insiderName": "LOWE KENNETH W",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 200000.0,
-      "pricePerShare": 28.23,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "DTST",
-      "issuerName": "Data Storage Corp",
-      "insiderName": "Argen John",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 3000.0,
-      "pricePerShare": 2.97,
-      "transactionDate": "2026-09-10"
     }
   ],
   "byTicker": {
@@ -30301,26 +30301,6 @@
           "type": "Sale",
           "shares": 548.0,
           "pricePerShare": 64.6,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "DOCU",
-          "issuerName": "DOCUSIGN, INC.",
-          "insiderName": "Solvik Peter",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 30000.0,
-          "pricePerShare": 65.25,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "DOCU",
-          "issuerName": "DOCUSIGN, INC.",
-          "insiderName": "Solvik Peter",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 16000.0,
-          "pricePerShare": 65.22,
           "transactionDate": "2026-09-10"
         }
       ]
@@ -33091,6 +33071,51 @@
           "type": "Sale",
           "shares": 13800.0,
           "pricePerShare": 19.34,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "LSCC": {
+      "issuerName": "LATTICE SEMICONDUCTOR CORP",
+      "trades": [
+        {
+          "ticker": "LSCC",
+          "issuerName": "LATTICE SEMICONDUCTOR CORP",
+          "insiderName": "Jensen Mark Edwin",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4193.0,
+          "pricePerShare": 122.0,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "BWA": {
+      "issuerName": "BORGWARNER INC",
+      "trades": [
+        {
+          "ticker": "BWA",
+          "issuerName": "BORGWARNER INC",
+          "insiderName": "CALAWAY TONIT M",
+          "title": "EVP, CAO, Gen Counsel & Sec",
+          "type": "Sale",
+          "shares": 3900.0,
+          "pricePerShare": 51.8601,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "ESP": {
+      "issuerName": "ESPEY MFG & ELECTRONICS CORP",
+      "trades": [
+        {
+          "ticker": "ESP",
+          "issuerName": "ESPEY MFG & ELECTRONICS CORP",
+          "insiderName": "HELMETAG CARL",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1600.0,
+          "pricePerShare": 42.95,
           "transactionDate": "2026-12-02"
         }
       ]
@@ -38556,6 +38581,56 @@
           "type": "Sale",
           "shares": 6667.0,
           "pricePerShare": 4.2311,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "NMCO": {
+      "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+      "trades": [
+        {
+          "ticker": "NMCO",
+          "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+          "insiderName": "BANK OF AMERICA CORP /DE/",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 4091.0,
+          "pricePerShare": 8.65,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "NMCO",
+          "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+          "insiderName": "BANK OF AMERICA CORP /DE/",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 8.65,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "NMCO",
+          "issuerName": "Nuveen Municipal Credit Opportunities Fund",
+          "insiderName": "BANK OF AMERICA CORP /DE/",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 4591.0,
+          "pricePerShare": 8.7135,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "SECZ": {
+      "issuerName": "Securitize Corp.",
+      "trades": [
+        {
+          "ticker": "SECZ",
+          "issuerName": "Securitize Corp.",
+          "insiderName": "Domingo Soriano Carlos Francisco",
+          "title": "Director, Executive Chairman and CEO",
+          "type": "Sale",
+          "shares": 511183.0,
+          "pricePerShare": 6.85,
           "transactionDate": "2026-12-01"
         }
       ]
@@ -61447,16 +61522,6 @@
           "shares": 29115.0,
           "pricePerShare": 28.13,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "WBD",
-          "issuerName": "Warner Bros. Discovery, Inc.",
-          "insiderName": "LOWE KENNETH W",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 200000.0,
-          "pricePerShare": 28.23,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -61747,16 +61812,6 @@
           "shares": 385270.0,
           "pricePerShare": 12.68,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "ALHC",
-          "issuerName": "Alignment Healthcare, Inc.",
-          "insiderName": "KAO JOHN E",
-          "title": "Director, Chief Executive Officer",
-          "type": "Sale",
-          "shares": 172600.0,
-          "pricePerShare": 12.9574,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -62537,26 +62592,6 @@
           "shares": 4508.0,
           "pricePerShare": 107.548,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "HALO",
-          "issuerName": "HALOZYME THERAPEUTICS, INC.",
-          "insiderName": "Torley Helen",
-          "title": "Director, PRESIDENT AND CEO",
-          "type": "Sale",
-          "shares": 14588.0,
-          "pricePerShare": 107.012,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "HALO",
-          "issuerName": "HALOZYME THERAPEUTICS, INC.",
-          "insiderName": "Torley Helen",
-          "title": "Director, PRESIDENT AND CEO",
-          "type": "Sale",
-          "shares": 5412.0,
-          "pricePerShare": 107.581,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -62582,16 +62617,6 @@
           "shares": 3500.0,
           "pricePerShare": 2.925,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "DTST",
-          "issuerName": "Data Storage Corp",
-          "insiderName": "Argen John",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3000.0,
-          "pricePerShare": 2.97,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -64362,6 +64387,7 @@
       "0000070858-26-000451",
       "0000070858-26-000458",
       "0000070858-26-000464",
+      "0000070858-26-000612",
       "0000071701-26-000104",
       "0000071701-26-000107",
       "0000071958-26-000008",
@@ -65537,6 +65563,7 @@
       "0000894189-26-032295",
       "0000894189-26-032296",
       "0000894189-26-032297",
+      "0000894189-26-032299",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -67847,6 +67874,14 @@
       "0000950103-26-018773",
       "0000950103-26-018776",
       "0000950103-26-018777",
+      "0000950103-26-018778",
+      "0000950103-26-018779",
+      "0000950103-26-018780",
+      "0000950103-26-018782",
+      "0000950103-26-018783",
+      "0000950103-26-018785",
+      "0000950103-26-018787",
+      "0000950103-26-018788",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -71171,6 +71206,10 @@
       "0001140361-26-046777",
       "0001140361-26-046779",
       "0001140361-26-046782",
+      "0001140361-26-046789",
+      "0001140361-26-046797",
+      "0001140361-26-046800",
+      "0001140361-26-046802",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -71292,6 +71331,7 @@
       "0001174947-26-000829",
       "0001174947-26-000831",
       "0001174947-26-000869",
+      "0001174947-26-001024",
       "0001176368-26-000005",
       "0001177264-26-000012",
       "0001177609-26-000034",
@@ -76593,6 +76633,13 @@
       "0001193125-26-486401",
       "0001193125-26-486406",
       "0001193125-26-486450",
+      "0001193125-26-486505",
+      "0001193125-26-486586",
+      "0001193125-26-486596",
+      "0001193125-26-486611",
+      "0001193125-26-486621",
+      "0001193125-26-486630",
+      "0001193125-26-486637",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -78766,6 +78813,10 @@
       "0001213900-26-126324",
       "0001213900-26-126325",
       "0001213900-26-126328",
+      "0001213900-26-126335",
+      "0001213900-26-126336",
+      "0001213900-26-126337",
+      "0001213900-26-126356",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -79236,6 +79287,7 @@
       "0001214659-26-015046",
       "0001214659-26-015048",
       "0001214659-26-015050",
+      "0001214659-26-015059",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -79572,6 +79624,7 @@
       "0001225208-26-009333",
       "0001225208-26-009334",
       "0001225208-26-009335",
+      "0001225208-26-009350",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -81233,6 +81286,9 @@
       "0001437749-26-038727",
       "0001437749-26-038748",
       "0001437749-26-038754",
+      "0001437749-26-038774",
+      "0001437749-26-038775",
+      "0001437749-26-038777",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -83502,6 +83558,7 @@
       "0001580642-26-008006",
       "0001580642-26-008024",
       "0001580642-26-008031",
+      "0001580642-26-008079",
       "0001581754-26-000006",
       "0001581760-26-000148",
       "0001581760-26-000150",
@@ -84986,6 +85043,17 @@
       "0001628280-26-076958",
       "0001628280-26-076962",
       "0001628280-26-076964",
+      "0001628280-26-076973",
+      "0001628280-26-076979",
+      "0001628280-26-076981",
+      "0001628280-26-076983",
+      "0001628280-26-076985",
+      "0001628280-26-076987",
+      "0001628280-26-076989",
+      "0001628280-26-076991",
+      "0001628280-26-076993",
+      "0001628280-26-076995",
+      "0001628280-26-076997",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -90760,6 +90828,9 @@
       "0001839882-26-059370",
       "0001839882-26-059371",
       "0001839882-26-059372",
+      "0001839882-26-059376",
+      "0001839882-26-059380",
+      "0001839882-26-059383",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -96077,6 +96148,13 @@
       "0001918704-26-038346",
       "0001918704-26-038347",
       "0001918704-26-038348",
+      "0001918704-26-038349",
+      "0001918704-26-038350",
+      "0001918704-26-038351",
+      "0001918704-26-038352",
+      "0001918704-26-038353",
+      "0001918704-26-038354",
+      "0001918704-26-038355",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -98176,6 +98254,7 @@
       "0002117905-26-000041",
       "0002117905-26-000042",
       "0002117905-26-000054",
+      "0002117905-26-000057",
       "0002118015-26-000004",
       "0002118769-26-000002",
       "0002119220-26-000004",
