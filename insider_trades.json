@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:04:08.808233+00:00",
+  "generatedAt": "2026-12-03T16:05:39.108758+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -531,6 +531,26 @@
       "type": "Sale",
       "shares": 248.0,
       "pricePerShare": 373.42,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "SMWB",
+      "issuerName": "SIMILARWEB LTD.",
+      "insiderName": "Offer Or",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 88000.0,
+      "pricePerShare": 8.4426,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "SMWB",
+      "issuerName": "SIMILARWEB LTD.",
+      "insiderName": "Offer Or",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 100937.0,
+      "pricePerShare": 8.4617,
       "transactionDate": "2026-12-02"
     },
     {
@@ -2081,6 +2101,26 @@
       "type": "Sale",
       "shares": 3.0,
       "pricePerShare": 45.0,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "CIEN",
+      "issuerName": "CIENA CORP",
+      "insiderName": "SMITH GARY B",
+      "title": "Director, President & CEO",
+      "type": "Sale",
+      "shares": 2952.0,
+      "pricePerShare": 291.306,
+      "transactionDate": "2026-12-01"
+    },
+    {
+      "ticker": "HMN",
+      "issuerName": "HORACE MANN EDUCATORS CORP /DE/",
+      "insiderName": "ZURAITIS MARITA",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 7500.0,
+      "pricePerShare": 51.782,
       "transactionDate": "2026-12-01"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 37595.0,
       "pricePerShare": 1.3171,
       "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "KLTR",
-      "issuerName": "KALTURA INC",
-      "insiderName": "Azaria Eynav",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 3763.0,
-      "pricePerShare": 1.4462,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "GOLD",
-      "issuerName": "Gold.com, Inc.",
-      "insiderName": "ROBERTS GREGORY N",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 10000.0,
-      "pricePerShare": 45.8338,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "UGP",
-      "issuerName": "ULTRAPAR HOLDINGS INC",
-      "insiderName": "Rabelo Pedro Guedes",
-      "title": "Financial Officer Ipiranga",
-      "type": "Sale",
-      "shares": 30000.0,
-      "pricePerShare": 7.58,
-      "transactionDate": "2026-09-10"
-    },
-    {
-      "ticker": "UGP",
-      "issuerName": "ULTRAPAR HOLDINGS INC",
-      "insiderName": "Linden Leonardo Remiao",
-      "title": "CEO Ipiranga",
-      "type": "Sale",
-      "shares": 60000.0,
-      "pricePerShare": 7.57,
-      "transactionDate": "2026-09-10"
     }
   ],
   "byTicker": {
@@ -32690,6 +32690,231 @@
         }
       ]
     },
+    "SMWB": {
+      "issuerName": "SIMILARWEB LTD.",
+      "trades": [
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 88000.0,
+          "pricePerShare": 8.4426,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 100937.0,
+          "pricePerShare": 8.4617,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Vered Ran",
+          "title": "Director, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 700.0,
+          "pricePerShare": 8.38,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 38276.0,
+          "pricePerShare": 8.1112,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 90000.0,
+          "pricePerShare": 8.1646,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Vered Ran",
+          "title": "Director, Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 700.0,
+          "pricePerShare": 3.6975,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 20000.0,
+          "pricePerShare": 8.1808,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1252.0,
+          "pricePerShare": 8.1592,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 113900.0,
+          "pricePerShare": 7.6888,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 400.0,
+          "pricePerShare": 8.369,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 28400.0,
+          "pricePerShare": 8.5353,
+          "transactionDate": "2026-09-23"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 34500.0,
+          "pricePerShare": 8.3778,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 32200.0,
+          "pricePerShare": 8.404,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 37500.0,
+          "pricePerShare": 8.2476,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 30400.0,
+          "pricePerShare": 8.346,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 45719.0,
+          "pricePerShare": 8.3976,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 26691.0,
+          "pricePerShare": 8.5267,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 26691.0,
+          "pricePerShare": 8.5267,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 52900.0,
+          "pricePerShare": 8.5378,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 52900.0,
+          "pricePerShare": 8.5378,
+          "transactionDate": "2026-09-14"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 59000.0,
+          "pricePerShare": 8.0493,
+          "transactionDate": "2026-09-11"
+        },
+        {
+          "ticker": "SMWB",
+          "issuerName": "SIMILARWEB LTD.",
+          "insiderName": "Offer Or",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 59200.0,
+          "pricePerShare": 8.0631,
+          "transactionDate": "2026-09-10"
+        }
+      ]
+    },
     "ATLO": {
       "issuerName": "AMES NATIONAL CORP",
       "trades": [
@@ -34047,211 +34272,6 @@
           "shares": 334.0,
           "pricePerShare": 92.63,
           "transactionDate": "2026-09-18"
-        }
-      ]
-    },
-    "SMWB": {
-      "issuerName": "SIMILARWEB LTD.",
-      "trades": [
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Vered Ran",
-          "title": "Director, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 700.0,
-          "pricePerShare": 8.38,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 38276.0,
-          "pricePerShare": 8.1112,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 90000.0,
-          "pricePerShare": 8.1646,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Vered Ran",
-          "title": "Director, Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 700.0,
-          "pricePerShare": 3.6975,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 8.1808,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1252.0,
-          "pricePerShare": 8.1592,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 113900.0,
-          "pricePerShare": 7.6888,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 400.0,
-          "pricePerShare": 8.369,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 28400.0,
-          "pricePerShare": 8.5353,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 34500.0,
-          "pricePerShare": 8.3778,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 32200.0,
-          "pricePerShare": 8.404,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 37500.0,
-          "pricePerShare": 8.2476,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 30400.0,
-          "pricePerShare": 8.346,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 45719.0,
-          "pricePerShare": 8.3976,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 26691.0,
-          "pricePerShare": 8.5267,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 26691.0,
-          "pricePerShare": 8.5267,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 52900.0,
-          "pricePerShare": 8.5378,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 52900.0,
-          "pricePerShare": 8.5378,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 59000.0,
-          "pricePerShare": 8.0493,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Chief Executive Officer",
-          "type": "Sale",
-          "shares": 59200.0,
-          "pricePerShare": 8.0631,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -38317,6 +38337,46 @@
           "shares": 2000.0,
           "pricePerShare": 46.2133,
           "transactionDate": "2026-09-11"
+        }
+      ]
+    },
+    "CIEN": {
+      "issuerName": "CIENA CORP",
+      "trades": [
+        {
+          "ticker": "CIEN",
+          "issuerName": "CIENA CORP",
+          "insiderName": "SMITH GARY B",
+          "title": "Director, President & CEO",
+          "type": "Sale",
+          "shares": 2952.0,
+          "pricePerShare": 291.306,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "CIEN",
+          "issuerName": "CIENA CORP",
+          "insiderName": "NEVENS THOMAS MICHAEL",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3738.0,
+          "pricePerShare": 359.04,
+          "transactionDate": "2026-09-23"
+        }
+      ]
+    },
+    "HMN": {
+      "issuerName": "HORACE MANN EDUCATORS CORP /DE/",
+      "trades": [
+        {
+          "ticker": "HMN",
+          "issuerName": "HORACE MANN EDUCATORS CORP /DE/",
+          "insiderName": "ZURAITIS MARITA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 7500.0,
+          "pricePerShare": 51.782,
+          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -48620,21 +48680,6 @@
         }
       ]
     },
-    "CIEN": {
-      "issuerName": "CIENA CORP",
-      "trades": [
-        {
-          "ticker": "CIEN",
-          "issuerName": "CIENA CORP",
-          "insiderName": "NEVENS THOMAS MICHAEL",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3738.0,
-          "pricePerShare": 359.04,
-          "transactionDate": "2026-09-23"
-        }
-      ]
-    },
     "FSLY": {
       "issuerName": "Fastly, Inc.",
       "trades": [
@@ -49667,16 +49712,6 @@
           "shares": 1500.0,
           "pricePerShare": 48.405,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "GOLD",
-          "issuerName": "Gold.com, Inc.",
-          "insiderName": "ROBERTS GREGORY N",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 10000.0,
-          "pricePerShare": 45.8338,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -49807,26 +49842,6 @@
           "shares": 39200.0,
           "pricePerShare": 7.67,
           "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "UGP",
-          "issuerName": "ULTRAPAR HOLDINGS INC",
-          "insiderName": "Rabelo Pedro Guedes",
-          "title": "Financial Officer Ipiranga",
-          "type": "Sale",
-          "shares": 30000.0,
-          "pricePerShare": 7.58,
-          "transactionDate": "2026-09-10"
-        },
-        {
-          "ticker": "UGP",
-          "issuerName": "ULTRAPAR HOLDINGS INC",
-          "insiderName": "Linden Leonardo Remiao",
-          "title": "CEO Ipiranga",
-          "type": "Sale",
-          "shares": 60000.0,
-          "pricePerShare": 7.57,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -54257,16 +54272,6 @@
           "shares": 5656.0,
           "pricePerShare": 1.4229,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "KLTR",
-          "issuerName": "KALTURA INC",
-          "insiderName": "Azaria Eynav",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 3763.0,
-          "pricePerShare": 1.4462,
-          "transactionDate": "2026-09-10"
         }
       ]
     },
@@ -65902,6 +65907,14 @@
       "0000916789-26-000120",
       "0000916789-26-000121",
       "0000916789-26-000123",
+      "0000916789-26-000152",
+      "0000916789-26-000154",
+      "0000916789-26-000156",
+      "0000916789-26-000158",
+      "0000916789-26-000160",
+      "0000916789-26-000162",
+      "0000916789-26-000164",
+      "0000916789-26-000166",
       "0000917677-26-000304",
       "0000918697-26-000011",
       "0000919574-26-004512",
@@ -67815,6 +67828,12 @@
       "0000950103-26-018762",
       "0000950103-26-018763",
       "0000950103-26-018764",
+      "0000950103-26-018765",
+      "0000950103-26-018766",
+      "0000950103-26-018767",
+      "0000950103-26-018768",
+      "0000950103-26-018769",
+      "0000950103-26-018771",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -67994,6 +68013,7 @@
       "0001031318-26-000004",
       "0001032235-26-000012",
       "0001032553-26-000037",
+      "0001032553-26-000052",
       "0001032834-26-000006",
       "0001034957-26-000055",
       "0001035145-26-000004",
@@ -69897,6 +69917,8 @@
       "0001104659-26-134037",
       "0001104659-26-134115",
       "0001104659-26-134141",
+      "0001104659-26-134167",
+      "0001104659-26-134172",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71129,6 +71151,7 @@
       "0001140361-26-046709",
       "0001140361-26-046752",
       "0001140361-26-046755",
+      "0001140361-26-046762",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -71234,6 +71257,7 @@
       "0001174610-26-000742",
       "0001174610-26-000743",
       "0001174610-26-001271",
+      "0001174610-26-001273",
       "0001174850-26-000159",
       "0001174850-26-000162",
       "0001174947-26-000721",
@@ -76520,6 +76544,17 @@
       "0001193125-26-486161",
       "0001193125-26-486165",
       "0001193125-26-486167",
+      "0001193125-26-486179",
+      "0001193125-26-486181",
+      "0001193125-26-486184",
+      "0001193125-26-486185",
+      "0001193125-26-486188",
+      "0001193125-26-486191",
+      "0001193125-26-486193",
+      "0001193125-26-486194",
+      "0001193125-26-486197",
+      "0001193125-26-486231",
+      "0001193125-26-486237",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -78680,6 +78715,8 @@
       "0001213900-26-126231",
       "0001213900-26-126247",
       "0001213900-26-126253",
+      "0001213900-26-126267",
+      "0001213900-26-126269",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -79146,6 +79183,7 @@
       "0001214659-26-015004",
       "0001214659-26-015036",
       "0001214659-26-015039",
+      "0001214659-26-015045",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -79492,6 +79530,7 @@
       "0001228621-26-000003",
       "0001229055-26-000002",
       "0001229310-26-000012",
+      "0001230004-26-000004",
       "0001230057-26-000006",
       "0001230117-26-000004",
       "0001230427-26-000007",
@@ -80039,6 +80078,7 @@
       "0001339396-26-000086",
       "0001339459-26-000007",
       "0001339736-26-000014",
+      "0001340406-26-000011",
       "0001341004-26-000038",
       "0001341161-26-000005",
       "0001341439-26-000079",
@@ -80437,6 +80477,8 @@
       "0001398344-26-020932",
       "0001398344-26-021008",
       "0001398344-26-021078",
+      "0001398344-26-021123",
+      "0001398344-26-021127",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -86901,6 +86943,8 @@
       "0001829126-26-012992",
       "0001829126-26-012993",
       "0001829126-26-012994",
+      "0001829126-26-013067",
+      "0001829126-26-013071",
       "0001829962-26-000006",
       "0001830043-26-000094",
       "0001830165-26-000026",
@@ -90620,6 +90664,20 @@
       "0001839882-26-059300",
       "0001839882-26-059306",
       "0001839882-26-059308",
+      "0001839882-26-059311",
+      "0001839882-26-059312",
+      "0001839882-26-059313",
+      "0001839882-26-059315",
+      "0001839882-26-059316",
+      "0001839882-26-059317",
+      "0001839882-26-059318",
+      "0001839882-26-059319",
+      "0001839882-26-059322",
+      "0001839882-26-059324",
+      "0001839882-26-059325",
+      "0001839882-26-059329",
+      "0001839882-26-059330",
+      "0001839882-26-059333",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -95894,6 +95952,16 @@
       "0001918704-26-038294",
       "0001918704-26-038295",
       "0001918704-26-038296",
+      "0001918704-26-038302",
+      "0001918704-26-038303",
+      "0001918704-26-038304",
+      "0001918704-26-038305",
+      "0001918704-26-038306",
+      "0001918704-26-038307",
+      "0001918704-26-038308",
+      "0001918704-26-038309",
+      "0001918704-26-038310",
+      "0001918704-26-038311",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -96274,6 +96342,7 @@
       "0001976408-26-000994",
       "0001976408-26-001000",
       "0001976408-26-001001",
+      "0001976408-26-001004",
       "0001976572-26-000005",
       "0001976672-26-000057",
       "0001976672-26-000059",
@@ -97904,6 +97973,7 @@
       "0002107370-26-000012",
       "0002107497-26-000002",
       "0002108066-26-000008",
+      "0002108855-26-000008",
       "0002109142-26-000003",
       "0002109272-26-000010",
       "0002109337-26-000010",
