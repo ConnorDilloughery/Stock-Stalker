@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:04:43.267317+00:00",
+  "generatedAt": "2026-12-04T18:02:31.816313+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -551,6 +551,66 @@
       "type": "Sale",
       "shares": 504.0,
       "pricePerShare": 685.33,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "VTMX",
+      "issuerName": "Vesta Real Estate Corporation, S.A.B. de C.V.",
+      "insiderName": "BERHO CORONA LORENZO MANUEL",
+      "title": "Director, Executive Chairman Board",
+      "type": "Sale",
+      "shares": 9412.0,
+      "pricePerShare": 3.55,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "CWBC",
+      "issuerName": "Community West Bancshares",
+      "insiderName": "BARTLEIN ROBERT",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 23.4,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "CWBC",
+      "issuerName": "Community West Bancshares",
+      "insiderName": "BARTLEIN ROBERT",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 23.45,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "CWBC",
+      "issuerName": "Community West Bancshares",
+      "insiderName": "BARTLEIN ROBERT",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 2000.0,
+      "pricePerShare": 23.3,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "FCCO",
+      "issuerName": "FIRST COMMUNITY CORP /SC/",
+      "insiderName": "Berry Shell Knox",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 658.0,
+      "pricePerShare": 30.93,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "SR",
+      "issuerName": "SPIRE INC",
+      "insiderName": "Hyman Ryan L",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 2010.0,
+      "pricePerShare": 85.4,
       "transactionDate": "2026-12-03"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 107085.0,
       "pricePerShare": 1.8139,
       "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "Feuille James",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 97308.0,
-      "pricePerShare": 33.0286,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "Feuille James",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 161090.0,
-      "pricePerShare": 32.8897,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "ATRC",
-      "issuerName": "AtriCure, Inc.",
-      "insiderName": "GROVES REGINA E",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 5313.0,
-      "pricePerShare": 54.22,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "HG",
-      "issuerName": "Hamilton Insurance Group, Ltd.",
-      "insiderName": "Duffin Timothy James",
-      "title": "Chief Underwriting Officer",
-      "type": "Sale",
-      "shares": 28500.0,
-      "pricePerShare": 34.6871,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "RSG",
-      "issuerName": "REPUBLIC SERVICES, INC.",
-      "insiderName": "CASCADE INVESTMENT, L.L.C.",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 7596.0,
-      "pricePerShare": 221.5189,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "RSG",
-      "issuerName": "REPUBLIC SERVICES, INC.",
-      "insiderName": "CASCADE INVESTMENT, L.L.C.",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 135482.0,
-      "pricePerShare": 222.5887,
-      "transactionDate": "2026-09-11"
     }
   ],
   "byTicker": {
@@ -30745,6 +30745,16 @@
           "title": "Director, Executive Chairman Board",
           "type": "Sale",
           "shares": 524996.0,
+          "pricePerShare": 3.55,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "VTMX",
+          "issuerName": "Vesta Real Estate Corporation, S.A.B. de C.V.",
+          "insiderName": "BERHO CORONA LORENZO MANUEL",
+          "title": "Director, Executive Chairman Board",
+          "type": "Sale",
+          "shares": 9412.0,
           "pricePerShare": 3.55,
           "transactionDate": "2026-12-03"
         },
@@ -31596,6 +31606,101 @@
           "type": "Sale",
           "shares": 504.0,
           "pricePerShare": 685.33,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "CWBC": {
+      "issuerName": "Community West Bancshares",
+      "trades": [
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 23.4,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 23.45,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 23.3,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 3000.0,
+          "pricePerShare": 23.9,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "CAGLE DAWN M",
+          "title": "EXECUTIVE VICE PRESIDENT",
+          "type": "Purchase",
+          "shares": 160.0,
+          "pricePerShare": 21.645,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "LIVINGSTON SHANNON R",
+          "title": "EXECUTIVE VICE PRESIDENT",
+          "type": "Purchase",
+          "shares": 90.0,
+          "pricePerShare": 21.645,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "FCCO": {
+      "issuerName": "FIRST COMMUNITY CORP /SC/",
+      "trades": [
+        {
+          "ticker": "FCCO",
+          "issuerName": "FIRST COMMUNITY CORP /SC/",
+          "insiderName": "Berry Shell Knox",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 658.0,
+          "pricePerShare": 30.93,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "SR": {
+      "issuerName": "SPIRE INC",
+      "trades": [
+        {
+          "ticker": "SR",
+          "issuerName": "SPIRE INC",
+          "insiderName": "Hyman Ryan L",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2010.0,
+          "pricePerShare": 85.4,
           "transactionDate": "2026-12-03"
         }
       ]
@@ -35257,26 +35362,6 @@
           "shares": 20000.0,
           "pricePerShare": 33.0933,
           "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "Feuille James",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 97308.0,
-          "pricePerShare": 33.0286,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "Feuille James",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 161090.0,
-          "pricePerShare": 32.8897,
-          "transactionDate": "2026-09-11"
         }
       ]
     },
@@ -37292,41 +37377,6 @@
           "shares": 2000.0,
           "pricePerShare": 23.69,
           "transactionDate": "2026-09-17"
-        }
-      ]
-    },
-    "CWBC": {
-      "issuerName": "Community West Bancshares",
-      "trades": [
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "BARTLEIN ROBERT",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3000.0,
-          "pricePerShare": 23.9,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "CAGLE DAWN M",
-          "title": "EXECUTIVE VICE PRESIDENT",
-          "type": "Purchase",
-          "shares": 160.0,
-          "pricePerShare": 21.645,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "LIVINGSTON SHANNON R",
-          "title": "EXECUTIVE VICE PRESIDENT",
-          "type": "Purchase",
-          "shares": 90.0,
-          "pricePerShare": 21.645,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -51992,16 +52042,6 @@
           "shares": 4519.0,
           "pricePerShare": 60.0,
           "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "ATRC",
-          "issuerName": "AtriCure, Inc.",
-          "insiderName": "GROVES REGINA E",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 5313.0,
-          "pricePerShare": 54.22,
-          "transactionDate": "2026-09-11"
         }
       ]
     },
@@ -63844,46 +63884,6 @@
           "transactionDate": "2026-09-11"
         }
       ]
-    },
-    "HG": {
-      "issuerName": "Hamilton Insurance Group, Ltd.",
-      "trades": [
-        {
-          "ticker": "HG",
-          "issuerName": "Hamilton Insurance Group, Ltd.",
-          "insiderName": "Duffin Timothy James",
-          "title": "Chief Underwriting Officer",
-          "type": "Sale",
-          "shares": 28500.0,
-          "pricePerShare": 34.6871,
-          "transactionDate": "2026-09-11"
-        }
-      ]
-    },
-    "RSG": {
-      "issuerName": "REPUBLIC SERVICES, INC.",
-      "trades": [
-        {
-          "ticker": "RSG",
-          "issuerName": "REPUBLIC SERVICES, INC.",
-          "insiderName": "CASCADE INVESTMENT, L.L.C.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 7596.0,
-          "pricePerShare": 221.5189,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "RSG",
-          "issuerName": "REPUBLIC SERVICES, INC.",
-          "insiderName": "CASCADE INVESTMENT, L.L.C.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 135482.0,
-          "pricePerShare": 222.5887,
-          "transactionDate": "2026-09-11"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64549,6 +64549,7 @@
       "0000088053-26-000927",
       "0000088053-26-000928",
       "0000088053-26-000929",
+      "0000088053-26-000935",
       "0000088808-26-000029",
       "0000091419-26-000081",
       "0000091440-26-000146",
@@ -64655,6 +64656,15 @@
       "0000225997-26-000271",
       "0000277135-26-000081",
       "0000277135-26-000096",
+      "0000310142-26-000054",
+      "0000310142-26-000055",
+      "0000310142-26-000056",
+      "0000310142-26-000057",
+      "0000310142-26-000058",
+      "0000310142-26-000059",
+      "0000310142-26-000060",
+      "0000310142-26-000061",
+      "0000310142-26-000062",
       "0000310354-26-000043",
       "0000310354-26-000062",
       "0000310354-26-000064",
@@ -65119,6 +65129,10 @@
       "0000789933-26-000225",
       "0000789933-26-000228",
       "0000789933-26-000230",
+      "0000789933-26-000235",
+      "0000789933-26-000238",
+      "0000789933-26-000239",
+      "0000789933-26-000241",
       "0000790359-26-000059",
       "0000790359-26-000060",
       "0000790560-26-000023",
@@ -66167,6 +66181,7 @@
       "0000931148-26-000077",
       "0000932781-26-000045",
       "0000932781-26-000047",
+      "0000932781-26-000057",
       "0000933094-26-000026",
       "0000933094-26-000027",
       "0000933094-26-000028",
@@ -67938,6 +67953,9 @@
       "0000950103-26-018849",
       "0000950103-26-018850",
       "0000950103-26-018851",
+      "0000950103-26-018854",
+      "0000950103-26-018855",
+      "0000950103-26-018856",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -71326,6 +71344,8 @@
       "0001140361-26-046984",
       "0001140361-26-046987",
       "0001140361-26-046992",
+      "0001140361-26-046996",
+      "0001140361-26-046998",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -76872,6 +76892,8 @@
       "0001193125-26-487973",
       "0001193125-26-487974",
       "0001193125-26-488006",
+      "0001193125-26-488020",
+      "0001193125-26-488082",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79086,6 +79108,18 @@
       "0001213900-26-126742",
       "0001213900-26-126745",
       "0001213900-26-126748",
+      "0001213900-26-126752",
+      "0001213900-26-126753",
+      "0001213900-26-126754",
+      "0001213900-26-126755",
+      "0001213900-26-126756",
+      "0001213900-26-126757",
+      "0001213900-26-126761",
+      "0001213900-26-126762",
+      "0001213900-26-126763",
+      "0001213900-26-126764",
+      "0001213900-26-126766",
+      "0001213900-26-126774",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82009,6 +82043,10 @@
       "0001445546-26-009141",
       "0001445546-26-009142",
       "0001445546-26-009143",
+      "0001445546-26-009144",
+      "0001445546-26-009146",
+      "0001445546-26-009147",
+      "0001445546-26-009149",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -83925,6 +83963,7 @@
       "0001580642-26-008031",
       "0001580642-26-008079",
       "0001580642-26-008084",
+      "0001580642-26-008111",
       "0001581754-26-000006",
       "0001581760-26-000148",
       "0001581760-26-000150",
@@ -85473,6 +85512,7 @@
       "0001628280-26-077335",
       "0001628280-26-077342",
       "0001628280-26-077357",
+      "0001628280-26-077381",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -85772,6 +85812,7 @@
       "0001655589-26-001533",
       "0001655589-26-001534",
       "0001655589-26-001540",
+      "0001655589-26-001543",
       "0001656109-26-000006",
       "0001656491-26-000006",
       "0001656846-26-000007",
@@ -86512,6 +86553,7 @@
       "0001753926-26-002277",
       "0001753926-26-002313",
       "0001753926-26-002315",
+      "0001753926-26-002335",
       "0001753958-26-000002",
       "0001754154-26-000014",
       "0001754371-26-000004",
@@ -91338,6 +91380,11 @@
       "0001839882-26-059472",
       "0001839882-26-059473",
       "0001839882-26-059475",
+      "0001839882-26-059477",
+      "0001839882-26-059480",
+      "0001839882-26-059481",
+      "0001839882-26-059482",
+      "0001839882-26-059483",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -96730,6 +96777,12 @@
       "0001918704-26-038446",
       "0001918704-26-038447",
       "0001918704-26-038448",
+      "0001918704-26-038449",
+      "0001918704-26-038450",
+      "0001918704-26-038451",
+      "0001918704-26-038452",
+      "0001918704-26-038453",
+      "0001918704-26-038454",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -97897,6 +97950,7 @@
       "0001999371-26-027001",
       "0001999371-26-027002",
       "0001999371-26-027007",
+      "0001999371-26-027013",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
@@ -97961,6 +98015,7 @@
       "0002009110-26-000007",
       "0002009633-26-000003",
       "0002009638-26-000006",
+      "0002009638-26-000008",
       "0002009679-26-000008",
       "0002009681-26-000008",
       "0002009786-26-000008",
@@ -98517,6 +98572,8 @@
       "0002071844-26-001295",
       "0002071844-26-001975",
       "0002071844-26-001976",
+      "0002071844-26-001982",
+      "0002071844-26-001983",
       "0002071948-26-000005",
       "0002071953-26-000007",
       "0002071959-26-000008",
@@ -98904,6 +98961,7 @@
       "0002124256-26-000005",
       "0002124256-26-000008",
       "0002124256-26-000009",
+      "0002124256-26-000010",
       "0002124319-26-000008",
       "0002124319-26-000010",
       "0002124353-26-000008",
