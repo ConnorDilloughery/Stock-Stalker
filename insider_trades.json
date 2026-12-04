@@ -1,8 +1,48 @@
 {
-  "generatedAt": "2026-12-04T19:03:23.355120+00:00",
+  "generatedAt": "2026-12-04T20:04:15.613044+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "FRST",
+      "issuerName": "Primis Financial Corp.",
+      "insiderName": "Saunders Jason Brock",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 13.51,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "FRST",
+      "issuerName": "Primis Financial Corp.",
+      "insiderName": "Saunders Jason Brock",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 13.6,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "ATR",
+      "issuerName": "APTARGROUP, INC.",
+      "insiderName": "Vinczeller Shiela",
+      "title": "Chief Human Resources Officer",
+      "type": "Sale",
+      "shares": 901.0,
+      "pricePerShare": 144.7365,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "ATR",
+      "issuerName": "APTARGROUP, INC.",
+      "insiderName": "Vinczeller Shiela",
+      "title": "Chief Human Resources Officer",
+      "type": "Sale",
+      "shares": 154.0,
+      "pricePerShare": 145.2338,
+      "transactionDate": "2026-12-04"
+    },
     {
       "ticker": "ASPI",
       "issuerName": "ASP Isotopes Inc.",
@@ -631,6 +671,16 @@
       "type": "Purchase",
       "shares": 2598.0,
       "pricePerShare": 0.608,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "DTE",
+      "issuerName": "DTE ENERGY CO",
+      "insiderName": "Paul Matthew T.",
+      "title": "Pres. & COO-DTE Electric Co.",
+      "type": "Sale",
+      "shares": 2000.0,
+      "pricePerShare": 138.58,
       "transactionDate": "2026-12-03"
     },
     {
@@ -2041,6 +2091,26 @@
       "type": "Purchase",
       "shares": 109.0,
       "pricePerShare": 68.4872,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "NEGG",
+      "issuerName": "Newegg Commerce, Inc.",
+      "insiderName": "He Zhitao",
+      "title": "Director, 10% Owner",
+      "type": "Sale",
+      "shares": 183.0,
+      "pricePerShare": 10.51,
+      "transactionDate": "2026-12-02"
+    },
+    {
+      "ticker": "NEGG",
+      "issuerName": "Newegg Commerce, Inc.",
+      "insiderName": "He Zhitao",
+      "title": "Director, 10% Owner",
+      "type": "Sale",
+      "shares": 68680.0,
+      "pricePerShare": 9.26,
       "transactionDate": "2026-12-02"
     },
     {
@@ -29932,79 +30002,79 @@
       "shares": 288.5,
       "pricePerShare": 11.7,
       "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "DLHC",
-      "issuerName": "DLH Holdings Corp.",
-      "insiderName": "Mink Brook Asset Management LLC",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 492.0,
-      "pricePerShare": 3.9358,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "CHYM",
-      "issuerName": "Chime Financial, Inc.",
-      "insiderName": "Marshall Cynthia",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 20000.0,
-      "pricePerShare": 33.0933,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "ULTA",
-      "issuerName": "Ulta Beauty, Inc.",
-      "insiderName": "Nagler Lorna",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 600.0,
-      "pricePerShare": 537.3126,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "BKSY",
-      "issuerName": "BlackSky Technology Inc.",
-      "insiderName": "O'Toole Brian E",
-      "title": "Director, CEO and President",
-      "type": "Sale",
-      "shares": 56280.0,
-      "pricePerShare": 20.95,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "BKSY",
-      "issuerName": "BlackSky Technology Inc.",
-      "insiderName": "Dubois Henry Edward",
-      "title": "Chief Financial Officer",
-      "type": "Sale",
-      "shares": 15225.0,
-      "pricePerShare": 20.95,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "BKSY",
-      "issuerName": "BlackSky Technology Inc.",
-      "insiderName": "Lin Christiana L",
-      "title": "General Counsel & CAO",
-      "type": "Sale",
-      "shares": 13052.0,
-      "pricePerShare": 20.95,
-      "transactionDate": "2026-09-11"
-    },
-    {
-      "ticker": "ECL",
-      "issuerName": "ECOLAB INC.",
-      "insiderName": "Green Eric Mark",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 3370.0,
-      "pricePerShare": 276.577,
-      "transactionDate": "2026-09-11"
     }
   ],
   "byTicker": {
+    "FRST": {
+      "issuerName": "Primis Financial Corp.",
+      "trades": [
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.51,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.6,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Weichert Margaret M",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.47,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "ATR": {
+      "issuerName": "APTARGROUP, INC.",
+      "trades": [
+        {
+          "ticker": "ATR",
+          "issuerName": "APTARGROUP, INC.",
+          "insiderName": "Vinczeller Shiela",
+          "title": "Chief Human Resources Officer",
+          "type": "Sale",
+          "shares": 901.0,
+          "pricePerShare": 144.7365,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ATR",
+          "issuerName": "APTARGROUP, INC.",
+          "insiderName": "Vinczeller Shiela",
+          "title": "Chief Human Resources Officer",
+          "type": "Sale",
+          "shares": 154.0,
+          "pricePerShare": 145.2338,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ATR",
+          "issuerName": "APTARGROUP, INC.",
+          "insiderName": "Prieur Marc",
+          "title": "Segment President",
+          "type": "Sale",
+          "shares": 4500.0,
+          "pricePerShare": 141.929,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
     "ASPI": {
       "issuerName": "ASP Isotopes Inc.",
       "trades": [
@@ -30155,21 +30225,6 @@
         }
       ]
     },
-    "ATR": {
-      "issuerName": "APTARGROUP, INC.",
-      "trades": [
-        {
-          "ticker": "ATR",
-          "issuerName": "APTARGROUP, INC.",
-          "insiderName": "Prieur Marc",
-          "title": "Segment President",
-          "type": "Sale",
-          "shares": 4500.0,
-          "pricePerShare": 141.929,
-          "transactionDate": "2026-12-03"
-        }
-      ]
-    },
     "FMBH": {
       "issuerName": "FIRST MID BANCSHARES, INC.",
       "trades": [
@@ -30181,21 +30236,6 @@
           "type": "Purchase",
           "shares": 500.0,
           "pricePerShare": 46.8448,
-          "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "FRST": {
-      "issuerName": "Primis Financial Corp.",
-      "trades": [
-        {
-          "ticker": "FRST",
-          "issuerName": "Primis Financial Corp.",
-          "insiderName": "Weichert Margaret M",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 500.0,
-          "pricePerShare": 13.47,
           "transactionDate": "2026-12-03"
         }
       ]
@@ -31775,6 +31815,31 @@
         }
       ]
     },
+    "DTE": {
+      "issuerName": "DTE ENERGY CO",
+      "trades": [
+        {
+          "ticker": "DTE",
+          "issuerName": "DTE ENERGY CO",
+          "insiderName": "Paul Matthew T.",
+          "title": "Pres. & COO-DTE Electric Co.",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 138.58,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "DTE",
+          "issuerName": "DTE ENERGY CO",
+          "insiderName": "Norcia Gerardo",
+          "title": "Director, Executive Chairman",
+          "type": "Sale",
+          "shares": 10000.0,
+          "pricePerShare": 138.225,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
     "COSM": {
       "issuerName": "Cosmos Health Inc.",
       "trades": [
@@ -31787,21 +31852,6 @@
           "shares": 60219.0,
           "pricePerShare": 2.74,
           "transactionDate": "2026-12-02-05:00"
-        }
-      ]
-    },
-    "DTE": {
-      "issuerName": "DTE ENERGY CO",
-      "trades": [
-        {
-          "ticker": "DTE",
-          "issuerName": "DTE ENERGY CO",
-          "insiderName": "Norcia Gerardo",
-          "title": "Director, Executive Chairman",
-          "type": "Sale",
-          "shares": 10000.0,
-          "pricePerShare": 138.225,
-          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -35422,16 +35472,6 @@
           "shares": 1751.0,
           "pricePerShare": 34.2496,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "CHYM",
-          "issuerName": "Chime Financial, Inc.",
-          "insiderName": "Marshall Cynthia",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 33.0933,
-          "transactionDate": "2026-09-11"
         }
       ]
     },
@@ -37083,6 +37123,26 @@
     "NEGG": {
       "issuerName": "Newegg Commerce, Inc.",
       "trades": [
+        {
+          "ticker": "NEGG",
+          "issuerName": "Newegg Commerce, Inc.",
+          "insiderName": "He Zhitao",
+          "title": "Director, 10% Owner",
+          "type": "Sale",
+          "shares": 183.0,
+          "pricePerShare": 10.51,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "NEGG",
+          "issuerName": "Newegg Commerce, Inc.",
+          "insiderName": "He Zhitao",
+          "title": "Director, 10% Owner",
+          "type": "Sale",
+          "shares": 68680.0,
+          "pricePerShare": 9.26,
+          "transactionDate": "2026-12-02"
+        },
         {
           "ticker": "NEGG",
           "issuerName": "Newegg Commerce, Inc.",
@@ -55627,36 +55687,6 @@
           "shares": 20000.0,
           "pricePerShare": 22.88,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "BKSY",
-          "issuerName": "BlackSky Technology Inc.",
-          "insiderName": "O'Toole Brian E",
-          "title": "Director, CEO and President",
-          "type": "Sale",
-          "shares": 56280.0,
-          "pricePerShare": 20.95,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "BKSY",
-          "issuerName": "BlackSky Technology Inc.",
-          "insiderName": "Dubois Henry Edward",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 15225.0,
-          "pricePerShare": 20.95,
-          "transactionDate": "2026-09-11"
-        },
-        {
-          "ticker": "BKSY",
-          "issuerName": "BlackSky Technology Inc.",
-          "insiderName": "Lin Christiana L",
-          "title": "General Counsel & CAO",
-          "type": "Sale",
-          "shares": 13052.0,
-          "pricePerShare": 20.95,
-          "transactionDate": "2026-09-11"
         }
       ]
     },
@@ -61852,16 +61882,6 @@
           "shares": 730.0,
           "pricePerShare": 3.8423,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "DLHC",
-          "issuerName": "DLH Holdings Corp.",
-          "insiderName": "Mink Brook Asset Management LLC",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 492.0,
-          "pricePerShare": 3.9358,
-          "transactionDate": "2026-09-11"
         }
       ]
     },
@@ -63849,36 +63869,6 @@
           "transactionDate": "2026-09-11"
         }
       ]
-    },
-    "ULTA": {
-      "issuerName": "Ulta Beauty, Inc.",
-      "trades": [
-        {
-          "ticker": "ULTA",
-          "issuerName": "Ulta Beauty, Inc.",
-          "insiderName": "Nagler Lorna",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 600.0,
-          "pricePerShare": 537.3126,
-          "transactionDate": "2026-09-11"
-        }
-      ]
-    },
-    "ECL": {
-      "issuerName": "ECOLAB INC.",
-      "trades": [
-        {
-          "ticker": "ECL",
-          "issuerName": "ECOLAB INC.",
-          "insiderName": "Green Eric Mark",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3370.0,
-          "pricePerShare": 276.577,
-          "transactionDate": "2026-09-11"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64022,6 +64012,7 @@
       "0000027996-26-000124",
       "0000027996-26-000125",
       "0000028540-26-000062",
+      "0000029534-26-000082",
       "0000029644-26-000073",
       "0000029644-26-000077",
       "0000029915-26-000066",
@@ -65604,6 +65595,7 @@
       "0000894189-26-032297",
       "0000894189-26-032299",
       "0000894189-26-032320",
+      "0000894189-26-032323",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -65621,6 +65613,7 @@
       "0000896622-26-000174",
       "0000896622-26-000180",
       "0000896622-26-000196",
+      "0000896622-26-000198",
       "0000897069-26-001523",
       "0000897069-26-001525",
       "0000897069-26-001546",
@@ -66203,6 +66196,7 @@
       "0000935836-26-000372",
       "0000935836-26-000440",
       "0000936340-26-000180",
+      "0000936340-26-000182",
       "0000937797-26-000022",
       "0000937797-26-000027",
       "0000937797-26-000030",
@@ -67953,6 +67947,7 @@
       "0000950103-26-018855",
       "0000950103-26-018856",
       "0000950103-26-018857",
+      "0000950103-26-018859",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -68196,6 +68191,8 @@
       "0001040674-26-000146",
       "0001040674-26-000229",
       "0001040674-26-000236",
+      "0001040674-26-000241",
+      "0001040674-26-000242",
       "0001041061-26-000153",
       "0001041061-26-000155",
       "0001041061-26-000167",
@@ -70073,6 +70070,8 @@
       "0001104659-26-134733",
       "0001104659-26-134734",
       "0001104659-26-134740",
+      "0001104659-26-134747",
+      "0001104659-26-134750",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -70385,6 +70384,7 @@
       "0001128480-26-000004",
       "0001128483-26-000012",
       "0001129136-26-000002",
+      "0001130144-26-000100",
       "0001133228-26-010642",
       "0001133228-26-010644",
       "0001133228-26-010646",
@@ -76909,6 +76909,11 @@
       "0001193125-26-488148",
       "0001193125-26-488150",
       "0001193125-26-488152",
+      "0001193125-26-488190",
+      "0001193125-26-488203",
+      "0001193125-26-488223",
+      "0001193125-26-488229",
+      "0001193125-26-488233",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79138,6 +79143,9 @@
       "0001213900-26-126795",
       "0001213900-26-126811",
       "0001213900-26-126815",
+      "0001213900-26-126825",
+      "0001213900-26-126830",
+      "0001213900-26-126834",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -79612,11 +79620,13 @@
       "0001214659-26-015062",
       "0001214659-26-015064",
       "0001214659-26-015074",
+      "0001214659-26-015090",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
       "0001215315-26-000038",
       "0001215315-26-000040",
+      "0001215315-26-000052",
       "0001215503-26-000020",
       "0001216055-26-000006",
       "0001216055-26-000007",
@@ -80952,6 +80962,9 @@
       "0001398344-26-021239",
       "0001398344-26-021241",
       "0001398344-26-021243",
+      "0001398344-26-021331",
+      "0001398344-26-021333",
+      "0001398344-26-021335",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -83034,6 +83047,7 @@
       "0001493152-26-055315",
       "0001493152-26-055316",
       "0001493152-26-055343",
+      "0001493152-26-055383",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -83803,6 +83817,7 @@
       "0001578490-26-000006",
       "0001578926-26-000038",
       "0001578926-26-000044",
+      "0001578926-26-000056",
       "0001579263-26-000008",
       "0001579299-26-000024",
       "0001579427-26-000005",
@@ -85837,6 +85852,7 @@
       "0001656109-26-000006",
       "0001656491-26-000006",
       "0001656846-26-000007",
+      "0001657302-26-000003",
       "0001657309-26-000014",
       "0001657787-26-000002",
       "0001657919-26-000009",
@@ -86525,6 +86541,7 @@
       "0001749723-26-000141",
       "0001750052-26-000040",
       "0001750052-26-000046",
+      "0001750052-26-000058",
       "0001750155-26-000121",
       "0001750258-26-000001",
       "0001750258-26-000002",
@@ -86616,6 +86633,7 @@
       "0001760581-26-000054",
       "0001760581-26-000056",
       "0001760581-26-000058",
+      "0001760581-26-000089",
       "0001760864-26-000003",
       "0001760943-26-000008",
       "0001761862-26-000013",
@@ -91409,6 +91427,10 @@
       "0001839882-26-059484",
       "0001839882-26-059485",
       "0001839882-26-059488",
+      "0001839882-26-059496",
+      "0001839882-26-059497",
+      "0001839882-26-059499",
+      "0001839882-26-059501",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -91809,6 +91831,7 @@
       "0001899338-26-000005",
       "0001899338-26-000006",
       "0001899338-26-000009",
+      "0001899399-26-000008",
       "0001899977-26-000008",
       "0001900201-26-000003",
       "0001900445-26-000008",
@@ -96817,6 +96840,25 @@
       "0001918704-26-038462",
       "0001918704-26-038463",
       "0001918704-26-038464",
+      "0001918704-26-038468",
+      "0001918704-26-038469",
+      "0001918704-26-038470",
+      "0001918704-26-038471",
+      "0001918704-26-038472",
+      "0001918704-26-038473",
+      "0001918704-26-038474",
+      "0001918704-26-038475",
+      "0001918704-26-038476",
+      "0001918704-26-038479",
+      "0001918704-26-038480",
+      "0001918704-26-038481",
+      "0001918704-26-038482",
+      "0001918704-26-038483",
+      "0001918704-26-038484",
+      "0001918704-26-038485",
+      "0001918704-26-038486",
+      "0001918704-26-038487",
+      "0001918704-26-038488",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -96945,6 +96987,7 @@
       "0001949911-26-000014",
       "0001950027-26-000040",
       "0001950027-26-000047",
+      "0001950027-26-000059",
       "0001950180-26-000004",
       "0001950665-26-000004",
       "0001950719-26-000001",
@@ -97036,6 +97079,7 @@
       "0001967837-26-000010",
       "0001968192-26-000013",
       "0001968243-26-000048",
+      "0001968243-26-000060",
       "0001968270-26-000015",
       "0001968347-26-000007",
       "0001968347-26-000011",
@@ -97986,6 +98030,8 @@
       "0001999371-26-027007",
       "0001999371-26-027013",
       "0001999371-26-027031",
+      "0001999371-26-027036",
+      "0001999371-26-027037",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
@@ -98890,6 +98936,7 @@
       "0002110702-26-000004",
       "0002111103-26-000031",
       "0002111103-26-000037",
+      "0002111103-26-000049",
       "0002111348-26-000011",
       "0002111354-26-000018",
       "0002111465-26-000004",
@@ -99162,6 +99209,7 @@
       "0002151421-26-000004",
       "0002151661-26-000004",
       "0002151892-26-000005",
+      "0002152042-26-000002",
       "0002152432-26-000004",
       "0002152870-26-000010",
       "0002153122-26-000005",
