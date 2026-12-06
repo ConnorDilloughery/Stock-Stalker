@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:20:00.919412+00:00",
+  "generatedAt": "2026-12-06T03:18:02.208492+00:00",
   "benchmark": "SPY",
   "horizons": [
     7,
@@ -9,7 +9,7 @@
     365
   ],
   "source": "Undercurrent's own signals (value / radar / early-mover), tracked forward vs SPY from each signal's first day \u2014 forward-only, not retroactive.",
-  "count": 2783,
+  "count": 2826,
   "entries": [
     {
       "ticker": "TCOM",
@@ -17955,9 +17955,9 @@
       "spyEntry": 773.26,
       "score": 69.0,
       "detail": "5 signals",
-      "currentPrice": 52.94,
-      "currentDate": "2026-12-03",
-      "returnPct": 20.78,
+      "currentPrice": 55.1,
+      "currentDate": "2026-12-04",
+      "returnPct": 25.71,
       "horizons": {
         "7": {
           "stockRet": -12.32,
@@ -25411,9 +25411,9 @@
       "spyEntry": 776.34,
       "score": 31.6,
       "detail": "2 signals",
-      "currentPrice": 10.31,
-      "currentDate": "2026-12-03",
-      "returnPct": 3.93,
+      "currentPrice": 10.39,
+      "currentDate": "2026-12-04",
+      "returnPct": 4.74,
       "horizons": {
         "7": {
           "stockRet": 2.22,
@@ -26774,9 +26774,9 @@
       "spyEntry": 767.45,
       "score": 31.6,
       "detail": "2 signals",
-      "currentPrice": 10.31,
-      "currentDate": "2026-12-03",
-      "returnPct": 3.93,
+      "currentPrice": 10.39,
+      "currentDate": "2026-12-04",
+      "returnPct": 4.74,
       "horizons": {
         "7": {
           "stockRet": 2.52,
@@ -29039,9 +29039,9 @@
       "spyEntry": 762.6,
       "score": 32.0,
       "detail": "2 signals",
-      "currentPrice": 10.31,
-      "currentDate": "2026-12-03",
-      "returnPct": 2.79,
+      "currentPrice": 10.39,
+      "currentDate": "2026-12-04",
+      "returnPct": 3.59,
       "horizons": {
         "7": {
           "stockRet": 0.2,
@@ -30924,9 +30924,9 @@
       "spyEntry": 765.72,
       "score": 69.0,
       "detail": "5 signals",
-      "currentPrice": 30.33,
-      "currentDate": "2026-12-03",
-      "returnPct": -22.45,
+      "currentPrice": 29.25,
+      "currentDate": "2026-12-04",
+      "returnPct": -25.21,
       "horizons": {
         "7": {
           "stockRet": 2.56,
@@ -33287,9 +33287,9 @@
       "spyEntry": 763.47,
       "score": 42.4,
       "detail": "2 signals",
-      "currentPrice": 842.57,
-      "currentDate": "2026-12-03",
-      "returnPct": -18.69,
+      "currentPrice": 819.5,
+      "currentDate": "2026-12-04",
+      "returnPct": -20.92,
       "horizons": {
         "7": {
           "stockRet": -1.0,
@@ -38009,9 +38009,9 @@
       "spyEntry": 771.1,
       "score": 61.0,
       "detail": "5 signals",
-      "currentPrice": 10.31,
-      "currentDate": "2026-12-03",
-      "returnPct": 2.08,
+      "currentPrice": 10.39,
+      "currentDate": "2026-12-04",
+      "returnPct": 2.87,
       "horizons": {
         "7": {
           "stockRet": -0.1,
@@ -46818,6 +46818,11 @@
           "stockRet": -6.11,
           "spyRet": 0.91,
           "excess": -7.02
+        },
+        "90": {
+          "stockRet": -26.72,
+          "spyRet": -5.47,
+          "excess": -21.25
         }
       }
     },
@@ -46842,6 +46847,11 @@
           "stockRet": -24.91,
           "spyRet": 0.91,
           "excess": -25.82
+        },
+        "90": {
+          "stockRet": -34.4,
+          "spyRet": -5.47,
+          "excess": -28.93
         }
       }
     },
@@ -46866,6 +46876,11 @@
           "stockRet": -11.96,
           "spyRet": 0.91,
           "excess": -12.87
+        },
+        "90": {
+          "stockRet": -9.81,
+          "spyRet": -5.47,
+          "excess": -4.34
         }
       }
     },
@@ -46890,6 +46905,11 @@
           "stockRet": -4.0,
           "spyRet": 0.91,
           "excess": -4.91
+        },
+        "90": {
+          "stockRet": -36.8,
+          "spyRet": -5.47,
+          "excess": -31.33
         }
       }
     },
@@ -46914,6 +46934,11 @@
           "stockRet": -16.01,
           "spyRet": 0.91,
           "excess": -16.92
+        },
+        "90": {
+          "stockRet": -27.09,
+          "spyRet": -5.47,
+          "excess": -21.62
         }
       }
     },
@@ -46938,6 +46963,11 @@
           "stockRet": -21.99,
           "spyRet": 0.91,
           "excess": -22.9
+        },
+        "90": {
+          "stockRet": -23.04,
+          "spyRet": -5.47,
+          "excess": -17.57
         }
       }
     },
@@ -46962,6 +46992,11 @@
           "stockRet": -5.69,
           "spyRet": 0.91,
           "excess": -6.6
+        },
+        "90": {
+          "stockRet": -28.4,
+          "spyRet": -5.47,
+          "excess": -22.93
         }
       }
     },
@@ -46986,6 +47021,11 @@
           "stockRet": -4.1,
           "spyRet": 0.91,
           "excess": -5.01
+        },
+        "90": {
+          "stockRet": 15.7,
+          "spyRet": -5.47,
+          "excess": 21.17
         }
       }
     },
@@ -47010,6 +47050,11 @@
           "stockRet": 6.93,
           "spyRet": 0.91,
           "excess": 6.02
+        },
+        "90": {
+          "stockRet": -4.39,
+          "spyRet": -5.47,
+          "excess": 1.08
         }
       }
     },
@@ -47034,6 +47079,11 @@
           "stockRet": -16.22,
           "spyRet": 0.91,
           "excess": -17.13
+        },
+        "90": {
+          "stockRet": -50.08,
+          "spyRet": -5.47,
+          "excess": -44.61
         }
       }
     },
@@ -47058,6 +47108,11 @@
           "stockRet": 19.2,
           "spyRet": 0.91,
           "excess": 18.29
+        },
+        "90": {
+          "stockRet": 15.34,
+          "spyRet": -5.47,
+          "excess": 20.81
         }
       }
     },
@@ -47082,6 +47137,11 @@
           "stockRet": -14.08,
           "spyRet": 0.91,
           "excess": -14.99
+        },
+        "90": {
+          "stockRet": -29.15,
+          "spyRet": -5.47,
+          "excess": -23.68
         }
       }
     },
@@ -47106,6 +47166,11 @@
           "stockRet": -6.63,
           "spyRet": 0.91,
           "excess": -7.54
+        },
+        "90": {
+          "stockRet": -9.64,
+          "spyRet": -5.47,
+          "excess": -4.17
         }
       }
     },
@@ -47130,6 +47195,11 @@
           "stockRet": 2.23,
           "spyRet": 0.91,
           "excess": 1.32
+        },
+        "90": {
+          "stockRet": 15.88,
+          "spyRet": -5.47,
+          "excess": 21.35
         }
       }
     },
@@ -47154,6 +47224,11 @@
           "stockRet": -7.45,
           "spyRet": 0.91,
           "excess": -8.36
+        },
+        "90": {
+          "stockRet": 41.42,
+          "spyRet": -5.47,
+          "excess": 46.89
         }
       }
     },
@@ -47165,9 +47240,9 @@
       "spyEntry": 770.19,
       "score": 72,
       "detail": "ACCUMULATE",
-      "currentPrice": 2.83,
-      "currentDate": "2026-12-03",
-      "returnPct": -17.25,
+      "currentPrice": 2.79,
+      "currentDate": "2026-12-04",
+      "returnPct": -18.42,
       "horizons": {
         "7": {
           "stockRet": -10.82,
@@ -47178,6 +47253,11 @@
           "stockRet": -9.94,
           "spyRet": 0.91,
           "excess": -10.85
+        },
+        "90": {
+          "stockRet": -18.42,
+          "spyRet": -5.47,
+          "excess": -12.95
         }
       }
     },
@@ -47202,6 +47282,11 @@
           "stockRet": 41.29,
           "spyRet": 0.91,
           "excess": 40.38
+        },
+        "90": {
+          "stockRet": 56.59,
+          "spyRet": -5.47,
+          "excess": 62.06
         }
       }
     },
@@ -47226,6 +47311,11 @@
           "stockRet": -17.29,
           "spyRet": 0.91,
           "excess": -18.2
+        },
+        "90": {
+          "stockRet": -22.59,
+          "spyRet": -5.47,
+          "excess": -17.12
         }
       }
     },
@@ -47250,6 +47340,11 @@
           "stockRet": -3.74,
           "spyRet": 0.91,
           "excess": -4.65
+        },
+        "90": {
+          "stockRet": -22.8,
+          "spyRet": -5.47,
+          "excess": -17.33
         }
       }
     },
@@ -47274,6 +47369,11 @@
           "stockRet": -26.87,
           "spyRet": 0.91,
           "excess": -27.78
+        },
+        "90": {
+          "stockRet": -29.91,
+          "spyRet": -5.47,
+          "excess": -24.44
         }
       }
     },
@@ -47298,6 +47398,11 @@
           "stockRet": -3.74,
           "spyRet": 0.91,
           "excess": -4.65
+        },
+        "90": {
+          "stockRet": -22.8,
+          "spyRet": -5.47,
+          "excess": -17.33
         }
       }
     },
@@ -47322,6 +47427,11 @@
           "stockRet": -2.93,
           "spyRet": 0.91,
           "excess": -3.84
+        },
+        "90": {
+          "stockRet": 12.84,
+          "spyRet": -5.47,
+          "excess": 18.31
         }
       }
     },
@@ -47346,6 +47456,11 @@
           "stockRet": -6.01,
           "spyRet": 0.91,
           "excess": -6.92
+        },
+        "90": {
+          "stockRet": -35.23,
+          "spyRet": -5.47,
+          "excess": -29.76
         }
       }
     },
@@ -47370,6 +47485,11 @@
           "stockRet": 13.24,
           "spyRet": 0.91,
           "excess": 12.33
+        },
+        "90": {
+          "stockRet": -5.79,
+          "spyRet": -5.47,
+          "excess": -0.32
         }
       }
     },
@@ -47394,6 +47514,11 @@
           "stockRet": -8.88,
           "spyRet": 0.91,
           "excess": -9.79
+        },
+        "90": {
+          "stockRet": -12.37,
+          "spyRet": -5.47,
+          "excess": -6.9
         }
       }
     },
@@ -47418,6 +47543,11 @@
           "stockRet": 15.05,
           "spyRet": 0.91,
           "excess": 14.14
+        },
+        "90": {
+          "stockRet": 4.77,
+          "spyRet": -5.47,
+          "excess": 10.24
         }
       }
     },
@@ -53030,9 +53160,9 @@
       "spyEntry": 764.29,
       "score": 76,
       "detail": "ACCUMULATE",
-      "currentPrice": 2.83,
-      "currentDate": "2026-12-03",
-      "returnPct": -7.21,
+      "currentPrice": 2.79,
+      "currentDate": "2026-12-04",
+      "returnPct": -8.52,
       "horizons": {
         "7": {
           "stockRet": -8.36,
@@ -58736,9 +58866,9 @@
       "spyEntry": 773.5,
       "score": 79,
       "detail": "BUY",
-      "currentPrice": 2.83,
-      "currentDate": "2026-12-03",
-      "returnPct": -0.7,
+      "currentPrice": 2.79,
+      "currentDate": "2026-12-04",
+      "returnPct": -2.11,
       "horizons": {
         "7": {
           "stockRet": 9.47,
@@ -59000,9 +59130,9 @@
       "spyEntry": 773.5,
       "score": 59.9,
       "detail": "2 signals",
-      "currentPrice": 2.83,
-      "currentDate": "2026-12-03",
-      "returnPct": -0.7,
+      "currentPrice": 2.79,
+      "currentDate": "2026-12-04",
+      "returnPct": -2.11,
       "horizons": {
         "7": {
           "stockRet": 9.47,
@@ -61568,9 +61698,9 @@
       "spyEntry": 767.18,
       "score": 31.6,
       "detail": "2 signals",
-      "currentPrice": 10.31,
-      "currentDate": "2026-12-03",
-      "returnPct": 4.88,
+      "currentPrice": 10.39,
+      "currentDate": "2026-12-04",
+      "returnPct": 5.7,
       "horizons": {
         "7": {
           "stockRet": -4.63,
@@ -64234,9 +64364,9 @@
       "spyEntry": 771.35,
       "score": 75,
       "detail": "ACCUMULATE",
-      "currentPrice": 2.83,
-      "currentDate": "2026-12-03",
-      "returnPct": -9.58,
+      "currentPrice": 2.79,
+      "currentDate": "2026-12-04",
+      "returnPct": -10.86,
       "horizons": {
         "7": {
           "stockRet": -1.6,
@@ -64282,9 +64412,9 @@
       "spyEntry": 771.35,
       "score": 51.5,
       "detail": "2 signals",
-      "currentPrice": 2.83,
-      "currentDate": "2026-12-03",
-      "returnPct": -9.58,
+      "currentPrice": 2.79,
+      "currentDate": "2026-12-04",
+      "returnPct": -10.86,
       "horizons": {
         "7": {
           "stockRet": -1.6,
@@ -64780,9 +64910,9 @@
       "spyEntry": 728.32,
       "score": 31.6,
       "detail": "2 signals",
-      "currentPrice": 10.31,
-      "currentDate": "2026-12-03",
-      "returnPct": -0.87,
+      "currentPrice": 10.39,
+      "currentDate": "2026-12-04",
+      "returnPct": -0.1,
       "horizons": {}
     },
     {
@@ -69971,6 +70101,565 @@
       "currentDate": "2026-12-04",
       "returnPct": -3.35,
       "horizons": {}
+    },
+    {
+      "ticker": "OBX",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 17.79,
+      "spyEntry": 728.08,
+      "score": 99,
+      "detail": "BUY",
+      "currentPrice": 17.79,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PSIX",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 36.79,
+      "spyEntry": 728.08,
+      "score": 95,
+      "detail": "BUY",
+      "currentPrice": 36.79,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "OPXS",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 8.05,
+      "spyEntry": 728.08,
+      "score": 93,
+      "detail": "BUY",
+      "currentPrice": 8.05,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PLAB",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 26.33,
+      "spyEntry": 728.08,
+      "score": 91,
+      "detail": "BUY",
+      "currentPrice": 26.33,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PLNT",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 55.88,
+      "spyEntry": 728.08,
+      "score": 87,
+      "detail": "BUY",
+      "currentPrice": 55.88,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PENG",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 43.8,
+      "spyEntry": 728.08,
+      "score": 87,
+      "detail": "BUY",
+      "currentPrice": 43.8,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "ROOT",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 42.41,
+      "spyEntry": 728.08,
+      "score": 86,
+      "detail": "BUY",
+      "currentPrice": 42.41,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "SNEX",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 37.12,
+      "spyEntry": 728.08,
+      "score": 85,
+      "detail": "BUY",
+      "currentPrice": 37.12,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "RDDT",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 97.39,
+      "spyEntry": 728.08,
+      "score": 82,
+      "detail": "BUY",
+      "currentPrice": 97.39,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "NXT",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 74.11,
+      "spyEntry": 728.08,
+      "score": 80,
+      "detail": "BUY",
+      "currentPrice": 74.11,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PATH",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 10.44,
+      "spyEntry": 728.08,
+      "score": 79,
+      "detail": "ACCUMULATE",
+      "currentPrice": 10.44,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "ONDS",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 4.34,
+      "spyEntry": 728.08,
+      "score": 78,
+      "detail": "BUY",
+      "currentPrice": 4.34,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PDYN",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 3.22,
+      "spyEntry": 728.08,
+      "score": 78,
+      "detail": "BUY",
+      "currentPrice": 3.22,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PODD",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 133.11,
+      "spyEntry": 728.08,
+      "score": 76,
+      "detail": "ACCUMULATE",
+      "currentPrice": 133.11,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "RH",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 97.87,
+      "spyEntry": 728.08,
+      "score": 71,
+      "detail": "BUY",
+      "currentPrice": 97.87,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PEGA",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 29.25,
+      "spyEntry": 728.08,
+      "score": 71,
+      "detail": "BUY",
+      "currentPrice": 29.25,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PZZA",
+      "signalType": "value",
+      "entryDate": "2026-12-06",
+      "entryPrice": 18.835,
+      "spyEntry": 728.08,
+      "score": 57,
+      "detail": "ACCUMULATE",
+      "currentPrice": 18.835,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PDYN",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 3.22,
+      "spyEntry": 728.08,
+      "score": 47.4,
+      "detail": "2 signals",
+      "currentPrice": 3.22,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "OBX",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 17.79,
+      "spyEntry": 728.08,
+      "score": 29.9,
+      "detail": "1 signals",
+      "currentPrice": 17.79,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PSIX",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 36.79,
+      "spyEntry": 728.08,
+      "score": 29.5,
+      "detail": "1 signals",
+      "currentPrice": 36.79,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "OPXS",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 8.05,
+      "spyEntry": 728.08,
+      "score": 29.3,
+      "detail": "1 signals",
+      "currentPrice": 8.05,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PLAB",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 26.33,
+      "spyEntry": 728.08,
+      "score": 29.1,
+      "detail": "1 signals",
+      "currentPrice": 26.33,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "NTWK",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 4.26,
+      "spyEntry": 728.08,
+      "score": 29.1,
+      "detail": "1 signals",
+      "currentPrice": 4.26,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "NRDS",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 7.88,
+      "spyEntry": 728.08,
+      "score": 29.1,
+      "detail": "1 signals",
+      "currentPrice": 7.88,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "NEPH",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 3.17,
+      "spyEntry": 728.08,
+      "score": 28.9,
+      "detail": "1 signals",
+      "currentPrice": 3.17,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "NATR",
+      "signalType": "radar",
+      "entryDate": "2026-12-06",
+      "entryPrice": 10.34,
+      "spyEntry": 728.08,
+      "score": 28.7,
+      "detail": "1 signals",
+      "currentPrice": 10.34,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "TTC",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 108.41,
+      "spyEntry": 728.08,
+      "score": 75.0,
+      "detail": "7 signals",
+      "currentPrice": 108.41,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "ACN",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 256.63,
+      "spyEntry": 728.08,
+      "score": 75.0,
+      "detail": "6 signals",
+      "currentPrice": 256.63,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "GEO",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 34.25,
+      "spyEntry": 728.08,
+      "score": 75.0,
+      "detail": "6 signals",
+      "currentPrice": 34.25,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "DLTR",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 152.82,
+      "spyEntry": 728.08,
+      "score": 75.0,
+      "detail": "6 signals",
+      "currentPrice": 152.82,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "LIN",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 528.92,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "6 signals",
+      "currentPrice": 528.92,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "PBHC",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 17.82,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "6 signals",
+      "currentPrice": 17.82,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "TMO",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 705.92,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 705.92,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "INTA",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 47.69,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 47.69,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "KOD",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 119.03,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 119.03,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "COTY",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 4.47,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 4.47,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "A",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 184.37,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 184.37,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "TRV",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 407.72,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 407.72,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "AMRX",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 22.99,
+      "spyEntry": 728.08,
+      "score": 69.0,
+      "detail": "5 signals",
+      "currentPrice": 22.99,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "III",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 6.53,
+      "spyEntry": 728.08,
+      "score": 65.0,
+      "detail": "5 signals",
+      "currentPrice": 6.53,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "RLJ",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 13.29,
+      "spyEntry": 728.08,
+      "score": 65.0,
+      "detail": "5 signals",
+      "currentPrice": 13.29,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "CHYM",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 35.24,
+      "spyEntry": 728.08,
+      "score": 65.0,
+      "detail": "5 signals",
+      "currentPrice": 35.24,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
+    },
+    {
+      "ticker": "TGT",
+      "signalType": "earlymover",
+      "entryDate": "2026-12-06",
+      "entryPrice": 176.84,
+      "spyEntry": 728.08,
+      "score": 65.0,
+      "detail": "5 signals",
+      "currentPrice": 176.84,
+      "currentDate": "2026-12-04",
+      "returnPct": 0.0,
+      "horizons": {}
     }
   ],
   "stats": {
@@ -69990,11 +70679,11 @@
         "avgSpy": 0.85
       },
       "90": {
-        "count": 744,
-        "beatRate": 34.5,
-        "avgExcess": -1.46,
-        "avgReturn": -3.7,
-        "avgSpy": -2.24
+        "count": 764,
+        "beatRate": 34.4,
+        "avgExcess": -1.57,
+        "avgReturn": -3.9,
+        "avgSpy": -2.33
       }
     },
     "radar": {
@@ -70013,11 +70702,11 @@
         "avgSpy": 0.1
       },
       "90": {
-        "count": 285,
-        "beatRate": 47.4,
-        "avgExcess": -2.39,
-        "avgReturn": -5.94,
-        "avgSpy": -3.55
+        "count": 288,
+        "beatRate": 47.2,
+        "avgExcess": -2.46,
+        "avgReturn": -6.03,
+        "avgSpy": -3.57
       }
     },
     "earlymover": {
@@ -70036,46 +70725,43 @@
         "avgSpy": 0.18
       },
       "90": {
-        "count": 558,
-        "beatRate": 48.6,
-        "avgExcess": -1.56,
+        "count": 561,
+        "beatRate": 48.5,
+        "avgExcess": -1.55,
         "avgReturn": -5.72,
-        "avgSpy": -4.16
+        "avgSpy": -4.17
       }
     }
   },
   "_meta": {
     "activeKeys": [
       "ABNB|earlymover",
-      "AMZN|earlymover",
+      "ACN|earlymover",
+      "AMRX|earlymover",
       "ANET|earlymover",
-      "AOUT|earlymover",
-      "APH|earlymover",
       "ATCH|radar",
       "ATCH|value",
       "ATLO|radar",
-      "BBY|earlymover",
+      "A|earlymover",
       "BMEZ|earlymover",
       "BPRN|radar",
       "BW|value",
       "BYRN|radar",
       "BYRN|value",
-      "CBLL|earlymover",
+      "CHYM|earlymover",
+      "COTY|earlymover",
       "CRVL|earlymover",
       "CRWD|earlymover",
       "CTVA|radar",
       "CTVA|value",
       "CZFS|radar",
-      "DWSN|radar",
+      "DLTR|earlymover",
       "DWSN|value",
-      "ELA|radar",
-      "ELA|value",
-      "ELF|earlymover",
-      "EXPD|earlymover",
       "FCCO|radar",
       "FCPT|radar",
       "FMBH|radar",
       "FROG|earlymover",
+      "GEO|earlymover",
       "GILT|radar",
       "GILT|value",
       "GRX|radar",
@@ -70083,67 +70769,84 @@
       "IDN|value",
       "IDR|radar",
       "IDR|value",
-      "INOD|radar",
+      "III|earlymover",
       "INOD|value",
+      "INTA|earlymover",
+      "KOD|earlymover",
       "KYMR|radar",
       "LIND|earlymover",
-      "MA|earlymover",
+      "LIN|earlymover",
       "MMM|earlymover",
       "MRNA|earlymover",
       "MXF|radar",
+      "NATR|radar",
       "NBBK|radar",
-      "NET|earlymover",
-      "OKTA|earlymover",
+      "NEPH|radar",
+      "NRDS|radar",
+      "NTWK|radar",
+      "NXT|value",
+      "OBX|radar",
+      "OBX|value",
+      "ONDS|value",
       "ONEN|radar",
       "ONEN|value",
+      "OPXS|radar",
+      "OPXS|value",
       "OSS|value",
       "OVLY|radar",
+      "PATH|value",
+      "PBHC|earlymover",
+      "PDYN|radar",
+      "PDYN|value",
+      "PEGA|value",
+      "PENG|value",
       "PFIS|radar",
+      "PLAB|radar",
+      "PLAB|value",
+      "PLNT|value",
       "PLX|earlymover",
+      "PODD|value",
+      "PSIX|radar",
+      "PSIX|value",
       "PUBM|earlymover",
+      "PZZA|value",
+      "RDDT|value",
       "RELY|radar",
+      "RH|value",
+      "RLJ|earlymover",
       "ROLR|radar",
       "ROLR|value",
-      "RPD|earlymover",
-      "RXO|earlymover",
+      "ROOT|value",
       "SLQT|radar",
       "SLQT|value",
-      "STRL|radar",
+      "SNEX|value",
       "STRL|value",
-      "TGTX|earlymover",
+      "TGT|earlymover",
+      "TMO|earlymover",
       "TOON|radar",
       "TOON|value",
       "TOUR|radar",
       "TOUR|value",
-      "TRAK|radar",
-      "TRAK|value",
-      "TRGP|earlymover",
-      "TRNS|earlymover",
+      "TRV|earlymover",
       "TSSI|radar",
       "TSSI|value",
+      "TTC|earlymover",
       "TZOO|radar",
       "TZOO|value",
       "UNP|earlymover",
       "UPST|value",
       "UPWK|radar",
       "UPWK|value",
-      "VCTR|earlymover",
-      "VCYT|radar",
       "VCYT|value",
       "VITL|radar",
       "VITL|value",
-      "VSTS|earlymover",
       "V|earlymover",
       "WDC|radar",
       "WDC|value",
       "WDH|radar",
       "WDH|value",
-      "XOMAO|radar",
       "XOMAO|value",
       "XOMAP|value",
-      "XRN|radar",
-      "XTNT|radar",
-      "XTNT|value",
       "YUMC|radar"
     ]
   }
