@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:00:35.858350+00:00",
+  "generatedAt": "2026-12-07T13:04:19.516460+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -351,6 +351,36 @@
       "type": "Purchase",
       "shares": 100.0,
       "pricePerShare": 5.87,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "UXIN",
+      "issuerName": "Uxin Ltd",
+      "insiderName": "Dai Kun",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 4449.0,
+      "pricePerShare": 0.8575,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "GRAB",
+      "issuerName": "Grab Holdings Ltd",
+      "insiderName": "TISHMAN STEVEN",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 36000.0,
+      "pricePerShare": 2.785,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "BHVN",
+      "issuerName": "Biohaven Ltd.",
+      "insiderName": "Yetimoglu John",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 199827.0,
+      "pricePerShare": 14.2368,
       "transactionDate": "2026-12-04"
     },
     {
@@ -1611,6 +1641,36 @@
       "type": "Purchase",
       "shares": 2200.0,
       "pricePerShare": 5.7672,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "GLBE",
+      "issuerName": "Global-E Online Ltd.",
+      "insiderName": "Tamari Shahar",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 24999.0,
+      "pricePerShare": 37.1502,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "NTRP",
+      "issuerName": "NextTrip, Inc.",
+      "insiderName": "Jiang David T",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 384666.0,
+      "pricePerShare": 1.01,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "GDEV",
+      "issuerName": "GDEV Inc.",
+      "insiderName": "Sheppard Andrew Jeremy",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 8418.0,
+      "pricePerShare": 7.51,
       "transactionDate": "2026-12-03"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 7000.0,
       "pricePerShare": 29.6612,
       "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 946.0,
-      "pricePerShare": 657.73,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 82.0,
-      "pricePerShare": 657.73,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 57.0,
-      "pricePerShare": 657.73,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 82.0,
-      "pricePerShare": 657.73,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 408.0,
-      "pricePerShare": 657.73,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "NBIS",
-      "issuerName": "Nebius Group N.V.",
-      "insiderName": "Boroditsky Marc",
-      "title": "Chief Revenue Officer",
-      "type": "Sale",
-      "shares": 5000.0,
-      "pricePerShare": 209.26,
-      "transactionDate": "2026-09-14"
     }
   ],
   "byTicker": {
@@ -30992,6 +30992,151 @@
           "shares": 4260.0,
           "pricePerShare": 8.52,
           "transactionDate": "2026-09-17"
+        }
+      ]
+    },
+    "UXIN": {
+      "issuerName": "Uxin Ltd",
+      "trades": [
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 4449.0,
+          "pricePerShare": 0.8575,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 3100.0,
+          "pricePerShare": 0.8541,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 5900.0,
+          "pricePerShare": 0.8323,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 8382.0,
+          "pricePerShare": 0.7526,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 2200.0,
+          "pricePerShare": 0.7425,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 5700.0,
+          "pricePerShare": 0.707,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Li Bin (William)",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 104931794.0,
+          "pricePerShare": 0.0095,
+          "transactionDate": "2026-09-23"
+        }
+      ]
+    },
+    "GRAB": {
+      "issuerName": "Grab Holdings Ltd",
+      "trades": [
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "TISHMAN STEVEN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 36000.0,
+          "pricePerShare": 2.785,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "Hungate Alexander Charles",
+          "title": "Director, President and COO",
+          "type": "Purchase",
+          "shares": 299571.0,
+          "pricePerShare": 2.8936,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "Tan Anthony Ping Yeow",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 10350000.0,
+          "pricePerShare": 2.8866,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "Kandal Philipp Wolfgang Josef",
+          "title": "Chief Product Officer",
+          "type": "Sale",
+          "shares": 30000.0,
+          "pricePerShare": 3.08,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "Oey Peter Henry",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 50000.0,
+          "pricePerShare": 2.9038,
+          "transactionDate": "2026-09-15"
+        }
+      ]
+    },
+    "BHVN": {
+      "issuerName": "Biohaven Ltd.",
+      "trades": [
+        {
+          "ticker": "BHVN",
+          "issuerName": "Biohaven Ltd.",
+          "insiderName": "Yetimoglu John",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 199827.0,
+          "pricePerShare": 14.2368,
+          "transactionDate": "2026-12-04"
         }
       ]
     },
@@ -32102,71 +32247,6 @@
           "shares": 7300.0,
           "pricePerShare": 2.74,
           "transactionDate": "2026-09-14"
-        }
-      ]
-    },
-    "UXIN": {
-      "issuerName": "Uxin Ltd",
-      "trades": [
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 3100.0,
-          "pricePerShare": 0.8541,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 5900.0,
-          "pricePerShare": 0.8323,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 8382.0,
-          "pricePerShare": 0.7526,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 2200.0,
-          "pricePerShare": 0.7425,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 5700.0,
-          "pricePerShare": 0.707,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Li Bin (William)",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 104931794.0,
-          "pricePerShare": 0.0095,
-          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -36045,6 +36125,151 @@
         }
       ]
     },
+    "GLBE": {
+      "issuerName": "Global-E Online Ltd.",
+      "trades": [
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Tamari Shahar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 24999.0,
+          "pricePerShare": 37.1502,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Schlachet Amir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 24999.0,
+          "pricePerShare": 37.8055,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Debbi Nir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8332.0,
+          "pricePerShare": 37.8576,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Koren Ofer",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 40.4186,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Koren Ofer",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 42.0366,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Debbi Nir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 12272.0,
+          "pricePerShare": 39.5565,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Schlachet Amir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 12143.0,
+          "pricePerShare": 38.282,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Schlachet Amir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 12856.0,
+          "pricePerShare": 37.3848,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Debbi Nir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8332.0,
+          "pricePerShare": 36.8891,
+          "transactionDate": "2026-09-16"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Koren Ofer",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 300.0,
+          "pricePerShare": 38.0,
+          "transactionDate": "2026-09-14"
+        }
+      ]
+    },
+    "NTRP": {
+      "issuerName": "NextTrip, Inc.",
+      "trades": [
+        {
+          "ticker": "NTRP",
+          "issuerName": "NextTrip, Inc.",
+          "insiderName": "Jiang David T",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 384666.0,
+          "pricePerShare": 1.01,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "NTRP",
+          "issuerName": "NextTrip, Inc.",
+          "insiderName": "Kaplan Andrew Jay",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 52910.0,
+          "pricePerShare": 1.89,
+          "transactionDate": "2026-09-17"
+        }
+      ]
+    },
+    "GDEV": {
+      "issuerName": "GDEV Inc.",
+      "trades": [
+        {
+          "ticker": "GDEV",
+          "issuerName": "GDEV Inc.",
+          "insiderName": "Sheppard Andrew Jeremy",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 8418.0,
+          "pricePerShare": 7.51,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
     "COSM": {
       "issuerName": "Cosmos Health Inc.",
       "trades": [
@@ -38202,101 +38427,6 @@
           "shares": 5000.0,
           "pricePerShare": 11.87,
           "transactionDate": "2026-12-02"
-        }
-      ]
-    },
-    "GLBE": {
-      "issuerName": "Global-E Online Ltd.",
-      "trades": [
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Schlachet Amir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 24999.0,
-          "pricePerShare": 37.8055,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8332.0,
-          "pricePerShare": 37.8576,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Koren Ofer",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 25000.0,
-          "pricePerShare": 40.4186,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Koren Ofer",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 25000.0,
-          "pricePerShare": 42.0366,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 12272.0,
-          "pricePerShare": 39.5565,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Schlachet Amir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 12143.0,
-          "pricePerShare": 38.282,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Schlachet Amir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 12856.0,
-          "pricePerShare": 37.3848,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8332.0,
-          "pricePerShare": 36.8891,
-          "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Koren Ofer",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 300.0,
-          "pricePerShare": 38.0,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -44352,16 +44482,6 @@
           "shares": 8306.0,
           "pricePerShare": 100.0,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "NBIS",
-          "issuerName": "Nebius Group N.V.",
-          "insiderName": "Boroditsky Marc",
-          "title": "Chief Revenue Officer",
-          "type": "Sale",
-          "shares": 5000.0,
-          "pricePerShare": 209.26,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -47592,56 +47712,6 @@
           "shares": 20000.0,
           "pricePerShare": 675.2278,
           "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 946.0,
-          "pricePerShare": 657.73,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 82.0,
-          "pricePerShare": 657.73,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 57.0,
-          "pricePerShare": 657.73,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 82.0,
-          "pricePerShare": 657.73,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 408.0,
-          "pricePerShare": 657.73,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -56400,51 +56470,6 @@
         }
       ]
     },
-    "GRAB": {
-      "issuerName": "Grab Holdings Ltd",
-      "trades": [
-        {
-          "ticker": "GRAB",
-          "issuerName": "Grab Holdings Ltd",
-          "insiderName": "Hungate Alexander Charles",
-          "title": "Director, President and COO",
-          "type": "Purchase",
-          "shares": 299571.0,
-          "pricePerShare": 2.8936,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "GRAB",
-          "issuerName": "Grab Holdings Ltd",
-          "insiderName": "Tan Anthony Ping Yeow",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 10350000.0,
-          "pricePerShare": 2.8866,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "GRAB",
-          "issuerName": "Grab Holdings Ltd",
-          "insiderName": "Kandal Philipp Wolfgang Josef",
-          "title": "Chief Product Officer",
-          "type": "Sale",
-          "shares": 30000.0,
-          "pricePerShare": 3.08,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "GRAB",
-          "issuerName": "Grab Holdings Ltd",
-          "insiderName": "Oey Peter Henry",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 50000.0,
-          "pricePerShare": 2.9038,
-          "transactionDate": "2026-09-15"
-        }
-      ]
-    },
     "EU": {
       "issuerName": "enCore Energy Corp.",
       "trades": [
@@ -59451,21 +59476,6 @@
           "type": "Purchase",
           "shares": 6080047.0,
           "pricePerShare": 1.15,
-          "transactionDate": "2026-09-17"
-        }
-      ]
-    },
-    "NTRP": {
-      "issuerName": "NextTrip, Inc.",
-      "trades": [
-        {
-          "ticker": "NTRP",
-          "issuerName": "NextTrip, Inc.",
-          "insiderName": "Kaplan Andrew Jay",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 52910.0,
-          "pricePerShare": 1.89,
           "transactionDate": "2026-09-17"
         }
       ]
@@ -70164,6 +70174,10 @@
       "0001104659-26-134906",
       "0001104659-26-134911",
       "0001104659-26-134989",
+      "0001104659-26-135005",
+      "0001104659-26-135018",
+      "0001104659-26-135026",
+      "0001104659-26-135027",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -77070,6 +77084,9 @@
       "0001193125-26-488829",
       "0001193125-26-488831",
       "0001193125-26-488844",
+      "0001193125-26-488914",
+      "0001193125-26-488916",
+      "0001193125-26-488932",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -77106,6 +77123,7 @@
       "0001198444-26-000010",
       "0001198872-26-000009",
       "0001199297-26-000006",
+      "0001199552-26-000004",
       "0001199696-26-000006",
       "0001199835-26-000310",
       "0001199835-26-000312",
@@ -79314,6 +79332,8 @@
       "0001213900-26-127003",
       "0001213900-26-127014",
       "0001213900-26-127020",
+      "0001213900-26-127036",
+      "0001213900-26-127049",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -83251,6 +83271,8 @@
       "0001493152-26-055470",
       "0001493152-26-055481",
       "0001493152-26-055501",
+      "0001493152-26-055505",
+      "0001493152-26-055512",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -99526,6 +99548,7 @@
       "0002150331-26-000002",
       "0002150446-26-000001",
       "0002150456-26-000004",
+      "0002150506-26-000005",
       "0002150553-26-000005",
       "0002150553-26-000007",
       "0002150553-26-000009",
