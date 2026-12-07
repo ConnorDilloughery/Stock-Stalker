@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:05:03.692986+00:00",
+  "generatedAt": "2026-12-07T23:03:01.147727+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -21,6 +21,26 @@
       "type": "Purchase",
       "shares": 2338.0,
       "pricePerShare": 40.04,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "FRST",
+      "issuerName": "Primis Financial Corp.",
+      "insiderName": "Saunders Jason Brock",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 13.12,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "OFIX",
+      "issuerName": "Orthofix Medical Inc.",
+      "insiderName": "Juniper Investment Company, LLC",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 315000.0,
+      "pricePerShare": 6.3191,
       "transactionDate": "2026-12-07"
     },
     {
@@ -981,6 +1001,86 @@
       "type": "Sale",
       "shares": 5000.0,
       "pricePerShare": 36.05,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "CFND",
+      "issuerName": "C1 Fund Inc.",
+      "insiderName": "Reed Scott A.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 1.54,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "CFND",
+      "issuerName": "C1 Fund Inc.",
+      "insiderName": "Reed Scott A.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 30000.0,
+      "pricePerShare": 1.55,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "RBRK",
+      "issuerName": "Rubrik, Inc.",
+      "insiderName": "Mhatre Ravi",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 2117.0,
+      "pricePerShare": 119.87,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "RBRK",
+      "issuerName": "Rubrik, Inc.",
+      "insiderName": "Mhatre Ravi",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 63.0,
+      "pricePerShare": 120.6,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "DXYZ",
+      "issuerName": "Destiny Tech100 Inc.",
+      "insiderName": "Saba Capital Management, L.P.",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 38705.0,
+      "pricePerShare": 25.55,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "PGNY",
+      "issuerName": "Progyny, Inc.",
+      "insiderName": "Swartz Allison",
+      "title": "EVP, GC",
+      "type": "Sale",
+      "shares": 458.0,
+      "pricePerShare": 36.98,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "PDX",
+      "issuerName": "PIMCO Dynamic Income Strategy Fund",
+      "insiderName": "Saba Capital Management, L.P.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 41042.0,
+      "pricePerShare": 20.36,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "INSW",
+      "issuerName": "International Seaways, Inc.",
+      "insiderName": "Zabrocky Lois K",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 25000.0,
+      "pricePerShare": 104.5152,
       "transactionDate": "2026-12-04"
     },
     {
@@ -2631,6 +2731,66 @@
       "type": "Sale",
       "shares": 46500.0,
       "pricePerShare": 9.6,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "PGNY",
+      "issuerName": "Progyny, Inc.",
+      "insiderName": "Anevski Peter",
+      "title": "Director, CHIEF EXECUTIVE OFFICER",
+      "type": "Sale",
+      "shares": 5139.0,
+      "pricePerShare": 36.9103,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "PGNY",
+      "issuerName": "Progyny, Inc.",
+      "insiderName": "Swartz Allison",
+      "title": "EVP, GC",
+      "type": "Sale",
+      "shares": 917.0,
+      "pricePerShare": 36.33,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "OFIX",
+      "issuerName": "Orthofix Medical Inc.",
+      "insiderName": "Juniper Investment Company, LLC",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 4000.0,
+      "pricePerShare": 5.9955,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "LMND",
+      "issuerName": "Lemonade, Inc.",
+      "insiderName": "Peters John Sheldon",
+      "title": "Chief Insurance Officer",
+      "type": "Sale",
+      "shares": 1160.0,
+      "pricePerShare": 39.37,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "LMND",
+      "issuerName": "Lemonade, Inc.",
+      "insiderName": "Prosor Maya",
+      "title": "Chief Business Officer",
+      "type": "Sale",
+      "shares": 1169.0,
+      "pricePerShare": 39.37,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "LMND",
+      "issuerName": "Lemonade, Inc.",
+      "insiderName": "BIXBY TIMOTHY E",
+      "title": "Chief Financial Officer",
+      "type": "Sale",
+      "shares": 2191.0,
+      "pricePerShare": 39.37,
       "transactionDate": "2026-12-03"
     },
     {
@@ -14091,6 +14251,16 @@
       "type": "Purchase",
       "shares": 200.0,
       "pricePerShare": 25.345,
+      "transactionDate": "2026-11-19"
+    },
+    {
+      "ticker": "VIRT",
+      "issuerName": "Virtu Financial, Inc.",
+      "insiderName": "Gambale Virginia",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 3500.0,
+      "pricePerShare": 59.0,
       "transactionDate": "2026-11-19"
     },
     {
@@ -29832,176 +30002,6 @@
       "shares": 1720.0,
       "pricePerShare": 235.99,
       "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2190.0,
-      "pricePerShare": 237.06,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1850.0,
-      "pricePerShare": 237.94,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 880.0,
-      "pricePerShare": 238.75,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HTFL",
-      "issuerName": "Heartflow, Inc.",
-      "insiderName": "Verghese Vikram",
-      "title": "Chief Financial Officer",
-      "type": "Sale",
-      "shares": 4593.0,
-      "pricePerShare": 50.2381,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "LARK",
-      "issuerName": "LANDMARK BANCORP INC",
-      "insiderName": "ALEXANDER PATRICK L",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 226.0,
-      "pricePerShare": 32.5,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Mecklenburg Gabriel M.I.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2800.0,
-      "pricePerShare": 88.9793,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Mecklenburg Gabriel M.I.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 11700.0,
-      "pricePerShare": 91.0924,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Mecklenburg Gabriel M.I.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 16540.0,
-      "pricePerShare": 91.9197,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Mecklenburg Gabriel M.I.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 56161.0,
-      "pricePerShare": 92.9957,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Mecklenburg Gabriel M.I.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 33501.0,
-      "pricePerShare": 94.0326,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HNGE",
-      "issuerName": "Hinge Health, Inc.",
-      "insiderName": "Mecklenburg Gabriel M.I.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 29298.0,
-      "pricePerShare": 94.7033,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HLT",
-      "issuerName": "Hilton Worldwide Holdings Inc.",
-      "insiderName": "Fuentes Laura",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 4396.0,
-      "pricePerShare": 309.803,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "HLT",
-      "issuerName": "Hilton Worldwide Holdings Inc.",
-      "insiderName": "Fuentes Laura",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 2893.0,
-      "pricePerShare": 309.825,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "GLOO",
-      "issuerName": "Gloo Holdings, Inc.",
-      "insiderName": "THRIVENT FINANCIAL FOR LUTHERANS",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 16000.0,
-      "pricePerShare": 3.5505,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "LITE",
-      "issuerName": "Lumentum Holdings Inc.",
-      "insiderName": "Wupen Yuen",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 500.0,
-      "pricePerShare": 862.14,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "STI",
-      "issuerName": "Solidion Technology Inc.",
-      "insiderName": "Tjon Karin-Joyce",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 5000.0,
-      "pricePerShare": 7.2,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "NTHI",
-      "issuerName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-      "insiderName": "Heshmatpour Amir F",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 15000.0,
-      "pricePerShare": 3.96,
-      "transactionDate": "2026-09-14"
     }
   ],
   "byTicker": {
@@ -30085,34 +30085,19 @@
         }
       ]
     },
-    "COSM": {
-      "issuerName": "Cosmos Health Inc.",
-      "trades": [
-        {
-          "ticker": "COSM",
-          "issuerName": "Cosmos Health Inc.",
-          "insiderName": "Siokas Grigorios",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 23841.0,
-          "pricePerShare": 3.02,
-          "transactionDate": "2026-12-04-05:00"
-        },
-        {
-          "ticker": "COSM",
-          "issuerName": "Cosmos Health Inc.",
-          "insiderName": "Siokas Grigorios",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 60219.0,
-          "pricePerShare": 2.74,
-          "transactionDate": "2026-12-02-05:00"
-        }
-      ]
-    },
     "FRST": {
       "issuerName": "Primis Financial Corp.",
       "trades": [
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.12,
+          "transactionDate": "2026-12-07"
+        },
         {
           "ticker": "FRST",
           "issuerName": "Primis Financial Corp.",
@@ -30142,6 +30127,56 @@
           "shares": 500.0,
           "pricePerShare": 13.47,
           "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "OFIX": {
+      "issuerName": "Orthofix Medical Inc.",
+      "trades": [
+        {
+          "ticker": "OFIX",
+          "issuerName": "Orthofix Medical Inc.",
+          "insiderName": "Juniper Investment Company, LLC",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 315000.0,
+          "pricePerShare": 6.3191,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "OFIX",
+          "issuerName": "Orthofix Medical Inc.",
+          "insiderName": "Juniper Investment Company, LLC",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 4000.0,
+          "pricePerShare": 5.9955,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "COSM": {
+      "issuerName": "Cosmos Health Inc.",
+      "trades": [
+        {
+          "ticker": "COSM",
+          "issuerName": "Cosmos Health Inc.",
+          "insiderName": "Siokas Grigorios",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 23841.0,
+          "pricePerShare": 3.02,
+          "transactionDate": "2026-12-04-05:00"
+        },
+        {
+          "ticker": "COSM",
+          "issuerName": "Cosmos Health Inc.",
+          "insiderName": "Siokas Grigorios",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 60219.0,
+          "pricePerShare": 2.74,
+          "transactionDate": "2026-12-02-05:00"
         }
       ]
     },
@@ -30527,16 +30562,6 @@
           "shares": 5000.0,
           "pricePerShare": 3.3618,
           "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "NTHI",
-          "issuerName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-          "insiderName": "Heshmatpour Amir F",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 15000.0,
-          "pricePerShare": 3.96,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -32697,6 +32722,366 @@
           "shares": 5000.0,
           "pricePerShare": 36.05,
           "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "CFND": {
+      "issuerName": "C1 Fund Inc.",
+      "trades": [
+        {
+          "ticker": "CFND",
+          "issuerName": "C1 Fund Inc.",
+          "insiderName": "Reed Scott A.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 1.54,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "CFND",
+          "issuerName": "C1 Fund Inc.",
+          "insiderName": "Reed Scott A.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 30000.0,
+          "pricePerShare": 1.55,
+          "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "RBRK": {
+      "issuerName": "Rubrik, Inc.",
+      "trades": [
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Mhatre Ravi",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2117.0,
+          "pricePerShare": 119.87,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Mhatre Ravi",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 63.0,
+          "pricePerShare": 120.6,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 200.0,
+          "pricePerShare": 102.05,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 200.0,
+          "pricePerShare": 103.86,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 300.0,
+          "pricePerShare": 105.98,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2728.0,
+          "pricePerShare": 107.42,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2572.0,
+          "pricePerShare": 108.05,
+          "transactionDate": "2026-09-17"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1100.0,
+          "pricePerShare": 99.08,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 586.0,
+          "pricePerShare": 100.2,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1214.0,
+          "pricePerShare": 101.47,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 700.0,
+          "pricePerShare": 102.72,
+          "transactionDate": "2026-09-15"
+        },
+        {
+          "ticker": "RBRK",
+          "issuerName": "Rubrik, Inc.",
+          "insiderName": "Choudary Kiran Kumar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 400.0,
+          "pricePerShare": 103.48,
+          "transactionDate": "2026-09-15"
+        }
+      ]
+    },
+    "DXYZ": {
+      "issuerName": "Destiny Tech100 Inc.",
+      "trades": [
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 38705.0,
+          "pricePerShare": 25.55,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 133535.0,
+          "pricePerShare": 26.25,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 97822.0,
+          "pricePerShare": 25.84,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 71638.0,
+          "pricePerShare": 25.98,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 7067.0,
+          "pricePerShare": 24.62,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 700.0,
+          "pricePerShare": 24.02,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "DXYZ",
+          "issuerName": "Destiny Tech100 Inc.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 169040.0,
+          "pricePerShare": 23.35,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "PGNY": {
+      "issuerName": "Progyny, Inc.",
+      "trades": [
+        {
+          "ticker": "PGNY",
+          "issuerName": "Progyny, Inc.",
+          "insiderName": "Swartz Allison",
+          "title": "EVP, GC",
+          "type": "Sale",
+          "shares": 458.0,
+          "pricePerShare": 36.98,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "PGNY",
+          "issuerName": "Progyny, Inc.",
+          "insiderName": "Anevski Peter",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 5139.0,
+          "pricePerShare": 36.9103,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "PGNY",
+          "issuerName": "Progyny, Inc.",
+          "insiderName": "Swartz Allison",
+          "title": "EVP, GC",
+          "type": "Sale",
+          "shares": 917.0,
+          "pricePerShare": 36.33,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "PDX": {
+      "issuerName": "PIMCO Dynamic Income Strategy Fund",
+      "trades": [
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 41042.0,
+          "pricePerShare": 20.36,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 49088.0,
+          "pricePerShare": 20.43,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 53380.0,
+          "pricePerShare": 20.39,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 73545.0,
+          "pricePerShare": 20.28,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 63009.0,
+          "pricePerShare": 20.34,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 27296.0,
+          "pricePerShare": 20.31,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 19692.0,
+          "pricePerShare": 20.66,
+          "transactionDate": "2026-09-16"
+        }
+      ]
+    },
+    "INSW": {
+      "issuerName": "International Seaways, Inc.",
+      "trades": [
+        {
+          "ticker": "INSW",
+          "issuerName": "International Seaways, Inc.",
+          "insiderName": "Zabrocky Lois K",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 104.5152,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "INSW",
+          "issuerName": "International Seaways, Inc.",
+          "insiderName": "Zabrocky Lois K",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 108.0061,
+          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -36737,36 +37122,6 @@
           "shares": 1720.0,
           "pricePerShare": 235.99,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2190.0,
-          "pricePerShare": 237.06,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1850.0,
-          "pricePerShare": 237.94,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 880.0,
-          "pricePerShare": 238.75,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -36782,136 +37137,6 @@
           "shares": 500000.0,
           "pricePerShare": 4.6,
           "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "DXYZ": {
-      "issuerName": "Destiny Tech100 Inc.",
-      "trades": [
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 133535.0,
-          "pricePerShare": 26.25,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 97822.0,
-          "pricePerShare": 25.84,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 71638.0,
-          "pricePerShare": 25.98,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 7067.0,
-          "pricePerShare": 24.62,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 700.0,
-          "pricePerShare": 24.02,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 169040.0,
-          "pricePerShare": 23.35,
-          "transactionDate": "2026-11-25"
-        }
-      ]
-    },
-    "PDX": {
-      "issuerName": "PIMCO Dynamic Income Strategy Fund",
-      "trades": [
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 49088.0,
-          "pricePerShare": 20.43,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 53380.0,
-          "pricePerShare": 20.39,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 73545.0,
-          "pricePerShare": 20.28,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 63009.0,
-          "pricePerShare": 20.34,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 27296.0,
-          "pricePerShare": 20.31,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 19692.0,
-          "pricePerShare": 20.66,
-          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -38111,6 +38336,41 @@
           "type": "Sale",
           "shares": 46500.0,
           "pricePerShare": 9.6,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "LMND": {
+      "issuerName": "Lemonade, Inc.",
+      "trades": [
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "Peters John Sheldon",
+          "title": "Chief Insurance Officer",
+          "type": "Sale",
+          "shares": 1160.0,
+          "pricePerShare": 39.37,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "Prosor Maya",
+          "title": "Chief Business Officer",
+          "type": "Sale",
+          "shares": 1169.0,
+          "pricePerShare": 39.37,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "BIXBY TIMOTHY E",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 2191.0,
+          "pricePerShare": 39.37,
           "transactionDate": "2026-12-03"
         }
       ]
@@ -45732,16 +45992,6 @@
           "shares": 400.0,
           "pricePerShare": 32.9206,
           "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "LARK",
-          "issuerName": "LANDMARK BANCORP INC",
-          "insiderName": "ALEXANDER PATRICK L",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 226.0,
-          "pricePerShare": 32.5,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -52590,6 +52840,21 @@
         }
       ]
     },
+    "VIRT": {
+      "issuerName": "Virtu Financial, Inc.",
+      "trades": [
+        {
+          "ticker": "VIRT",
+          "issuerName": "Virtu Financial, Inc.",
+          "insiderName": "Gambale Virginia",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3500.0,
+          "pricePerShare": 59.0,
+          "transactionDate": "2026-11-19"
+        }
+      ]
+    },
     "SBH": {
       "issuerName": "Sally Beauty Holdings, Inc.",
       "trades": [
@@ -52942,16 +53207,6 @@
           "shares": 500.0,
           "pricePerShare": 841.51,
           "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "LITE",
-          "issuerName": "Lumentum Holdings Inc.",
-          "insiderName": "Wupen Yuen",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 500.0,
-          "pricePerShare": 862.14,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -58407,16 +58662,6 @@
           "shares": 668.0,
           "pricePerShare": 50.012,
           "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "HTFL",
-          "issuerName": "Heartflow, Inc.",
-          "insiderName": "Verghese Vikram",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 4593.0,
-          "pricePerShare": 50.2381,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -59381,111 +59626,6 @@
           "type": "Sale",
           "shares": 9857.0,
           "pricePerShare": 32.26,
-          "transactionDate": "2026-09-15"
-        }
-      ]
-    },
-    "RBRK": {
-      "issuerName": "Rubrik, Inc.",
-      "trades": [
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 200.0,
-          "pricePerShare": 102.05,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 200.0,
-          "pricePerShare": 103.86,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 300.0,
-          "pricePerShare": 105.98,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2728.0,
-          "pricePerShare": 107.42,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2572.0,
-          "pricePerShare": 108.05,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1100.0,
-          "pricePerShare": 99.08,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 586.0,
-          "pricePerShare": 100.2,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1214.0,
-          "pricePerShare": 101.47,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 700.0,
-          "pricePerShare": 102.72,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "RBRK",
-          "issuerName": "Rubrik, Inc.",
-          "insiderName": "Choudary Kiran Kumar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 400.0,
-          "pricePerShare": 103.48,
           "transactionDate": "2026-09-15"
         }
       ]
@@ -61577,16 +61717,6 @@
           "shares": 25000.0,
           "pricePerShare": 3.4493,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "GLOO",
-          "issuerName": "Gloo Holdings, Inc.",
-          "insiderName": "THRIVENT FINANCIAL FOR LUTHERANS",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 16000.0,
-          "pricePerShare": 3.5505,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -61941,21 +62071,6 @@
           "type": "Sale",
           "shares": 1900.0,
           "pricePerShare": 114.39,
-          "transactionDate": "2026-09-15"
-        }
-      ]
-    },
-    "INSW": {
-      "issuerName": "International Seaways, Inc.",
-      "trades": [
-        {
-          "ticker": "INSW",
-          "issuerName": "International Seaways, Inc.",
-          "insiderName": "Zabrocky Lois K",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 108.0061,
           "transactionDate": "2026-09-15"
         }
       ]
@@ -63836,111 +63951,6 @@
           "type": "Sale",
           "shares": 3942.0,
           "pricePerShare": 500.783,
-          "transactionDate": "2026-09-14"
-        }
-      ]
-    },
-    "HNGE": {
-      "issuerName": "Hinge Health, Inc.",
-      "trades": [
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Mecklenburg Gabriel M.I.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2800.0,
-          "pricePerShare": 88.9793,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Mecklenburg Gabriel M.I.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 11700.0,
-          "pricePerShare": 91.0924,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Mecklenburg Gabriel M.I.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 16540.0,
-          "pricePerShare": 91.9197,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Mecklenburg Gabriel M.I.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 56161.0,
-          "pricePerShare": 92.9957,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Mecklenburg Gabriel M.I.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 33501.0,
-          "pricePerShare": 94.0326,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "HNGE",
-          "issuerName": "Hinge Health, Inc.",
-          "insiderName": "Mecklenburg Gabriel M.I.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 29298.0,
-          "pricePerShare": 94.7033,
-          "transactionDate": "2026-09-14"
-        }
-      ]
-    },
-    "HLT": {
-      "issuerName": "Hilton Worldwide Holdings Inc.",
-      "trades": [
-        {
-          "ticker": "HLT",
-          "issuerName": "Hilton Worldwide Holdings Inc.",
-          "insiderName": "Fuentes Laura",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 4396.0,
-          "pricePerShare": 309.803,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "HLT",
-          "issuerName": "Hilton Worldwide Holdings Inc.",
-          "insiderName": "Fuentes Laura",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 2893.0,
-          "pricePerShare": 309.825,
-          "transactionDate": "2026-09-14"
-        }
-      ]
-    },
-    "STI": {
-      "issuerName": "Solidion Technology Inc.",
-      "trades": [
-        {
-          "ticker": "STI",
-          "issuerName": "Solidion Technology Inc.",
-          "insiderName": "Tjon Karin-Joyce",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 7.2,
           "transactionDate": "2026-09-14"
         }
       ]
@@ -68180,6 +68190,7 @@
       "0001005817-26-000118",
       "0001005817-26-000120",
       "0001006057-26-000008",
+      "0001007549-26-000012",
       "0001008343-26-000007",
       "0001008886-26-000216",
       "0001008886-26-000218",
@@ -68570,6 +68581,7 @@
       "0001066602-26-000023",
       "0001066602-26-000026",
       "0001069202-26-000089",
+      "0001069725-26-000014",
       "0001069878-26-000050",
       "0001069878-26-000054",
       "0001069878-26-000059",
@@ -70288,6 +70300,9 @@
       "0001104659-26-135204",
       "0001104659-26-135268",
       "0001104659-26-135277",
+      "0001104659-26-135295",
+      "0001104659-26-135305",
+      "0001104659-26-135307",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71820,6 +71835,7 @@
       "0001181945-26-000026",
       "0001182002-26-000006",
       "0001182002-26-000008",
+      "0001182313-26-000014",
       "0001182684-26-000020",
       "0001182944-26-000005",
       "0001182944-26-000006",
@@ -77338,6 +77354,7 @@
       "0001193125-26-489884",
       "0001193125-26-489885",
       "0001193125-26-489890",
+      "0001193125-26-489947",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79611,6 +79628,7 @@
       "0001213900-26-127333",
       "0001213900-26-127334",
       "0001213900-26-127337",
+      "0001213900-26-127378",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -80540,6 +80558,7 @@
       "0001231919-26-001663",
       "0001231919-26-001671",
       "0001232142-26-000008",
+      "0001232142-26-000013",
       "0001232602-26-000007",
       "0001232819-26-000003",
       "0001233171-26-000012",
@@ -80893,6 +80912,8 @@
       "0001296479-26-000014",
       "0001297755-26-000007",
       "0001298255-26-000015",
+      "0001298598-26-000012",
+      "0001298598-26-000014",
       "0001298709-26-000011",
       "0001298711-26-000009",
       "0001299130-26-000126",
@@ -81137,6 +81158,7 @@
       "0001364924-26-000226",
       "0001364954-26-000090",
       "0001365837-26-000014",
+      "0001366050-26-000014",
       "0001366268-26-000006",
       "0001366268-26-000011",
       "0001366334-26-000012",
@@ -81478,6 +81500,14 @@
       "0001398344-26-021446",
       "0001398344-26-021490",
       "0001398344-26-021524",
+      "0001398344-26-021540",
+      "0001398344-26-021542",
+      "0001398344-26-021544",
+      "0001398344-26-021545",
+      "0001398344-26-021548",
+      "0001398344-26-021549",
+      "0001398344-26-021552",
+      "0001398344-26-021553",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -81557,6 +81587,8 @@
       "0001413042-26-000753",
       "0001413042-26-000972",
       "0001413087-26-000007",
+      "0001414108-26-000017",
+      "0001414109-26-000022",
       "0001415666-26-000008",
       "0001416646-26-000002",
       "0001417341-26-000002",
@@ -82207,6 +82239,8 @@
       "0001437749-26-038813",
       "0001437749-26-038900",
       "0001437749-26-039017",
+      "0001437749-26-039079",
+      "0001437749-26-039080",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -82647,6 +82681,7 @@
       "0001454771-26-000002",
       "0001454771-26-000004",
       "0001455134-26-000016",
+      "0001455134-26-000027",
       "0001455465-26-000002",
       "0001455732-26-000003",
       "0001455831-26-000024",
@@ -82854,6 +82889,7 @@
       "0001486521-26-000009",
       "0001486806-26-000008",
       "0001487428-26-000001",
+      "0001487630-26-000025",
       "0001488151-26-000004",
       "0001489550-26-000003",
       "0001489550-26-000004",
@@ -83779,6 +83815,8 @@
       "0001510281-26-000509",
       "0001510281-26-000510",
       "0001510281-26-000511",
+      "0001510281-26-000512",
+      "0001510281-26-000513",
       "0001511110-26-000008",
       "0001511110-26-000010",
       "0001511110-26-000012",
@@ -83867,6 +83905,7 @@
       "0001525321-26-000010",
       "0001525358-26-000024",
       "0001525358-26-000025",
+      "0001525628-26-000012",
       "0001525982-26-000006",
       "0001526003-26-000003",
       "0001526378-26-000037",
@@ -84086,6 +84125,9 @@
       "0001536588-26-000036",
       "0001536588-26-000055",
       "0001536639-26-000004",
+      "0001537054-26-000035",
+      "0001537054-26-000037",
+      "0001537054-26-000039",
       "0001538263-26-000108",
       "0001538429-26-000008",
       "0001538595-26-000003",
@@ -84222,6 +84264,9 @@
       "0001551306-26-000152",
       "0001551306-26-000154",
       "0001551306-26-000191",
+      "0001551306-26-000193",
+      "0001551306-26-000195",
+      "0001551306-26-000197",
       "0001552781-26-000400",
       "0001552781-26-000403",
       "0001552781-26-000455",
@@ -86542,6 +86587,7 @@
       "0001666669-26-000009",
       "0001667211-26-000026",
       "0001667211-26-000034",
+      "0001667260-26-000013",
       "0001667422-26-000033",
       "0001667422-26-000036",
       "0001668161-26-000012",
@@ -86606,6 +86652,7 @@
       "0001678604-26-000020",
       "0001678725-26-000003",
       "0001679049-26-000161",
+      "0001679049-26-000173",
       "0001679624-26-000002",
       "0001679788-26-000089",
       "0001679788-26-000091",
@@ -87545,6 +87592,7 @@
       "0001775297-26-000013",
       "0001775596-26-000003",
       "0001775679-26-000013",
+      "0001775679-26-000021",
       "0001775877-26-000008",
       "0001776004-26-000003",
       "0001776095-26-000007",
@@ -87634,6 +87682,7 @@
       "0001782170-26-000081",
       "0001782435-26-000001",
       "0001782435-26-000003",
+      "0001783059-26-000022",
       "0001783108-26-000026",
       "0001783108-26-000028",
       "0001783108-26-000039",
@@ -87710,11 +87759,13 @@
       "0001792236-26-000002",
       "0001792380-26-000002",
       "0001792769-26-000008",
+      "0001792845-26-000022",
       "0001792910-26-000006",
       "0001793102-26-000005",
       "0001793102-26-000006",
       "0001793636-26-000005",
       "0001794002-26-000012",
+      "0001794034-26-000009",
       "0001794156-26-000026",
       "0001794156-26-000029",
       "0001794156-26-000036",
@@ -87773,6 +87824,7 @@
       "0001802482-26-000008",
       "0001803666-26-000010",
       "0001803794-26-000003",
+      "0001803925-26-000008",
       "0001804354-26-000006",
       "0001804532-26-000003",
       "0001804609-26-000007",
@@ -87865,6 +87917,7 @@
       "0001816171-26-000015",
       "0001816299-26-000019",
       "0001816299-26-000023",
+      "0001816299-26-000026",
       "0001816321-26-000003",
       "0001816387-26-000008",
       "0001816548-26-000026",
@@ -92643,6 +92696,7 @@
       "0001910573-26-000013",
       "0001911039-26-000004",
       "0001911066-26-000099",
+      "0001911109-26-000022",
       "0001911501-26-000006",
       "0001911537-26-000007",
       "0001911593-26-000005",
@@ -98994,6 +99048,7 @@
       "0002010445-26-000009",
       "0002011077-26-000005",
       "0002011118-26-000008",
+      "0002011118-26-000013",
       "0002011407-26-000015",
       "0002011525-26-000002",
       "0002011929-26-000010",
@@ -99130,6 +99185,7 @@
       "0002028403-26-000017",
       "0002028403-26-000018",
       "0002028403-26-000019",
+      "0002028611-26-000020",
       "0002028977-26-000015",
       "0002028977-26-000017",
       "0002029059-26-000010",
@@ -99638,6 +99694,8 @@
       "0002080126-26-000026",
       "0002080126-26-000028",
       "0002080157-26-000013",
+      "0002080406-26-000022",
+      "0002080407-26-000022",
       "0002080452-26-000011",
       "0002080452-26-000013",
       "0002080456-26-000007",
