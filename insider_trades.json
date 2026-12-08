@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:05:16.219687+00:00",
+  "generatedAt": "2026-12-08T21:03:36.563090+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -131,6 +131,16 @@
       "type": "Purchase",
       "shares": 500.0,
       "pricePerShare": 13.16,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "CWBC",
+      "issuerName": "Community West Bancshares",
+      "insiderName": "BARTLEIN ROBERT",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 2000.0,
+      "pricePerShare": 23.035,
       "transactionDate": "2026-12-08"
     },
     {
@@ -561,6 +571,26 @@
       "type": "Sale",
       "shares": 60000.0,
       "pricePerShare": 71.3509,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "OPAL",
+      "issuerName": "OPAL Fuels Inc.",
+      "insiderName": "Comora Mark S",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 28638.0,
+      "pricePerShare": 0.91,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "AME",
+      "issuerName": "AMETEK INC/",
+      "insiderName": "ZAPICO DAVID A",
+      "title": "Director, CHIEF EXECUTIVE OFFICER",
+      "type": "Sale",
+      "shares": 23000.0,
+      "pricePerShare": 235.7413,
       "transactionDate": "2026-12-07"
     },
     {
@@ -2161,6 +2191,46 @@
       "type": "Purchase",
       "shares": 24224.0,
       "pricePerShare": 20.6326,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "SMTC",
+      "issuerName": "SEMTECH CORP",
+      "insiderName": "HOU HONG Q",
+      "title": "Director, President and CEO",
+      "type": "Sale",
+      "shares": 2000.0,
+      "pricePerShare": 105.77,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "BZ",
+      "issuerName": "Kanzhun Ltd",
+      "insiderName": "Zhang Kylen Tao",
+      "title": "Director, President and CTO",
+      "type": "Sale",
+      "shares": 46000.0,
+      "pricePerShare": 6.9959,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "BN",
+      "issuerName": "Brookfield Corp Ltd.",
+      "insiderName": "MARKS HOWARD S",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 122391.0,
+      "pricePerShare": 43.21,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "WTRG",
+      "issuerName": "Essential Utilities, Inc.",
+      "insiderName": "Arnold Colleen",
+      "title": "President - Aqua",
+      "type": "Sale",
+      "shares": 247.0,
+      "pricePerShare": 47.67,
       "transactionDate": "2026-12-04"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 2100.0,
       "pricePerShare": 42.7619,
       "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TALO",
-      "issuerName": "TALOS ENERGY INC.",
-      "insiderName": "Control Empresarial de Capitales S.A. de C.V.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1311000.0,
-      "pricePerShare": 18.5177,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TALO",
-      "issuerName": "TALOS ENERGY INC.",
-      "insiderName": "Control Empresarial de Capitales S.A. de C.V.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 70000.0,
-      "pricePerShare": 18.6131,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "RM",
-      "issuerName": "Regional Management Corp.",
-      "insiderName": "Forager Fund, L.P.",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 9857.0,
-      "pricePerShare": 32.26,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "PAYS",
-      "issuerName": "Paysign, Inc.",
-      "insiderName": "Herman Joan M",
-      "title": "Director, EVP, Operations",
-      "type": "Sale",
-      "shares": 21004.0,
-      "pricePerShare": 12.3819,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "RCAT",
-      "issuerName": "Red Cat Holdings, Inc.",
-      "insiderName": "Thompson Jeffrey M",
-      "title": "Director, Chairman of the Board, CEO, 10% Owner",
-      "type": "Sale",
-      "shares": 150000.0,
-      "pricePerShare": 7.74,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "PLTR",
-      "issuerName": "Palantir Technologies Inc.",
-      "insiderName": "Moore Alexander D.",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 1308.0,
-      "pricePerShare": 170.2616,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "PLTR",
-      "issuerName": "Palantir Technologies Inc.",
-      "insiderName": "Moore Alexander D.",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 3901.0,
-      "pricePerShare": 171.0879,
-      "transactionDate": "2026-09-15"
     }
   ],
   "byTicker": {
@@ -30187,6 +30187,81 @@
           "shares": 500.0,
           "pricePerShare": 13.47,
           "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "CWBC": {
+      "issuerName": "Community West Bancshares",
+      "trades": [
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 23.035,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 23.4,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 23.45,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 23.3,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "BARTLEIN ROBERT",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 3000.0,
+          "pricePerShare": 23.9,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "CAGLE DAWN M",
+          "title": "EXECUTIVE VICE PRESIDENT",
+          "type": "Purchase",
+          "shares": 160.0,
+          "pricePerShare": 21.645,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "CWBC",
+          "issuerName": "Community West Bancshares",
+          "insiderName": "LIVINGSTON SHANNON R",
+          "title": "EXECUTIVE VICE PRESIDENT",
+          "type": "Purchase",
+          "shares": 90.0,
+          "pricePerShare": 21.645,
+          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -31987,6 +32062,156 @@
           "shares": 58528.0,
           "pricePerShare": 91.1534,
           "transactionDate": "2026-09-22"
+        }
+      ]
+    },
+    "OPAL": {
+      "issuerName": "OPAL Fuels Inc.",
+      "trades": [
+        {
+          "ticker": "OPAL",
+          "issuerName": "OPAL Fuels Inc.",
+          "insiderName": "Comora Mark S",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 28638.0,
+          "pricePerShare": 0.91,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "OPAL",
+          "issuerName": "OPAL Fuels Inc.",
+          "insiderName": "Nisar Nadeem",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 25000.0,
+          "pricePerShare": 0.61,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "AME": {
+      "issuerName": "AMETEK INC/",
+      "trades": [
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 23000.0,
+          "pricePerShare": 235.7413,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 2425.0,
+          "pricePerShare": 242.12,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 2210.0,
+          "pricePerShare": 242.94,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 6195.0,
+          "pricePerShare": 244.06,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 250.0,
+          "pricePerShare": 245.05,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 9204.0,
+          "pricePerShare": 243.53,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 14325.0,
+          "pricePerShare": 244.32,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 6471.0,
+          "pricePerShare": 244.76,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 988.0,
+          "pricePerShare": 242.14,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 4346.0,
+          "pricePerShare": 243.2,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 9906.0,
+          "pricePerShare": 244.04,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "AME",
+          "issuerName": "AMETEK INC/",
+          "insiderName": "ZAPICO DAVID A",
+          "title": "Director, CHIEF EXECUTIVE OFFICER",
+          "type": "Sale",
+          "shares": 4482.0,
+          "pricePerShare": 244.69,
+          "transactionDate": "2026-12-03"
         }
       ]
     },
@@ -36515,6 +36740,96 @@
         }
       ]
     },
+    "SMTC": {
+      "issuerName": "SEMTECH CORP",
+      "trades": [
+        {
+          "ticker": "SMTC",
+          "issuerName": "SEMTECH CORP",
+          "insiderName": "HOU HONG Q",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 105.77,
+          "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "BZ": {
+      "issuerName": "Kanzhun Ltd",
+      "trades": [
+        {
+          "ticker": "BZ",
+          "issuerName": "Kanzhun Ltd",
+          "insiderName": "Zhang Kylen Tao",
+          "title": "Director, President and CTO",
+          "type": "Sale",
+          "shares": 46000.0,
+          "pricePerShare": 6.9959,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "BZ",
+          "issuerName": "Kanzhun Ltd",
+          "insiderName": "Zhao Peng Jonathan",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Sale",
+          "shares": 4459560.0,
+          "pricePerShare": 7.2484,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "BZ",
+          "issuerName": "Kanzhun Ltd",
+          "insiderName": "Zhao Peng Jonathan",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Sale",
+          "shares": 10710440.0,
+          "pricePerShare": 7.2484,
+          "transactionDate": "2026-09-21"
+        }
+      ]
+    },
+    "BN": {
+      "issuerName": "Brookfield Corp Ltd.",
+      "trades": [
+        {
+          "ticker": "BN",
+          "issuerName": "Brookfield Corp Ltd.",
+          "insiderName": "MARKS HOWARD S",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 122391.0,
+          "pricePerShare": 43.21,
+          "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "WTRG": {
+      "issuerName": "Essential Utilities, Inc.",
+      "trades": [
+        {
+          "ticker": "WTRG",
+          "issuerName": "Essential Utilities, Inc.",
+          "insiderName": "Arnold Colleen",
+          "title": "President - Aqua",
+          "type": "Sale",
+          "shares": 247.0,
+          "pricePerShare": 47.67,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "WTRG",
+          "issuerName": "Essential Utilities, Inc.",
+          "insiderName": "Arnold Colleen",
+          "title": "President - Aqua",
+          "type": "Sale",
+          "shares": 3250.0,
+          "pricePerShare": 46.4,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
     "SONY": {
       "issuerName": "Sony Group Corp",
       "trades": [
@@ -37457,71 +37772,6 @@
           "shares": 504.0,
           "pricePerShare": 685.33,
           "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "CWBC": {
-      "issuerName": "Community West Bancshares",
-      "trades": [
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "BARTLEIN ROBERT",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 23.4,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "BARTLEIN ROBERT",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 23.45,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "BARTLEIN ROBERT",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 23.3,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "BARTLEIN ROBERT",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3000.0,
-          "pricePerShare": 23.9,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "CAGLE DAWN M",
-          "title": "EXECUTIVE VICE PRESIDENT",
-          "type": "Purchase",
-          "shares": 160.0,
-          "pricePerShare": 21.645,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CWBC",
-          "issuerName": "Community West Bancshares",
-          "insiderName": "LIVINGSTON SHANNON R",
-          "title": "EXECUTIVE VICE PRESIDENT",
-          "type": "Purchase",
-          "shares": 90.0,
-          "pricePerShare": 21.645,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -40076,121 +40326,6 @@
           "type": "Sale",
           "shares": 500000.0,
           "pricePerShare": 4.6,
-          "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "AME": {
-      "issuerName": "AMETEK INC/",
-      "trades": [
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 2425.0,
-          "pricePerShare": 242.12,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 2210.0,
-          "pricePerShare": 242.94,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 6195.0,
-          "pricePerShare": 244.06,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 250.0,
-          "pricePerShare": 245.05,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 9204.0,
-          "pricePerShare": 243.53,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 14325.0,
-          "pricePerShare": 244.32,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 6471.0,
-          "pricePerShare": 244.76,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 988.0,
-          "pricePerShare": 242.14,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 4346.0,
-          "pricePerShare": 243.2,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 9906.0,
-          "pricePerShare": 244.04,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "AME",
-          "issuerName": "AMETEK INC/",
-          "insiderName": "ZAPICO DAVID A",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 4482.0,
-          "pricePerShare": 244.69,
           "transactionDate": "2026-12-03"
         }
       ]
@@ -48837,26 +48972,6 @@
           "shares": 1389.0,
           "pricePerShare": 180.0,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "PLTR",
-          "issuerName": "Palantir Technologies Inc.",
-          "insiderName": "Moore Alexander D.",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1308.0,
-          "pricePerShare": 170.2616,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "PLTR",
-          "issuerName": "Palantir Technologies Inc.",
-          "insiderName": "Moore Alexander D.",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3901.0,
-          "pricePerShare": 171.0879,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -50017,21 +50132,6 @@
           "shares": 2297.0,
           "pricePerShare": 45.3241,
           "transactionDate": "2026-09-21"
-        }
-      ]
-    },
-    "WTRG": {
-      "issuerName": "Essential Utilities, Inc.",
-      "trades": [
-        {
-          "ticker": "WTRG",
-          "issuerName": "Essential Utilities, Inc.",
-          "insiderName": "Arnold Colleen",
-          "title": "President - Aqua",
-          "type": "Sale",
-          "shares": 3250.0,
-          "pricePerShare": 46.4,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -53146,21 +53246,6 @@
           "type": "Purchase",
           "shares": 20400.0,
           "pricePerShare": 0.75,
-          "transactionDate": "2026-11-25"
-        }
-      ]
-    },
-    "OPAL": {
-      "issuerName": "OPAL Fuels Inc.",
-      "trades": [
-        {
-          "ticker": "OPAL",
-          "issuerName": "OPAL Fuels Inc.",
-          "insiderName": "Nisar Nadeem",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 25000.0,
-          "pricePerShare": 0.61,
           "transactionDate": "2026-11-25"
         }
       ]
@@ -58350,31 +58435,6 @@
         }
       ]
     },
-    "BZ": {
-      "issuerName": "Kanzhun Ltd",
-      "trades": [
-        {
-          "ticker": "BZ",
-          "issuerName": "Kanzhun Ltd",
-          "insiderName": "Zhao Peng Jonathan",
-          "title": "Director, Chief Executive Officer, 10% Owner",
-          "type": "Sale",
-          "shares": 4459560.0,
-          "pricePerShare": 7.2484,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "BZ",
-          "issuerName": "Kanzhun Ltd",
-          "insiderName": "Zhao Peng Jonathan",
-          "title": "Director, Chief Executive Officer, 10% Owner",
-          "type": "Sale",
-          "shares": 10710440.0,
-          "pricePerShare": 7.2484,
-          "transactionDate": "2026-09-21"
-        }
-      ]
-    },
     "ZS": {
       "issuerName": "Zscaler, Inc.",
       "trades": [
@@ -60537,16 +60597,6 @@
           "shares": 9064.0,
           "pricePerShare": 32.19,
           "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "RM",
-          "issuerName": "Regional Management Corp.",
-          "insiderName": "Forager Fund, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 9857.0,
-          "pricePerShare": 32.26,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -61817,16 +61867,6 @@
           "shares": 38900.0,
           "pricePerShare": 11.7437,
           "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "PAYS",
-          "issuerName": "Paysign, Inc.",
-          "insiderName": "Herman Joan M",
-          "title": "Director, EVP, Operations",
-          "type": "Sale",
-          "shares": 21004.0,
-          "pricePerShare": 12.3819,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -63869,46 +63909,6 @@
           "transactionDate": "2026-09-15"
         }
       ]
-    },
-    "TALO": {
-      "issuerName": "TALOS ENERGY INC.",
-      "trades": [
-        {
-          "ticker": "TALO",
-          "issuerName": "TALOS ENERGY INC.",
-          "insiderName": "Control Empresarial de Capitales S.A. de C.V.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1311000.0,
-          "pricePerShare": 18.5177,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TALO",
-          "issuerName": "TALOS ENERGY INC.",
-          "insiderName": "Control Empresarial de Capitales S.A. de C.V.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 70000.0,
-          "pricePerShare": 18.6131,
-          "transactionDate": "2026-09-15"
-        }
-      ]
-    },
-    "RCAT": {
-      "issuerName": "Red Cat Holdings, Inc.",
-      "trades": [
-        {
-          "ticker": "RCAT",
-          "issuerName": "Red Cat Holdings, Inc.",
-          "insiderName": "Thompson Jeffrey M",
-          "title": "Director, Chairman of the Board, CEO, 10% Owner",
-          "type": "Sale",
-          "shares": 150000.0,
-          "pricePerShare": 7.74,
-          "transactionDate": "2026-09-15"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64465,6 +64465,7 @@
       "0000077543-26-000230",
       "0000077543-26-000233",
       "0000078128-26-000082",
+      "0000078128-26-000084",
       "0000079879-26-000260",
       "0000079879-26-000261",
       "0000079879-26-000262",
@@ -68128,6 +68129,9 @@
       "0000950103-26-018982",
       "0000950103-26-018983",
       "0000950103-26-018984",
+      "0000950103-26-018995",
+      "0000950103-26-018996",
+      "0000950103-26-018997",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -68364,6 +68368,7 @@
       "0001037646-26-000061",
       "0001037646-26-000065",
       "0001037646-26-000067",
+      "0001037868-26-000204",
       "0001037976-26-000154",
       "0001037976-26-000162",
       "0001037976-26-000164",
@@ -70339,6 +70344,8 @@
       "0001104659-26-135489",
       "0001104659-26-135491",
       "0001104659-26-135529",
+      "0001104659-26-135569",
+      "0001104659-26-135571",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71681,6 +71688,7 @@
       "0001145197-26-000172",
       "0001145246-26-000021",
       "0001156375-26-000054",
+      "0001156899-26-000039",
       "0001158390-26-000007",
       "0001158390-26-000009",
       "0001158390-26-000012",
@@ -77543,6 +77551,24 @@
       "0001193125-26-490853",
       "0001193125-26-490859",
       "0001193125-26-490868",
+      "0001193125-26-490939",
+      "0001193125-26-490968",
+      "0001193125-26-490969",
+      "0001193125-26-490970",
+      "0001193125-26-490971",
+      "0001193125-26-490972",
+      "0001193125-26-490973",
+      "0001193125-26-490974",
+      "0001193125-26-490975",
+      "0001193125-26-490976",
+      "0001193125-26-490977",
+      "0001193125-26-490978",
+      "0001193125-26-490979",
+      "0001193125-26-490980",
+      "0001193125-26-490981",
+      "0001193125-26-490982",
+      "0001193125-26-490985",
+      "0001193125-26-490988",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79843,6 +79869,15 @@
       "0001213900-26-127599",
       "0001213900-26-127606",
       "0001213900-26-127607",
+      "0001213900-26-127627",
+      "0001213900-26-127632",
+      "0001213900-26-127633",
+      "0001213900-26-127634",
+      "0001213900-26-127635",
+      "0001213900-26-127636",
+      "0001213900-26-127638",
+      "0001213900-26-127639",
+      "0001213900-26-127641",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -80329,6 +80364,12 @@
       "0001214659-26-015178",
       "0001214659-26-015185",
       "0001214659-26-015186",
+      "0001214659-26-015201",
+      "0001214659-26-015203",
+      "0001214659-26-015204",
+      "0001214659-26-015206",
+      "0001214659-26-015207",
+      "0001214659-26-015208",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -81751,6 +81792,8 @@
       "0001398344-26-021549",
       "0001398344-26-021552",
       "0001398344-26-021553",
+      "0001398344-26-021596",
+      "0001398344-26-021598",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -84371,6 +84414,7 @@
       "0001528621-26-001285",
       "0001528621-26-001286",
       "0001528621-26-001288",
+      "0001528621-26-001289",
       "0001529306-26-000005",
       "0001530038-26-000002",
       "0001530038-26-000004",
@@ -84927,6 +84971,7 @@
       "0001580642-26-008168",
       "0001580642-26-008178",
       "0001580642-26-008210",
+      "0001580642-26-008220",
       "0001581754-26-000006",
       "0001581760-26-000148",
       "0001581760-26-000150",
@@ -86537,6 +86582,8 @@
       "0001628280-26-077873",
       "0001628280-26-077875",
       "0001628280-26-077895",
+      "0001628280-26-077908",
+      "0001628280-26-077915",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -92610,6 +92657,7 @@
       "0001839882-26-059720",
       "0001839882-26-059726",
       "0001839882-26-059727",
+      "0001839882-26-059736",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -92952,6 +93000,7 @@
       "0001883353-26-000012",
       "0001883387-26-000005",
       "0001883729-26-000014",
+      "0001884757-26-000006",
       "0001884996-26-000023",
       "0001885455-26-000008",
       "0001885551-26-000087",
@@ -98217,6 +98266,8 @@
       "0001918704-26-038712",
       "0001918704-26-038713",
       "0001918704-26-038714",
+      "0001918704-26-038721",
+      "0001918704-26-038722",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -98260,6 +98311,7 @@
       "0001928908-26-000015",
       "0001928932-26-000009",
       "0001929185-26-000012",
+      "0001929771-26-000002",
       "0001929980-26-000436",
       "0001930044-26-000006",
       "0001930044-26-000013",
@@ -99862,6 +99914,7 @@
       "0002055817-26-000003",
       "0002055888-26-000002",
       "0002055888-26-000004",
+      "0002055903-26-000002",
       "0002056381-26-000004",
       "0002056554-26-000012",
       "0002056622-26-000003",
@@ -100151,6 +100204,7 @@
       "0002078265-26-001792",
       "0002078265-26-001819",
       "0002078265-26-001820",
+      "0002078265-26-001826",
       "0002078339-26-000012",
       "0002078374-26-000003",
       "0002078454-26-000014",
@@ -100276,6 +100330,7 @@
       "0002094623-26-000002",
       "0002094759-26-000002",
       "0002094766-26-000006",
+      "0002094766-26-000008",
       "0002094859-26-000002",
       "0002095068-26-000002",
       "0002095785-26-000002",
