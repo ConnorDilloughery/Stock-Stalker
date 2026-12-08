@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:01:47.899968+00:00",
+  "generatedAt": "2026-12-08T15:01:47.301200+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -331,6 +331,36 @@
       "type": "Sale",
       "shares": 29.0,
       "pricePerShare": 45.0,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "LEGH",
+      "issuerName": "Legacy Housing Corp",
+      "insiderName": "Hodgson 2015 Grandchild Trust",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 16500.0,
+      "pricePerShare": 29.59,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "AEYE",
+      "issuerName": "AUDIOEYE INC",
+      "insiderName": "Tahir Jamil A.",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 17169.0,
+      "pricePerShare": 13.2612,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "ATRC",
+      "issuerName": "AtriCure, Inc.",
+      "insiderName": "Noznesky Justin J",
+      "title": "Chief Mktg & Strategy Officer",
+      "type": "Sale",
+      "shares": 17032.0,
+      "pricePerShare": 60.21,
       "transactionDate": "2026-12-07"
     },
     {
@@ -1861,6 +1891,26 @@
       "type": "Sale",
       "shares": 155.0,
       "pricePerShare": 45.11,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "PFS",
+      "issuerName": "PROVIDENT FINANCIAL SERVICES INC",
+      "insiderName": "LISTA GEORGE",
+      "title": "Pres/CEO Prov Protection Plus",
+      "type": "Sale",
+      "shares": 4577.0,
+      "pricePerShare": 20.84,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "GAIA",
+      "issuerName": "GAIA, INC",
+      "insiderName": "Sutherland Paul Howard",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 1794.0,
+      "pricePerShare": 1.1906,
       "transactionDate": "2026-12-04"
     },
     {
@@ -29952,56 +30002,6 @@
       "shares": 20735.0,
       "pricePerShare": 62.6079,
       "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Cline Christopher R.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1900.0,
-      "pricePerShare": 63.6865,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Cline Christopher R.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 400.0,
-      "pricePerShare": 65.31,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Calvin Sandra",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 4275.0,
-      "pricePerShare": 62.135,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Calvin Sandra",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 800.0,
-      "pricePerShare": 62.8481,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Calvin Sandra",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 300.0,
-      "pricePerShare": 63.6633,
-      "transactionDate": "2026-09-15"
     }
   ],
   "byTicker": {
@@ -31512,6 +31512,71 @@
           "shares": 1000.0,
           "pricePerShare": 46.5,
           "transactionDate": "2026-09-21"
+        }
+      ]
+    },
+    "LEGH": {
+      "issuerName": "Legacy Housing Corp",
+      "trades": [
+        {
+          "ticker": "LEGH",
+          "issuerName": "Legacy Housing Corp",
+          "insiderName": "Hodgson 2015 Grandchild Trust",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 16500.0,
+          "pricePerShare": 29.59,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "LEGH",
+          "issuerName": "Legacy Housing Corp",
+          "insiderName": "Hodgson 2015 Grandchild Trust",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 11588.0,
+          "pricePerShare": 29.0,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "AEYE": {
+      "issuerName": "AUDIOEYE INC",
+      "trades": [
+        {
+          "ticker": "AEYE",
+          "issuerName": "AUDIOEYE INC",
+          "insiderName": "Tahir Jamil A.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 17169.0,
+          "pricePerShare": 13.2612,
+          "transactionDate": "2026-12-07"
+        }
+      ]
+    },
+    "ATRC": {
+      "issuerName": "AtriCure, Inc.",
+      "trades": [
+        {
+          "ticker": "ATRC",
+          "issuerName": "AtriCure, Inc.",
+          "insiderName": "Noznesky Justin J",
+          "title": "Chief Mktg & Strategy Officer",
+          "type": "Sale",
+          "shares": 17032.0,
+          "pricePerShare": 60.21,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "ATRC",
+          "issuerName": "AtriCure, Inc.",
+          "insiderName": "Privitera Salvatore",
+          "title": "Chief Technical Officer",
+          "type": "Sale",
+          "shares": 4519.0,
+          "pricePerShare": 60.0,
+          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -35765,6 +35830,66 @@
         }
       ]
     },
+    "PFS": {
+      "issuerName": "PROVIDENT FINANCIAL SERVICES INC",
+      "trades": [
+        {
+          "ticker": "PFS",
+          "issuerName": "PROVIDENT FINANCIAL SERVICES INC",
+          "insiderName": "LISTA GEORGE",
+          "title": "Pres/CEO Prov Protection Plus",
+          "type": "Sale",
+          "shares": 4577.0,
+          "pricePerShare": 20.84,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "PFS",
+          "issuerName": "PROVIDENT FINANCIAL SERVICES INC",
+          "insiderName": "MacDougall Bennett",
+          "title": "EVP, General Counsel, Sec",
+          "type": "Sale",
+          "shares": 4810.0,
+          "pricePerShare": 21.78,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "GAIA": {
+      "issuerName": "GAIA, INC",
+      "trades": [
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 1794.0,
+          "pricePerShare": 1.1906,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 3164.0,
+          "pricePerShare": 1.2188,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 42.0,
+          "pricePerShare": 1.2471,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
     "SONY": {
       "issuerName": "Sony Group Corp",
       "trades": [
@@ -39915,31 +40040,6 @@
         }
       ]
     },
-    "GAIA": {
-      "issuerName": "GAIA, INC",
-      "trades": [
-        {
-          "ticker": "GAIA",
-          "issuerName": "GAIA, INC",
-          "insiderName": "Sutherland Paul Howard",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 3164.0,
-          "pricePerShare": 1.2188,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "GAIA",
-          "issuerName": "GAIA, INC",
-          "insiderName": "Sutherland Paul Howard",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 42.0,
-          "pricePerShare": 1.2471,
-          "transactionDate": "2026-12-02"
-        }
-      ]
-    },
     "HMN": {
       "issuerName": "HORACE MANN EDUCATORS CORP /DE/",
       "trades": [
@@ -42266,56 +42366,6 @@
           "type": "Sale",
           "shares": 20735.0,
           "pricePerShare": 62.6079,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Cline Christopher R.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1900.0,
-          "pricePerShare": 63.6865,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Cline Christopher R.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 400.0,
-          "pricePerShare": 65.31,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Calvin Sandra",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 4275.0,
-          "pricePerShare": 62.135,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Calvin Sandra",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 800.0,
-          "pricePerShare": 62.8481,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Calvin Sandra",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 300.0,
-          "pricePerShare": 63.6633,
           "transactionDate": "2026-09-15"
         }
       ]
@@ -52990,21 +53040,6 @@
         }
       ]
     },
-    "LEGH": {
-      "issuerName": "Legacy Housing Corp",
-      "trades": [
-        {
-          "ticker": "LEGH",
-          "issuerName": "Legacy Housing Corp",
-          "insiderName": "Hodgson 2015 Grandchild Trust",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 11588.0,
-          "pricePerShare": 29.0,
-          "transactionDate": "2026-11-25"
-        }
-      ]
-    },
     "TEX": {
       "issuerName": "TEREX CORP",
       "trades": [
@@ -53661,21 +53696,6 @@
           "type": "Sale",
           "shares": 1028.0,
           "pricePerShare": 37.56,
-          "transactionDate": "2026-11-25"
-        }
-      ]
-    },
-    "PFS": {
-      "issuerName": "PROVIDENT FINANCIAL SERVICES INC",
-      "trades": [
-        {
-          "ticker": "PFS",
-          "issuerName": "PROVIDENT FINANCIAL SERVICES INC",
-          "insiderName": "MacDougall Bennett",
-          "title": "EVP, General Counsel, Sec",
-          "type": "Sale",
-          "shares": 4810.0,
-          "pricePerShare": 21.78,
           "transactionDate": "2026-11-25"
         }
       ]
@@ -55806,21 +55826,6 @@
           "type": "Sale",
           "shares": 50000.0,
           "pricePerShare": 27.61,
-          "transactionDate": "2026-09-23"
-        }
-      ]
-    },
-    "ATRC": {
-      "issuerName": "AtriCure, Inc.",
-      "trades": [
-        {
-          "ticker": "ATRC",
-          "issuerName": "AtriCure, Inc.",
-          "insiderName": "Privitera Salvatore",
-          "title": "Chief Technical Officer",
-          "type": "Sale",
-          "shares": 4519.0,
-          "pricePerShare": 60.0,
           "transactionDate": "2026-09-23"
         }
       ]
@@ -68060,6 +68065,7 @@
       "0000950103-26-018926",
       "0000950103-26-018927",
       "0000950103-26-018928",
+      "0000950103-26-018943",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -70261,6 +70267,8 @@
       "0001104659-26-135307",
       "0001104659-26-135391",
       "0001104659-26-135413",
+      "0001104659-26-135423",
+      "0001104659-26-135429",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -70539,6 +70547,7 @@
       "0001114446-26-008525",
       "0001116233-26-000003",
       "0001120545-26-000004",
+      "0001122976-26-000150",
       "0001123292-26-001022",
       "0001123292-26-001026",
       "0001123292-26-001043",
@@ -70700,6 +70709,9 @@
       "0001133228-26-015011",
       "0001133228-26-015013",
       "0001133228-26-015037",
+      "0001133228-26-015058",
+      "0001133228-26-015060",
+      "0001133228-26-015062",
       "0001133416-26-000065",
       "0001134261-26-000005",
       "0001134261-26-000007",
@@ -71586,6 +71598,7 @@
       "0001140361-26-047258",
       "0001140361-26-047260",
       "0001140361-26-047298",
+      "0001140361-26-047304",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -77346,6 +77359,12 @@
       "0001193125-26-490263",
       "0001193125-26-490264",
       "0001193125-26-490265",
+      "0001193125-26-490307",
+      "0001193125-26-490309",
+      "0001193125-26-490353",
+      "0001193125-26-490359",
+      "0001193125-26-490380",
+      "0001193125-26-490383",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79627,6 +79646,9 @@
       "0001213900-26-127453",
       "0001213900-26-127454",
       "0001213900-26-127467",
+      "0001213900-26-127476",
+      "0001213900-26-127480",
+      "0001213900-26-127483",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -80110,6 +80132,7 @@
       "0001214659-26-015124",
       "0001214659-26-015136",
       "0001214659-26-015141",
+      "0001214659-26-015178",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -80678,6 +80701,7 @@
       "0001254781-26-000021",
       "0001254781-26-000022",
       "0001254781-26-000026",
+      "0001256421-26-000011",
       "0001256520-26-000002",
       "0001257186-26-000030",
       "0001257210-26-000003",
@@ -81171,6 +81195,7 @@
       "0001364924-26-000207",
       "0001364924-26-000226",
       "0001364954-26-000090",
+      "0001365833-26-000006",
       "0001365837-26-000014",
       "0001366050-26-000014",
       "0001366268-26-000006",
@@ -83669,6 +83694,7 @@
       "0001493152-26-055748",
       "0001493152-26-055768",
       "0001493152-26-055778",
+      "0001493152-26-055790",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -83973,6 +83999,9 @@
       "0001527541-26-000342",
       "0001527541-26-000344",
       "0001527541-26-000346",
+      "0001527541-26-000487",
+      "0001527541-26-000489",
+      "0001527541-26-000491",
       "0001527678-26-000008",
       "0001528153-26-000011",
       "0001528153-26-000015",
@@ -86282,6 +86311,7 @@
       "0001628280-26-077796",
       "0001628280-26-077798",
       "0001628280-26-077824",
+      "0001628280-26-077835",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -86590,6 +86620,16 @@
       "0001655589-26-001534",
       "0001655589-26-001540",
       "0001655589-26-001543",
+      "0001655589-26-001558",
+      "0001655589-26-001559",
+      "0001655589-26-001560",
+      "0001655589-26-001561",
+      "0001655589-26-001562",
+      "0001655589-26-001563",
+      "0001655589-26-001564",
+      "0001655589-26-001565",
+      "0001655589-26-001566",
+      "0001655589-26-001567",
       "0001656109-26-000006",
       "0001656326-26-000006",
       "0001656491-26-000006",
@@ -86642,6 +86682,7 @@
       "0001666134-26-000102",
       "0001666134-26-000103",
       "0001666600-26-000004",
+      "0001666600-26-000006",
       "0001666669-26-000009",
       "0001667211-26-000026",
       "0001667211-26-000034",
@@ -86988,6 +87029,7 @@
       "0001700836-26-000003",
       "0001701764-26-000043",
       "0001701764-26-000046",
+      "0001701893-26-000006",
       "0001702176-26-000006",
       "0001702386-26-000006",
       "0001702455-26-000010",
@@ -87840,6 +87882,7 @@
       "0001793102-26-000006",
       "0001793636-26-000005",
       "0001794002-26-000012",
+      "0001794012-26-000012",
       "0001794034-26-000009",
       "0001794156-26-000026",
       "0001794156-26-000029",
@@ -92300,6 +92343,12 @@
       "0001839882-26-059610",
       "0001839882-26-059611",
       "0001839882-26-059613",
+      "0001839882-26-059656",
+      "0001839882-26-059657",
+      "0001839882-26-059659",
+      "0001839882-26-059660",
+      "0001839882-26-059661",
+      "0001839882-26-059662",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -97839,6 +97888,23 @@
       "0001918704-26-038623",
       "0001918704-26-038624",
       "0001918704-26-038625",
+      "0001918704-26-038626",
+      "0001918704-26-038627",
+      "0001918704-26-038628",
+      "0001918704-26-038629",
+      "0001918704-26-038630",
+      "0001918704-26-038631",
+      "0001918704-26-038632",
+      "0001918704-26-038633",
+      "0001918704-26-038634",
+      "0001918704-26-038635",
+      "0001918704-26-038636",
+      "0001918704-26-038637",
+      "0001918704-26-038638",
+      "0001918704-26-038639",
+      "0001918704-26-038640",
+      "0001918704-26-038641",
+      "0001918704-26-038642",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -99811,6 +99877,7 @@
       "0002082900-26-000006",
       "0002083068-26-000004",
       "0002083206-26-000007",
+      "0002083284-26-000004",
       "0002083595-26-000006",
       "0002083617-26-000012",
       "0002084264-26-000004",
