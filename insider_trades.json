@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-08T02:05:11.617078+00:00",
+  "generatedAt": "2026-12-08T03:02:45.076661+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "ASPI",
+      "issuerName": "ASP Isotopes Inc.",
+      "insiderName": "Ainscow Robert",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 8438.0,
+      "pricePerShare": 2.291,
+      "transactionDate": "2026-12-07-05:00"
+    },
     {
       "ticker": "GWRE",
       "issuerName": "Guidewire Software, Inc.",
@@ -1561,6 +1571,26 @@
       "type": "Sale",
       "shares": 992.0,
       "pricePerShare": 260.12,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "NAVN",
+      "issuerName": "Navan, Inc.",
+      "insiderName": "Sindicich Michael Eric",
+      "title": "President",
+      "type": "Sale",
+      "shares": 11319.0,
+      "pricePerShare": 30.087,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "GCT",
+      "issuerName": "GigaCloud Technology Inc",
+      "insiderName": "SCHROCK IMAN AJ",
+      "title": "President",
+      "type": "Sale",
+      "shares": 3000.0,
+      "pricePerShare": 72.0813,
       "transactionDate": "2026-12-04"
     },
     {
@@ -3911,6 +3941,26 @@
       "type": "Sale",
       "shares": 84.0,
       "pricePerShare": 70.68,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "NAVN",
+      "issuerName": "Navan, Inc.",
+      "insiderName": "Sindicich Michael Eric",
+      "title": "President",
+      "type": "Sale",
+      "shares": 258223.0,
+      "pricePerShare": 30.2129,
+      "transactionDate": "2026-12-03"
+    },
+    {
+      "ticker": "NAVN",
+      "issuerName": "Navan, Inc.",
+      "insiderName": "Cohen Ariel M.",
+      "title": "Director, Chairperson and CEO",
+      "type": "Sale",
+      "shares": 31760.0,
+      "pricePerShare": 30.1929,
       "transactionDate": "2026-12-03"
     },
     {
@@ -29952,59 +30002,74 @@
       "shares": 8698.0,
       "pricePerShare": 103.43,
       "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "RYTM",
-      "issuerName": "RHYTHM PHARMACEUTICALS, INC.",
-      "insiderName": "Meeker David P",
-      "title": "Director, President and CEO",
-      "type": "Sale",
-      "shares": 1817.0,
-      "pricePerShare": 104.5487,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "RYTM",
-      "issuerName": "RHYTHM PHARMACEUTICALS, INC.",
-      "insiderName": "Meeker David P",
-      "title": "Director, President and CEO",
-      "type": "Sale",
-      "shares": 2300.0,
-      "pricePerShare": 105.19,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "PMTS",
-      "issuerName": "CPI Card Group Inc.",
-      "insiderName": "SHEINBAUM MARC",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 4651.0,
-      "pricePerShare": 21.5,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "DVN",
-      "issuerName": "DEVON ENERGY CORP/DE",
-      "insiderName": "Gaspar Clay M",
-      "title": "Director, PRESIDENT AND CEO",
-      "type": "Purchase",
-      "shares": 3913.0,
-      "pricePerShare": 51.08,
-      "transactionDate": "2026-09-14"
-    },
-    {
-      "ticker": "DVN",
-      "issuerName": "DEVON ENERGY CORP/DE",
-      "insiderName": "Lowe Robert Ferrall III",
-      "title": "EVP EXPLORATION & PRODUCTION",
-      "type": "Sale",
-      "shares": 6756.0,
-      "pricePerShare": 50.95,
-      "transactionDate": "2026-09-14"
     }
   ],
   "byTicker": {
+    "ASPI": {
+      "issuerName": "ASP Isotopes Inc.",
+      "trades": [
+        {
+          "ticker": "ASPI",
+          "issuerName": "ASP Isotopes Inc.",
+          "insiderName": "Ainscow Robert",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8438.0,
+          "pricePerShare": 2.291,
+          "transactionDate": "2026-12-07-05:00"
+        },
+        {
+          "ticker": "ASPI",
+          "issuerName": "ASP Isotopes Inc.",
+          "insiderName": "Mann Paul Elliot",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 83758.0,
+          "pricePerShare": 2.325,
+          "transactionDate": "2026-12-03-05:00"
+        },
+        {
+          "ticker": "ASPI",
+          "issuerName": "ASP Isotopes Inc.",
+          "insiderName": "Mann Paul Elliot",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 83758.0,
+          "pricePerShare": 2.134,
+          "transactionDate": "2026-12-02-05:00"
+        },
+        {
+          "ticker": "ASPI",
+          "issuerName": "ASP Isotopes Inc.",
+          "insiderName": "Mann Paul Elliot",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 83759.0,
+          "pricePerShare": 1.661,
+          "transactionDate": "2026-12-01-05:00"
+        },
+        {
+          "ticker": "ASPI",
+          "issuerName": "ASP Isotopes Inc.",
+          "insiderName": "Ainscow Donald George",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 12486.0,
+          "pricePerShare": 1.678,
+          "transactionDate": "2026-12-01-05:00"
+        },
+        {
+          "ticker": "ASPI",
+          "issuerName": "ASP Isotopes Inc.",
+          "insiderName": "Kiessling Heather",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 49882.0,
+          "pricePerShare": 1.678,
+          "transactionDate": "2026-12-01-05:00"
+        }
+      ]
+    },
     "GWRE": {
       "issuerName": "Guidewire Software, Inc.",
       "trades": [
@@ -35105,58 +35170,153 @@
         }
       ]
     },
-    "ASPI": {
-      "issuerName": "ASP Isotopes Inc.",
+    "NAVN": {
+      "issuerName": "Navan, Inc.",
       "trades": [
         {
-          "ticker": "ASPI",
-          "issuerName": "ASP Isotopes Inc.",
-          "insiderName": "Mann Paul Elliot",
-          "title": "Reporting Person",
+          "ticker": "NAVN",
+          "issuerName": "Navan, Inc.",
+          "insiderName": "Sindicich Michael Eric",
+          "title": "President",
           "type": "Sale",
-          "shares": 83758.0,
-          "pricePerShare": 2.325,
-          "transactionDate": "2026-12-03-05:00"
+          "shares": 11319.0,
+          "pricePerShare": 30.087,
+          "transactionDate": "2026-12-04"
         },
         {
-          "ticker": "ASPI",
-          "issuerName": "ASP Isotopes Inc.",
-          "insiderName": "Mann Paul Elliot",
-          "title": "Reporting Person",
+          "ticker": "NAVN",
+          "issuerName": "Navan, Inc.",
+          "insiderName": "Sindicich Michael Eric",
+          "title": "President",
           "type": "Sale",
-          "shares": 83758.0,
-          "pricePerShare": 2.134,
-          "transactionDate": "2026-12-02-05:00"
+          "shares": 258223.0,
+          "pricePerShare": 30.2129,
+          "transactionDate": "2026-12-03"
         },
         {
-          "ticker": "ASPI",
-          "issuerName": "ASP Isotopes Inc.",
-          "insiderName": "Mann Paul Elliot",
-          "title": "Reporting Person",
+          "ticker": "NAVN",
+          "issuerName": "Navan, Inc.",
+          "insiderName": "Cohen Ariel M.",
+          "title": "Director, Chairperson and CEO",
           "type": "Sale",
-          "shares": 83759.0,
-          "pricePerShare": 1.661,
-          "transactionDate": "2026-12-01-05:00"
+          "shares": 31760.0,
+          "pricePerShare": 30.1929,
+          "transactionDate": "2026-12-03"
         },
         {
-          "ticker": "ASPI",
-          "issuerName": "ASP Isotopes Inc.",
-          "insiderName": "Ainscow Donald George",
+          "ticker": "NAVN",
+          "issuerName": "Navan, Inc.",
+          "insiderName": "Sindicich Michael Eric",
           "title": "Reporting Person",
           "type": "Sale",
-          "shares": 12486.0,
-          "pricePerShare": 1.678,
-          "transactionDate": "2026-12-01-05:00"
+          "shares": 8977.0,
+          "pricePerShare": 21.2741,
+          "transactionDate": "2026-09-21"
         },
         {
-          "ticker": "ASPI",
-          "issuerName": "ASP Isotopes Inc.",
-          "insiderName": "Kiessling Heather",
+          "ticker": "NAVN",
+          "issuerName": "Navan, Inc.",
+          "insiderName": "Twig Ilan Ezra",
           "title": "Reporting Person",
           "type": "Sale",
-          "shares": 49882.0,
-          "pricePerShare": 1.678,
-          "transactionDate": "2026-12-01-05:00"
+          "shares": 36040.0,
+          "pricePerShare": 21.2741,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "NAVN",
+          "issuerName": "Navan, Inc.",
+          "insiderName": "Cohen Ariel M.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 50647.0,
+          "pricePerShare": 21.2741,
+          "transactionDate": "2026-09-21"
+        }
+      ]
+    },
+    "GCT": {
+      "issuerName": "GigaCloud Technology Inc",
+      "trades": [
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "SCHROCK IMAN AJ",
+          "title": "President",
+          "type": "Sale",
+          "shares": 3000.0,
+          "pricePerShare": 72.0813,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Bernes Marshall",
+          "title": "Director, Head of Brand Center",
+          "type": "Sale",
+          "shares": 13800.0,
+          "pricePerShare": 54.3069,
+          "transactionDate": "2026-09-25"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Bernes Marshall",
+          "title": "Director, Head of Brand Center",
+          "type": "Sale",
+          "shares": 4497.0,
+          "pricePerShare": 53.5838,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Bernes Marshall",
+          "title": "Director, Head of Brand Center",
+          "type": "Sale",
+          "shares": 15703.0,
+          "pricePerShare": 53.5849,
+          "transactionDate": "2026-09-22"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Bernes Marshall",
+          "title": "Director, Head of Brand Center",
+          "type": "Sale",
+          "shares": 12000.0,
+          "pricePerShare": 53.4738,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Chen Zhiwu",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1200.0,
+          "pricePerShare": 53.48,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Chen Zhiwu",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1800.0,
+          "pricePerShare": 52.88,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "GCT",
+          "issuerName": "GigaCloud Technology Inc",
+          "insiderName": "Chen Zhiwu",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1500.0,
+          "pricePerShare": 52.96,
+          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -54100,81 +54260,6 @@
         }
       ]
     },
-    "GCT": {
-      "issuerName": "GigaCloud Technology Inc",
-      "trades": [
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Bernes Marshall",
-          "title": "Director, Head of Brand Center",
-          "type": "Sale",
-          "shares": 13800.0,
-          "pricePerShare": 54.3069,
-          "transactionDate": "2026-09-25"
-        },
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Bernes Marshall",
-          "title": "Director, Head of Brand Center",
-          "type": "Sale",
-          "shares": 4497.0,
-          "pricePerShare": 53.5838,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Bernes Marshall",
-          "title": "Director, Head of Brand Center",
-          "type": "Sale",
-          "shares": 15703.0,
-          "pricePerShare": 53.5849,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Bernes Marshall",
-          "title": "Director, Head of Brand Center",
-          "type": "Sale",
-          "shares": 12000.0,
-          "pricePerShare": 53.4738,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Chen Zhiwu",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1200.0,
-          "pricePerShare": 53.48,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Chen Zhiwu",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1800.0,
-          "pricePerShare": 52.88,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "GCT",
-          "issuerName": "GigaCloud Technology Inc",
-          "insiderName": "Chen Zhiwu",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1500.0,
-          "pricePerShare": 52.96,
-          "transactionDate": "2026-09-16"
-        }
-      ]
-    },
     "COHU": {
       "issuerName": "COHU INC",
       "trades": [
@@ -59065,41 +59150,6 @@
         }
       ]
     },
-    "NAVN": {
-      "issuerName": "Navan, Inc.",
-      "trades": [
-        {
-          "ticker": "NAVN",
-          "issuerName": "Navan, Inc.",
-          "insiderName": "Sindicich Michael Eric",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8977.0,
-          "pricePerShare": 21.2741,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "NAVN",
-          "issuerName": "Navan, Inc.",
-          "insiderName": "Twig Ilan Ezra",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 36040.0,
-          "pricePerShare": 21.2741,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "NAVN",
-          "issuerName": "Navan, Inc.",
-          "insiderName": "Cohen Ariel M.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 50647.0,
-          "pricePerShare": 21.2741,
-          "transactionDate": "2026-09-21"
-        }
-      ]
-    },
     "KTOS": {
       "issuerName": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
       "trades": [
@@ -63827,16 +63877,6 @@
           "shares": 11628.0,
           "pricePerShare": 21.5,
           "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "PMTS",
-          "issuerName": "CPI Card Group Inc.",
-          "insiderName": "SHEINBAUM MARC",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 4651.0,
-          "pricePerShare": 21.5,
-          "transactionDate": "2026-09-14"
         }
       ]
     },
@@ -63871,51 +63911,6 @@
           "type": "Sale",
           "shares": 8698.0,
           "pricePerShare": 103.43,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "RYTM",
-          "issuerName": "RHYTHM PHARMACEUTICALS, INC.",
-          "insiderName": "Meeker David P",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 1817.0,
-          "pricePerShare": 104.5487,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "RYTM",
-          "issuerName": "RHYTHM PHARMACEUTICALS, INC.",
-          "insiderName": "Meeker David P",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 2300.0,
-          "pricePerShare": 105.19,
-          "transactionDate": "2026-09-14"
-        }
-      ]
-    },
-    "DVN": {
-      "issuerName": "DEVON ENERGY CORP/DE",
-      "trades": [
-        {
-          "ticker": "DVN",
-          "issuerName": "DEVON ENERGY CORP/DE",
-          "insiderName": "Gaspar Clay M",
-          "title": "Director, PRESIDENT AND CEO",
-          "type": "Purchase",
-          "shares": 3913.0,
-          "pricePerShare": 51.08,
-          "transactionDate": "2026-09-14"
-        },
-        {
-          "ticker": "DVN",
-          "issuerName": "DEVON ENERGY CORP/DE",
-          "insiderName": "Lowe Robert Ferrall III",
-          "title": "EVP EXPLORATION & PRODUCTION",
-          "type": "Sale",
-          "shares": 6756.0,
-          "pricePerShare": 50.95,
           "transactionDate": "2026-09-14"
         }
       ]
@@ -64472,6 +64467,7 @@
       "0000075288-26-000089",
       "0000077543-26-000200",
       "0000077543-26-000230",
+      "0000077543-26-000233",
       "0000078128-26-000082",
       "0000079879-26-000260",
       "0000079879-26-000261",
@@ -68284,6 +68280,18 @@
       "0001024478-26-000058",
       "0001024478-26-000059",
       "0001024478-26-000060",
+      "0001024478-26-000061",
+      "0001024478-26-000062",
+      "0001024478-26-000063",
+      "0001024478-26-000064",
+      "0001024478-26-000065",
+      "0001024478-26-000067",
+      "0001024478-26-000068",
+      "0001024478-26-000069",
+      "0001024478-26-000070",
+      "0001024478-26-000071",
+      "0001024478-26-000072",
+      "0001024478-26-000073",
       "0001024547-26-000012",
       "0001025092-26-000014",
       "0001025355-26-000006",
@@ -77349,6 +77357,14 @@
       "0001193125-26-490042",
       "0001193125-26-490049",
       "0001193125-26-490050",
+      "0001193125-26-490091",
+      "0001193125-26-490092",
+      "0001193125-26-490117",
+      "0001193125-26-490119",
+      "0001193125-26-490121",
+      "0001193125-26-490125",
+      "0001193125-26-490126",
+      "0001193125-26-490127",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -82884,6 +82900,7 @@
       "0001477932-26-007428",
       "0001477932-26-007429",
       "0001477932-26-007435",
+      "0001477932-26-007455",
       "0001478669-26-000015",
       "0001478916-26-000015",
       "0001478916-26-000017",
@@ -84287,6 +84304,7 @@
       "0001548147-26-000014",
       "0001548280-26-000012",
       "0001548280-26-000014",
+      "0001548933-26-000002",
       "0001549373-26-000012",
       "0001550029-26-000009",
       "0001550030-26-000006",
@@ -84345,6 +84363,7 @@
       "0001560254-26-000007",
       "0001560409-26-000008",
       "0001560814-26-000022",
+      "0001560849-26-000018",
       "0001561068-26-000005",
       "0001561100-26-000004",
       "0001561100-26-000005",
@@ -84694,6 +84713,7 @@
       "0001584145-26-000009",
       "0001584145-26-000013",
       "0001584218-26-000010",
+      "0001584883-26-000008",
       "0001585521-26-000111",
       "0001585521-26-000113",
       "0001585521-26-000115",
@@ -86269,6 +86289,9 @@
       "0001628280-26-077787",
       "0001628280-26-077789",
       "0001628280-26-077790",
+      "0001628280-26-077793",
+      "0001628280-26-077796",
+      "0001628280-26-077798",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -86399,6 +86422,7 @@
       "0001648256-26-000007",
       "0001648256-26-000008",
       "0001648401-26-000009",
+      "0001648401-26-000013",
       "0001649101-26-000011",
       "0001649160-26-000004",
       "0001649245-26-000009",
@@ -86503,6 +86527,7 @@
       "0001654954-26-010313",
       "0001654954-26-010388",
       "0001655148-26-000004",
+      "0001655286-26-000002",
       "0001655341-26-000003",
       "0001655400-26-000007",
       "0001655589-26-000970",
@@ -86575,6 +86600,7 @@
       "0001655589-26-001540",
       "0001655589-26-001543",
       "0001656109-26-000006",
+      "0001656326-26-000006",
       "0001656491-26-000006",
       "0001656846-26-000007",
       "0001657302-26-000003",
@@ -86957,6 +86983,7 @@
       "0001699604-26-000010",
       "0001699618-26-000007",
       "0001699618-26-000009",
+      "0001700118-26-000007",
       "0001700266-26-000001",
       "0001700533-26-000013",
       "0001700537-26-000026",
@@ -87797,6 +87824,7 @@
       "0001786951-26-000020",
       "0001786951-26-000023",
       "0001786951-26-000032",
+      "0001788574-26-000004",
       "0001789317-26-000007",
       "0001789617-26-000004",
       "0001789719-26-000008",
@@ -87954,6 +87982,7 @@
       "0001811822-26-000002",
       "0001812231-26-000007",
       "0001812477-26-000025",
+      "0001812556-26-000006",
       "0001812627-26-000005",
       "0001812715-26-000006",
       "0001812746-26-000008",
@@ -99051,6 +99080,7 @@
       "0002004222-26-000006",
       "0002004239-26-000011",
       "0002004299-26-000008",
+      "0002004299-26-000012",
       "0002004306-26-000004",
       "0002004328-26-000014",
       "0002004397-26-000006",
@@ -99487,6 +99517,7 @@
       "0002059696-26-000006",
       "0002059795-26-000011",
       "0002060030-26-000012",
+      "0002060058-26-000002",
       "0002060166-26-000015",
       "0002060166-26-000017",
       "0002060195-26-000002",
