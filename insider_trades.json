@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:04:51.707973+00:00",
+  "generatedAt": "2026-12-08T19:03:10.128044+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -121,6 +121,16 @@
       "type": "Sale",
       "shares": 810.0,
       "pricePerShare": 648.22,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "FRST",
+      "issuerName": "Primis Financial Corp.",
+      "insiderName": "Saunders Jason Brock",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 13.16,
       "transactionDate": "2026-12-08"
     },
     {
@@ -511,6 +521,26 @@
       "type": "Sale",
       "shares": 42303.0,
       "pricePerShare": 70.697,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "SYNA",
+      "issuerName": "SYNAPTICS Inc",
+      "insiderName": "Gupta Vikram",
+      "title": "See Remarks",
+      "type": "Sale",
+      "shares": 2550.0,
+      "pricePerShare": 115.26,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "MOB",
+      "issuerName": "Mobilicom Ltd",
+      "insiderName": "Elkayam Oren",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 5500.0,
+      "pricePerShare": 1.22,
       "transactionDate": "2026-12-07"
     },
     {
@@ -2101,6 +2131,16 @@
       "type": "Sale",
       "shares": 67798.0,
       "pricePerShare": 72.8,
+      "transactionDate": "2026-12-04"
+    },
+    {
+      "ticker": "CVBF",
+      "issuerName": "CVB FINANCIAL CORP",
+      "insiderName": "Borba George A Jr",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 24224.0,
+      "pricePerShare": 20.6326,
       "transactionDate": "2026-12-04"
     },
     {
@@ -16054,6 +16094,26 @@
       "transactionDate": "2026-11-06"
     },
     {
+      "ticker": "CNOB",
+      "issuerName": "ConnectOne Bancorp, Inc.",
+      "insiderName": "Boswell Stephen T.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 4200.0,
+      "pricePerShare": 33.32,
+      "transactionDate": "2026-11-05"
+    },
+    {
+      "ticker": "CNOB",
+      "issuerName": "ConnectOne Bancorp, Inc.",
+      "insiderName": "Boswell Stephen T.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 2300.0,
+      "pricePerShare": 33.33,
+      "transactionDate": "2026-11-05"
+    },
+    {
       "ticker": "GDTC",
       "issuerName": "CytoMed Therapeutics Ltd",
       "insiderName": "Choo Chee Kong",
@@ -29942,66 +30002,6 @@
       "shares": 510.0,
       "pricePerShare": 176.1055,
       "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "CBLL",
-      "issuerName": "Ceribell, Inc.",
-      "insiderName": "Chao Xingjuan",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 20846.0,
-      "pricePerShare": 25.03,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "CBLL",
-      "issuerName": "Ceribell, Inc.",
-      "insiderName": "Blumberg Scott",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 846.0,
-      "pricePerShare": 25.0,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "ROTE WILLIAM E.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 63907.0,
-      "pricePerShare": 61.994,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "ROTE WILLIAM E.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 29021.0,
-      "pricePerShare": 62.6552,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "ROTE WILLIAM E.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3000.0,
-      "pricePerShare": 63.6508,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "ROTE WILLIAM E.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 270.0,
-      "pricePerShare": 65.31,
-      "transactionDate": "2026-09-15"
     }
   ],
   "byTicker": {
@@ -30132,6 +30132,61 @@
           "shares": 810.0,
           "pricePerShare": 648.22,
           "transactionDate": "2026-12-08"
+        }
+      ]
+    },
+    "FRST": {
+      "issuerName": "Primis Financial Corp.",
+      "trades": [
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.16,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.12,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.51,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Saunders Jason Brock",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.6,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "FRST",
+          "issuerName": "Primis Financial Corp.",
+          "insiderName": "Weichert Margaret M",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 13.47,
+          "transactionDate": "2026-12-03"
         }
       ]
     },
@@ -30277,51 +30332,6 @@
           "shares": 5000.0,
           "pricePerShare": 50.89,
           "transactionDate": "2026-09-15"
-        }
-      ]
-    },
-    "FRST": {
-      "issuerName": "Primis Financial Corp.",
-      "trades": [
-        {
-          "ticker": "FRST",
-          "issuerName": "Primis Financial Corp.",
-          "insiderName": "Saunders Jason Brock",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 500.0,
-          "pricePerShare": 13.12,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "FRST",
-          "issuerName": "Primis Financial Corp.",
-          "insiderName": "Saunders Jason Brock",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 500.0,
-          "pricePerShare": 13.51,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "FRST",
-          "issuerName": "Primis Financial Corp.",
-          "insiderName": "Saunders Jason Brock",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 500.0,
-          "pricePerShare": 13.6,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "FRST",
-          "issuerName": "Primis Financial Corp.",
-          "insiderName": "Weichert Margaret M",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 500.0,
-          "pricePerShare": 13.47,
-          "transactionDate": "2026-12-03"
         }
       ]
     },
@@ -31792,6 +31802,106 @@
           "shares": 24095.0,
           "pricePerShare": 60.681,
           "transactionDate": "2026-09-18"
+        }
+      ]
+    },
+    "SYNA": {
+      "issuerName": "SYNAPTICS Inc",
+      "trades": [
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Gupta Vikram",
+          "title": "See Remarks",
+          "type": "Sale",
+          "shares": 2550.0,
+          "pricePerShare": 115.26,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Gupta Vikram",
+          "title": "See Remarks",
+          "type": "Sale",
+          "shares": 2551.0,
+          "pricePerShare": 116.89,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Bodensteiner Lisa",
+          "title": "See Remarks",
+          "type": "Sale",
+          "shares": 15422.0,
+          "pricePerShare": 116.99,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Bodensteiner Lisa",
+          "title": "See Remarks",
+          "type": "Sale",
+          "shares": 1386.0,
+          "pricePerShare": 117.66,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Patel Rahul G.",
+          "title": "Director, See remarks below",
+          "type": "Sale",
+          "shares": 2276.0,
+          "pricePerShare": 93.83,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Song Esther",
+          "title": "See Remarks",
+          "type": "Sale",
+          "shares": 63.0,
+          "pricePerShare": 92.63,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "SYNA",
+          "issuerName": "SYNAPTICS Inc",
+          "insiderName": "Bodensteiner Lisa",
+          "title": "See Remarks",
+          "type": "Sale",
+          "shares": 334.0,
+          "pricePerShare": 92.63,
+          "transactionDate": "2026-09-18"
+        }
+      ]
+    },
+    "MOB": {
+      "issuerName": "Mobilicom Ltd",
+      "trades": [
+        {
+          "ticker": "MOB",
+          "issuerName": "Mobilicom Ltd",
+          "insiderName": "Elkayam Oren",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 5500.0,
+          "pricePerShare": 1.22,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "MOB",
+          "issuerName": "Mobilicom Ltd",
+          "insiderName": "Elkayam Oren",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 1.38,
+          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -36367,6 +36477,21 @@
           "shares": 58528.0,
           "pricePerShare": 91.1534,
           "transactionDate": "2026-09-22"
+        }
+      ]
+    },
+    "CVBF": {
+      "issuerName": "CVB FINANCIAL CORP",
+      "trades": [
+        {
+          "ticker": "CVBF",
+          "issuerName": "CVB FINANCIAL CORP",
+          "insiderName": "Borba George A Jr",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 24224.0,
+          "pricePerShare": 20.6326,
+          "transactionDate": "2026-12-04"
         }
       ]
     },
@@ -42402,46 +42527,6 @@
           "shares": 96125.0,
           "pricePerShare": 63.6389,
           "transactionDate": "2026-09-16"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "ROTE WILLIAM E.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 63907.0,
-          "pricePerShare": 61.994,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "ROTE WILLIAM E.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 29021.0,
-          "pricePerShare": 62.6552,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "ROTE WILLIAM E.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3000.0,
-          "pricePerShare": 63.6508,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "ROTE WILLIAM E.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 270.0,
-          "pricePerShare": 65.31,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -44430,21 +44515,6 @@
         }
       ]
     },
-    "MOB": {
-      "issuerName": "Mobilicom Ltd",
-      "trades": [
-        {
-          "ticker": "MOB",
-          "issuerName": "Mobilicom Ltd",
-          "insiderName": "Elkayam Oren",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 1.38,
-          "transactionDate": "2026-12-02"
-        }
-      ]
-    },
     "PTEN": {
       "issuerName": "PATTERSON UTI ENERGY INC",
       "trades": [
@@ -44607,26 +44677,6 @@
           "shares": 3235.0,
           "pricePerShare": 30.0,
           "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Chao Xingjuan",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20846.0,
-          "pricePerShare": 25.03,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Blumberg Scott",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 846.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -46597,71 +46647,6 @@
           "shares": 518.0,
           "pricePerShare": 10.08,
           "transactionDate": "2026-12-01"
-        }
-      ]
-    },
-    "SYNA": {
-      "issuerName": "SYNAPTICS Inc",
-      "trades": [
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Gupta Vikram",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 2551.0,
-          "pricePerShare": 116.89,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Bodensteiner Lisa",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 15422.0,
-          "pricePerShare": 116.99,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Bodensteiner Lisa",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 1386.0,
-          "pricePerShare": 117.66,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Patel Rahul G.",
-          "title": "Director, See remarks below",
-          "type": "Sale",
-          "shares": 2276.0,
-          "pricePerShare": 93.83,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Song Esther",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 63.0,
-          "pricePerShare": 92.63,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Bodensteiner Lisa",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 334.0,
-          "pricePerShare": 92.63,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -54047,6 +54032,31 @@
           "shares": 129350.0,
           "pricePerShare": 18.82,
           "transactionDate": "2026-11-18"
+        }
+      ]
+    },
+    "CNOB": {
+      "issuerName": "ConnectOne Bancorp, Inc.",
+      "trades": [
+        {
+          "ticker": "CNOB",
+          "issuerName": "ConnectOne Bancorp, Inc.",
+          "insiderName": "Boswell Stephen T.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 4200.0,
+          "pricePerShare": 33.32,
+          "transactionDate": "2026-11-05"
+        },
+        {
+          "ticker": "CNOB",
+          "issuerName": "ConnectOne Bancorp, Inc.",
+          "insiderName": "Boswell Stephen T.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2300.0,
+          "pricePerShare": 33.33,
+          "transactionDate": "2026-11-05"
         }
       ]
     },
@@ -64804,6 +64814,7 @@
       "0000354190-26-000231",
       "0000354647-26-000112",
       "0000354647-26-000114",
+      "0000354647-26-000126",
       "0000354950-26-000156",
       "0000354963-26-000248",
       "0000354963-26-000250",
@@ -68100,6 +68111,8 @@
       "0000950103-26-018969",
       "0000950103-26-018971",
       "0000950103-26-018972",
+      "0000950103-26-018973",
+      "0000950103-26-018975",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -68783,6 +68796,7 @@
       "0001096906-26-001368",
       "0001096906-26-001387",
       "0001096906-26-001916",
+      "0001096906-26-001941",
       "0001099692-26-000014",
       "0001099910-26-000263",
       "0001100612-26-000009",
@@ -70306,6 +70320,9 @@
       "0001104659-26-135429",
       "0001104659-26-135472",
       "0001104659-26-135477",
+      "0001104659-26-135488",
+      "0001104659-26-135489",
+      "0001104659-26-135491",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71637,6 +71654,8 @@
       "0001140361-26-047298",
       "0001140361-26-047304",
       "0001140361-26-047306",
+      "0001140361-26-047380",
+      "0001140361-26-047384",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -71765,6 +71784,8 @@
       "0001174947-26-000831",
       "0001174947-26-000869",
       "0001174947-26-001024",
+      "0001174947-26-001029",
+      "0001174947-26-001031",
       "0001176368-26-000005",
       "0001177264-26-000012",
       "0001177609-26-000034",
@@ -77487,6 +77508,14 @@
       "0001193125-26-490644",
       "0001193125-26-490646",
       "0001193125-26-490664",
+      "0001193125-26-490688",
+      "0001193125-26-490709",
+      "0001193125-26-490718",
+      "0001193125-26-490721",
+      "0001193125-26-490727",
+      "0001193125-26-490744",
+      "0001193125-26-490746",
+      "0001193125-26-490761",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -79779,6 +79808,8 @@
       "0001213900-26-127526",
       "0001213900-26-127533",
       "0001213900-26-127534",
+      "0001213900-26-127545",
+      "0001213900-26-127560",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82834,6 +82865,8 @@
       "0001445546-26-009333",
       "0001445546-26-009336",
       "0001445546-26-009337",
+      "0001445546-26-009339",
+      "0001445546-26-009341",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -85056,6 +85089,7 @@
       "0001598549-26-000007",
       "0001598549-26-000009",
       "0001598549-26-000013",
+      "0001599216-26-000003",
       "0001599394-26-000011",
       "0001599725-26-000010",
       "0001599770-26-000006",
@@ -85200,6 +85234,7 @@
       "0001616707-26-000154",
       "0001616707-26-000156",
       "0001616707-26-000158",
+      "0001619964-26-000039",
       "0001620576-26-000007",
       "0001620586-26-000009",
       "0001620715-26-000010",
@@ -87810,6 +87845,7 @@
       "0001771146-26-002446",
       "0001771146-26-002448",
       "0001771146-26-002450",
+      "0001771146-26-002462",
       "0001771383-26-000003",
       "0001771814-26-000005",
       "0001771961-26-000006",
@@ -92520,6 +92556,9 @@
       "0001839882-26-059703",
       "0001839882-26-059704",
       "0001839882-26-059705",
+      "0001839882-26-059707",
+      "0001839882-26-059711",
+      "0001839882-26-059714",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -98108,6 +98147,22 @@
       "0001918704-26-038695",
       "0001918704-26-038696",
       "0001918704-26-038697",
+      "0001918704-26-038698",
+      "0001918704-26-038699",
+      "0001918704-26-038700",
+      "0001918704-26-038701",
+      "0001918704-26-038702",
+      "0001918704-26-038703",
+      "0001918704-26-038704",
+      "0001918704-26-038705",
+      "0001918704-26-038706",
+      "0001918704-26-038707",
+      "0001918704-26-038708",
+      "0001918704-26-038709",
+      "0001918704-26-038710",
+      "0001918704-26-038711",
+      "0001918704-26-038712",
+      "0001918704-26-038713",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -98572,6 +98627,7 @@
       "0001984784-26-000024",
       "0001984784-26-000028",
       "0001984784-26-000034",
+      "0001984784-26-000039",
       "0001985704-26-000011",
       "0001985704-26-000013",
       "0001986157-26-000016",
@@ -99311,6 +99367,7 @@
       "0001999371-26-027117",
       "0001999371-26-027176",
       "0001999371-26-027189",
+      "0001999371-26-027198",
       "0001999488-26-000013",
       "0001999525-26-000002",
       "0001999598-26-000010",
