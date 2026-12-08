@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-08T15:01:47.301200+00:00",
+  "generatedAt": "2026-12-08T16:05:25.323997+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "CARE",
+      "issuerName": "Carter Bankshares, Inc.",
+      "insiderName": "Langs Bradford N.",
+      "title": "PRESIDENT, CHIEF STRATEGY OFCR",
+      "type": "Sale",
+      "shares": 1200.0,
+      "pricePerShare": 27.1301,
+      "transactionDate": "2026-12-08"
+    },
     {
       "ticker": "ASPI",
       "issuerName": "ASP Isotopes Inc.",
@@ -361,6 +371,36 @@
       "type": "Sale",
       "shares": 17032.0,
       "pricePerShare": 60.21,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "KR",
+      "issuerName": "KROGER CO",
+      "insiderName": "COSSET YAEL",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 83037.0,
+      "pricePerShare": 70.717,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "KR",
+      "issuerName": "KROGER CO",
+      "insiderName": "COSSET YAEL",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 46584.0,
+      "pricePerShare": 70.857,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "KR",
+      "issuerName": "KROGER CO",
+      "insiderName": "COSSET YAEL",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 42303.0,
+      "pricePerShare": 70.697,
       "transactionDate": "2026-12-07"
     },
     {
@@ -29962,49 +30002,24 @@
       "shares": 28796.0,
       "pricePerShare": 62.6553,
       "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Dube Eric M",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3102.0,
-      "pricePerShare": 63.6434,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Dube Eric M",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 270.0,
-      "pricePerShare": 65.31,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Cline Christopher R.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 27473.0,
-      "pricePerShare": 61.9969,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "TVTX",
-      "issuerName": "Travere Therapeutics, Inc.",
-      "insiderName": "Cline Christopher R.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 20735.0,
-      "pricePerShare": 62.6079,
-      "transactionDate": "2026-09-15"
     }
   ],
   "byTicker": {
+    "CARE": {
+      "issuerName": "Carter Bankshares, Inc.",
+      "trades": [
+        {
+          "ticker": "CARE",
+          "issuerName": "Carter Bankshares, Inc.",
+          "insiderName": "Langs Bradford N.",
+          "title": "PRESIDENT, CHIEF STRATEGY OFCR",
+          "type": "Sale",
+          "shares": 1200.0,
+          "pricePerShare": 27.1301,
+          "transactionDate": "2026-12-08"
+        }
+      ]
+    },
     "ASPI": {
       "issuerName": "ASP Isotopes Inc.",
       "trades": [
@@ -31577,6 +31592,91 @@
           "shares": 4519.0,
           "pricePerShare": 60.0,
           "transactionDate": "2026-09-23"
+        }
+      ]
+    },
+    "KR": {
+      "issuerName": "KROGER CO",
+      "trades": [
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "COSSET YAEL",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 83037.0,
+          "pricePerShare": 70.717,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "COSSET YAEL",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 46584.0,
+          "pricePerShare": 70.857,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "COSSET YAEL",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 42303.0,
+          "pricePerShare": 70.697,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "FIKE CARIN L",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6239.0,
+          "pricePerShare": 71.47,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "Nichols Brian W",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1080.0,
+          "pricePerShare": 69.98,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "Adcock Mary Ellen",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 37960.0,
+          "pricePerShare": 60.735,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "Adcock Mary Ellen",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 10846.0,
+          "pricePerShare": 60.642,
+          "transactionDate": "2026-09-18"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "Adcock Mary Ellen",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 24095.0,
+          "pricePerShare": 60.681,
+          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -33167,61 +33267,6 @@
           "shares": 8.0,
           "pricePerShare": 26.5161,
           "transactionDate": "2026-12-04"
-        }
-      ]
-    },
-    "KR": {
-      "issuerName": "KROGER CO",
-      "trades": [
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "FIKE CARIN L",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6239.0,
-          "pricePerShare": 71.47,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "Nichols Brian W",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1080.0,
-          "pricePerShare": 69.98,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "Adcock Mary Ellen",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 37960.0,
-          "pricePerShare": 60.735,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "Adcock Mary Ellen",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 10846.0,
-          "pricePerShare": 60.642,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "Adcock Mary Ellen",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 24095.0,
-          "pricePerShare": 60.681,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -42326,46 +42371,6 @@
           "type": "Sale",
           "shares": 28796.0,
           "pricePerShare": 62.6553,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Dube Eric M",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3102.0,
-          "pricePerShare": 63.6434,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Dube Eric M",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 270.0,
-          "pricePerShare": 65.31,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Cline Christopher R.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 27473.0,
-          "pricePerShare": 61.9969,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "TVTX",
-          "issuerName": "Travere Therapeutics, Inc.",
-          "insiderName": "Cline Christopher R.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20735.0,
-          "pricePerShare": 62.6079,
           "transactionDate": "2026-09-15"
         }
       ]
@@ -64816,6 +64821,7 @@
       "0000707179-26-000047",
       "0000707179-26-000048",
       "0000707179-26-000059",
+      "0000707179-26-000079",
       "0000707605-26-000050",
       "0000707605-26-000052",
       "0000707605-26-000062",
@@ -65989,6 +65995,7 @@
       "0000912282-26-001613",
       "0000912282-26-001614",
       "0000912282-26-001615",
+      "0000912282-26-001618",
       "0000912562-26-000149",
       "0000912593-26-000252",
       "0000912869-26-000064",
@@ -68066,6 +68073,14 @@
       "0000950103-26-018927",
       "0000950103-26-018928",
       "0000950103-26-018943",
+      "0000950103-26-018944",
+      "0000950103-26-018945",
+      "0000950103-26-018946",
+      "0000950103-26-018947",
+      "0000950103-26-018948",
+      "0000950103-26-018949",
+      "0000950103-26-018950",
+      "0000950103-26-018951",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -71599,6 +71614,7 @@
       "0001140361-26-047260",
       "0001140361-26-047298",
       "0001140361-26-047304",
+      "0001140361-26-047306",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79649,6 +79665,9 @@
       "0001213900-26-127476",
       "0001213900-26-127480",
       "0001213900-26-127483",
+      "0001213900-26-127505",
+      "0001213900-26-127509",
+      "0001213900-26-127510",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81709,6 +81728,7 @@
       "0001435109-26-000142",
       "0001435109-26-000143",
       "0001435109-26-000171",
+      "0001435109-26-000175",
       "0001435430-26-000006",
       "0001435648-26-000031",
       "0001435648-26-000039",
@@ -86312,6 +86332,7 @@
       "0001628280-26-077798",
       "0001628280-26-077824",
       "0001628280-26-077835",
+      "0001628280-26-077847",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -86984,6 +87005,7 @@
       "0001693996-26-000001",
       "0001694002-26-000011",
       "0001694396-26-000002",
+      "0001694418-26-000010",
       "0001694645-26-000006",
       "0001695028-26-000008",
       "0001695434-26-000010",
@@ -88146,6 +88168,7 @@
       "0001825006-26-000008",
       "0001825006-26-000010",
       "0001825009-26-000002",
+      "0001825274-26-000014",
       "0001825354-26-000005",
       "0001825383-26-000004",
       "0001825454-26-000023",
@@ -92349,6 +92372,20 @@
       "0001839882-26-059660",
       "0001839882-26-059661",
       "0001839882-26-059662",
+      "0001839882-26-059665",
+      "0001839882-26-059667",
+      "0001839882-26-059668",
+      "0001839882-26-059669",
+      "0001839882-26-059670",
+      "0001839882-26-059671",
+      "0001839882-26-059672",
+      "0001839882-26-059673",
+      "0001839882-26-059674",
+      "0001839882-26-059678",
+      "0001839882-26-059682",
+      "0001839882-26-059683",
+      "0001839882-26-059684",
+      "0001839882-26-059685",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -97905,6 +97942,15 @@
       "0001918704-26-038640",
       "0001918704-26-038641",
       "0001918704-26-038642",
+      "0001918704-26-038647",
+      "0001918704-26-038648",
+      "0001918704-26-038649",
+      "0001918704-26-038650",
+      "0001918704-26-038651",
+      "0001918704-26-038652",
+      "0001918704-26-038653",
+      "0001918704-26-038654",
+      "0001918704-26-038655",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
