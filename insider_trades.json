@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:02:25.538557+00:00",
+  "generatedAt": "2026-12-09T19:02:13.260880+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -21,6 +21,26 @@
       "type": "Purchase",
       "shares": 200000.0,
       "pricePerShare": 3.8875,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "SBLK",
+      "issuerName": "Star Bulk Carriers Corp.",
+      "insiderName": "Zagari Raffaele",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 10000.0,
+      "pricePerShare": 28.74,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "WSBK",
+      "issuerName": "Winchester Bancorp, Inc./MD/",
+      "insiderName": "Snow John Ingalls III",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 940.0,
+      "pricePerShare": 14.51,
       "transactionDate": "2026-12-09"
     },
     {
@@ -841,6 +861,26 @@
       "type": "Purchase",
       "shares": 501.0,
       "pricePerShare": 42.64,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "GRNT",
+      "issuerName": "Granite Ridge Resources, Inc.",
+      "insiderName": "MCCARTNEY JOHN",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 2000.0,
+      "pricePerShare": 5.33,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "WSBK",
+      "issuerName": "Winchester Bancorp, Inc./MD/",
+      "insiderName": "Snow John Ingalls III",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 940.0,
+      "pricePerShare": 14.28,
       "transactionDate": "2026-12-08"
     },
     {
@@ -2711,6 +2751,16 @@
       "type": "Purchase",
       "shares": 1000.0,
       "pricePerShare": 36.2,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "WSBK",
+      "issuerName": "Winchester Bancorp, Inc./MD/",
+      "insiderName": "Snow John Ingalls III",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 940.0,
+      "pricePerShare": 13.92,
       "transactionDate": "2026-12-07"
     },
     {
@@ -29952,56 +30002,6 @@
       "shares": 60790.0,
       "pricePerShare": 4.7919,
       "transactionDate": "2026-09-16"
-    },
-    {
-      "ticker": "TEM",
-      "issuerName": "Tempus AI, Inc.",
-      "insiderName": "Fukushima Ryan",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 700.0,
-      "pricePerShare": 70.0,
-      "transactionDate": "2026-09-16"
-    },
-    {
-      "ticker": "EPSN",
-      "issuerName": "Epsilon Energy Ltd.",
-      "insiderName": "Stabell Jason",
-      "title": "Director, Chief Executive Officer",
-      "type": "Purchase",
-      "shares": 8207.0,
-      "pricePerShare": 5.88,
-      "transactionDate": "2026-09-16"
-    },
-    {
-      "ticker": "BOLT",
-      "issuerName": "Bolt Biotherapeutics, Inc.",
-      "insiderName": "Yonehiro Grant",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1417.0,
-      "pricePerShare": 3.774,
-      "transactionDate": "2026-09-16"
-    },
-    {
-      "ticker": "GLBE",
-      "issuerName": "Global-E Online Ltd.",
-      "insiderName": "Debbi Nir",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 8332.0,
-      "pricePerShare": 36.8891,
-      "transactionDate": "2026-09-16"
-    },
-    {
-      "ticker": "FDMT",
-      "issuerName": "4D Molecular Therapeutics, Inc.",
-      "insiderName": "Bizily Scott",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1635.0,
-      "pricePerShare": 13.65,
-      "transactionDate": "2026-09-16"
     }
   ],
   "byTicker": {
@@ -30042,6 +30042,76 @@
           "shares": 53846.0,
           "pricePerShare": 8.3151,
           "transactionDate": "2026-09-21"
+        }
+      ]
+    },
+    "SBLK": {
+      "issuerName": "Star Bulk Carriers Corp.",
+      "trades": [
+        {
+          "ticker": "SBLK",
+          "issuerName": "Star Bulk Carriers Corp.",
+          "insiderName": "Zagari Raffaele",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 10000.0,
+          "pricePerShare": 28.74,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "SBLK",
+          "issuerName": "Star Bulk Carriers Corp.",
+          "insiderName": "Vrettou Eleni",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3500.0,
+          "pricePerShare": 32.12,
+          "transactionDate": "2026-09-21"
+        },
+        {
+          "ticker": "SBLK",
+          "issuerName": "Star Bulk Carriers Corp.",
+          "insiderName": "Balakrishnan Mahesh",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 10000.0,
+          "pricePerShare": 32.34,
+          "transactionDate": "2026-09-18"
+        }
+      ]
+    },
+    "WSBK": {
+      "issuerName": "Winchester Bancorp, Inc./MD/",
+      "trades": [
+        {
+          "ticker": "WSBK",
+          "issuerName": "Winchester Bancorp, Inc./MD/",
+          "insiderName": "Snow John Ingalls III",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 940.0,
+          "pricePerShare": 14.51,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "WSBK",
+          "issuerName": "Winchester Bancorp, Inc./MD/",
+          "insiderName": "Snow John Ingalls III",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 940.0,
+          "pricePerShare": 14.28,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "WSBK",
+          "issuerName": "Winchester Bancorp, Inc./MD/",
+          "insiderName": "Snow John Ingalls III",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 940.0,
+          "pricePerShare": 13.92,
+          "transactionDate": "2026-12-07"
         }
       ]
     },
@@ -33502,6 +33572,41 @@
           "shares": 4000.0,
           "pricePerShare": 62.4,
           "transactionDate": "2026-09-16"
+        }
+      ]
+    },
+    "GRNT": {
+      "issuerName": "Granite Ridge Resources, Inc.",
+      "trades": [
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "MCCARTNEY JOHN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 5.33,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "MCCARTNEY JOHN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 5.87,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "MCCARTNEY JOHN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 5.88,
+          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -44427,16 +44532,6 @@
           "shares": 12856.0,
           "pricePerShare": 37.3848,
           "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8332.0,
-          "pricePerShare": 36.8891,
-          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -46997,31 +47092,6 @@
           "shares": 5543.0,
           "pricePerShare": 3.49,
           "transactionDate": "2026-12-02"
-        }
-      ]
-    },
-    "GRNT": {
-      "issuerName": "Granite Ridge Resources, Inc.",
-      "trades": [
-        {
-          "ticker": "GRNT",
-          "issuerName": "Granite Ridge Resources, Inc.",
-          "insiderName": "MCCARTNEY JOHN",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 5.87,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "GRNT",
-          "issuerName": "Granite Ridge Resources, Inc.",
-          "insiderName": "MCCARTNEY JOHN",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 5.88,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -50167,16 +50237,6 @@
           "shares": 1430.0,
           "pricePerShare": 5.9,
           "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "EPSN",
-          "issuerName": "Epsilon Energy Ltd.",
-          "insiderName": "Stabell Jason",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 8207.0,
-          "pricePerShare": 5.88,
-          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -60730,31 +60790,6 @@
         }
       ]
     },
-    "SBLK": {
-      "issuerName": "Star Bulk Carriers Corp.",
-      "trades": [
-        {
-          "ticker": "SBLK",
-          "issuerName": "Star Bulk Carriers Corp.",
-          "insiderName": "Vrettou Eleni",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3500.0,
-          "pricePerShare": 32.12,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "SBLK",
-          "issuerName": "Star Bulk Carriers Corp.",
-          "insiderName": "Balakrishnan Mahesh",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 10000.0,
-          "pricePerShare": 32.34,
-          "transactionDate": "2026-09-18"
-        }
-      ]
-    },
     "YORW": {
       "issuerName": "YORK WATER CO",
       "trades": [
@@ -62077,16 +62112,6 @@
           "shares": 4909.0,
           "pricePerShare": 3.3183,
           "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "BOLT",
-          "issuerName": "Bolt Biotherapeutics, Inc.",
-          "insiderName": "Yonehiro Grant",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1417.0,
-          "pricePerShare": 3.774,
-          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -62927,16 +62952,6 @@
           "shares": 2951.0,
           "pricePerShare": 75.0,
           "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "TEM",
-          "issuerName": "Tempus AI, Inc.",
-          "insiderName": "Fukushima Ryan",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 700.0,
-          "pricePerShare": 70.0,
-          "transactionDate": "2026-09-16"
         }
       ]
     },
@@ -63906,21 +63921,6 @@
           "type": "Sale",
           "shares": 27731.0,
           "pricePerShare": 14.4026,
-          "transactionDate": "2026-09-16"
-        }
-      ]
-    },
-    "FDMT": {
-      "issuerName": "4D Molecular Therapeutics, Inc.",
-      "trades": [
-        {
-          "ticker": "FDMT",
-          "issuerName": "4D Molecular Therapeutics, Inc.",
-          "insiderName": "Bizily Scott",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1635.0,
-          "pricePerShare": 13.65,
           "transactionDate": "2026-09-16"
         }
       ]
@@ -65334,6 +65334,9 @@
       "0000833444-26-000120",
       "0000833444-26-000122",
       "0000833444-26-000124",
+      "0000833444-26-000126",
+      "0000833444-26-000128",
+      "0000833444-26-000130",
       "0000833640-26-000127",
       "0000835011-26-000105",
       "0000836346-26-000160",
@@ -68218,6 +68221,8 @@
       "0000950103-26-019027",
       "0000950103-26-019028",
       "0000950103-26-019029",
+      "0000950103-26-019030",
+      "0000950103-26-019031",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -71845,6 +71850,7 @@
       "0001140361-26-047484",
       "0001140361-26-047489",
       "0001140361-26-047495",
+      "0001140361-26-047504",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -71931,6 +71937,10 @@
       "0001171843-26-007750",
       "0001171843-26-007884",
       "0001171843-26-007969",
+      "0001173514-26-000271",
+      "0001173514-26-000272",
+      "0001173514-26-000273",
+      "0001173514-26-000274",
       "0001173731-26-000006",
       "0001174567-26-000003",
       "0001174567-26-000004",
@@ -77844,6 +77854,10 @@
       "0001193125-26-491813",
       "0001193125-26-491814",
       "0001193125-26-491845",
+      "0001193125-26-491860",
+      "0001193125-26-491862",
+      "0001193125-26-491874",
+      "0001193125-26-491885",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80178,6 +80192,8 @@
       "0001213900-26-127947",
       "0001213900-26-127949",
       "0001213900-26-127951",
+      "0001213900-26-127966",
+      "0001213900-26-127971",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -83392,6 +83408,7 @@
       "0001466026-26-000082",
       "0001466605-26-000007",
       "0001466848-26-000005",
+      "0001466848-26-000007",
       "0001466869-26-000002",
       "0001467266-26-000008",
       "0001468308-26-000028",
@@ -85602,6 +85619,7 @@
       "0001608347-26-000013",
       "0001608347-26-000018",
       "0001608347-26-000020",
+      "0001608347-26-000022",
       "0001608511-26-000015",
       "0001608511-26-000017",
       "0001608511-26-000019",
@@ -86974,6 +86992,7 @@
       "0001628280-26-078031",
       "0001628280-26-078043",
       "0001628280-26-078044",
+      "0001628280-26-078091",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -86999,6 +87018,7 @@
       "0001635088-26-000164",
       "0001635088-26-000165",
       "0001635669-26-000005",
+      "0001635669-26-000010",
       "0001635831-26-000008",
       "0001636282-26-000099",
       "0001636282-26-000100",
@@ -87853,6 +87873,7 @@
       "0001724169-26-000053",
       "0001724519-26-000010",
       "0001724873-26-000005",
+      "0001724873-26-000007",
       "0001725078-26-000007",
       "0001725078-26-000009",
       "0001725092-26-000013",
@@ -87950,7 +87971,9 @@
       "0001735839-26-000004",
       "0001735839-26-000006",
       "0001736209-26-000009",
+      "0001736431-26-000008",
       "0001736594-26-000021",
+      "0001736594-26-000023",
       "0001736768-26-000006",
       "0001736768-26-000008",
       "0001736769-26-000014",
@@ -89182,6 +89205,7 @@
       "0001829126-26-013238",
       "0001829126-26-013239",
       "0001829126-26-013240",
+      "0001829126-26-013265",
       "0001829962-26-000006",
       "0001830043-26-000094",
       "0001830165-26-000026",
@@ -93108,6 +93132,8 @@
       "0001839882-26-059821",
       "0001839882-26-059825",
       "0001839882-26-059827",
+      "0001839882-26-059831",
+      "0001839882-26-059833",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -93622,6 +93648,7 @@
       "0001917933-26-000002",
       "0001917995-26-000011",
       "0001918084-26-000007",
+      "0001918146-26-000006",
       "0001918704-26-020489",
       "0001918704-26-020490",
       "0001918704-26-020491",
@@ -98774,6 +98801,11 @@
       "0001918704-26-038807",
       "0001918704-26-038808",
       "0001918704-26-038809",
+      "0001918704-26-038812",
+      "0001918704-26-038813",
+      "0001918704-26-038814",
+      "0001918704-26-038815",
+      "0001918704-26-038816",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -100041,6 +100073,7 @@
       "0002004397-26-000011",
       "0002005037-26-000012",
       "0002005037-26-000013",
+      "0002005037-26-000018",
       "0002005790-26-000024",
       "0002005790-26-000026",
       "0002005814-26-000002",
@@ -100444,6 +100477,7 @@
       "0002056554-26-000012",
       "0002056622-26-000003",
       "0002056794-26-000006",
+      "0002056794-26-000008",
       "0002056949-26-000005",
       "0002057116-26-000006",
       "0002057292-26-000006",
