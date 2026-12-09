@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-09T15:03:51.231021+00:00",
+  "generatedAt": "2026-12-09T16:04:01.948575+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "BY",
+      "issuerName": "BYLINE BANCORP, INC.",
+      "insiderName": "Stewart Pamela C",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 1835.0,
+      "pricePerShare": 35.515,
+      "transactionDate": "2026-12-09"
+    },
     {
       "ticker": "CARE",
       "issuerName": "Carter Bankshares, Inc.",
@@ -781,6 +791,16 @@
       "type": "Purchase",
       "shares": 52800.0,
       "pricePerShare": 3.8108,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "XBIT",
+      "issuerName": "XBiotech Inc.",
+      "insiderName": "Kuendig Thomas Martin",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 12500.0,
+      "pricePerShare": 2.1807,
       "transactionDate": "2026-12-08"
     },
     {
@@ -2481,6 +2501,26 @@
       "type": "Sale",
       "shares": 271.0,
       "pricePerShare": 125.89,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "KIDS",
+      "issuerName": "ORTHOPEDIATRICS CORP",
+      "insiderName": "Hite Fred",
+      "title": "Director, COO and CFO",
+      "type": "Sale",
+      "shares": 10000.0,
+      "pricePerShare": 33.18,
+      "transactionDate": "2026-12-07"
+    },
+    {
+      "ticker": "XBIT",
+      "issuerName": "XBiotech Inc.",
+      "insiderName": "Kuendig Thomas Martin",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 12500.0,
+      "pricePerShare": 2.2121,
       "transactionDate": "2026-12-07"
     },
     {
@@ -29962,49 +30002,24 @@
       "shares": 668.0,
       "pricePerShare": 50.012,
       "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "LMB",
-      "issuerName": "Limbach Holdings, Inc.",
-      "insiderName": "Horowitz Joshua",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 212.0,
-      "pricePerShare": 50.66,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "LMB",
-      "issuerName": "Limbach Holdings, Inc.",
-      "insiderName": "Horowitz Joshua",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 3346.0,
-      "pricePerShare": 50.6069,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "LMB",
-      "issuerName": "Limbach Holdings, Inc.",
-      "insiderName": "Horowitz Joshua",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 662.0,
-      "pricePerShare": 51.25,
-      "transactionDate": "2026-09-15"
-    },
-    {
-      "ticker": "ORKA",
-      "issuerName": "Oruka Therapeutics, Inc.",
-      "insiderName": "Goncalves Joana",
-      "title": "Chief Medical Officer",
-      "type": "Sale",
-      "shares": 2384.0,
-      "pricePerShare": 91.0962,
-      "transactionDate": "2026-09-15"
     }
   ],
   "byTicker": {
+    "BY": {
+      "issuerName": "BYLINE BANCORP, INC.",
+      "trades": [
+        {
+          "ticker": "BY",
+          "issuerName": "BYLINE BANCORP, INC.",
+          "insiderName": "Stewart Pamela C",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 1835.0,
+          "pricePerShare": 35.515,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
     "CARE": {
       "issuerName": "Carter Bankshares, Inc.",
       "trades": [
@@ -33332,6 +33347,61 @@
           "shares": 30000.0,
           "pricePerShare": 3.5,
           "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "XBIT": {
+      "issuerName": "XBiotech Inc.",
+      "trades": [
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 12500.0,
+          "pricePerShare": 2.1807,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 12500.0,
+          "pricePerShare": 2.2121,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 6940.0,
+          "pricePerShare": 1.9473,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 18964.0,
+          "pricePerShare": 1.928,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "XBIT",
+          "issuerName": "XBiotech Inc.",
+          "insiderName": "Kuendig Thomas Martin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 1.8761,
+          "transactionDate": "2026-11-24"
         }
       ]
     },
@@ -38742,6 +38812,21 @@
           "shares": 10814.0,
           "pricePerShare": 117.66,
           "transactionDate": "2026-09-16"
+        }
+      ]
+    },
+    "KIDS": {
+      "issuerName": "ORTHOPEDIATRICS CORP",
+      "trades": [
+        {
+          "ticker": "KIDS",
+          "issuerName": "ORTHOPEDIATRICS CORP",
+          "insiderName": "Hite Fred",
+          "title": "Director, COO and CFO",
+          "type": "Sale",
+          "shares": 10000.0,
+          "pricePerShare": 33.18,
+          "transactionDate": "2026-12-07"
         }
       ]
     },
@@ -54360,41 +54445,6 @@
         }
       ]
     },
-    "XBIT": {
-      "issuerName": "XBiotech Inc.",
-      "trades": [
-        {
-          "ticker": "XBIT",
-          "issuerName": "XBiotech Inc.",
-          "insiderName": "Kuendig Thomas Martin",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 6940.0,
-          "pricePerShare": 1.9473,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "XBIT",
-          "issuerName": "XBiotech Inc.",
-          "insiderName": "Kuendig Thomas Martin",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 18964.0,
-          "pricePerShare": 1.928,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "XBIT",
-          "issuerName": "XBiotech Inc.",
-          "insiderName": "Kuendig Thomas Martin",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 20000.0,
-          "pricePerShare": 1.8761,
-          "transactionDate": "2026-11-24"
-        }
-      ]
-    },
     "OBMT": {
       "issuerName": "Opportunity Bancorp, Inc.",
       "trades": [
@@ -60272,16 +60322,6 @@
           "shares": 533.0,
           "pricePerShare": 95.75,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "ORKA",
-          "issuerName": "Oruka Therapeutics, Inc.",
-          "insiderName": "Goncalves Joana",
-          "title": "Chief Medical Officer",
-          "type": "Sale",
-          "shares": 2384.0,
-          "pricePerShare": 91.0962,
-          "transactionDate": "2026-09-15"
         }
       ]
     },
@@ -63894,41 +63934,6 @@
           "transactionDate": "2026-09-15"
         }
       ]
-    },
-    "LMB": {
-      "issuerName": "Limbach Holdings, Inc.",
-      "trades": [
-        {
-          "ticker": "LMB",
-          "issuerName": "Limbach Holdings, Inc.",
-          "insiderName": "Horowitz Joshua",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 212.0,
-          "pricePerShare": 50.66,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "LMB",
-          "issuerName": "Limbach Holdings, Inc.",
-          "insiderName": "Horowitz Joshua",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3346.0,
-          "pricePerShare": 50.6069,
-          "transactionDate": "2026-09-15"
-        },
-        {
-          "ticker": "LMB",
-          "issuerName": "Limbach Holdings, Inc.",
-          "insiderName": "Horowitz Joshua",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 662.0,
-          "pricePerShare": 51.25,
-          "transactionDate": "2026-09-15"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65714,6 +65719,7 @@
       "0000894189-26-032336",
       "0000894189-26-032344",
       "0000894189-26-032347",
+      "0000894189-26-032426",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -68214,6 +68220,7 @@
       "0000950103-26-019013",
       "0000950103-26-019014",
       "0000950103-26-019023",
+      "0000950103-26-019024",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -71826,6 +71833,8 @@
       "0001140361-26-047389",
       "0001140361-26-047391",
       "0001140361-26-047395",
+      "0001140361-26-047477",
+      "0001140361-26-047481",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -71911,6 +71920,7 @@
       "0001171843-26-006235",
       "0001171843-26-007750",
       "0001171843-26-007884",
+      "0001171843-26-007969",
       "0001173731-26-000006",
       "0001174567-26-000003",
       "0001174567-26-000004",
@@ -77768,6 +77778,36 @@
       "0001193125-26-491625",
       "0001193125-26-491626",
       "0001193125-26-491627",
+      "0001193125-26-491631",
+      "0001193125-26-491633",
+      "0001193125-26-491634",
+      "0001193125-26-491639",
+      "0001193125-26-491640",
+      "0001193125-26-491650",
+      "0001193125-26-491651",
+      "0001193125-26-491652",
+      "0001193125-26-491668",
+      "0001193125-26-491669",
+      "0001193125-26-491670",
+      "0001193125-26-491671",
+      "0001193125-26-491672",
+      "0001193125-26-491673",
+      "0001193125-26-491674",
+      "0001193125-26-491675",
+      "0001193125-26-491676",
+      "0001193125-26-491700",
+      "0001193125-26-491701",
+      "0001193125-26-491702",
+      "0001193125-26-491703",
+      "0001193125-26-491704",
+      "0001193125-26-491705",
+      "0001193125-26-491706",
+      "0001193125-26-491707",
+      "0001193125-26-491708",
+      "0001193125-26-491709",
+      "0001193125-26-491710",
+      "0001193125-26-491711",
+      "0001193125-26-491712",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80090,6 +80130,14 @@
       "0001213900-26-127865",
       "0001213900-26-127876",
       "0001213900-26-127886",
+      "0001213900-26-127903",
+      "0001213900-26-127910",
+      "0001213900-26-127917",
+      "0001213900-26-127919",
+      "0001213900-26-127920",
+      "0001213900-26-127921",
+      "0001213900-26-127922",
+      "0001213900-26-127925",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82141,6 +82189,7 @@
       "0001423221-26-000101",
       "0001423238-26-000008",
       "0001424543-26-000008",
+      "0001425450-26-000102",
       "0001427531-26-000005",
       "0001428849-26-000011",
       "0001429394-26-000009",
@@ -83195,6 +83244,10 @@
       "0001445546-26-009369",
       "0001445546-26-009371",
       "0001445546-26-009375",
+      "0001445546-26-009380",
+      "0001445546-26-009382",
+      "0001445546-26-009384",
+      "0001445546-26-009386",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -92977,6 +93030,18 @@
       "0001839882-26-059790",
       "0001839882-26-059791",
       "0001839882-26-059792",
+      "0001839882-26-059794",
+      "0001839882-26-059795",
+      "0001839882-26-059796",
+      "0001839882-26-059798",
+      "0001839882-26-059800",
+      "0001839882-26-059802",
+      "0001839882-26-059803",
+      "0001839882-26-059804",
+      "0001839882-26-059805",
+      "0001839882-26-059806",
+      "0001839882-26-059807",
+      "0001839882-26-059808",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -98609,6 +98674,19 @@
       "0001918704-26-038768",
       "0001918704-26-038769",
       "0001918704-26-038770",
+      "0001918704-26-038772",
+      "0001918704-26-038773",
+      "0001918704-26-038774",
+      "0001918704-26-038775",
+      "0001918704-26-038776",
+      "0001918704-26-038777",
+      "0001918704-26-038778",
+      "0001918704-26-038779",
+      "0001918704-26-038780",
+      "0001918704-26-038781",
+      "0001918704-26-038782",
+      "0001918704-26-038783",
+      "0001918704-26-038784",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -99045,6 +99123,7 @@
       "0001977269-26-000002",
       "0001977271-26-000002",
       "0001977413-26-000005",
+      "0001978033-26-000004",
       "0001978160-26-000004",
       "0001978160-26-000006",
       "0001978273-26-000009",
