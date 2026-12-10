@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:01:49.968223+00:00",
+  "generatedAt": "2026-12-10T20:04:31.499492+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -21,6 +21,16 @@
       "type": "Purchase",
       "shares": 384.0,
       "pricePerShare": 129.94,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "BHRB",
+      "issuerName": "Burke & Herbert Financial Services Corp.",
+      "insiderName": "McLaughlin Shawn Patrick",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 67.5,
       "transactionDate": "2026-12-10"
     },
     {
@@ -631,6 +641,26 @@
       "type": "Sale",
       "shares": 500.0,
       "pricePerShare": 42.5,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "UONEK",
+      "issuerName": "URBAN ONE, INC.",
+      "insiderName": "ARMSTRONG  D GEOFFREY",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 4926.0,
+      "pricePerShare": 0.75,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "WAB",
+      "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "insiderName": "Schweitzer Pascal",
+      "title": "President Transit",
+      "type": "Sale",
+      "shares": 1333.0,
+      "pricePerShare": 291.98,
       "transactionDate": "2026-12-09"
     },
     {
@@ -2221,6 +2251,16 @@
       "type": "Purchase",
       "shares": 1000.0,
       "pricePerShare": 35.0,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "WAB",
+      "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "insiderName": "Schweitzer Pascal",
+      "title": "President Transit",
+      "type": "Sale",
+      "shares": 1333.0,
+      "pricePerShare": 293.385,
       "transactionDate": "2026-12-08"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 1800.0,
       "pricePerShare": 23.56,
       "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "FSLY",
-      "issuerName": "Fastly, Inc.",
-      "insiderName": "Lovett Scott R.",
-      "title": "President, Go to Market",
-      "type": "Sale",
-      "shares": 34325.0,
-      "pricePerShare": 24.58,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "FSLY",
-      "issuerName": "Fastly, Inc.",
-      "insiderName": "Lovett Scott R.",
-      "title": "President, Go to Market",
-      "type": "Sale",
-      "shares": 5690.0,
-      "pricePerShare": 25.38,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "FSLY",
-      "issuerName": "Fastly, Inc.",
-      "insiderName": "Ford Jeffrey",
-      "title": "Principal Accounting Officer",
-      "type": "Sale",
-      "shares": 2000.0,
-      "pricePerShare": 23.57,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "FSLY",
-      "issuerName": "Fastly, Inc.",
-      "insiderName": "Ford Jeffrey",
-      "title": "Principal Accounting Officer",
-      "type": "Sale",
-      "shares": 37494.0,
-      "pricePerShare": 24.58,
-      "transactionDate": "2026-09-17"
     }
   ],
   "byTicker": {
@@ -30071,6 +30071,21 @@
           "type": "Purchase",
           "shares": 384.0,
           "pricePerShare": 129.94,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "BHRB": {
+      "issuerName": "Burke & Herbert Financial Services Corp.",
+      "trades": [
+        {
+          "ticker": "BHRB",
+          "issuerName": "Burke & Herbert Financial Services Corp.",
+          "insiderName": "McLaughlin Shawn Patrick",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 67.5,
           "transactionDate": "2026-12-10"
         }
       ]
@@ -32897,6 +32912,186 @@
           "shares": 1000.0,
           "pricePerShare": 41.54,
           "transactionDate": "2026-09-21"
+        }
+      ]
+    },
+    "UONEK": {
+      "issuerName": "URBAN ONE, INC.",
+      "trades": [
+        {
+          "ticker": "UONEK",
+          "issuerName": "URBAN ONE, INC.",
+          "insiderName": "ARMSTRONG  D GEOFFREY",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4926.0,
+          "pricePerShare": 0.75,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "WAB": {
+      "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "trades": [
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Schweitzer Pascal",
+          "title": "President Transit",
+          "type": "Sale",
+          "shares": 1333.0,
+          "pricePerShare": 291.98,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Schweitzer Pascal",
+          "title": "President Transit",
+          "type": "Sale",
+          "shares": 1333.0,
+          "pricePerShare": 293.385,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Gaur Sameer",
+          "title": "Pres., Global Freight Services",
+          "type": "Sale",
+          "shares": 720.0,
+          "pricePerShare": 298.8901,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 308.0,
+          "pricePerShare": 299.8465,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 498.0,
+          "pricePerShare": 300.8499,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 228.0,
+          "pricePerShare": 301.7239,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 53.0,
+          "pricePerShare": 302.6884,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 36.0,
+          "pricePerShare": 293.2333,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 109.0,
+          "pricePerShare": 294.435,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 79.0,
+          "pricePerShare": 295.4359,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 48.0,
+          "pricePerShare": 296.61,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 372.0,
+          "pricePerShare": 298.033,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 431.0,
+          "pricePerShare": 298.9329,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "Santana Rafael",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 12.0,
+          "pricePerShare": 299.535,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "DeNinno David L",
+          "title": "Exec VP, General Counsel, Sec.",
+          "type": "Sale",
+          "shares": 2100.0,
+          "pricePerShare": 295.295,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "WAB",
+          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+          "insiderName": "DeNinno David L",
+          "title": "Exec VP, General Counsel, Sec.",
+          "type": "Sale",
+          "shares": 525.0,
+          "pricePerShare": 295.8056,
+          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -42352,46 +42547,6 @@
           "shares": 1800.0,
           "pricePerShare": 23.56,
           "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "FSLY",
-          "issuerName": "Fastly, Inc.",
-          "insiderName": "Lovett Scott R.",
-          "title": "President, Go to Market",
-          "type": "Sale",
-          "shares": 34325.0,
-          "pricePerShare": 24.58,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "FSLY",
-          "issuerName": "Fastly, Inc.",
-          "insiderName": "Lovett Scott R.",
-          "title": "President, Go to Market",
-          "type": "Sale",
-          "shares": 5690.0,
-          "pricePerShare": 25.38,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "FSLY",
-          "issuerName": "Fastly, Inc.",
-          "insiderName": "Ford Jeffrey",
-          "title": "Principal Accounting Officer",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 23.57,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "FSLY",
-          "issuerName": "Fastly, Inc.",
-          "insiderName": "Ford Jeffrey",
-          "title": "Principal Accounting Officer",
-          "type": "Sale",
-          "shares": 37494.0,
-          "pricePerShare": 24.58,
-          "transactionDate": "2026-09-17"
         }
       ]
     },
@@ -44072,151 +44227,6 @@
           "shares": 1000.0,
           "pricePerShare": 1185.8775,
           "transactionDate": "2026-12-04"
-        }
-      ]
-    },
-    "WAB": {
-      "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "trades": [
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Gaur Sameer",
-          "title": "Pres., Global Freight Services",
-          "type": "Sale",
-          "shares": 720.0,
-          "pricePerShare": 298.8901,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 308.0,
-          "pricePerShare": 299.8465,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 498.0,
-          "pricePerShare": 300.8499,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 228.0,
-          "pricePerShare": 301.7239,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 53.0,
-          "pricePerShare": 302.6884,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 36.0,
-          "pricePerShare": 293.2333,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 109.0,
-          "pricePerShare": 294.435,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 79.0,
-          "pricePerShare": 295.4359,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 48.0,
-          "pricePerShare": 296.61,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 372.0,
-          "pricePerShare": 298.033,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 431.0,
-          "pricePerShare": 298.9329,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "Santana Rafael",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 12.0,
-          "pricePerShare": 299.535,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "DeNinno David L",
-          "title": "Exec VP, General Counsel, Sec.",
-          "type": "Sale",
-          "shares": 2100.0,
-          "pricePerShare": 295.295,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "DeNinno David L",
-          "title": "Exec VP, General Counsel, Sec.",
-          "type": "Sale",
-          "shares": 525.0,
-          "pricePerShare": 295.8056,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -65105,6 +65115,7 @@
       "0000731766-26-000199",
       "0000731802-26-000104",
       "0000731802-26-000115",
+      "0000731802-26-000153",
       "0000732726-26-000032",
       "0000739421-26-000068",
       "0000739421-26-000073",
@@ -68281,6 +68292,7 @@
       "0000950103-26-019088",
       "0000950103-26-019089",
       "0000950103-26-019090",
+      "0000950103-26-019092",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -68585,6 +68597,7 @@
       "0001042167-26-000062",
       "0001042167-26-000065",
       "0001042167-26-000070",
+      "0001042873-26-000007",
       "0001045434-26-000011",
       "0001045450-26-000044",
       "0001045450-26-000045",
@@ -68729,6 +68742,7 @@
       "0001049521-26-000083",
       "0001050269-26-000011",
       "0001050269-26-000082",
+      "0001050269-26-000086",
       "0001050377-26-000008",
       "0001050797-26-000133",
       "0001050797-26-000134",
@@ -70630,6 +70644,7 @@
       "0001104659-26-136190",
       "0001104659-26-136195",
       "0001104659-26-136204",
+      "0001104659-26-136209",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72003,6 +72018,7 @@
       "0001140361-26-047653",
       "0001140361-26-047655",
       "0001140361-26-047657",
+      "0001140361-26-047668",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -72043,6 +72059,7 @@
       "0001162044-26-001034",
       "0001162044-26-001037",
       "0001162044-26-001038",
+      "0001162953-26-000006",
       "0001163739-26-000056",
       "0001166003-26-000076",
       "0001166152-26-000010",
@@ -78075,6 +78092,8 @@
       "0001193125-26-492961",
       "0001193125-26-492967",
       "0001193125-26-492995",
+      "0001193125-26-493052",
+      "0001193125-26-493066",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80444,6 +80463,13 @@
       "0001213900-26-128311",
       "0001213900-26-128312",
       "0001213900-26-128313",
+      "0001213900-26-128335",
+      "0001213900-26-128337",
+      "0001213900-26-128344",
+      "0001213900-26-128345",
+      "0001213900-26-128349",
+      "0001213900-26-128351",
+      "0001213900-26-128352",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81459,6 +81485,7 @@
       "0001236030-26-000008",
       "0001236030-26-000010",
       "0001236215-26-000004",
+      "0001237305-26-000001",
       "0001237678-26-000010",
       "0001237860-26-000018",
       "0001237860-26-000023",
@@ -81794,6 +81821,7 @@
       "0001293167-26-000004",
       "0001293171-26-000012",
       "0001293210-26-000350",
+      "0001293210-26-000354",
       "0001294172-26-000019",
       "0001294280-26-000005",
       "0001294280-26-000006",
@@ -82426,6 +82454,7 @@
       "0001398344-26-021602",
       "0001398344-26-021642",
       "0001398344-26-021648",
+      "0001398344-26-021666",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -82507,11 +82536,13 @@
       "0001413042-26-000753",
       "0001413042-26-000972",
       "0001413087-26-000007",
+      "0001413122-26-000004",
       "0001414108-26-000017",
       "0001414109-26-000022",
       "0001415666-26-000008",
       "0001416646-26-000002",
       "0001417341-26-000002",
+      "0001418276-26-000003",
       "0001419425-26-000007",
       "0001419536-26-000119",
       "0001419536-26-000120",
@@ -83882,6 +83913,7 @@
       "0001489550-26-000012",
       "0001489550-26-000013",
       "0001489550-26-000014",
+      "0001490478-26-000009",
       "0001490754-26-000004",
       "0001490925-26-000003",
       "0001491567-26-000008",
@@ -87711,6 +87743,7 @@
       "0001660112-26-000011",
       "0001660120-26-000003",
       "0001660437-26-000006",
+      "0001660737-26-000003",
       "0001662210-26-000011",
       "0001662210-26-000015",
       "0001662962-26-000002",
@@ -88176,6 +88209,7 @@
       "0001710607-26-000276",
       "0001710607-26-000277",
       "0001710607-26-000278",
+      "0001710607-26-000365",
       "0001711279-26-000060",
       "0001711462-26-000011",
       "0001711968-26-000018",
@@ -88333,6 +88367,7 @@
       "0001732716-26-000016",
       "0001732717-26-000021",
       "0001732717-26-000025",
+      "0001732772-26-000001",
       "0001732802-26-000014",
       "0001733065-26-000011",
       "0001733065-26-000013",
@@ -88414,6 +88449,7 @@
       "0001744332-26-000002",
       "0001744578-26-000005",
       "0001744970-26-000002",
+      "0001745417-26-000004",
       "0001745566-26-000010",
       "0001745916-26-000141",
       "0001746129-26-000032",
@@ -88579,6 +88615,7 @@
       "0001767659-26-000021",
       "0001767799-26-000003",
       "0001767799-26-000009",
+      "0001767838-26-000003",
       "0001768217-26-000011",
       "0001768773-26-000010",
       "0001768860-26-000010",
@@ -88751,6 +88788,13 @@
       "0001771146-26-002448",
       "0001771146-26-002450",
       "0001771146-26-002462",
+      "0001771146-26-002509",
+      "0001771146-26-002511",
+      "0001771146-26-002513",
+      "0001771146-26-002514",
+      "0001771146-26-002515",
+      "0001771146-26-002516",
+      "0001771146-26-002518",
       "0001771383-26-000003",
       "0001771814-26-000005",
       "0001771961-26-000006",
@@ -93584,6 +93628,8 @@
       "0001839882-26-059947",
       "0001839882-26-059948",
       "0001839882-26-059952",
+      "0001839882-26-059964",
+      "0001839882-26-059965",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -99340,6 +99386,21 @@
       "0001918704-26-038935",
       "0001918704-26-038936",
       "0001918704-26-038937",
+      "0001918704-26-038943",
+      "0001918704-26-038944",
+      "0001918704-26-038945",
+      "0001918704-26-038946",
+      "0001918704-26-038947",
+      "0001918704-26-038948",
+      "0001918704-26-038949",
+      "0001918704-26-038950",
+      "0001918704-26-038951",
+      "0001918704-26-038952",
+      "0001918704-26-038953",
+      "0001918704-26-038954",
+      "0001918704-26-038955",
+      "0001918704-26-038956",
+      "0001918704-26-038957",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -99549,6 +99610,7 @@
       "0001964417-26-000011",
       "0001964477-26-000006",
       "0001964493-26-000008",
+      "0001964493-26-000014",
       "0001964540-26-000003",
       "0001964741-26-000005",
       "0001964789-26-000038",
@@ -100577,6 +100639,7 @@
       "0001999371-26-027367",
       "0001999371-26-027386",
       "0001999371-26-027396",
+      "0001999371-26-027406",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
