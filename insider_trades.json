@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:03:43.632980+00:00",
+  "generatedAt": "2026-12-10T14:00:42.158834+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -571,6 +571,26 @@
       "type": "Sale",
       "shares": 600.0,
       "pricePerShare": 2.3,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "SILC",
+      "issuerName": "SILICOM LTD.",
+      "insiderName": "Eizenman Liron",
+      "title": "President and CEO",
+      "type": "Sale",
+      "shares": 23000.0,
+      "pricePerShare": 44.65,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "CADL",
+      "issuerName": "Candel Therapeutics, Inc.",
+      "insiderName": "Schoch Charles",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 6000.0,
+      "pricePerShare": 2.46,
       "transactionDate": "2026-12-09"
     },
     {
@@ -2041,6 +2061,36 @@
       "type": "Sale",
       "shares": 250000.0,
       "pricePerShare": 8.4919,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "SILC",
+      "issuerName": "SILICOM LTD.",
+      "insiderName": "Eizenman Liron",
+      "title": "President and CEO",
+      "type": "Sale",
+      "shares": 5800.0,
+      "pricePerShare": 45.99,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "SEIC",
+      "issuerName": "SEI INVESTMENTS CO",
+      "insiderName": "WEST ALFRED P JR",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 23042.0,
+      "pricePerShare": 106.74,
+      "transactionDate": "2026-12-08"
+    },
+    {
+      "ticker": "SEIC",
+      "issuerName": "SEI INVESTMENTS CO",
+      "insiderName": "WEST ALFRED P JR",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 2271.0,
+      "pricePerShare": 107.58,
       "transactionDate": "2026-12-08"
     },
     {
@@ -29952,56 +30002,6 @@
       "shares": 5180.0,
       "pricePerShare": 246.55,
       "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "DOCU",
-      "issuerName": "DOCUSIGN, INC.",
-      "insiderName": "Chatwani Robert",
-      "title": "President General Mgr, Growth",
-      "type": "Sale",
-      "shares": 4044.0,
-      "pricePerShare": 68.77,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "DOCU",
-      "issuerName": "DOCUSIGN, INC.",
-      "insiderName": "Chatwani Robert",
-      "title": "President General Mgr, Growth",
-      "type": "Sale",
-      "shares": 10632.0,
-      "pricePerShare": 69.66,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "KNTK",
-      "issuerName": "Kinetik Holdings Inc.",
-      "insiderName": "ISQ Global Fund II GP LLC",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 108977.0,
-      "pricePerShare": 53.8362,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "MCRI",
-      "issuerName": "MONARCH CASINO & RESORT INC",
-      "insiderName": "FARAHI JOHN",
-      "title": "Director, CEO, 10% Owner",
-      "type": "Sale",
-      "shares": 5000.0,
-      "pricePerShare": 124.0,
-      "transactionDate": "2026-09-17"
-    },
-    {
-      "ticker": "TTAN",
-      "issuerName": "ServiceTitan, Inc.",
-      "insiderName": "Sherry David",
-      "title": "Chief Financial Officer",
-      "type": "Sale",
-      "shares": 23245.5,
-      "pricePerShare": 57.07,
-      "transactionDate": "2026-09-17"
     }
   ],
   "byTicker": {
@@ -32751,6 +32751,46 @@
           "type": "Sale",
           "shares": 600.0,
           "pricePerShare": 2.3,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "SILC": {
+      "issuerName": "SILICOM LTD.",
+      "trades": [
+        {
+          "ticker": "SILC",
+          "issuerName": "SILICOM LTD.",
+          "insiderName": "Eizenman Liron",
+          "title": "President and CEO",
+          "type": "Sale",
+          "shares": 23000.0,
+          "pricePerShare": 44.65,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "SILC",
+          "issuerName": "SILICOM LTD.",
+          "insiderName": "Eizenman Liron",
+          "title": "President and CEO",
+          "type": "Sale",
+          "shares": 5800.0,
+          "pricePerShare": 45.99,
+          "transactionDate": "2026-12-08"
+        }
+      ]
+    },
+    "CADL": {
+      "issuerName": "Candel Therapeutics, Inc.",
+      "trades": [
+        {
+          "ticker": "CADL",
+          "issuerName": "Candel Therapeutics, Inc.",
+          "insiderName": "Schoch Charles",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 6000.0,
+          "pricePerShare": 2.46,
           "transactionDate": "2026-12-09"
         }
       ]
@@ -36697,6 +36737,31 @@
           "shares": 25000.0,
           "pricePerShare": 0.61,
           "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "SEIC": {
+      "issuerName": "SEI INVESTMENTS CO",
+      "trades": [
+        {
+          "ticker": "SEIC",
+          "issuerName": "SEI INVESTMENTS CO",
+          "insiderName": "WEST ALFRED P JR",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 23042.0,
+          "pricePerShare": 106.74,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "SEIC",
+          "issuerName": "SEI INVESTMENTS CO",
+          "insiderName": "WEST ALFRED P JR",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2271.0,
+          "pricePerShare": 107.58,
+          "transactionDate": "2026-12-08"
         }
       ]
     },
@@ -48657,26 +48722,6 @@
           "shares": 450.0,
           "pricePerShare": 80.0,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "DOCU",
-          "issuerName": "DOCUSIGN, INC.",
-          "insiderName": "Chatwani Robert",
-          "title": "President General Mgr, Growth",
-          "type": "Sale",
-          "shares": 4044.0,
-          "pricePerShare": 68.77,
-          "transactionDate": "2026-09-17"
-        },
-        {
-          "ticker": "DOCU",
-          "issuerName": "DOCUSIGN, INC.",
-          "insiderName": "Chatwani Robert",
-          "title": "President General Mgr, Growth",
-          "type": "Sale",
-          "shares": 10632.0,
-          "pricePerShare": 69.66,
-          "transactionDate": "2026-09-17"
         }
       ]
     },
@@ -49157,16 +49202,6 @@
           "shares": 38822.0,
           "pricePerShare": 54.7211,
           "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "KNTK",
-          "issuerName": "Kinetik Holdings Inc.",
-          "insiderName": "ISQ Global Fund II GP LLC",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 108977.0,
-          "pricePerShare": 53.8362,
-          "transactionDate": "2026-09-17"
         }
       ]
     },
@@ -59662,16 +59697,6 @@
           "shares": 4380.0,
           "pricePerShare": 61.35,
           "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "TTAN",
-          "issuerName": "ServiceTitan, Inc.",
-          "insiderName": "Sherry David",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 23245.5,
-          "pricePerShare": 57.07,
-          "transactionDate": "2026-09-17"
         }
       ]
     },
@@ -63881,21 +63906,6 @@
           "type": "Sale",
           "shares": 40464.0,
           "pricePerShare": 14.0014,
-          "transactionDate": "2026-09-17"
-        }
-      ]
-    },
-    "MCRI": {
-      "issuerName": "MONARCH CASINO & RESORT INC",
-      "trades": [
-        {
-          "ticker": "MCRI",
-          "issuerName": "MONARCH CASINO & RESORT INC",
-          "insiderName": "FARAHI JOHN",
-          "title": "Director, CEO, 10% Owner",
-          "type": "Sale",
-          "shares": 5000.0,
-          "pricePerShare": 124.0,
           "transactionDate": "2026-09-17"
         }
       ]
@@ -70553,6 +70563,7 @@
       "0001104659-26-136068",
       "0001104659-26-136076",
       "0001104659-26-136102",
+      "0001104659-26-136117",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72125,6 +72136,7 @@
       "0001178913-26-005560",
       "0001178913-26-005562",
       "0001178913-26-005600",
+      "0001178913-26-005638",
       "0001179684-26-000013",
       "0001180008-26-000012",
       "0001180017-26-000016",
@@ -77963,6 +77975,12 @@
       "0001193125-26-492433",
       "0001193125-26-492567",
       "0001193125-26-492627",
+      "0001193125-26-492674",
+      "0001193125-26-492685",
+      "0001193125-26-492691",
+      "0001193125-26-492694",
+      "0001193125-26-492700",
+      "0001193125-26-492703",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -87191,6 +87209,8 @@
       "0001628280-26-078276",
       "0001628280-26-078289",
       "0001628280-26-078290",
+      "0001628280-26-078295",
+      "0001628280-26-078298",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -87820,6 +87840,7 @@
       "0001683168-26-009321",
       "0001683168-26-009367",
       "0001683168-26-009372",
+      "0001683168-26-009395",
       "0001684532-26-000009",
       "0001684532-26-000013",
       "0001684713-26-000003",
@@ -87894,6 +87915,7 @@
       "0001697422-26-000002",
       "0001697851-26-000015",
       "0001697904-26-000007",
+      "0001697904-26-000009",
       "0001697936-26-000002",
       "0001698040-26-000006",
       "0001698262-26-000005",
@@ -93786,6 +93808,7 @@
       "0001898391-26-000149",
       "0001898391-26-000199",
       "0001898391-26-000200",
+      "0001898391-26-000207",
       "0001898490-26-000012",
       "0001898490-26-000014",
       "0001898490-26-000017",
@@ -99072,6 +99095,8 @@
       "0001918704-26-038862",
       "0001918704-26-038863",
       "0001918704-26-038866",
+      "0001918704-26-038869",
+      "0001918704-26-038870",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -100302,6 +100327,8 @@
       "0001999371-26-027273",
       "0001999371-26-027316",
       "0001999371-26-027319",
+      "0001999371-26-027360",
+      "0001999371-26-027362",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
@@ -100362,6 +100389,7 @@
       "0002006495-26-000012",
       "0002006641-26-000010",
       "0002006846-26-000008",
+      "0002007349-26-000002",
       "0002008217-26-000003",
       "0002008415-26-000003",
       "0002008482-26-000002",
