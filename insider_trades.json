@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:03:56.124333+00:00",
+  "generatedAt": "2026-12-11T19:03:40.705914+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -41,6 +41,16 @@
       "type": "Purchase",
       "shares": 500.0,
       "pricePerShare": 12.86,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "SF",
+      "issuerName": "STIFEL FINANCIAL CORP",
+      "insiderName": "KRUSZEWSKI RONALD J",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 16000.0,
+      "pricePerShare": 62.5,
       "transactionDate": "2026-12-11"
     },
     {
@@ -501,6 +511,36 @@
       "type": "Purchase",
       "shares": 1147.0,
       "pricePerShare": 26.5,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "ECF",
+      "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+      "insiderName": "Dinsmore James Andrew",
+      "title": "Director, President",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 10.25,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "UONEK",
+      "issuerName": "URBAN ONE, INC.",
+      "insiderName": "ARMSTRONG  D GEOFFREY",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 2764.0,
+      "pricePerShare": 0.75,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "LSCC",
+      "issuerName": "LATTICE SEMICONDUCTOR CORP",
+      "insiderName": "Shaikh Erhaan",
+      "title": "SVP, Sales",
+      "type": "Sale",
+      "shares": 1500.0,
+      "pricePerShare": 142.7517,
       "transactionDate": "2026-12-10"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 4281.0,
       "pricePerShare": 202.6575,
       "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "ANET",
-      "issuerName": "Arista Networks, Inc.",
-      "insiderName": "Duda Kenneth",
-      "title": "Director, President and CTO",
-      "type": "Sale",
-      "shares": 1558.0,
-      "pricePerShare": 203.4866,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "ANET",
-      "issuerName": "Arista Networks, Inc.",
-      "insiderName": "Duda Kenneth",
-      "title": "Director, President and CTO",
-      "type": "Sale",
-      "shares": 2038.0,
-      "pricePerShare": 204.7833,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "ANET",
-      "issuerName": "Arista Networks, Inc.",
-      "insiderName": "Duda Kenneth",
-      "title": "Director, President and CTO",
-      "type": "Sale",
-      "shares": 1269.0,
-      "pricePerShare": 205.495,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "BGDE",
-      "issuerName": "Big Digital Energy, Inc.",
-      "insiderName": "Endeavor Blockchain, LLC",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 795.0,
-      "pricePerShare": 6.21,
-      "transactionDate": "2026-09-21"
     }
   ],
   "byTicker": {
@@ -30112,6 +30112,21 @@
           "shares": 500.0,
           "pricePerShare": 13.47,
           "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "SF": {
+      "issuerName": "STIFEL FINANCIAL CORP",
+      "trades": [
+        {
+          "ticker": "SF",
+          "issuerName": "STIFEL FINANCIAL CORP",
+          "insiderName": "KRUSZEWSKI RONALD J",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 16000.0,
+          "pricePerShare": 62.5,
+          "transactionDate": "2026-12-11"
         }
       ]
     },
@@ -32427,6 +32442,111 @@
           "shares": 3020.0,
           "pricePerShare": 23.47,
           "transactionDate": "2026-11-17"
+        }
+      ]
+    },
+    "ECF": {
+      "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+      "trades": [
+        {
+          "ticker": "ECF",
+          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+          "insiderName": "Dinsmore James Andrew",
+          "title": "Director, President",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 10.25,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "ECF",
+          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 13389.0,
+          "pricePerShare": 10.29,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "ECF",
+          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 19038.0,
+          "pricePerShare": 10.43,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "ECF",
+          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 19732.0,
+          "pricePerShare": 10.53,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ECF",
+          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 15038.0,
+          "pricePerShare": 9.83,
+          "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "UONEK": {
+      "issuerName": "URBAN ONE, INC.",
+      "trades": [
+        {
+          "ticker": "UONEK",
+          "issuerName": "URBAN ONE, INC.",
+          "insiderName": "ARMSTRONG  D GEOFFREY",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2764.0,
+          "pricePerShare": 0.75,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "UONEK",
+          "issuerName": "URBAN ONE, INC.",
+          "insiderName": "ARMSTRONG  D GEOFFREY",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4926.0,
+          "pricePerShare": 0.75,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "LSCC": {
+      "issuerName": "LATTICE SEMICONDUCTOR CORP",
+      "trades": [
+        {
+          "ticker": "LSCC",
+          "issuerName": "LATTICE SEMICONDUCTOR CORP",
+          "insiderName": "Shaikh Erhaan",
+          "title": "SVP, Sales",
+          "type": "Sale",
+          "shares": 1500.0,
+          "pricePerShare": 142.7517,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "LSCC",
+          "issuerName": "LATTICE SEMICONDUCTOR CORP",
+          "insiderName": "Jensen Mark Edwin",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4193.0,
+          "pricePerShare": 122.0,
+          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -34995,21 +35115,6 @@
         }
       ]
     },
-    "UONEK": {
-      "issuerName": "URBAN ONE, INC.",
-      "trades": [
-        {
-          "ticker": "UONEK",
-          "issuerName": "URBAN ONE, INC.",
-          "insiderName": "ARMSTRONG  D GEOFFREY",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 4926.0,
-          "pricePerShare": 0.75,
-          "transactionDate": "2026-12-09"
-        }
-      ]
-    },
     "WAB": {
       "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
       "trades": [
@@ -35712,51 +35817,6 @@
           "shares": 33850.0,
           "pricePerShare": 17.8187,
           "transactionDate": "2026-12-09"
-        }
-      ]
-    },
-    "ECF": {
-      "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
-      "trades": [
-        {
-          "ticker": "ECF",
-          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 13389.0,
-          "pricePerShare": 10.29,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "ECF",
-          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 19038.0,
-          "pricePerShare": 10.43,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "ECF",
-          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 19732.0,
-          "pricePerShare": 10.53,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "ECF",
-          "issuerName": "ELLSWORTH GROWTH & INCOME FUND LTD",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 15038.0,
-          "pricePerShare": 9.83,
-          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -51492,36 +51552,6 @@
           "shares": 4281.0,
           "pricePerShare": 202.6575,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "ANET",
-          "issuerName": "Arista Networks, Inc.",
-          "insiderName": "Duda Kenneth",
-          "title": "Director, President and CTO",
-          "type": "Sale",
-          "shares": 1558.0,
-          "pricePerShare": 203.4866,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "ANET",
-          "issuerName": "Arista Networks, Inc.",
-          "insiderName": "Duda Kenneth",
-          "title": "Director, President and CTO",
-          "type": "Sale",
-          "shares": 2038.0,
-          "pricePerShare": 204.7833,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "ANET",
-          "issuerName": "Arista Networks, Inc.",
-          "insiderName": "Duda Kenneth",
-          "title": "Director, President and CTO",
-          "type": "Sale",
-          "shares": 1269.0,
-          "pricePerShare": 205.495,
-          "transactionDate": "2026-09-21"
         }
       ]
     },
@@ -52316,21 +52346,6 @@
           "type": "Sale",
           "shares": 13800.0,
           "pricePerShare": 19.34,
-          "transactionDate": "2026-12-02"
-        }
-      ]
-    },
-    "LSCC": {
-      "issuerName": "LATTICE SEMICONDUCTOR CORP",
-      "trades": [
-        {
-          "ticker": "LSCC",
-          "issuerName": "LATTICE SEMICONDUCTOR CORP",
-          "insiderName": "Jensen Mark Edwin",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 4193.0,
-          "pricePerShare": 122.0,
           "transactionDate": "2026-12-02"
         }
       ]
@@ -63844,21 +63859,6 @@
           "transactionDate": "2026-09-21"
         }
       ]
-    },
-    "BGDE": {
-      "issuerName": "Big Digital Energy, Inc.",
-      "trades": [
-        {
-          "ticker": "BGDE",
-          "issuerName": "Big Digital Energy, Inc.",
-          "insiderName": "Endeavor Blockchain, LLC",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 795.0,
-          "pricePerShare": 6.21,
-          "transactionDate": "2026-09-21"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65046,6 +65046,9 @@
       "0000726865-26-001164",
       "0000726865-26-001166",
       "0000726865-26-001168",
+      "0000726865-26-001171",
+      "0000726865-26-001173",
+      "0000726865-26-001175",
       "0000726958-26-000064",
       "0000726958-26-000066",
       "0000726958-26-000068",
@@ -68342,6 +68345,7 @@
       "0000950103-26-019139",
       "0000950103-26-019142",
       "0000950103-26-019148",
+      "0000950103-26-019152",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -68679,6 +68683,19 @@
       "0001045032-26-000502",
       "0001045032-26-000503",
       "0001045032-26-000504",
+      "0001045032-26-000531",
+      "0001045032-26-000532",
+      "0001045032-26-000533",
+      "0001045032-26-000534",
+      "0001045032-26-000535",
+      "0001045032-26-000536",
+      "0001045032-26-000537",
+      "0001045032-26-000538",
+      "0001045032-26-000539",
+      "0001045032-26-000540",
+      "0001045032-26-000541",
+      "0001045032-26-000542",
+      "0001045032-26-000543",
       "0001045434-26-000011",
       "0001045450-26-000044",
       "0001045450-26-000045",
@@ -71079,6 +71096,8 @@
       "0001126328-26-000180",
       "0001126328-26-000182",
       "0001128415-26-000114",
+      "0001128415-26-000129",
+      "0001128415-26-000130",
       "0001128480-26-000004",
       "0001128483-26-000012",
       "0001129136-26-000002",
@@ -72186,6 +72205,7 @@
       "0001162044-26-001037",
       "0001162044-26-001038",
       "0001162953-26-000006",
+      "0001162953-26-000007",
       "0001163739-26-000056",
       "0001164744-26-000006",
       "0001166003-26-000076",
@@ -78319,6 +78339,9 @@
       "0001193125-26-494082",
       "0001193125-26-494087",
       "0001193125-26-494088",
+      "0001193125-26-494199",
+      "0001193125-26-494202",
+      "0001193125-26-494227",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80747,6 +80770,27 @@
       "0001213900-26-128787",
       "0001213900-26-128788",
       "0001213900-26-128789",
+      "0001213900-26-128824",
+      "0001213900-26-128825",
+      "0001213900-26-128827",
+      "0001213900-26-128828",
+      "0001213900-26-128831",
+      "0001213900-26-128833",
+      "0001213900-26-128834",
+      "0001213900-26-128835",
+      "0001213900-26-128836",
+      "0001213900-26-128837",
+      "0001213900-26-128838",
+      "0001213900-26-128840",
+      "0001213900-26-128841",
+      "0001213900-26-128842",
+      "0001213900-26-128843",
+      "0001213900-26-128844",
+      "0001213900-26-128845",
+      "0001213900-26-128846",
+      "0001213900-26-128848",
+      "0001213900-26-128849",
+      "0001213900-26-128850",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82360,6 +82404,9 @@
       "0001358507-26-000003",
       "0001359275-26-000002",
       "0001359771-26-000002",
+      "0001360565-26-000011",
+      "0001360565-26-000012",
+      "0001360565-26-000013",
       "0001360631-26-000002",
       "0001360864-26-000011",
       "0001361091-26-000017",
@@ -83520,6 +83567,7 @@
       "0001437749-26-039411",
       "0001437749-26-039413",
       "0001437749-26-039435",
+      "0001437749-26-039464",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -84150,6 +84198,7 @@
       "0001476150-26-000036",
       "0001476150-26-000041",
       "0001476150-26-000043",
+      "0001476425-26-000005",
       "0001476512-26-000016",
       "0001476512-26-000018",
       "0001476512-26-000020",
@@ -87784,6 +87833,7 @@
       "0001628280-26-078521",
       "0001628280-26-078542",
       "0001628280-26-078546",
+      "0001628280-26-078586",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -94145,6 +94195,7 @@
       "0001849820-26-000119",
       "0001849820-26-000120",
       "0001849820-26-000121",
+      "0001850133-26-000006",
       "0001850152-26-000010",
       "0001850152-26-000012",
       "0001850687-26-000010",
@@ -99913,6 +99964,15 @@
       "0001918704-26-039047",
       "0001918704-26-039048",
       "0001918704-26-039049",
+      "0001918704-26-039053",
+      "0001918704-26-039054",
+      "0001918704-26-039055",
+      "0001918704-26-039056",
+      "0001918704-26-039057",
+      "0001918704-26-039058",
+      "0001918704-26-039059",
+      "0001918704-26-039060",
+      "0001918704-26-039061",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -101578,6 +101638,7 @@
       "0002047774-26-000009",
       "0002047976-26-000183",
       "0002047976-26-000184",
+      "0002047976-26-000236",
       "0002048260-26-000002",
       "0002048467-26-000007",
       "0002048497-26-000016",
