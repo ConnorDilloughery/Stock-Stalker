@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-11T15:03:52.912472+00:00",
+  "generatedAt": "2026-12-11T16:04:39.065137+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "BHRB",
+      "issuerName": "Burke & Herbert Financial Services Corp.",
+      "insiderName": "Riojas Jose David",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 67.25,
+      "transactionDate": "2026-12-11"
+    },
     {
       "ticker": "CLIK",
       "issuerName": "Click Holdings Ltd.",
@@ -411,6 +421,16 @@
       "type": "Sale",
       "shares": 2800.0,
       "pricePerShare": 70.0,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "TROW",
+      "issuerName": "PRICE T ROWE GROUP INC",
+      "insiderName": "Husain Arif",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 4695.0,
+      "pricePerShare": 100.3282,
       "transactionDate": "2026-12-10"
     },
     {
@@ -2091,6 +2111,46 @@
       "type": "Purchase",
       "shares": 3000.0,
       "pricePerShare": 1.14,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "DGICA",
+      "issuerName": "DONEGAL GROUP INC",
+      "insiderName": "DONEGAL MUTUAL INSURANCE CO",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 10000.0,
+      "pricePerShare": 17.6935,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "BORR",
+      "issuerName": "Borr Drilling Ltd",
+      "insiderName": "Vaaler Magnus",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 550000.0,
+      "pricePerShare": 1.66,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "BORR",
+      "issuerName": "Borr Drilling Ltd",
+      "insiderName": "Vaaler Magnus",
+      "title": "Chief Financial Officer",
+      "type": "Sale",
+      "shares": 379525.0,
+      "pricePerShare": 4.4274,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "FFBC",
+      "issuerName": "FIRST FINANCIAL BANCORP /OH/",
+      "insiderName": "Harris Gregory A",
+      "title": "President, Wealth Management",
+      "type": "Sale",
+      "shares": 6920.0,
+      "pricePerShare": 28.64,
       "transactionDate": "2026-12-09"
     },
     {
@@ -29942,69 +30002,34 @@
       "shares": 500.0,
       "pricePerShare": 920.0,
       "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "SYNA",
-      "issuerName": "SYNAPTICS Inc",
-      "insiderName": "Song Esther",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 63.0,
-      "pricePerShare": 92.63,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "GAM",
-      "issuerName": "GENERAL AMERICAN INVESTORS CO INC",
-      "insiderName": "Priest Jeffrey W",
-      "title": "President & CEO",
-      "type": "Purchase",
-      "shares": 4000.0,
-      "pricePerShare": 23.46,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "BX",
-      "issuerName": "Blackstone Inc.",
-      "insiderName": "Baratta Joseph",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 42246.0,
-      "pricePerShare": 123.35,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "BX",
-      "issuerName": "Blackstone Inc.",
-      "insiderName": "Baratta Joseph",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 57754.0,
-      "pricePerShare": 124.13,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "XYZ",
-      "issuerName": "Block, Inc.",
-      "insiderName": "Eisen Anthony Mathew",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 6000.0,
-      "pricePerShare": 76.55,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "PGY",
-      "issuerName": "Pagaya Technologies Ltd.",
-      "insiderName": "Rosen Tami",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 8504.0,
-      "pricePerShare": 20.3843,
-      "transactionDate": "2026-09-18"
     }
   ],
   "byTicker": {
+    "BHRB": {
+      "issuerName": "Burke & Herbert Financial Services Corp.",
+      "trades": [
+        {
+          "ticker": "BHRB",
+          "issuerName": "Burke & Herbert Financial Services Corp.",
+          "insiderName": "Riojas Jose David",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 67.25,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "BHRB",
+          "issuerName": "Burke & Herbert Financial Services Corp.",
+          "insiderName": "McLaughlin Shawn Patrick",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 67.5,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
     "CLIK": {
       "issuerName": "Click Holdings Ltd.",
       "trades": [
@@ -30071,21 +30096,6 @@
           "type": "Purchase",
           "shares": 384.0,
           "pricePerShare": 129.94,
-          "transactionDate": "2026-12-10"
-        }
-      ]
-    },
-    "BHRB": {
-      "issuerName": "Burke & Herbert Financial Services Corp.",
-      "trades": [
-        {
-          "ticker": "BHRB",
-          "issuerName": "Burke & Herbert Financial Services Corp.",
-          "insiderName": "McLaughlin Shawn Patrick",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 67.5,
           "transactionDate": "2026-12-10"
         }
       ]
@@ -32046,6 +32056,21 @@
           "type": "Sale",
           "shares": 2800.0,
           "pricePerShare": 70.0,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "TROW": {
+      "issuerName": "PRICE T ROWE GROUP INC",
+      "trades": [
+        {
+          "ticker": "TROW",
+          "issuerName": "PRICE T ROWE GROUP INC",
+          "insiderName": "Husain Arif",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 4695.0,
+          "pricePerShare": 100.3282,
           "transactionDate": "2026-12-10"
         }
       ]
@@ -38392,16 +38417,6 @@
           "shares": 2276.0,
           "pricePerShare": 93.83,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Song Esther",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 63.0,
-          "pricePerShare": 92.63,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -38642,6 +38657,111 @@
           "shares": 42.0,
           "pricePerShare": 1.2471,
           "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "DGICA": {
+      "issuerName": "DONEGAL GROUP INC",
+      "trades": [
+        {
+          "ticker": "DGICA",
+          "issuerName": "DONEGAL GROUP INC",
+          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 17.6935,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "DGICA",
+          "issuerName": "DONEGAL GROUP INC",
+          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 17.7588,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "DGICA",
+          "issuerName": "DONEGAL GROUP INC",
+          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 17.8229,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "DGICA",
+          "issuerName": "DONEGAL GROUP INC",
+          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 9000.0,
+          "pricePerShare": 17.7071,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "DGICA",
+          "issuerName": "DONEGAL GROUP INC",
+          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 17.5741,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "BORR": {
+      "issuerName": "Borr Drilling Ltd",
+      "trades": [
+        {
+          "ticker": "BORR",
+          "issuerName": "Borr Drilling Ltd",
+          "insiderName": "Vaaler Magnus",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 550000.0,
+          "pricePerShare": 1.66,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "BORR",
+          "issuerName": "Borr Drilling Ltd",
+          "insiderName": "Vaaler Magnus",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 379525.0,
+          "pricePerShare": 4.4274,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "BORR",
+          "issuerName": "Borr Drilling Ltd",
+          "insiderName": "Troim Tor Olav",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 500000.0,
+          "pricePerShare": 4.1757,
+          "transactionDate": "2026-11-27"
+        }
+      ]
+    },
+    "FFBC": {
+      "issuerName": "FIRST FINANCIAL BANCORP /OH/",
+      "trades": [
+        {
+          "ticker": "FFBC",
+          "issuerName": "FIRST FINANCIAL BANCORP /OH/",
+          "insiderName": "Harris Gregory A",
+          "title": "President, Wealth Management",
+          "type": "Sale",
+          "shares": 6920.0,
+          "pricePerShare": 28.64,
+          "transactionDate": "2026-12-09"
         }
       ]
     },
@@ -40622,51 +40742,6 @@
           "shares": 100.0,
           "pricePerShare": 117.74,
           "transactionDate": "2026-12-08"
-        }
-      ]
-    },
-    "DGICA": {
-      "issuerName": "DONEGAL GROUP INC",
-      "trades": [
-        {
-          "ticker": "DGICA",
-          "issuerName": "DONEGAL GROUP INC",
-          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 17.7588,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "DGICA",
-          "issuerName": "DONEGAL GROUP INC",
-          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 17.8229,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "DGICA",
-          "issuerName": "DONEGAL GROUP INC",
-          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 9000.0,
-          "pricePerShare": 17.7071,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "DGICA",
-          "issuerName": "DONEGAL GROUP INC",
-          "insiderName": "DONEGAL MUTUAL INSURANCE CO",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 17.5741,
-          "transactionDate": "2026-12-03"
         }
       ]
     },
@@ -42777,16 +42852,6 @@
           "shares": 2000.0,
           "pricePerShare": 23.08,
           "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "GAM",
-          "issuerName": "GENERAL AMERICAN INVESTORS CO INC",
-          "insiderName": "Priest Jeffrey W",
-          "title": "President & CEO",
-          "type": "Purchase",
-          "shares": 4000.0,
-          "pricePerShare": 23.46,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -58260,21 +58325,6 @@
         }
       ]
     },
-    "BORR": {
-      "issuerName": "Borr Drilling Ltd",
-      "trades": [
-        {
-          "ticker": "BORR",
-          "issuerName": "Borr Drilling Ltd",
-          "insiderName": "Troim Tor Olav",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 500000.0,
-          "pricePerShare": 4.1757,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
     "CHE": {
       "issuerName": "CHEMED CORP",
       "trades": [
@@ -61042,16 +61092,6 @@
           "shares": 6000.0,
           "pricePerShare": 77.54,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "XYZ",
-          "issuerName": "Block, Inc.",
-          "insiderName": "Eisen Anthony Mathew",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 6000.0,
-          "pricePerShare": 76.55,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -63819,46 +63859,6 @@
           "transactionDate": "2026-09-18"
         }
       ]
-    },
-    "BX": {
-      "issuerName": "Blackstone Inc.",
-      "trades": [
-        {
-          "ticker": "BX",
-          "issuerName": "Blackstone Inc.",
-          "insiderName": "Baratta Joseph",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 42246.0,
-          "pricePerShare": 123.35,
-          "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "BX",
-          "issuerName": "Blackstone Inc.",
-          "insiderName": "Baratta Joseph",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 57754.0,
-          "pricePerShare": 124.13,
-          "transactionDate": "2026-09-18"
-        }
-      ]
-    },
-    "PGY": {
-      "issuerName": "Pagaya Technologies Ltd.",
-      "trades": [
-        {
-          "ticker": "PGY",
-          "issuerName": "Pagaya Technologies Ltd.",
-          "insiderName": "Rosen Tami",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 8504.0,
-          "pricePerShare": 20.3843,
-          "transactionDate": "2026-09-18"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64142,6 +64142,7 @@
       "0000037472-26-000129",
       "0000037472-26-000131",
       "0000037472-26-000133",
+      "0000037472-26-000135",
       "0000038009-26-000043",
       "0000038009-26-000045",
       "0000038009-26-000048",
@@ -64395,6 +64396,7 @@
       "0000070502-26-000821",
       "0000070502-26-000823",
       "0000070502-26-000825",
+      "0000070502-26-000827",
       "0000070858-26-000359",
       "0000070858-26-000368",
       "0000070858-26-000409",
@@ -64856,6 +64858,7 @@
       "0000708955-26-000171",
       "0000708955-26-000172",
       "0000708955-26-000178",
+      "0000708955-26-000214",
       "0000711377-26-000013",
       "0000711377-26-000014",
       "0000711377-26-000015",
@@ -65134,6 +65137,8 @@
       "0000787441-26-000074",
       "0000787441-26-000075",
       "0000787441-26-000076",
+      "0000787441-26-000091",
+      "0000787441-26-000092",
       "0000788599-26-000084",
       "0000789019-26-000176",
       "0000789019-26-000177",
@@ -65205,6 +65210,7 @@
       "0000802205-26-000049",
       "0000802222-26-000042",
       "0000802222-26-000044",
+      "0000804269-26-000036",
       "0000804328-26-000093",
       "0000804328-26-000094",
       "0000804328-26-000096",
@@ -65442,6 +65448,7 @@
       "0000887340-26-000109",
       "0000887340-26-000110",
       "0000887340-26-000111",
+      "0000887340-26-000130",
       "0000887343-26-000178",
       "0000887936-26-000101",
       "0000887991-26-000012",
@@ -65708,6 +65715,8 @@
       "0000894189-26-032478",
       "0000894189-26-032486",
       "0000894189-26-032501",
+      "0000894189-26-032505",
+      "0000894189-26-032506",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -66382,6 +66391,7 @@
       "0000935596-26-000026",
       "0000935596-26-000035",
       "0000935596-26-000036",
+      "0000935596-26-000037",
       "0000935703-26-000095",
       "0000935703-26-000097",
       "0000935703-26-000139",
@@ -68260,6 +68270,7 @@
       "0000950103-26-019124",
       "0000950103-26-019125",
       "0000950103-26-019126",
+      "0000950103-26-019128",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -70635,6 +70646,8 @@
       "0001104659-26-136431",
       "0001104659-26-136449",
       "0001104659-26-136450",
+      "0001104659-26-136455",
+      "0001104659-26-136467",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72023,6 +72036,12 @@
       "0001140361-26-047766",
       "0001140361-26-047767",
       "0001140361-26-047770",
+      "0001140361-26-047774",
+      "0001140361-26-047777",
+      "0001140361-26-047778",
+      "0001140361-26-047780",
+      "0001140361-26-047783",
+      "0001140361-26-047788",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -78190,6 +78209,7 @@
       "0001193125-26-493980",
       "0001193125-26-493981",
       "0001193125-26-493982",
+      "0001193125-26-494022",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80605,6 +80625,9 @@
       "0001213900-26-128691",
       "0001213900-26-128693",
       "0001213900-26-128696",
+      "0001213900-26-128710",
+      "0001213900-26-128712",
+      "0001213900-26-128733",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81530,6 +81553,7 @@
       "0001225208-26-009577",
       "0001225208-26-009579",
       "0001225208-26-009582",
+      "0001225208-26-009586",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -83920,6 +83944,11 @@
       "0001469192-26-000202",
       "0001469192-26-000203",
       "0001469192-26-000204",
+      "0001469192-26-000225",
+      "0001469192-26-000226",
+      "0001469192-26-000227",
+      "0001469192-26-000228",
+      "0001469192-26-000229",
       "0001469367-26-000055",
       "0001469527-26-000006",
       "0001469998-26-000010",
@@ -84063,6 +84092,7 @@
       "0001484792-26-000002",
       "0001484792-26-000006",
       "0001486521-26-000009",
+      "0001486569-26-000001",
       "0001486806-26-000008",
       "0001487428-26-000001",
       "0001487630-26-000025",
@@ -87622,6 +87652,8 @@
       "0001628280-26-078516",
       "0001628280-26-078518",
       "0001628280-26-078521",
+      "0001628280-26-078542",
+      "0001628280-26-078546",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -87980,8 +88012,10 @@
       "0001660737-26-000003",
       "0001662210-26-000011",
       "0001662210-26-000015",
+      "0001662745-26-000002",
       "0001662962-26-000002",
       "0001662962-26-000004",
+      "0001662973-26-000001",
       "0001662982-26-000002",
       "0001662982-26-000012",
       "0001662991-26-000156",
@@ -88310,6 +88344,7 @@
       "0001692787-26-000133",
       "0001692951-26-000146",
       "0001692951-26-000169",
+      "0001693713-26-000002",
       "0001693846-26-000004",
       "0001693906-26-000011",
       "0001693906-26-000012",
@@ -88821,6 +88856,7 @@
       "0001763161-26-000011",
       "0001763494-26-000007",
       "0001763494-26-000010",
+      "0001763507-26-000003",
       "0001763554-26-000010",
       "0001763554-26-000012",
       "0001763578-26-000011",
@@ -93889,7 +93925,18 @@
       "0001839882-26-059993",
       "0001839882-26-060018",
       "0001839882-26-060020",
+      "0001839882-26-060027",
+      "0001839882-26-060028",
+      "0001839882-26-060030",
+      "0001839882-26-060031",
+      "0001839882-26-060032",
+      "0001839882-26-060035",
+      "0001839882-26-060036",
+      "0001839882-26-060037",
+      "0001839882-26-060038",
+      "0001839882-26-060043",
       "0001839931-26-000002",
+      "0001840036-26-000003",
       "0001840244-26-000015",
       "0001840244-26-000016",
       "0001840244-26-000025",
@@ -94206,6 +94253,7 @@
       "0001876526-26-000001",
       "0001877170-26-000008",
       "0001877286-26-000006",
+      "0001877305-26-000002",
       "0001877346-26-000021",
       "0001877426-26-000004",
       "0001877426-26-000009",
@@ -94342,6 +94390,7 @@
       "0001901366-26-000007",
       "0001902119-26-000003",
       "0001902145-26-000003",
+      "0001902145-26-000004",
       "0001902368-26-000008",
       "0001902385-26-000009",
       "0001902610-26-000002",
@@ -99700,6 +99749,16 @@
       "0001918704-26-039012",
       "0001918704-26-039013",
       "0001918704-26-039014",
+      "0001918704-26-039016",
+      "0001918704-26-039021",
+      "0001918704-26-039022",
+      "0001918704-26-039023",
+      "0001918704-26-039024",
+      "0001918704-26-039025",
+      "0001918704-26-039026",
+      "0001918704-26-039027",
+      "0001918704-26-039028",
+      "0001918704-26-039029",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -99908,6 +99967,7 @@
       "0001964323-26-000008",
       "0001964406-26-000016",
       "0001964417-26-000011",
+      "0001964476-26-000006",
       "0001964477-26-000006",
       "0001964493-26-000008",
       "0001964493-26-000014",
@@ -101002,6 +101062,7 @@
       "0002005037-26-000012",
       "0002005037-26-000013",
       "0002005037-26-000018",
+      "0002005470-26-000002",
       "0002005790-26-000024",
       "0002005790-26-000026",
       "0002005814-26-000002",
@@ -101012,6 +101073,7 @@
       "0002006495-26-000012",
       "0002006641-26-000010",
       "0002006846-26-000008",
+      "0002006959-26-000003",
       "0002007349-26-000002",
       "0002008217-26-000003",
       "0002008415-26-000003",
