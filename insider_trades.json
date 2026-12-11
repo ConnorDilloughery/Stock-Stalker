@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:02:40.644686+00:00",
+  "generatedAt": "2026-12-11T15:03:52.912472+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -401,6 +401,16 @@
       "type": "Purchase",
       "shares": 3200.0,
       "pricePerShare": 0.8054,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "CMS",
+      "issuerName": "CMS ENERGY CORP",
+      "insiderName": "Berry Tonya L",
+      "title": "Executive Vice President & COO",
+      "type": "Sale",
+      "shares": 2800.0,
+      "pricePerShare": 70.0,
       "transactionDate": "2026-12-10"
     },
     {
@@ -2051,6 +2061,36 @@
       "type": "Sale",
       "shares": 10000.0,
       "pricePerShare": 26.9389,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "YPF",
+      "issuerName": "YPF SOCIEDAD ANONIMA",
+      "insiderName": "Marin Horacio Daniel",
+      "title": "Director, Board Chairman and CEO",
+      "type": "Purchase",
+      "shares": 25950.0,
+      "pricePerShare": 3.5,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "MPB",
+      "issuerName": "MID PENN BANCORP INC",
+      "insiderName": "Abel Robert A",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 32.0,
+      "transactionDate": "2026-12-09"
+    },
+    {
+      "ticker": "GAIA",
+      "issuerName": "GAIA, INC",
+      "insiderName": "Sutherland Paul Howard",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 3000.0,
+      "pricePerShare": 1.14,
       "transactionDate": "2026-12-09"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 8504.0,
       "pricePerShare": 20.3843,
       "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "MARA",
-      "issuerName": "MARA Holdings, Inc.",
-      "insiderName": "Nowaid Zabi",
-      "title": "General Counsel",
-      "type": "Sale",
-      "shares": 8376.0,
-      "pricePerShare": 12.1,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "SYNA",
-      "issuerName": "SYNAPTICS Inc",
-      "insiderName": "Bodensteiner Lisa",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 334.0,
-      "pricePerShare": 92.63,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "HTFL",
-      "issuerName": "Heartflow, Inc.",
-      "insiderName": "Verghese Vikram",
-      "title": "Chief Financial Officer",
-      "type": "Sale",
-      "shares": 16766.0,
-      "pricePerShare": 50.7531,
-      "transactionDate": "2026-09-18"
-    },
-    {
-      "ticker": "DSP",
-      "issuerName": "Viant Technology Inc.",
-      "insiderName": "MADDEN LARRY",
-      "title": "Chief Financial Officer",
-      "type": "Sale",
-      "shares": 14602.0,
-      "pricePerShare": 12.1035,
-      "transactionDate": "2026-09-18"
     }
   ],
   "byTicker": {
@@ -32032,6 +32032,21 @@
           "shares": 104931794.0,
           "pricePerShare": 0.0095,
           "transactionDate": "2026-09-23"
+        }
+      ]
+    },
+    "CMS": {
+      "issuerName": "CMS ENERGY CORP",
+      "trades": [
+        {
+          "ticker": "CMS",
+          "issuerName": "CMS ENERGY CORP",
+          "insiderName": "Berry Tonya L",
+          "title": "Executive Vice President & COO",
+          "type": "Sale",
+          "shares": 2800.0,
+          "pricePerShare": 70.0,
+          "transactionDate": "2026-12-10"
         }
       ]
     },
@@ -38387,16 +38402,6 @@
           "shares": 63.0,
           "pricePerShare": 92.63,
           "transactionDate": "2026-09-18"
-        },
-        {
-          "ticker": "SYNA",
-          "issuerName": "SYNAPTICS Inc",
-          "insiderName": "Bodensteiner Lisa",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 334.0,
-          "pricePerShare": 92.63,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -38542,6 +38547,101 @@
           "shares": 10000.0,
           "pricePerShare": 26.9389,
           "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "YPF": {
+      "issuerName": "YPF SOCIEDAD ANONIMA",
+      "trades": [
+        {
+          "ticker": "YPF",
+          "issuerName": "YPF SOCIEDAD ANONIMA",
+          "insiderName": "Marin Horacio Daniel",
+          "title": "Director, Board Chairman and CEO",
+          "type": "Purchase",
+          "shares": 25950.0,
+          "pricePerShare": 3.5,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "YPF",
+          "issuerName": "YPF SOCIEDAD ANONIMA",
+          "insiderName": "Alvarez Jose Daniel",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 3.55,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "MPB": {
+      "issuerName": "MID PENN BANCORP INC",
+      "trades": [
+        {
+          "ticker": "MPB",
+          "issuerName": "MID PENN BANCORP INC",
+          "insiderName": "Abel Robert A",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 32.0,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "MPB",
+          "issuerName": "MID PENN BANCORP INC",
+          "insiderName": "Noone John E",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 32.6998,
+          "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "GAIA": {
+      "issuerName": "GAIA, INC",
+      "trades": [
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 3000.0,
+          "pricePerShare": 1.14,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 1794.0,
+          "pricePerShare": 1.1906,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 3164.0,
+          "pricePerShare": 1.2188,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "GAIA",
+          "issuerName": "GAIA, INC",
+          "insiderName": "Sutherland Paul Howard",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 42.0,
+          "pricePerShare": 1.2471,
+          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -39997,16 +40097,6 @@
           "shares": 64.0,
           "pricePerShare": 12.01,
           "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "DSP",
-          "issuerName": "Viant Technology Inc.",
-          "insiderName": "MADDEN LARRY",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 14602.0,
-          "pricePerShare": 12.1035,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -46560,21 +46650,6 @@
         }
       ]
     },
-    "MPB": {
-      "issuerName": "MID PENN BANCORP INC",
-      "trades": [
-        {
-          "ticker": "MPB",
-          "issuerName": "MID PENN BANCORP INC",
-          "insiderName": "Noone John E",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 32.6998,
-          "transactionDate": "2026-12-04"
-        }
-      ]
-    },
     "RNST": {
       "issuerName": "RENASANT CORP",
       "trades": [
@@ -47557,41 +47632,6 @@
           "shares": 4810.0,
           "pricePerShare": 21.78,
           "transactionDate": "2026-11-25"
-        }
-      ]
-    },
-    "GAIA": {
-      "issuerName": "GAIA, INC",
-      "trades": [
-        {
-          "ticker": "GAIA",
-          "issuerName": "GAIA, INC",
-          "insiderName": "Sutherland Paul Howard",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 1794.0,
-          "pricePerShare": 1.1906,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "GAIA",
-          "issuerName": "GAIA, INC",
-          "insiderName": "Sutherland Paul Howard",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 3164.0,
-          "pricePerShare": 1.2188,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "GAIA",
-          "issuerName": "GAIA, INC",
-          "insiderName": "Sutherland Paul Howard",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 42.0,
-          "pricePerShare": 1.2471,
-          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -53687,16 +53727,6 @@
           "shares": 27505.0,
           "pricePerShare": 6.0,
           "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "MARA",
-          "issuerName": "MARA Holdings, Inc.",
-          "insiderName": "Nowaid Zabi",
-          "title": "General Counsel",
-          "type": "Sale",
-          "shares": 8376.0,
-          "pricePerShare": 12.1,
-          "transactionDate": "2026-09-18"
         }
       ]
     },
@@ -57181,21 +57211,6 @@
           "type": "Sale",
           "shares": 4677.0,
           "pricePerShare": 7.09,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "YPF": {
-      "issuerName": "YPF SOCIEDAD ANONIMA",
-      "trades": [
-        {
-          "ticker": "YPF",
-          "issuerName": "YPF SOCIEDAD ANONIMA",
-          "insiderName": "Alvarez Jose Daniel",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 3.55,
           "transactionDate": "2026-11-30"
         }
       ]
@@ -63844,21 +63859,6 @@
           "transactionDate": "2026-09-18"
         }
       ]
-    },
-    "HTFL": {
-      "issuerName": "Heartflow, Inc.",
-      "trades": [
-        {
-          "ticker": "HTFL",
-          "issuerName": "Heartflow, Inc.",
-          "insiderName": "Verghese Vikram",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 16766.0,
-          "pricePerShare": 50.7531,
-          "transactionDate": "2026-09-18"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64118,6 +64118,7 @@
       "0000035315-26-000499",
       "0000035315-26-000505",
       "0000035315-26-000882",
+      "0000035315-26-000893",
       "0000035348-26-000119",
       "0000035348-26-000122",
       "0000035348-26-000123",
@@ -64666,6 +64667,7 @@
       "0000203596-26-000108",
       "0000203596-26-000109",
       "0000203596-26-000110",
+      "0000215829-26-000080",
       "0000217410-26-000042",
       "0000217410-26-000045",
       "0000217410-26-000047",
@@ -65033,6 +65035,8 @@
       "0000726865-26-000967",
       "0000726865-26-000968",
       "0000726865-26-000969",
+      "0000726865-26-001145",
+      "0000726865-26-001146",
       "0000726958-26-000064",
       "0000726958-26-000066",
       "0000726958-26-000068",
@@ -65703,6 +65707,7 @@
       "0000894189-26-032477",
       "0000894189-26-032478",
       "0000894189-26-032486",
+      "0000894189-26-032501",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -70628,6 +70633,8 @@
       "0001104659-26-136384",
       "0001104659-26-136392",
       "0001104659-26-136431",
+      "0001104659-26-136449",
+      "0001104659-26-136450",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71119,6 +71126,7 @@
       "0001137360-26-000907",
       "0001137360-26-000909",
       "0001137360-26-001101",
+      "0001137360-26-001120",
       "0001137774-26-000193",
       "0001137774-26-000204",
       "0001137789-26-000173",
@@ -72012,6 +72020,9 @@
       "0001140361-26-047700",
       "0001140361-26-047716",
       "0001140361-26-047721",
+      "0001140361-26-047766",
+      "0001140361-26-047767",
+      "0001140361-26-047770",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -78169,6 +78180,16 @@
       "0001193125-26-493872",
       "0001193125-26-493897",
       "0001193125-26-493901",
+      "0001193125-26-493932",
+      "0001193125-26-493937",
+      "0001193125-26-493949",
+      "0001193125-26-493952",
+      "0001193125-26-493959",
+      "0001193125-26-493978",
+      "0001193125-26-493979",
+      "0001193125-26-493980",
+      "0001193125-26-493981",
+      "0001193125-26-493982",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80580,6 +80601,10 @@
       "0001213900-26-128661",
       "0001213900-26-128665",
       "0001213900-26-128671",
+      "0001213900-26-128689",
+      "0001213900-26-128691",
+      "0001213900-26-128693",
+      "0001213900-26-128696",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81618,6 +81643,7 @@
       "0001239165-26-000008",
       "0001239594-26-000008",
       "0001239690-26-000005",
+      "0001239696-26-000002",
       "0001239788-26-000009",
       "0001239944-26-000070",
       "0001239944-26-000071",
@@ -81941,6 +81967,7 @@
       "0001292814-26-005446",
       "0001292814-26-005448",
       "0001292814-26-005498",
+      "0001292814-26-005520",
       "0001293167-26-000004",
       "0001293171-26-000012",
       "0001293210-26-000350",
@@ -82582,6 +82609,8 @@
       "0001398344-26-021648",
       "0001398344-26-021666",
       "0001398344-26-021690",
+      "0001398344-26-021693",
+      "0001398344-26-021694",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -84828,6 +84857,9 @@
       "0001493152-26-056286",
       "0001493152-26-056295",
       "0001493152-26-056310",
+      "0001493152-26-056319",
+      "0001493152-26-056321",
+      "0001493152-26-056323",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -85030,6 +85062,7 @@
       "0001511110-26-000012",
       "0001511194-26-000012",
       "0001511387-26-000005",
+      "0001511696-26-000012",
       "0001511858-26-000001",
       "0001512785-26-000012",
       "0001512863-26-000008",
@@ -85570,6 +85603,7 @@
       "0001561861-26-000059",
       "0001561861-26-000063",
       "0001562229-26-000005",
+      "0001562363-26-000002",
       "0001562565-26-000098",
       "0001562565-26-000099",
       "0001562577-26-000256",
@@ -88371,6 +88405,8 @@
       "0001706137-26-000012",
       "0001706137-26-000016",
       "0001706614-26-000004",
+      "0001706694-26-000002",
+      "0001706697-26-000002",
       "0001706698-26-000002",
       "0001706903-26-000006",
       "0001707073-26-000006",
@@ -93851,6 +93887,8 @@
       "0001839882-26-059980",
       "0001839882-26-059984",
       "0001839882-26-059993",
+      "0001839882-26-060018",
+      "0001839882-26-060020",
       "0001839931-26-000002",
       "0001840244-26-000015",
       "0001840244-26-000016",
@@ -94349,6 +94387,7 @@
       "0001909539-26-000016",
       "0001909734-26-000009",
       "0001909734-26-000015",
+      "0001910076-26-000010",
       "0001910507-26-000002",
       "0001910573-26-000006",
       "0001910573-26-000011",
@@ -99643,6 +99682,24 @@
       "0001918704-26-038992",
       "0001918704-26-038993",
       "0001918704-26-038994",
+      "0001918704-26-038997",
+      "0001918704-26-038998",
+      "0001918704-26-038999",
+      "0001918704-26-039000",
+      "0001918704-26-039001",
+      "0001918704-26-039002",
+      "0001918704-26-039003",
+      "0001918704-26-039004",
+      "0001918704-26-039005",
+      "0001918704-26-039006",
+      "0001918704-26-039007",
+      "0001918704-26-039008",
+      "0001918704-26-039009",
+      "0001918704-26-039010",
+      "0001918704-26-039011",
+      "0001918704-26-039012",
+      "0001918704-26-039013",
+      "0001918704-26-039014",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -99669,6 +99726,7 @@
       "0001924613-26-000037",
       "0001924613-26-000039",
       "0001924613-26-000041",
+      "0001924613-26-000062",
       "0001924790-26-000006",
       "0001924953-26-000010",
       "0001924953-26-000011",
