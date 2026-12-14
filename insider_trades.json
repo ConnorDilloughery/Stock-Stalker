@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:01:36.555420+00:00",
+  "generatedAt": "2026-12-14T16:05:14.885209+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -391,6 +391,26 @@
       "type": "Purchase",
       "shares": 1019300.0,
       "pricePerShare": 0.9306,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "GRNT",
+      "issuerName": "Granite Ridge Resources, Inc.",
+      "insiderName": "Perry Griffin",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 4.74,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "BGH",
+      "issuerName": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+      "insiderName": "Mulhern Mark F",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 21000.0,
+      "pricePerShare": 11.91,
       "transactionDate": "2026-12-11"
     },
     {
@@ -1581,6 +1601,26 @@
       "type": "Purchase",
       "shares": 50000.0,
       "pricePerShare": 0.145,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "NCV",
+      "issuerName": "Virtus Convertible & Income Fund",
+      "insiderName": "Drummond F Ford",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 366.499,
+      "pricePerShare": 13.6426,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "PRTA",
+      "issuerName": "PROTHENA CORP PUBLIC LTD CO",
+      "insiderName": "SCULLY WILLIAM P",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 50000.0,
+      "pricePerShare": 8.065,
       "transactionDate": "2026-12-10"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 1149.0,
       "pricePerShare": 245.81,
       "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3469.0,
-      "pricePerShare": 246.83,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1101.0,
-      "pricePerShare": 247.8,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1960.0,
-      "pricePerShare": 248.98,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1040.0,
-      "pricePerShare": 249.76,
-      "transactionDate": "2026-09-21"
     }
   ],
   "byTicker": {
@@ -31812,6 +31812,66 @@
           "shares": 20104.0,
           "pricePerShare": 1.32,
           "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "GRNT": {
+      "issuerName": "Granite Ridge Resources, Inc.",
+      "trades": [
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "Perry Griffin",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 4.74,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "MCCARTNEY JOHN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 5.33,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "MCCARTNEY JOHN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 5.87,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "GRNT",
+          "issuerName": "Granite Ridge Resources, Inc.",
+          "insiderName": "MCCARTNEY JOHN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 5.88,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "BGH": {
+      "issuerName": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+      "trades": [
+        {
+          "ticker": "BGH",
+          "issuerName": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+          "insiderName": "Mulhern Mark F",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 21000.0,
+          "pricePerShare": 11.91,
+          "transactionDate": "2026-12-11"
         }
       ]
     },
@@ -36707,46 +36767,6 @@
           "shares": 1149.0,
           "pricePerShare": 245.81,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3469.0,
-          "pricePerShare": 246.83,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1101.0,
-          "pricePerShare": 247.8,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1960.0,
-          "pricePerShare": 248.98,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1040.0,
-          "pricePerShare": 249.76,
-          "transactionDate": "2026-09-21"
         }
       ]
     },
@@ -37417,6 +37437,46 @@
           "shares": 50000.0,
           "pricePerShare": 0.145,
           "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "NCV": {
+      "issuerName": "Virtus Convertible & Income Fund",
+      "trades": [
+        {
+          "ticker": "NCV",
+          "issuerName": "Virtus Convertible & Income Fund",
+          "insiderName": "Drummond F Ford",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 366.499,
+          "pricePerShare": 13.6426,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "PRTA": {
+      "issuerName": "PROTHENA CORP PUBLIC LTD CO",
+      "trades": [
+        {
+          "ticker": "PRTA",
+          "issuerName": "PROTHENA CORP PUBLIC LTD CO",
+          "insiderName": "SCULLY WILLIAM P",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 50000.0,
+          "pricePerShare": 8.065,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "PRTA",
+          "issuerName": "PROTHENA CORP PUBLIC LTD CO",
+          "insiderName": "SCULLY WILLIAM P",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 90000.0,
+          "pricePerShare": 8.1337,
+          "transactionDate": "2026-12-08"
         }
       ]
     },
@@ -42985,41 +43045,6 @@
         }
       ]
     },
-    "GRNT": {
-      "issuerName": "Granite Ridge Resources, Inc.",
-      "trades": [
-        {
-          "ticker": "GRNT",
-          "issuerName": "Granite Ridge Resources, Inc.",
-          "insiderName": "MCCARTNEY JOHN",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 5.33,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "GRNT",
-          "issuerName": "Granite Ridge Resources, Inc.",
-          "insiderName": "MCCARTNEY JOHN",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 5.87,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "GRNT",
-          "issuerName": "Granite Ridge Resources, Inc.",
-          "insiderName": "MCCARTNEY JOHN",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 5.88,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
     "AMRX": {
       "issuerName": "Amneal Pharmaceuticals, Inc.",
       "trades": [
@@ -43701,21 +43726,6 @@
           "type": "Sale",
           "shares": 2271.0,
           "pricePerShare": 107.58,
-          "transactionDate": "2026-12-08"
-        }
-      ]
-    },
-    "PRTA": {
-      "issuerName": "PROTHENA CORP PUBLIC LTD CO",
-      "trades": [
-        {
-          "ticker": "PRTA",
-          "issuerName": "PROTHENA CORP PUBLIC LTD CO",
-          "insiderName": "SCULLY WILLIAM P",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 90000.0,
-          "pricePerShare": 8.1337,
           "transactionDate": "2026-12-08"
         }
       ]
@@ -64453,6 +64463,13 @@
       "0000070502-26-000837",
       "0000070502-26-000839",
       "0000070502-26-000841",
+      "0000070502-26-000855",
+      "0000070502-26-000857",
+      "0000070502-26-000859",
+      "0000070502-26-000861",
+      "0000070502-26-000863",
+      "0000070502-26-000865",
+      "0000070502-26-000867",
       "0000070858-26-000359",
       "0000070858-26-000368",
       "0000070858-26-000409",
@@ -65792,6 +65809,7 @@
       "0000894189-26-032501",
       "0000894189-26-032505",
       "0000894189-26-032506",
+      "0000894189-26-032578",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -66145,6 +66163,11 @@
       "0000912282-26-001640",
       "0000912282-26-001641",
       "0000912282-26-001643",
+      "0000912282-26-001645",
+      "0000912282-26-001647",
+      "0000912282-26-001649",
+      "0000912282-26-001651",
+      "0000912282-26-001653",
       "0000912562-26-000149",
       "0000912593-26-000252",
       "0000912869-26-000064",
@@ -68425,6 +68448,10 @@
       "0000950103-26-019157",
       "0000950103-26-019158",
       "0000950103-26-019159",
+      "0000950103-26-019181",
+      "0000950103-26-019182",
+      "0000950103-26-019183",
+      "0000950103-26-019184",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950142-26-002131",
@@ -68790,6 +68817,7 @@
       "0001045463-26-000010",
       "0001045463-26-000014",
       "0001045463-26-000028",
+      "0001045463-26-000029",
       "0001046179-26-000453",
       "0001046179-26-000455",
       "0001046179-26-000457",
@@ -70870,6 +70898,8 @@
       "0001104659-26-136732",
       "0001104659-26-136758",
       "0001104659-26-136794",
+      "0001104659-26-136815",
+      "0001104659-26-136820",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72277,6 +72307,10 @@
       "0001140361-26-047826",
       "0001140361-26-047872",
       "0001140361-26-047926",
+      "0001140361-26-047929",
+      "0001140361-26-047932",
+      "0001140361-26-047933",
+      "0001140361-26-047937",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -78558,6 +78592,11 @@
       "0001193125-26-495323",
       "0001193125-26-495325",
       "0001193125-26-495342",
+      "0001193125-26-495390",
+      "0001193125-26-495394",
+      "0001193125-26-495412",
+      "0001193125-26-495441",
+      "0001193125-26-495442",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -81541,6 +81580,7 @@
       "0001214659-26-015334",
       "0001214659-26-015349",
       "0001214659-26-015366",
+      "0001214659-26-015393",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -81574,6 +81614,7 @@
       "0001219629-26-000008",
       "0001220632-26-000006",
       "0001220634-26-000002",
+      "0001220788-26-000005",
       "0001220808-26-000010",
       "0001221302-26-000004",
       "0001221318-26-000004",
@@ -81979,6 +82020,7 @@
       "0001225208-26-009647",
       "0001225208-26-009649",
       "0001225208-26-009651",
+      "0001225208-26-009654",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -83853,6 +83895,11 @@
       "0001437749-26-039488",
       "0001437749-26-039540",
       "0001437749-26-039545",
+      "0001437749-26-039580",
+      "0001437749-26-039583",
+      "0001437749-26-039585",
+      "0001437749-26-039588",
+      "0001437749-26-039592",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -85593,6 +85640,7 @@
       "0001511696-26-000012",
       "0001511858-26-000001",
       "0001512030-26-000003",
+      "0001512301-26-000002",
       "0001512785-26-000012",
       "0001512863-26-000008",
       "0001513030-26-000004",
@@ -85876,6 +85924,7 @@
       "0001528621-26-001288",
       "0001528621-26-001289",
       "0001528621-26-001291",
+      "0001528621-26-001294",
       "0001529306-26-000005",
       "0001529312-26-000007",
       "0001530038-26-000002",
@@ -88184,6 +88233,7 @@
       "0001628280-26-078717",
       "0001628280-26-078719",
       "0001628280-26-078744",
+      "0001628280-26-078761",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -88227,6 +88277,7 @@
       "0001637951-26-000009",
       "0001638509-26-000007",
       "0001638509-26-000008",
+      "0001638509-26-000011",
       "0001638643-26-000028",
       "0001638643-26-000033",
       "0001638643-26-000042",
@@ -88837,6 +88888,7 @@
       "0001683168-26-009444",
       "0001683168-26-009462",
       "0001683168-26-009467",
+      "0001683168-26-009480",
       "0001684532-26-000009",
       "0001684532-26-000013",
       "0001684713-26-000003",
@@ -89961,6 +90013,7 @@
       "0001805363-26-000010",
       "0001805526-26-000065",
       "0001805526-26-000096",
+      "0001805597-26-000005",
       "0001805624-26-000006",
       "0001805688-26-000014",
       "0001805719-26-000020",
@@ -94524,6 +94577,14 @@
       "0001839882-26-060125",
       "0001839882-26-060127",
       "0001839882-26-060129",
+      "0001839882-26-060146",
+      "0001839882-26-060149",
+      "0001839882-26-060155",
+      "0001839882-26-060156",
+      "0001839882-26-060158",
+      "0001839882-26-060159",
+      "0001839882-26-060161",
+      "0001839882-26-060162",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -100400,6 +100461,19 @@
       "0001918704-26-039097",
       "0001918704-26-039098",
       "0001918704-26-039099",
+      "0001918704-26-039101",
+      "0001918704-26-039102",
+      "0001918704-26-039103",
+      "0001918704-26-039104",
+      "0001918704-26-039105",
+      "0001918704-26-039106",
+      "0001918704-26-039107",
+      "0001918704-26-039108",
+      "0001918704-26-039109",
+      "0001918704-26-039110",
+      "0001918704-26-039111",
+      "0001918704-26-039112",
+      "0001918704-26-039113",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
