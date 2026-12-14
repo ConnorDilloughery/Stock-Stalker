@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:03:03.275099+00:00",
+  "generatedAt": "2026-12-14T12:04:44.692783+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -281,6 +281,46 @@
       "type": "Sale",
       "shares": 3358.0,
       "pricePerShare": 106.3272,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "AGMB",
+      "issuerName": "AgomAb Therapeutics NV",
+      "insiderName": "Epstein David R",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 593.0,
+      "pricePerShare": 4.96,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "AGMB",
+      "issuerName": "AgomAb Therapeutics NV",
+      "insiderName": "Epstein David R",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 77.0,
+      "pricePerShare": 4.95,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "ECX",
+      "issuerName": "ECARX Holdings Inc.",
+      "insiderName": "Shen Ziyu",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 1019300.0,
+      "pricePerShare": 0.9306,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "BZUN",
+      "issuerName": "Baozun Inc.",
+      "insiderName": "Qiu Wenbin",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 6250.0,
+      "pricePerShare": 3.25,
       "transactionDate": "2026-12-11"
     },
     {
@@ -1361,6 +1401,26 @@
       "type": "Sale",
       "shares": 5929.0,
       "pricePerShare": 13.8013,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "BZUN",
+      "issuerName": "Baozun Inc.",
+      "insiderName": "Qiu Wenbin",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 6100.0,
+      "pricePerShare": 3.17,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "NTHI",
+      "issuerName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+      "insiderName": "Heshmatpour Amir F",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 22430.0,
+      "pricePerShare": 1.0,
       "transactionDate": "2026-12-10"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 8272.0,
       "pricePerShare": 249.21,
       "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Podbere Burt W.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 31101.0,
-      "pricePerShare": 238.09,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Podbere Burt W.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1899.0,
-      "pricePerShare": 238.77,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Podbere Burt W.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 800.0,
-      "pricePerShare": 239.94,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Podbere Burt W.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 76.0,
-      "pricePerShare": 240.88,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Podbere Burt W.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 4.0,
-      "pricePerShare": 242.13,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Podbere Burt W.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2.0,
-      "pricePerShare": 244.47,
-      "transactionDate": "2026-09-21"
     }
   ],
   "byTicker": {
@@ -31187,6 +31187,251 @@
           "shares": 189.0,
           "pricePerShare": 107.935,
           "transactionDate": "2026-12-08"
+        }
+      ]
+    },
+    "AGMB": {
+      "issuerName": "AgomAb Therapeutics NV",
+      "trades": [
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 593.0,
+          "pricePerShare": 4.96,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 77.0,
+          "pricePerShare": 4.95,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 4472.0,
+          "pricePerShare": 5.13,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 528.0,
+          "pricePerShare": 5.12,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 5.4,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "ECX": {
+      "issuerName": "ECARX Holdings Inc.",
+      "trades": [
+        {
+          "ticker": "ECX",
+          "issuerName": "ECARX Holdings Inc.",
+          "insiderName": "Shen Ziyu",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 1019300.0,
+          "pricePerShare": 0.9306,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "ECX",
+          "issuerName": "ECARX Holdings Inc.",
+          "insiderName": "Shen Ziyu",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 539900.0,
+          "pricePerShare": 0.9592,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "ECX",
+          "issuerName": "ECARX Holdings Inc.",
+          "insiderName": "Shen Ziyu",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 455000.0,
+          "pricePerShare": 0.9098,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "BZUN": {
+      "issuerName": "Baozun Inc.",
+      "trades": [
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6250.0,
+          "pricePerShare": 3.25,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6100.0,
+          "pricePerShare": 3.17,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6450.0,
+          "pricePerShare": 3.07,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Wu Junhua",
+          "title": "Director, Chief Strategy Officer",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 3.21,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6300.0,
+          "pricePerShare": 3.16,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6650.0,
+          "pricePerShare": 2.98,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Wu Junhua",
+          "title": "Director, Chief Strategy Officer",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 3.03,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6650.0,
+          "pricePerShare": 2.96,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6750.0,
+          "pricePerShare": 3.0,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6550.0,
+          "pricePerShare": 2.99,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6700.0,
+          "pricePerShare": 2.98,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Wu Junhua",
+          "title": "Director, Chief Strategy Officer",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 2.94,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6800.0,
+          "pricePerShare": 2.93,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Wu Junhua",
+          "title": "Director, Chief Strategy Officer",
+          "type": "Purchase",
+          "shares": 28000.0,
+          "pricePerShare": 2.76,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "BZUN",
+          "issuerName": "Baozun Inc.",
+          "insiderName": "Qiu Wenbin",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6900.0,
+          "pricePerShare": 2.85,
+          "transactionDate": "2026-09-21"
         }
       ]
     },
@@ -32380,31 +32625,6 @@
         }
       ]
     },
-    "ECX": {
-      "issuerName": "ECARX Holdings Inc.",
-      "trades": [
-        {
-          "ticker": "ECX",
-          "issuerName": "ECARX Holdings Inc.",
-          "insiderName": "Shen Ziyu",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 539900.0,
-          "pricePerShare": 0.9592,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "ECX",
-          "issuerName": "ECARX Holdings Inc.",
-          "insiderName": "Shen Ziyu",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 455000.0,
-          "pricePerShare": 0.9098,
-          "transactionDate": "2026-12-09"
-        }
-      ]
-    },
     "OSTX": {
       "issuerName": "OS Therapies Inc",
       "trades": [
@@ -32949,6 +33169,16 @@
           "insiderName": "Heshmatpour Amir F",
           "title": "Reporting Person",
           "type": "Purchase",
+          "shares": 22430.0,
+          "pricePerShare": 1.0,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "NTHI",
+          "issuerName": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+          "insiderName": "Heshmatpour Amir F",
+          "title": "Reporting Person",
+          "type": "Purchase",
           "shares": 34280.0,
           "pricePerShare": 2.301,
           "transactionDate": "2026-12-07"
@@ -32982,41 +33212,6 @@
           "shares": 24000.0,
           "pricePerShare": 3.3717,
           "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "AGMB": {
-      "issuerName": "AgomAb Therapeutics NV",
-      "trades": [
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 4472.0,
-          "pricePerShare": 5.13,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 528.0,
-          "pricePerShare": 5.12,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 5.4,
-          "transactionDate": "2026-12-09"
         }
       ]
     },
@@ -36447,66 +36642,6 @@
           "shares": 8272.0,
           "pricePerShare": 249.21,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Podbere Burt W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 31101.0,
-          "pricePerShare": 238.09,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Podbere Burt W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1899.0,
-          "pricePerShare": 238.77,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Podbere Burt W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 800.0,
-          "pricePerShare": 239.94,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Podbere Burt W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 76.0,
-          "pricePerShare": 240.88,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Podbere Burt W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 4.0,
-          "pricePerShare": 242.13,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Podbere Burt W.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2.0,
-          "pricePerShare": 244.47,
-          "transactionDate": "2026-09-21"
         }
       ]
     },
@@ -38437,141 +38572,6 @@
           "shares": 63.0,
           "pricePerShare": 120.6,
           "transactionDate": "2026-12-04"
-        }
-      ]
-    },
-    "BZUN": {
-      "issuerName": "Baozun Inc.",
-      "trades": [
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6450.0,
-          "pricePerShare": 3.07,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Wu Junhua",
-          "title": "Director, Chief Strategy Officer",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 3.21,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6300.0,
-          "pricePerShare": 3.16,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6650.0,
-          "pricePerShare": 2.98,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Wu Junhua",
-          "title": "Director, Chief Strategy Officer",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 3.03,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6650.0,
-          "pricePerShare": 2.96,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6750.0,
-          "pricePerShare": 3.0,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6550.0,
-          "pricePerShare": 2.99,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6700.0,
-          "pricePerShare": 2.98,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Wu Junhua",
-          "title": "Director, Chief Strategy Officer",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 2.94,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6800.0,
-          "pricePerShare": 2.93,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Wu Junhua",
-          "title": "Director, Chief Strategy Officer",
-          "type": "Purchase",
-          "shares": 28000.0,
-          "pricePerShare": 2.76,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "BZUN",
-          "issuerName": "Baozun Inc.",
-          "insiderName": "Qiu Wenbin",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6900.0,
-          "pricePerShare": 2.85,
-          "transactionDate": "2026-09-21"
         }
       ]
     },
@@ -70842,6 +70842,8 @@
       "0001104659-26-136667",
       "0001104659-26-136668",
       "0001104659-26-136669",
+      "0001104659-26-136711",
+      "0001104659-26-136732",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72545,6 +72547,7 @@
       "0001185185-26-004322",
       "0001185185-26-005817",
       "0001185185-26-005854",
+      "0001185185-26-005991",
       "0001185609-26-000007",
       "0001185611-26-000005",
       "0001185829-26-000001",
@@ -78514,6 +78517,7 @@
       "0001193125-26-495027",
       "0001193125-26-495028",
       "0001193125-26-495029",
+      "0001193125-26-495200",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80981,6 +80985,7 @@
       "0001213900-26-129060",
       "0001213900-26-129062",
       "0001213900-26-129064",
+      "0001213900-26-129083",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84246,6 +84251,7 @@
       "0001445546-26-009433",
       "0001445546-26-009434",
       "0001445826-26-000023",
+      "0001445826-26-000024",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
