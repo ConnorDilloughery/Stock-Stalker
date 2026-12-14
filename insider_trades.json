@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:02:25.200319+00:00",
+  "generatedAt": "2026-12-14T14:03:34.519617+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -341,6 +341,46 @@
       "type": "Purchase",
       "shares": 12000.0,
       "pricePerShare": 43.62,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "ONCY",
+      "issuerName": "ONCOLYTICS BIOTECH INC",
+      "insiderName": "Kelly Jared",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 235000.0,
+      "pricePerShare": 0.22,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "UXIN",
+      "issuerName": "Uxin Ltd",
+      "insiderName": "Dai Kun",
+      "title": "Director, Chief Executive Officer",
+      "type": "Purchase",
+      "shares": 2501.0,
+      "pricePerShare": 0.7998,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "VTIX",
+      "issuerName": "Virtuix Holdings Inc.",
+      "insiderName": "McGinnis Thomas Lynn",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 0.3514,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "VANI",
+      "issuerName": "Vivani Medical, Inc.",
+      "insiderName": "Williams Gregg",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 19125.0,
+      "pricePerShare": 1.42,
       "transactionDate": "2026-12-11"
     },
     {
@@ -1501,6 +1541,26 @@
       "type": "Sale",
       "shares": 25265.0,
       "pricePerShare": 46.41,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "ELMT",
+      "issuerName": "Elmet Group Co.",
+      "insiderName": "Knoll Scott W.",
+      "title": "Director, Executive Vice President",
+      "type": "Sale",
+      "shares": 30000.0,
+      "pricePerShare": 17.83,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "VANI",
+      "issuerName": "Vivani Medical, Inc.",
+      "insiderName": "Williams Gregg",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 38893.0,
+      "pricePerShare": 1.45,
       "transactionDate": "2026-12-10"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 80.0,
       "pricePerShare": 232.89,
       "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 120.0,
-      "pricePerShare": 233.93,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 120.0,
-      "pricePerShare": 235.43,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 473.0,
-      "pricePerShare": 236.37,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 492.0,
-      "pricePerShare": 237.75,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 480.0,
-      "pricePerShare": 238.64,
-      "transactionDate": "2026-09-21"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 229.0,
-      "pricePerShare": 240.24,
-      "transactionDate": "2026-09-21"
     }
   ],
   "byTicker": {
@@ -31522,6 +31522,286 @@
           "shares": 2000.0,
           "pricePerShare": 47.74,
           "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "ONCY": {
+      "issuerName": "ONCOLYTICS BIOTECH INC",
+      "trades": [
+        {
+          "ticker": "ONCY",
+          "issuerName": "ONCOLYTICS BIOTECH INC",
+          "insiderName": "Kelly Jared",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 235000.0,
+          "pricePerShare": 0.22,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "UXIN": {
+      "issuerName": "Uxin Ltd",
+      "trades": [
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 2501.0,
+          "pricePerShare": 0.7998,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 3200.0,
+          "pricePerShare": 0.8054,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6798.0,
+          "pricePerShare": 0.8013,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6416.0,
+          "pricePerShare": 0.7781,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 6100.0,
+          "pricePerShare": 0.8231,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 4449.0,
+          "pricePerShare": 0.8575,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 3100.0,
+          "pricePerShare": 0.8541,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 5900.0,
+          "pricePerShare": 0.8323,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 8382.0,
+          "pricePerShare": 0.7526,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 2200.0,
+          "pricePerShare": 0.7425,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Dai Kun",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 5700.0,
+          "pricePerShare": 0.707,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "UXIN",
+          "issuerName": "Uxin Ltd",
+          "insiderName": "Li Bin (William)",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 104931794.0,
+          "pricePerShare": 0.0095,
+          "transactionDate": "2026-09-23"
+        }
+      ]
+    },
+    "VTIX": {
+      "issuerName": "Virtuix Holdings Inc.",
+      "trades": [
+        {
+          "ticker": "VTIX",
+          "issuerName": "Virtuix Holdings Inc.",
+          "insiderName": "McGinnis Thomas Lynn",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 0.3514,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "VTIX",
+          "issuerName": "Virtuix Holdings Inc.",
+          "insiderName": "Goetgeluk Jan Roger",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 40000.0,
+          "pricePerShare": 0.3783,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "VTIX",
+          "issuerName": "Virtuix Holdings Inc.",
+          "insiderName": "McGinnis Thomas Lynn",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 0.3735,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "VTIX",
+          "issuerName": "Virtuix Holdings Inc.",
+          "insiderName": "Goetgeluk Jan Roger",
+          "title": "Director, Chief Executive Officer",
+          "type": "Purchase",
+          "shares": 15000.0,
+          "pricePerShare": 0.4237,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "VTIX",
+          "issuerName": "Virtuix Holdings Inc.",
+          "insiderName": "McGinnis Thomas Lynn",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 0.4893,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "VANI": {
+      "issuerName": "Vivani Medical, Inc.",
+      "trades": [
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 19125.0,
+          "pricePerShare": 1.42,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 38893.0,
+          "pricePerShare": 1.45,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 107286.0,
+          "pricePerShare": 1.44,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 488284.0,
+          "pricePerShare": 1.45,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 90532.0,
+          "pricePerShare": 1.34,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 9151.0,
+          "pricePerShare": 1.27,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 1670.0,
+          "pricePerShare": 1.32,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "VANI",
+          "issuerName": "Vivani Medical, Inc.",
+          "insiderName": "Williams Gregg",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 20104.0,
+          "pricePerShare": 1.32,
+          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -33302,121 +33582,6 @@
           "shares": 24000.0,
           "pricePerShare": 3.3717,
           "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "UXIN": {
-      "issuerName": "Uxin Ltd",
-      "trades": [
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 3200.0,
-          "pricePerShare": 0.8054,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6798.0,
-          "pricePerShare": 0.8013,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6416.0,
-          "pricePerShare": 0.7781,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 6100.0,
-          "pricePerShare": 0.8231,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 4449.0,
-          "pricePerShare": 0.8575,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 3100.0,
-          "pricePerShare": 0.8541,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 5900.0,
-          "pricePerShare": 0.8323,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 8382.0,
-          "pricePerShare": 0.7526,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 2200.0,
-          "pricePerShare": 0.7425,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 5700.0,
-          "pricePerShare": 0.707,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Li Bin (William)",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 104931794.0,
-          "pricePerShare": 0.0095,
-          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -36592,66 +36757,6 @@
           "shares": 80.0,
           "pricePerShare": 232.89,
           "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 120.0,
-          "pricePerShare": 233.93,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 120.0,
-          "pricePerShare": 235.43,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 473.0,
-          "pricePerShare": 236.37,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 492.0,
-          "pricePerShare": 237.75,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 480.0,
-          "pricePerShare": 238.64,
-          "transactionDate": "2026-09-21"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 229.0,
-          "pricePerShare": 240.24,
-          "transactionDate": "2026-09-21"
         }
       ]
     },
@@ -37172,6 +37277,141 @@
           "shares": 5800.0,
           "pricePerShare": 45.99,
           "transactionDate": "2026-12-08"
+        }
+      ]
+    },
+    "ELMT": {
+      "issuerName": "Elmet Group Co.",
+      "trades": [
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 30000.0,
+          "pricePerShare": 17.83,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 30000.0,
+          "pricePerShare": 17.88,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 42922.0,
+          "pricePerShare": 17.49,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 38600.0,
+          "pricePerShare": 17.57,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 1400.0,
+          "pricePerShare": 18.11,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 18.77,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 15000.0,
+          "pricePerShare": 19.26,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 27641.0,
+          "pricePerShare": 19.64,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 70000.0,
+          "pricePerShare": 19.97,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 15302.0,
+          "pricePerShare": 19.34,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 94698.0,
+          "pricePerShare": 19.92,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 26059.0,
+          "pricePerShare": 19.13,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 9841.0,
+          "pricePerShare": 19.85,
+          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -38782,196 +39022,6 @@
           "shares": 1043600.0,
           "pricePerShare": 0.1977,
           "transactionDate": "2026-09-23"
-        }
-      ]
-    },
-    "ELMT": {
-      "issuerName": "Elmet Group Co.",
-      "trades": [
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 30000.0,
-          "pricePerShare": 17.88,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 42922.0,
-          "pricePerShare": 17.49,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 38600.0,
-          "pricePerShare": 17.57,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 1400.0,
-          "pricePerShare": 18.11,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 25000.0,
-          "pricePerShare": 18.77,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 15000.0,
-          "pricePerShare": 19.26,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 27641.0,
-          "pricePerShare": 19.64,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 70000.0,
-          "pricePerShare": 19.97,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 15302.0,
-          "pricePerShare": 19.34,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 94698.0,
-          "pricePerShare": 19.92,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 26059.0,
-          "pricePerShare": 19.13,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 9841.0,
-          "pricePerShare": 19.85,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "VANI": {
-      "issuerName": "Vivani Medical, Inc.",
-      "trades": [
-        {
-          "ticker": "VANI",
-          "issuerName": "Vivani Medical, Inc.",
-          "insiderName": "Williams Gregg",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 107286.0,
-          "pricePerShare": 1.44,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "VANI",
-          "issuerName": "Vivani Medical, Inc.",
-          "insiderName": "Williams Gregg",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 488284.0,
-          "pricePerShare": 1.45,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "VANI",
-          "issuerName": "Vivani Medical, Inc.",
-          "insiderName": "Williams Gregg",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 90532.0,
-          "pricePerShare": 1.34,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "VANI",
-          "issuerName": "Vivani Medical, Inc.",
-          "insiderName": "Williams Gregg",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 9151.0,
-          "pricePerShare": 1.27,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "VANI",
-          "issuerName": "Vivani Medical, Inc.",
-          "insiderName": "Williams Gregg",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 1670.0,
-          "pricePerShare": 1.32,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "VANI",
-          "issuerName": "Vivani Medical, Inc.",
-          "insiderName": "Williams Gregg",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 20104.0,
-          "pricePerShare": 1.32,
-          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -42047,51 +42097,6 @@
           "shares": 104885.0,
           "pricePerShare": 11.7309,
           "transactionDate": "2026-12-04"
-        }
-      ]
-    },
-    "VTIX": {
-      "issuerName": "Virtuix Holdings Inc.",
-      "trades": [
-        {
-          "ticker": "VTIX",
-          "issuerName": "Virtuix Holdings Inc.",
-          "insiderName": "Goetgeluk Jan Roger",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 40000.0,
-          "pricePerShare": 0.3783,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "VTIX",
-          "issuerName": "Virtuix Holdings Inc.",
-          "insiderName": "McGinnis Thomas Lynn",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 20000.0,
-          "pricePerShare": 0.3735,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "VTIX",
-          "issuerName": "Virtuix Holdings Inc.",
-          "insiderName": "Goetgeluk Jan Roger",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 15000.0,
-          "pricePerShare": 0.4237,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "VTIX",
-          "issuerName": "Virtuix Holdings Inc.",
-          "insiderName": "McGinnis Thomas Lynn",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 20000.0,
-          "pricePerShare": 0.4893,
-          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -78528,6 +78533,11 @@
       "0001193125-26-495029",
       "0001193125-26-495200",
       "0001193125-26-495264",
+      "0001193125-26-495284",
+      "0001193125-26-495285",
+      "0001193125-26-495286",
+      "0001193125-26-495311",
+      "0001193125-26-495313",
       "0001193210-26-000020",
       "0001193532-26-000008",
       "0001193532-26-000010",
@@ -80999,6 +81009,8 @@
       "0001213900-26-129109",
       "0001213900-26-129111",
       "0001213900-26-129124",
+      "0001213900-26-129129",
+      "0001213900-26-129136",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -81942,6 +81954,7 @@
       "0001225208-26-009641",
       "0001225208-26-009642",
       "0001225208-26-009643",
+      "0001225208-26-009645",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -83213,6 +83226,7 @@
       "0001435109-26-000143",
       "0001435109-26-000171",
       "0001435109-26-000175",
+      "0001435109-26-000177",
       "0001435430-26-000006",
       "0001435648-26-000031",
       "0001435648-26-000039",
@@ -85338,6 +85352,8 @@
       "0001493152-26-056557",
       "0001493152-26-056559",
       "0001493152-26-056587",
+      "0001493152-26-056601",
+      "0001493152-26-056603",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -88141,6 +88157,7 @@
       "0001628280-26-078709",
       "0001628280-26-078717",
       "0001628280-26-078719",
+      "0001628280-26-078744",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -89315,6 +89332,7 @@
       "0001753926-26-002389",
       "0001753926-26-002393",
       "0001753926-26-002403",
+      "0001753926-26-002406",
       "0001753958-26-000002",
       "0001754154-26-000014",
       "0001754371-26-000004",
@@ -102690,6 +102708,7 @@
       "0002117905-26-000059",
       "0002117905-26-000060",
       "0002117905-26-000061",
+      "0002117905-26-000064",
       "0002118015-26-000004",
       "0002118015-26-000010",
       "0002118024-26-000002",
