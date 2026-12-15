@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:05:38.276709+00:00",
+  "generatedAt": "2026-12-15T03:01:00.220696+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -1351,6 +1351,46 @@
       "type": "Sale",
       "shares": 1700.0,
       "pricePerShare": 124.9458,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "SYM",
+      "issuerName": "Symbotic Inc.",
+      "insiderName": "PAGLIUCA STEPHEN G",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 68252.0,
+      "pricePerShare": 31.7579,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "SYM",
+      "issuerName": "Symbotic Inc.",
+      "insiderName": "PAGLIUCA STEPHEN G",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 31748.0,
+      "pricePerShare": 32.4087,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "WSFS",
+      "issuerName": "WSFS FINANCIAL CORP",
+      "insiderName": "BRUBAKER LISA M",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1284.0,
+      "pricePerShare": 71.02,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "WSFS",
+      "issuerName": "WSFS FINANCIAL CORP",
+      "insiderName": "BRUBAKER LISA M",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1964.0,
+      "pricePerShare": 71.01,
       "transactionDate": "2026-12-11"
     },
     {
@@ -3331,6 +3371,16 @@
       "type": "Sale",
       "shares": 16488.0,
       "pricePerShare": 5.28,
+      "transactionDate": "2026-12-10"
+    },
+    {
+      "ticker": "NMM",
+      "issuerName": "Navios Maritime Partners L.P.",
+      "insiderName": "Frangou Angeliki",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 17082.0,
+      "pricePerShare": 86.7162,
       "transactionDate": "2026-12-10"
     },
     {
@@ -29952,56 +30002,6 @@
       "shares": 19512.0,
       "pricePerShare": 103.82,
       "transactionDate": "2026-09-22"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Wang Yanjun",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 365.0,
-      "pricePerShare": 102.85,
-      "transactionDate": "2026-09-22"
-    },
-    {
-      "ticker": "SE",
-      "issuerName": "Sea Ltd",
-      "insiderName": "Wang Yanjun",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 835.0,
-      "pricePerShare": 103.8,
-      "transactionDate": "2026-09-22"
-    },
-    {
-      "ticker": "ELTK",
-      "issuerName": "ELTEK LTD",
-      "insiderName": "Dovev Gad",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 852.0,
-      "pricePerShare": 8.52,
-      "transactionDate": "2026-09-22"
-    },
-    {
-      "ticker": "PKOH",
-      "issuerName": "PARK OHIO HOLDINGS CORP",
-      "insiderName": "WERT JAMES W",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 1000.0,
-      "pricePerShare": 47.0,
-      "transactionDate": "2026-09-22"
-    },
-    {
-      "ticker": "RCT",
-      "issuerName": "RedCloud Holdings plc",
-      "insiderName": "Floyd Justin Beck Hinton",
-      "title": "Director, Chief Executive Officer",
-      "type": "Purchase",
-      "shares": 74000.0,
-      "pricePerShare": 2.5,
-      "transactionDate": "2026-09-22"
     }
   ],
   "byTicker": {
@@ -34125,6 +34125,96 @@
         }
       ]
     },
+    "SYM": {
+      "issuerName": "Symbotic Inc.",
+      "trades": [
+        {
+          "ticker": "SYM",
+          "issuerName": "Symbotic Inc.",
+          "insiderName": "PAGLIUCA STEPHEN G",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 68252.0,
+          "pricePerShare": 31.7579,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "SYM",
+          "issuerName": "Symbotic Inc.",
+          "insiderName": "PAGLIUCA STEPHEN G",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 31748.0,
+          "pricePerShare": 32.4087,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "SYM",
+          "issuerName": "Symbotic Inc.",
+          "insiderName": "KRASNOW TODD",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 862.0,
+          "pricePerShare": 37.0559,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "SYM",
+          "issuerName": "Symbotic Inc.",
+          "insiderName": "KRASNOW TODD",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1014.0,
+          "pricePerShare": 38.2083,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "SYM",
+          "issuerName": "Symbotic Inc.",
+          "insiderName": "KRASNOW TODD",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 124.0,
+          "pricePerShare": 38.9557,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "SYM",
+          "issuerName": "Symbotic Inc.",
+          "insiderName": "KANE CHARLES",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 39.6961,
+          "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "WSFS": {
+      "issuerName": "WSFS FINANCIAL CORP",
+      "trades": [
+        {
+          "ticker": "WSFS",
+          "issuerName": "WSFS FINANCIAL CORP",
+          "insiderName": "BRUBAKER LISA M",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1284.0,
+          "pricePerShare": 71.02,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "WSFS",
+          "issuerName": "WSFS FINANCIAL CORP",
+          "insiderName": "BRUBAKER LISA M",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1964.0,
+          "pricePerShare": 71.01,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
     "CLIK": {
       "issuerName": "Click Holdings Ltd.",
       "trades": [
@@ -35422,16 +35512,6 @@
           "shares": 1452.0,
           "pricePerShare": 5.4807,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "ELTK",
-          "issuerName": "ELTEK LTD",
-          "insiderName": "Dovev Gad",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 852.0,
-          "pricePerShare": 8.52,
-          "transactionDate": "2026-09-22"
         }
       ]
     },
@@ -35796,26 +35876,6 @@
           "type": "Sale",
           "shares": 19512.0,
           "pricePerShare": 103.82,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Wang Yanjun",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 365.0,
-          "pricePerShare": 102.85,
-          "transactionDate": "2026-09-22"
-        },
-        {
-          "ticker": "SE",
-          "issuerName": "Sea Ltd",
-          "insiderName": "Wang Yanjun",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 835.0,
-          "pricePerShare": 103.8,
           "transactionDate": "2026-09-22"
         }
       ]
@@ -39972,6 +40032,21 @@
           "shares": 20000.0,
           "pricePerShare": 5.28,
           "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "NMM": {
+      "issuerName": "Navios Maritime Partners L.P.",
+      "trades": [
+        {
+          "ticker": "NMM",
+          "issuerName": "Navios Maritime Partners L.P.",
+          "insiderName": "Frangou Angeliki",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 17082.0,
+          "pricePerShare": 86.7162,
+          "transactionDate": "2026-12-10"
         }
       ]
     },
@@ -47447,16 +47522,6 @@
           "shares": 3.0,
           "pricePerShare": 45.0,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "PKOH",
-          "issuerName": "PARK OHIO HOLDINGS CORP",
-          "insiderName": "WERT JAMES W",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 47.0,
-          "transactionDate": "2026-09-22"
         }
       ]
     },
@@ -49422,51 +49487,6 @@
           "shares": 17913.0,
           "pricePerShare": 27.05,
           "transactionDate": "2026-12-07"
-        }
-      ]
-    },
-    "SYM": {
-      "issuerName": "Symbotic Inc.",
-      "trades": [
-        {
-          "ticker": "SYM",
-          "issuerName": "Symbotic Inc.",
-          "insiderName": "KRASNOW TODD",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 862.0,
-          "pricePerShare": 37.0559,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "SYM",
-          "issuerName": "Symbotic Inc.",
-          "insiderName": "KRASNOW TODD",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1014.0,
-          "pricePerShare": 38.2083,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "SYM",
-          "issuerName": "Symbotic Inc.",
-          "insiderName": "KRASNOW TODD",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 124.0,
-          "pricePerShare": 38.9557,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "SYM",
-          "issuerName": "Symbotic Inc.",
-          "insiderName": "KANE CHARLES",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 25000.0,
-          "pricePerShare": 39.6961,
-          "transactionDate": "2026-12-04"
         }
       ]
     },
@@ -63874,21 +63894,6 @@
           "transactionDate": "2026-09-22"
         }
       ]
-    },
-    "RCT": {
-      "issuerName": "RedCloud Holdings plc",
-      "trades": [
-        {
-          "ticker": "RCT",
-          "issuerName": "RedCloud Holdings plc",
-          "insiderName": "Floyd Justin Beck Hinton",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 74000.0,
-          "pricePerShare": 2.5,
-          "transactionDate": "2026-09-22"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65876,6 +65881,7 @@
       "0000898243-26-000019",
       "0000898243-26-000021",
       "0000898243-26-000036",
+      "0000898243-26-000038",
       "0000898432-26-000508",
       "0000898432-26-000531",
       "0000898432-26-000532",
@@ -78781,6 +78787,8 @@
       "0001193125-26-496520",
       "0001193125-26-496522",
       "0001193125-26-496523",
+      "0001193125-26-496528",
+      "0001193125-26-496546",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81290,6 +81298,7 @@
       "0001213900-26-129406",
       "0001213900-26-129412",
       "0001213900-26-129425",
+      "0001213900-26-129436",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -85720,6 +85729,8 @@
       "0001493152-26-056735",
       "0001493152-26-056737",
       "0001493152-26-056739",
+      "0001493152-26-056746",
+      "0001493152-26-056747",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -88591,6 +88602,7 @@
       "0001628280-26-079052",
       "0001628280-26-079053",
       "0001628280-26-079058",
+      "0001628280-26-079062",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -89681,6 +89693,7 @@
       "0001739515-26-000013",
       "0001739527-26-000005",
       "0001739774-26-000004",
+      "0001739974-26-000009",
       "0001740393-26-000006",
       "0001741273-26-000017",
       "0001741344-26-000021",
