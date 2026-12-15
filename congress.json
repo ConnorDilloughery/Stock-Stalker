@@ -1,8 +1,22 @@
 {
-  "generatedAt": "2026-12-15T06:02:35.680556+00:00",
+  "generatedAt": "2026-12-15T20:05:20.758713+00:00",
   "source": "U.S. Senate (efdsearch.senate.gov) + U.S. House (disclosures-clerk.house.gov) + President Trump's PTRs (whitehouse.gov)",
   "count": 5000,
   "trades": [
+    {
+      "politician": "A. Mitchell McConnell, Jr.",
+      "office": "McConnell, A. Mitchell Jr. (Senator)",
+      "transactionDate": "12/01/2026",
+      "filedDate": "12/15/2026",
+      "owner": "Spouse",
+      "ticker": "WFC",
+      "assetName": "Wells Fargo & Company Common Stock",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+      "source": "senate"
+    },
     {
       "politician": "Rafael E Cruz",
       "office": "Cruz, Ted (Senator)",
@@ -69988,23 +70002,90 @@
       "sourceId": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
       "source": "house"
-    },
-    {
-      "politician": "Shreve, Jefferson",
-      "office": "IN06",
-      "transactionDate": "04/07/2025",
-      "filedDate": null,
-      "owner": null,
-      "ticker": "MRVL",
-      "assetName": null,
-      "type": "Purchase",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
-      "source": "house"
     }
   ],
   "politicians": {
+    "A. Mitchell McConnell, Jr.": {
+      "office": "McConnell, A. Mitchell Jr. (Senator)",
+      "tickers": {
+        "WFC": {
+          "trades": [
+            {
+              "transactionDate": "12/01/2026",
+              "filedDate": "12/15/2026",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "09/01/2026",
+              "filedDate": "09/21/2026",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/01/2026",
+              "filedDate": "06/30/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "03/01/2026",
+              "filedDate": "03/19/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "12/01/2025",
+              "filedDate": "12/19/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "09/01/2025",
+              "filedDate": "09/12/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/01/2025",
+              "filedDate": "06/19/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "12/01/2026"
+        },
+        "LAZR": {
+          "trades": [
+            {
+              "transactionDate": "12/24/2025",
+              "filedDate": "01/13/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/26/2025",
+              "filedDate": "07/07/2025",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "12/24/2025"
+        }
+      },
+      "tradeCount": 9
+    },
     "Rafael E Cruz": {
       "office": "Cruz, Ted (Senator)",
       "tickers": {
@@ -83681,80 +83762,6 @@
         }
       },
       "tradeCount": 370
-    },
-    "A. Mitchell McConnell, Jr.": {
-      "office": "McConnell, A. Mitchell Jr. (Senator)",
-      "tickers": {
-        "WFC": {
-          "trades": [
-            {
-              "transactionDate": "09/01/2026",
-              "filedDate": "09/21/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "06/01/2026",
-              "filedDate": "06/30/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "03/01/2026",
-              "filedDate": "03/19/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "12/01/2025",
-              "filedDate": "12/19/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "09/01/2025",
-              "filedDate": "09/12/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "06/01/2025",
-              "filedDate": "06/19/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "09/01/2026"
-        },
-        "LAZR": {
-          "trades": [
-            {
-              "transactionDate": "12/24/2025",
-              "filedDate": "01/13/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "06/26/2025",
-              "filedDate": "07/07/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "12/24/2025"
-        }
-      },
-      "tradeCount": 8
     },
     "Cisneros, Gilbert": {
       "office": "CA31",
@@ -121902,13 +121909,6 @@
               "type": "Sale",
               "amountRange": "$15,001 - $50,000",
               "owner": null
-            },
-            {
-              "transactionDate": "04/07/2025",
-              "filedDate": null,
-              "type": "Purchase",
-              "amountRange": "$50,001 - $100,000",
-              "owner": null
             }
           ],
           "lastAction": "Sale",
@@ -122357,7 +122357,7 @@
           "lastDate": "04/07/2025"
         }
       },
-      "tradeCount": 163
+      "tradeCount": 162
     },
     "Landsman, Greg": {
       "office": "OH01",
@@ -123965,6 +123965,7 @@
       "7f8ebdbb-c6d8-4b1f-b3bb-67a1c5b8bc4f",
       "7fc6c207-7c6f-4d05-aae6-1f5b2f661252",
       "7fe3d995-edac-445a-b57b-fe4d67504e8a",
+      "8025fb1f-7af2-4781-8bfc-4e6baa319996",
       "8036348f-2470-41f7-be97-d822d0b17e7c",
       "809e5655-0208-4723-a0d6-1a47d81dd3e2",
       "80a7c16c-49b9-4b5a-aede-1acb63995cd4",
