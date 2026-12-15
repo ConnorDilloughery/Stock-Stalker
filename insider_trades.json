@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:07:55.261903+00:00",
+  "generatedAt": "2026-12-15T17:01:33.469608+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -331,6 +331,56 @@
       "type": "Purchase",
       "shares": 1000.0,
       "pricePerShare": 14.68,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "CULP",
+      "issuerName": "CULP INC",
+      "insiderName": "CULP ROBERT GEORGE IV",
+      "title": "Director, President & CEO",
+      "type": "Purchase",
+      "shares": 5011.0,
+      "pricePerShare": 3.68,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "CHMG",
+      "issuerName": "CHEMUNG FINANCIAL CORP",
+      "insiderName": "STREETER JEFFREY B",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 5948.0,
+      "pricePerShare": 71.1386,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "LMND",
+      "issuerName": "Lemonade, Inc.",
+      "insiderName": "Wininger Shai",
+      "title": "Director, President",
+      "type": "Purchase",
+      "shares": 28000.0,
+      "pricePerShare": 36.08,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "NKSH",
+      "issuerName": "NATIONAL BANKSHARES INC",
+      "insiderName": "Sweet Alan Jeffrey",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 200.0,
+      "pricePerShare": 32.9,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "NYAX",
+      "issuerName": "Nayax Ltd.",
+      "insiderName": "Furman Carly Lisanne",
+      "title": "CEO NAYX North America",
+      "type": "Sale",
+      "shares": 3226.0,
+      "pricePerShare": 49.0646,
       "transactionDate": "2026-12-14"
     },
     {
@@ -1841,6 +1891,16 @@
       "type": "Purchase",
       "shares": 1500.0,
       "pricePerShare": 15.16,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "TISI",
+      "issuerName": "TEAM INC",
+      "insiderName": "Roeder Clinton William",
+      "title": "Chief Financial Officer",
+      "type": "Purchase",
+      "shares": 3578.0,
+      "pricePerShare": 26.75,
       "transactionDate": "2026-12-11"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 24300.0,
       "pricePerShare": 29.17,
       "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "FSLY",
-      "issuerName": "Fastly, Inc.",
-      "insiderName": "Bergman Artur",
-      "title": "Director, Chief Technology Officer",
-      "type": "Sale",
-      "shares": 262185.0,
-      "pricePerShare": 30.15,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "FSLY",
-      "issuerName": "Fastly, Inc.",
-      "insiderName": "Bergman Artur",
-      "title": "Director, Chief Technology Officer",
-      "type": "Sale",
-      "shares": 85517.0,
-      "pricePerShare": 30.65,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "DDOG",
-      "issuerName": "Datadog, Inc.",
-      "insiderName": "Le-Quoc Alexis",
-      "title": "Director, Chief Technology Officer",
-      "type": "Sale",
-      "shares": 645.0,
-      "pricePerShare": 249.2082,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "DDOG",
-      "issuerName": "Datadog, Inc.",
-      "insiderName": "Le-Quoc Alexis",
-      "title": "Director, Chief Technology Officer",
-      "type": "Sale",
-      "shares": 1372.0,
-      "pricePerShare": 250.5526,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "DDOG",
-      "issuerName": "Datadog, Inc.",
-      "insiderName": "Le-Quoc Alexis",
-      "title": "Director, Chief Technology Officer",
-      "type": "Sale",
-      "shares": 22007.0,
-      "pricePerShare": 251.4458,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "DDOG",
-      "issuerName": "Datadog, Inc.",
-      "insiderName": "Le-Quoc Alexis",
-      "title": "Director, Chief Technology Officer",
-      "type": "Sale",
-      "shares": 9633.0,
-      "pricePerShare": 252.3567,
-      "transactionDate": "2026-09-23"
     }
   ],
   "byTicker": {
@@ -31562,6 +31562,281 @@
           "shares": 1000.0,
           "pricePerShare": 14.68,
           "transactionDate": "2026-12-14"
+        }
+      ]
+    },
+    "CULP": {
+      "issuerName": "CULP INC",
+      "trades": [
+        {
+          "ticker": "CULP",
+          "issuerName": "CULP INC",
+          "insiderName": "CULP ROBERT GEORGE IV",
+          "title": "Director, President & CEO",
+          "type": "Purchase",
+          "shares": 5011.0,
+          "pricePerShare": 3.68,
+          "transactionDate": "2026-12-14"
+        }
+      ]
+    },
+    "CHMG": {
+      "issuerName": "CHEMUNG FINANCIAL CORP",
+      "trades": [
+        {
+          "ticker": "CHMG",
+          "issuerName": "CHEMUNG FINANCIAL CORP",
+          "insiderName": "STREETER JEFFREY B",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5948.0,
+          "pricePerShare": 71.1386,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "CHMG",
+          "issuerName": "CHEMUNG FINANCIAL CORP",
+          "insiderName": "Dalrymple Robert H",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 79.6087,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "CHMG",
+          "issuerName": "CHEMUNG FINANCIAL CORP",
+          "insiderName": "Dalrymple Robert H",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3000.0,
+          "pricePerShare": 79.7575,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "CHMG",
+          "issuerName": "CHEMUNG FINANCIAL CORP",
+          "insiderName": "Dalrymple Robert H",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 5000.0,
+          "pricePerShare": 79.5626,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "LMND": {
+      "issuerName": "Lemonade, Inc.",
+      "trades": [
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "Wininger Shai",
+          "title": "Director, President",
+          "type": "Purchase",
+          "shares": 28000.0,
+          "pricePerShare": 36.08,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "Peters John Sheldon",
+          "title": "Chief Insurance Officer",
+          "type": "Sale",
+          "shares": 1160.0,
+          "pricePerShare": 39.37,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "Prosor Maya",
+          "title": "Chief Business Officer",
+          "type": "Sale",
+          "shares": 1169.0,
+          "pricePerShare": 39.37,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "LMND",
+          "issuerName": "Lemonade, Inc.",
+          "insiderName": "BIXBY TIMOTHY E",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 2191.0,
+          "pricePerShare": 39.37,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "NKSH": {
+      "issuerName": "NATIONAL BANKSHARES INC",
+      "trades": [
+        {
+          "ticker": "NKSH",
+          "issuerName": "NATIONAL BANKSHARES INC",
+          "insiderName": "Sweet Alan Jeffrey",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 200.0,
+          "pricePerShare": 32.9,
+          "transactionDate": "2026-12-14"
+        }
+      ]
+    },
+    "NYAX": {
+      "issuerName": "Nayax Ltd.",
+      "trades": [
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Furman Carly Lisanne",
+          "title": "CEO NAYX North America",
+          "type": "Sale",
+          "shares": 3226.0,
+          "pricePerShare": 49.0646,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Greenberg Aaron Samuel",
+          "title": "CSO",
+          "type": "Sale",
+          "shares": 77.0,
+          "pricePerShare": 53.11,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Furman Carly Lisanne",
+          "title": "CEO NAYX North America",
+          "type": "Sale",
+          "shares": 96.0,
+          "pricePerShare": 53.11,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Manor Sagit",
+          "title": "CFO",
+          "type": "Sale",
+          "shares": 123.0,
+          "pricePerShare": 53.11,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Tepper Oren",
+          "title": "CRO",
+          "type": "Sale",
+          "shares": 65.0,
+          "pricePerShare": 53.11,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Sever Michal",
+          "title": "CMO",
+          "type": "Sale",
+          "shares": 34.0,
+          "pricePerShare": 53.11,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Aharon Yaron",
+          "title": "COO",
+          "type": "Sale",
+          "shares": 1911.0,
+          "pricePerShare": 53.0,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Sever Michal",
+          "title": "CMO",
+          "type": "Sale",
+          "shares": 38.0,
+          "pricePerShare": 50.8,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Aharon Yaron",
+          "title": "COO",
+          "type": "Sale",
+          "shares": 983.0,
+          "pricePerShare": 51.0,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Erel Tami",
+          "title": "CBO",
+          "type": "Sale",
+          "shares": 2524.0,
+          "pricePerShare": 51.8854,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Aharon Yaron",
+          "title": "COO",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 50.0,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Omer Gal",
+          "title": "CLO",
+          "type": "Sale",
+          "shares": 6687.0,
+          "pricePerShare": 49.3,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Nechmad Yair",
+          "title": "CEO, Co Founder & Chairman",
+          "type": "Purchase",
+          "shares": 104511.0,
+          "pricePerShare": 44.0884,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Ben-Avi David",
+          "title": "Director, CTO and Co Founder",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 42.0906,
+          "transactionDate": "2026-09-24"
+        },
+        {
+          "ticker": "NYAX",
+          "issuerName": "Nayax Ltd.",
+          "insiderName": "Ben-Avi David",
+          "title": "Director, CTO and Co Founder",
+          "type": "Purchase",
+          "shares": 700.0,
+          "pricePerShare": 43.0726,
+          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -35720,6 +35995,161 @@
         }
       ]
     },
+    "TISI": {
+      "issuerName": "TEAM INC",
+      "trades": [
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 3578.0,
+          "pricePerShare": 26.75,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 1147.0,
+          "pricePerShare": 26.5,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 9438.0,
+          "pricePerShare": 25.95,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 7112.0,
+          "pricePerShare": 25.0,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 6000.0,
+          "pricePerShare": 24.83,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 688.0,
+          "pricePerShare": 25.0,
+          "transactionDate": "2026-11-24"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 25.0,
+          "transactionDate": "2026-11-20"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 200.0,
+          "pricePerShare": 24.9,
+          "transactionDate": "2026-11-20"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 9200.0,
+          "pricePerShare": 25.5,
+          "transactionDate": "2026-11-19"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 200.0,
+          "pricePerShare": 25.285,
+          "transactionDate": "2026-11-19"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 25.48,
+          "transactionDate": "2026-11-19"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 25.49,
+          "transactionDate": "2026-11-19"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 200.0,
+          "pricePerShare": 25.345,
+          "transactionDate": "2026-11-19"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 1980.0,
+          "pricePerShare": 23.25,
+          "transactionDate": "2026-11-17"
+        },
+        {
+          "ticker": "TISI",
+          "issuerName": "TEAM INC",
+          "insiderName": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "type": "Purchase",
+          "shares": 3020.0,
+          "pricePerShare": 23.47,
+          "transactionDate": "2026-11-17"
+        }
+      ]
+    },
     "CLIK": {
       "issuerName": "Click Holdings Ltd.",
       "trades": [
@@ -37132,151 +37562,6 @@
           "shares": 5000.0,
           "pricePerShare": 53.7,
           "transactionDate": "2026-12-02"
-        }
-      ]
-    },
-    "TISI": {
-      "issuerName": "TEAM INC",
-      "trades": [
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 1147.0,
-          "pricePerShare": 26.5,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 9438.0,
-          "pricePerShare": 25.95,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 7112.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 6000.0,
-          "pricePerShare": 24.83,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 688.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-11-24"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-11-20"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 200.0,
-          "pricePerShare": 24.9,
-          "transactionDate": "2026-11-20"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 9200.0,
-          "pricePerShare": 25.5,
-          "transactionDate": "2026-11-19"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 200.0,
-          "pricePerShare": 25.285,
-          "transactionDate": "2026-11-19"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 100.0,
-          "pricePerShare": 25.48,
-          "transactionDate": "2026-11-19"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 100.0,
-          "pricePerShare": 25.49,
-          "transactionDate": "2026-11-19"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 200.0,
-          "pricePerShare": 25.345,
-          "transactionDate": "2026-11-19"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 1980.0,
-          "pricePerShare": 23.25,
-          "transactionDate": "2026-11-17"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 3020.0,
-          "pricePerShare": 23.47,
-          "transactionDate": "2026-11-17"
         }
       ]
     },
@@ -47102,26 +47387,6 @@
           "shares": 24300.0,
           "pricePerShare": 29.17,
           "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "FSLY",
-          "issuerName": "Fastly, Inc.",
-          "insiderName": "Bergman Artur",
-          "title": "Director, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 262185.0,
-          "pricePerShare": 30.15,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "FSLY",
-          "issuerName": "Fastly, Inc.",
-          "insiderName": "Bergman Artur",
-          "title": "Director, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 85517.0,
-          "pricePerShare": 30.65,
-          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -50835,151 +51100,6 @@
         }
       ]
     },
-    "NYAX": {
-      "issuerName": "Nayax Ltd.",
-      "trades": [
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Greenberg Aaron Samuel",
-          "title": "CSO",
-          "type": "Sale",
-          "shares": 77.0,
-          "pricePerShare": 53.11,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Furman Carly Lisanne",
-          "title": "CEO NAYX North America",
-          "type": "Sale",
-          "shares": 96.0,
-          "pricePerShare": 53.11,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Manor Sagit",
-          "title": "CFO",
-          "type": "Sale",
-          "shares": 123.0,
-          "pricePerShare": 53.11,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Tepper Oren",
-          "title": "CRO",
-          "type": "Sale",
-          "shares": 65.0,
-          "pricePerShare": 53.11,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Sever Michal",
-          "title": "CMO",
-          "type": "Sale",
-          "shares": 34.0,
-          "pricePerShare": 53.11,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Aharon Yaron",
-          "title": "COO",
-          "type": "Sale",
-          "shares": 1911.0,
-          "pricePerShare": 53.0,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Sever Michal",
-          "title": "CMO",
-          "type": "Sale",
-          "shares": 38.0,
-          "pricePerShare": 50.8,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Aharon Yaron",
-          "title": "COO",
-          "type": "Sale",
-          "shares": 983.0,
-          "pricePerShare": 51.0,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Erel Tami",
-          "title": "CBO",
-          "type": "Sale",
-          "shares": 2524.0,
-          "pricePerShare": 51.8854,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Aharon Yaron",
-          "title": "COO",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 50.0,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Omer Gal",
-          "title": "CLO",
-          "type": "Sale",
-          "shares": 6687.0,
-          "pricePerShare": 49.3,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Nechmad Yair",
-          "title": "CEO, Co Founder & Chairman",
-          "type": "Purchase",
-          "shares": 104511.0,
-          "pricePerShare": 44.0884,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Ben-Avi David",
-          "title": "Director, CTO and Co Founder",
-          "type": "Purchase",
-          "shares": 100.0,
-          "pricePerShare": 42.0906,
-          "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "NYAX",
-          "issuerName": "Nayax Ltd.",
-          "insiderName": "Ben-Avi David",
-          "title": "Director, CTO and Co Founder",
-          "type": "Purchase",
-          "shares": 700.0,
-          "pricePerShare": 43.0726,
-          "transactionDate": "2026-09-23"
-        }
-      ]
-    },
     "SYPR": {
       "issuerName": "SYPRIS SOLUTIONS INC",
       "trades": [
@@ -54056,41 +54176,6 @@
           "type": "Sale",
           "shares": 46500.0,
           "pricePerShare": 9.6,
-          "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "LMND": {
-      "issuerName": "Lemonade, Inc.",
-      "trades": [
-        {
-          "ticker": "LMND",
-          "issuerName": "Lemonade, Inc.",
-          "insiderName": "Peters John Sheldon",
-          "title": "Chief Insurance Officer",
-          "type": "Sale",
-          "shares": 1160.0,
-          "pricePerShare": 39.37,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "LMND",
-          "issuerName": "Lemonade, Inc.",
-          "insiderName": "Prosor Maya",
-          "title": "Chief Business Officer",
-          "type": "Sale",
-          "shares": 1169.0,
-          "pricePerShare": 39.37,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "LMND",
-          "issuerName": "Lemonade, Inc.",
-          "insiderName": "BIXBY TIMOTHY E",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 2191.0,
-          "pricePerShare": 39.37,
           "transactionDate": "2026-12-03"
         }
       ]
@@ -60145,41 +60230,6 @@
         }
       ]
     },
-    "CHMG": {
-      "issuerName": "CHEMUNG FINANCIAL CORP",
-      "trades": [
-        {
-          "ticker": "CHMG",
-          "issuerName": "CHEMUNG FINANCIAL CORP",
-          "insiderName": "Dalrymple Robert H",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 79.6087,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CHMG",
-          "issuerName": "CHEMUNG FINANCIAL CORP",
-          "insiderName": "Dalrymple Robert H",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3000.0,
-          "pricePerShare": 79.7575,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CHMG",
-          "issuerName": "CHEMUNG FINANCIAL CORP",
-          "insiderName": "Dalrymple Robert H",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 5000.0,
-          "pricePerShare": 79.5626,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
     "ARCO": {
       "issuerName": "Arcos Dorados Holdings Inc.",
       "trades": [
@@ -63864,51 +63914,6 @@
           "transactionDate": "2026-09-23"
         }
       ]
-    },
-    "DDOG": {
-      "issuerName": "Datadog, Inc.",
-      "trades": [
-        {
-          "ticker": "DDOG",
-          "issuerName": "Datadog, Inc.",
-          "insiderName": "Le-Quoc Alexis",
-          "title": "Director, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 645.0,
-          "pricePerShare": 249.2082,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "DDOG",
-          "issuerName": "Datadog, Inc.",
-          "insiderName": "Le-Quoc Alexis",
-          "title": "Director, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 1372.0,
-          "pricePerShare": 250.5526,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "DDOG",
-          "issuerName": "Datadog, Inc.",
-          "insiderName": "Le-Quoc Alexis",
-          "title": "Director, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 22007.0,
-          "pricePerShare": 251.4458,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "DDOG",
-          "issuerName": "Datadog, Inc.",
-          "insiderName": "Le-Quoc Alexis",
-          "title": "Director, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 9633.0,
-          "pricePerShare": 252.3567,
-          "transactionDate": "2026-09-23"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64665,6 +64670,7 @@
       "0000088053-26-000929",
       "0000088053-26-000935",
       "0000088053-26-000955",
+      "0000088053-26-000961",
       "0000088808-26-000029",
       "0000091419-26-000081",
       "0000091440-26-000146",
@@ -68542,6 +68548,8 @@
       "0000950103-26-019246",
       "0000950103-26-019249",
       "0000950103-26-019250",
+      "0000950103-26-019251",
+      "0000950103-26-019252",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72464,6 +72472,7 @@
       "0001140361-26-048110",
       "0001140361-26-048115",
       "0001140361-26-048117",
+      "0001140361-26-048121",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -78861,6 +78870,9 @@
       "0001193125-26-496938",
       "0001193125-26-496943",
       "0001193125-26-496949",
+      "0001193125-26-497004",
+      "0001193125-26-497012",
+      "0001193125-26-497038",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81381,6 +81393,9 @@
       "0001213900-26-129537",
       "0001213900-26-129539",
       "0001213900-26-129540",
+      "0001213900-26-129551",
+      "0001213900-26-129555",
+      "0001213900-26-129563",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82796,6 +82811,7 @@
       "0001294172-26-000019",
       "0001294280-26-000005",
       "0001294280-26-000006",
+      "0001294280-26-000008",
       "0001294600-26-000014",
       "0001294600-26-000016",
       "0001294735-26-000004",
@@ -83460,6 +83476,8 @@
       "0001398344-26-021778",
       "0001398344-26-021785",
       "0001398344-26-021791",
+      "0001398344-26-021818",
+      "0001398344-26-021820",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -84272,6 +84290,8 @@
       "0001437749-26-039796",
       "0001437749-26-039797",
       "0001437749-26-039798",
+      "0001437749-26-039817",
+      "0001437749-26-039819",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -84738,6 +84758,7 @@
       "0001445546-26-009452",
       "0001445546-26-009454",
       "0001445546-26-009456",
+      "0001445546-26-009458",
       "0001445826-26-000023",
       "0001445826-26-000024",
       "0001445832-26-000011",
@@ -86938,6 +86959,7 @@
       "0001580642-26-008355",
       "0001580642-26-008361",
       "0001580642-26-008362",
+      "0001580642-26-008364",
       "0001581001-26-000014",
       "0001581754-26-000006",
       "0001581760-26-000148",
@@ -88719,6 +88741,11 @@
       "0001628280-26-079086",
       "0001628280-26-079093",
       "0001628280-26-079098",
+      "0001628280-26-079118",
+      "0001628280-26-079120",
+      "0001628280-26-079122",
+      "0001628280-26-079124",
+      "0001628280-26-079126",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -89757,6 +89784,7 @@
       "0001731365-26-000007",
       "0001731395-26-000007",
       "0001731746-26-000005",
+      "0001732485-26-000004",
       "0001732510-26-000006",
       "0001732716-26-000014",
       "0001732716-26-000016",
@@ -90519,6 +90547,7 @@
       "0001802482-26-000002",
       "0001802482-26-000006",
       "0001802482-26-000008",
+      "0001803365-26-000011",
       "0001803666-26-000010",
       "0001803794-26-000003",
       "0001803925-26-000008",
@@ -95192,6 +95221,19 @@
       "0001839882-26-060357",
       "0001839882-26-060358",
       "0001839882-26-060359",
+      "0001839882-26-060360",
+      "0001839882-26-060361",
+      "0001839882-26-060362",
+      "0001839882-26-060363",
+      "0001839882-26-060364",
+      "0001839882-26-060365",
+      "0001839882-26-060366",
+      "0001839882-26-060368",
+      "0001839882-26-060369",
+      "0001839882-26-060372",
+      "0001839882-26-060374",
+      "0001839882-26-060376",
+      "0001839882-26-060379",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -101163,6 +101205,14 @@
       "0001918704-26-039219",
       "0001918704-26-039220",
       "0001918704-26-039221",
+      "0001918704-26-039222",
+      "0001918704-26-039223",
+      "0001918704-26-039224",
+      "0001918704-26-039225",
+      "0001918704-26-039226",
+      "0001918704-26-039227",
+      "0001918704-26-039228",
+      "0001918704-26-039229",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -101605,6 +101655,7 @@
       "0001976408-26-001044",
       "0001976408-26-001048",
       "0001976408-26-001049",
+      "0001976408-26-001052",
       "0001976572-26-000005",
       "0001976672-26-000057",
       "0001976672-26-000059",
@@ -102684,6 +102735,7 @@
       "0002026373-26-000008",
       "0002026373-26-000010",
       "0002026965-26-000003",
+      "0002026965-26-000004",
       "0002027006-26-000024",
       "0002027006-26-000036",
       "0002027284-26-000013",
@@ -103147,6 +103199,7 @@
       "0002071844-26-001985",
       "0002071844-26-001991",
       "0002071844-26-002014",
+      "0002071844-26-002023",
       "0002071948-26-000005",
       "0002071953-26-000007",
       "0002071959-26-000008",
@@ -103699,6 +103752,7 @@
       "0002141866-26-000006",
       "0002141866-26-000008",
       "0002141866-26-000010",
+      "0002141866-26-000012",
       "0002141901-26-000005",
       "0002141901-26-000009",
       "0002141966-26-000002",
