@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:02:01.750772+00:00",
+  "generatedAt": "2026-12-15T20:01:17.385124+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -441,6 +441,26 @@
       "type": "Sale",
       "shares": 99.0,
       "pricePerShare": 636.5,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "PRTH",
+      "issuerName": "Priority Technology Holdings, Inc.",
+      "insiderName": "Kiewiet Sean",
+      "title": "Chief Strategy Officer",
+      "type": "Sale",
+      "shares": 70390.0,
+      "pricePerShare": 7.94,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "CAPL",
+      "issuerName": "CrossAmerica Partners LP",
+      "insiderName": "Topper Joseph V. Jr.",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 12122.0,
+      "pricePerShare": 15.68,
       "transactionDate": "2026-12-14"
     },
     {
@@ -1991,6 +2011,46 @@
       "type": "Sale",
       "shares": 137.0,
       "pricePerShare": 636.06,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "PRTH",
+      "issuerName": "Priority Technology Holdings, Inc.",
+      "insiderName": "Kiewiet Sean",
+      "title": "Chief Strategy Officer",
+      "type": "Sale",
+      "shares": 29610.0,
+      "pricePerShare": 7.95,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "CAPL",
+      "issuerName": "CrossAmerica Partners LP",
+      "insiderName": "Kelso Thomas E",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 320.0,
+      "pricePerShare": 15.603,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "BKE",
+      "issuerName": "BUCKLE INC",
+      "insiderName": "FAIRFIELD BILL L",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 1000.0,
+      "pricePerShare": 40.475,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "MGEE",
+      "issuerName": "MGE ENERGY INC",
+      "insiderName": "Berbee James G",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 269.6473,
+      "pricePerShare": 78.81,
       "transactionDate": "2026-12-11"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 3709.0,
       "pricePerShare": 75.029,
       "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "IBO",
-      "issuerName": "IMPACT BIOMEDICAL INC.",
-      "insiderName": "DSS, INC.",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 27.0,
-      "pricePerShare": 6.95,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "MAMA",
-      "issuerName": "Mama's Creations, Inc.",
-      "insiderName": "Michaels Adam Laurance",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 69683.0,
-      "pricePerShare": 13.3068,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "HHH",
-      "issuerName": "Howard Hughes Holdings Inc.",
-      "insiderName": "GRANDISSON MARC",
-      "title": "Director, Executive Chairman, Vantage",
-      "type": "Purchase",
-      "shares": 25000.0,
-      "pricePerShare": 64.1175,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "HHH",
-      "issuerName": "Howard Hughes Holdings Inc.",
-      "insiderName": "Davis Andrew D.",
-      "title": "Chief Operating Officer, HHC",
-      "type": "Purchase",
-      "shares": 1000.0,
-      "pricePerShare": 64.49,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "MSC",
-      "issuerName": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
-      "insiderName": "HO LAWRENCE YAU LUNG",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 1043600.0,
-      "pricePerShare": 0.1977,
-      "transactionDate": "2026-09-23"
-    },
-    {
-      "ticker": "ZEPP",
-      "issuerName": "Zepp Health Corp",
-      "insiderName": "Yu Pengtao",
-      "title": "Chief Industrial Designer",
-      "type": "Sale",
-      "shares": 5749.0,
-      "pricePerShare": 4.3005,
-      "transactionDate": "2026-09-23"
     }
   ],
   "byTicker": {
@@ -32066,6 +32066,56 @@
           "type": "Sale",
           "shares": 137.0,
           "pricePerShare": 636.06,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "PRTH": {
+      "issuerName": "Priority Technology Holdings, Inc.",
+      "trades": [
+        {
+          "ticker": "PRTH",
+          "issuerName": "Priority Technology Holdings, Inc.",
+          "insiderName": "Kiewiet Sean",
+          "title": "Chief Strategy Officer",
+          "type": "Sale",
+          "shares": 70390.0,
+          "pricePerShare": 7.94,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "PRTH",
+          "issuerName": "Priority Technology Holdings, Inc.",
+          "insiderName": "Kiewiet Sean",
+          "title": "Chief Strategy Officer",
+          "type": "Sale",
+          "shares": 29610.0,
+          "pricePerShare": 7.95,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "CAPL": {
+      "issuerName": "CrossAmerica Partners LP",
+      "trades": [
+        {
+          "ticker": "CAPL",
+          "issuerName": "CrossAmerica Partners LP",
+          "insiderName": "Topper Joseph V. Jr.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 12122.0,
+          "pricePerShare": 15.68,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "CAPL",
+          "issuerName": "CrossAmerica Partners LP",
+          "insiderName": "Kelso Thomas E",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 320.0,
+          "pricePerShare": 15.603,
           "transactionDate": "2026-12-11"
         }
       ]
@@ -36332,6 +36382,36 @@
           "shares": 3020.0,
           "pricePerShare": 23.47,
           "transactionDate": "2026-11-17"
+        }
+      ]
+    },
+    "BKE": {
+      "issuerName": "BUCKLE INC",
+      "trades": [
+        {
+          "ticker": "BKE",
+          "issuerName": "BUCKLE INC",
+          "insiderName": "FAIRFIELD BILL L",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 40.475,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "MGEE": {
+      "issuerName": "MGE ENERGY INC",
+      "trades": [
+        {
+          "ticker": "MGEE",
+          "issuerName": "MGE ENERGY INC",
+          "insiderName": "Berbee James G",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 269.6473,
+          "pricePerShare": 78.81,
+          "transactionDate": "2026-12-11"
         }
       ]
     },
@@ -42747,16 +42827,6 @@
           "shares": 20.0,
           "pricePerShare": 0.3075,
           "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "MSC",
-          "issuerName": "STUDIO CITY INTERNATIONAL HOLDINGS Ltd",
-          "insiderName": "HO LAWRENCE YAU LUNG",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 1043600.0,
-          "pricePerShare": 0.1977,
-          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -63017,16 +63087,6 @@
           "shares": 156.0,
           "pricePerShare": 7.0587,
           "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "IBO",
-          "issuerName": "IMPACT BIOMEDICAL INC.",
-          "insiderName": "DSS, INC.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 27.0,
-          "pricePerShare": 6.95,
-          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -63042,16 +63102,6 @@
           "shares": 4251.0,
           "pricePerShare": 4.09,
           "transactionDate": "2026-09-24"
-        },
-        {
-          "ticker": "ZEPP",
-          "issuerName": "Zepp Health Corp",
-          "insiderName": "Yu Pengtao",
-          "title": "Chief Industrial Designer",
-          "type": "Sale",
-          "shares": 5749.0,
-          "pricePerShare": 4.3005,
-          "transactionDate": "2026-09-23"
         }
       ]
     },
@@ -63874,46 +63924,6 @@
           "transactionDate": "2026-09-23"
         }
       ]
-    },
-    "MAMA": {
-      "issuerName": "Mama's Creations, Inc.",
-      "trades": [
-        {
-          "ticker": "MAMA",
-          "issuerName": "Mama's Creations, Inc.",
-          "insiderName": "Michaels Adam Laurance",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 69683.0,
-          "pricePerShare": 13.3068,
-          "transactionDate": "2026-09-23"
-        }
-      ]
-    },
-    "HHH": {
-      "issuerName": "Howard Hughes Holdings Inc.",
-      "trades": [
-        {
-          "ticker": "HHH",
-          "issuerName": "Howard Hughes Holdings Inc.",
-          "insiderName": "GRANDISSON MARC",
-          "title": "Director, Executive Chairman, Vantage",
-          "type": "Purchase",
-          "shares": 25000.0,
-          "pricePerShare": 64.1175,
-          "transactionDate": "2026-09-23"
-        },
-        {
-          "ticker": "HHH",
-          "issuerName": "Howard Hughes Holdings Inc.",
-          "insiderName": "Davis Andrew D.",
-          "title": "Chief Operating Officer, HHC",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 64.49,
-          "transactionDate": "2026-09-23"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64018,6 +64028,7 @@
       "0000014707-26-000155",
       "0000014707-26-000157",
       "0000014707-26-000159",
+      "0000014707-26-000183",
       "0000014930-26-000098",
       "0000014930-26-000099",
       "0000014930-26-000100",
@@ -64312,6 +64323,8 @@
       "0000051931-26-001201",
       "0000051931-26-001203",
       "0000051931-26-001205",
+      "0000051931-26-001220",
+      "0000051931-26-001221",
       "0000052848-26-000831",
       "0000052848-26-000832",
       "0000052848-26-000965",
@@ -68569,6 +68582,21 @@
       "0000950103-26-019279",
       "0000950103-26-019280",
       "0000950103-26-019281",
+      "0000950103-26-019285",
+      "0000950103-26-019286",
+      "0000950103-26-019287",
+      "0000950103-26-019288",
+      "0000950103-26-019289",
+      "0000950103-26-019290",
+      "0000950103-26-019291",
+      "0000950103-26-019292",
+      "0000950103-26-019293",
+      "0000950103-26-019294",
+      "0000950103-26-019296",
+      "0000950103-26-019297",
+      "0000950103-26-019298",
+      "0000950103-26-019299",
+      "0000950103-26-019300",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72497,6 +72525,7 @@
       "0001140361-26-048126",
       "0001140361-26-048128",
       "0001140361-26-048130",
+      "0001140361-26-048145",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -72863,6 +72892,7 @@
       "0001192482-26-000584",
       "0001192482-26-000585",
       "0001192890-26-000006",
+      "0001192952-26-000012",
       "0001192982-26-000008",
       "0001193004-26-000004",
       "0001193004-26-000008",
@@ -78910,6 +78940,16 @@
       "0001193125-26-497226",
       "0001193125-26-497227",
       "0001193125-26-497233",
+      "0001193125-26-497279",
+      "0001193125-26-497294",
+      "0001193125-26-497297",
+      "0001193125-26-497310",
+      "0001193125-26-497320",
+      "0001193125-26-497332",
+      "0001193125-26-497335",
+      "0001193125-26-497336",
+      "0001193125-26-497337",
+      "0001193125-26-497338",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81447,6 +81487,14 @@
       "0001213900-26-129613",
       "0001213900-26-129616",
       "0001213900-26-129618",
+      "0001213900-26-129630",
+      "0001213900-26-129631",
+      "0001213900-26-129632",
+      "0001213900-26-129634",
+      "0001213900-26-129635",
+      "0001213900-26-129636",
+      "0001213900-26-129641",
+      "0001213900-26-129645",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84818,6 +84866,8 @@
       "0001445546-26-009461",
       "0001445546-26-009462",
       "0001445546-26-009463",
+      "0001445546-26-009465",
+      "0001445546-26-009467",
       "0001445826-26-000023",
       "0001445826-26-000024",
       "0001445832-26-000011",
@@ -84904,10 +84954,12 @@
       "0001464551-26-000006",
       "0001464629-26-000001",
       "0001464629-26-000002",
+      "0001464630-26-000003",
       "0001464631-26-000007",
       "0001464631-26-000009",
       "0001464631-26-000013",
       "0001464633-26-000004",
+      "0001464633-26-000005",
       "0001464637-26-000002",
       "0001464919-26-000007",
       "0001465175-26-000025",
@@ -86648,6 +86700,7 @@
       "0001556144-26-000006",
       "0001556224-26-000004",
       "0001556224-26-000006",
+      "0001556587-26-000002",
       "0001557288-26-000012",
       "0001557321-26-000008",
       "0001557413-26-000009",
@@ -89028,6 +89081,9 @@
       "0001653558-26-000136",
       "0001653558-26-000138",
       "0001653558-26-000139",
+      "0001653558-26-000168",
+      "0001653558-26-000170",
+      "0001653558-26-000172",
       "0001653877-26-000006",
       "0001654733-26-000010",
       "0001654770-26-000002",
@@ -90066,6 +90122,7 @@
       "0001760581-26-000089",
       "0001760864-26-000003",
       "0001760943-26-000008",
+      "0001761460-26-000003",
       "0001761744-26-000017",
       "0001761862-26-000013",
       "0001761862-26-000015",
@@ -95305,6 +95362,9 @@
       "0001839882-26-060383",
       "0001839882-26-060394",
       "0001839882-26-060395",
+      "0001839882-26-060400",
+      "0001839882-26-060401",
+      "0001839882-26-060402",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -101318,6 +101378,12 @@
       "0001918704-26-039298",
       "0001918704-26-039299",
       "0001918704-26-039300",
+      "0001918704-26-039301",
+      "0001918704-26-039302",
+      "0001918704-26-039303",
+      "0001918704-26-039304",
+      "0001918704-26-039305",
+      "0001918704-26-039306",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -101530,6 +101596,7 @@
       "0001963701-26-000013",
       "0001963901-26-000003",
       "0001963953-26-000015",
+      "0001964243-26-000002",
       "0001964281-26-000002",
       "0001964281-26-000004",
       "0001964323-26-000008",
@@ -103437,7 +103504,9 @@
       "0002081727-26-000004",
       "0002081969-26-000002",
       "0002082289-26-000013",
+      "0002082289-26-000017",
       "0002082296-26-000008",
+      "0002082296-26-000013",
       "0002082674-26-000007",
       "0002082900-26-000006",
       "0002083068-26-000004",
