@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:00:31.075437+00:00",
+  "generatedAt": "2026-12-16T16:04:28.592995+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -441,6 +441,26 @@
       "type": "Sale",
       "shares": 15368.0,
       "pricePerShare": 36.5751,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "KLXE",
+      "issuerName": "KLX Energy Services Holdings, Inc.",
+      "insiderName": "Edmonds Franklin S. Jr.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 200000.0,
+      "pricePerShare": 0.83,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "BRC",
+      "issuerName": "BRADY CORP",
+      "insiderName": "RICHARDSON BRADLEY C",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 2000.0,
+      "pricePerShare": 78.57,
       "transactionDate": "2026-12-15"
     },
     {
@@ -1641,6 +1661,16 @@
       "type": "Sale",
       "shares": 100.0,
       "pricePerShare": 113.82,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "MYE",
+      "issuerName": "MYERS INDUSTRIES INC",
+      "insiderName": "Ludwig Helmuth",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 2000.0,
+      "pricePerShare": 25.91,
       "transactionDate": "2026-12-14"
     },
     {
@@ -29972,36 +30002,6 @@
       "shares": 100.0,
       "pricePerShare": 25.49,
       "transactionDate": "2026-11-19"
-    },
-    {
-      "ticker": "TISI",
-      "issuerName": "TEAM INC",
-      "insiderName": "Roeder Clinton William",
-      "title": "Chief Financial Officer",
-      "type": "Purchase",
-      "shares": 200.0,
-      "pricePerShare": 25.345,
-      "transactionDate": "2026-11-19"
-    },
-    {
-      "ticker": "VIRT",
-      "issuerName": "Virtu Financial, Inc.",
-      "insiderName": "Gambale Virginia",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 3500.0,
-      "pricePerShare": 59.0,
-      "transactionDate": "2026-11-19"
-    },
-    {
-      "ticker": "ELWT",
-      "issuerName": "Elauwit Connection, Inc.",
-      "insiderName": "McDonough Daniel JR",
-      "title": "Director, Executive Chairman, 10% Owner",
-      "type": "Purchase",
-      "shares": 400.0,
-      "pricePerShare": 3.12,
-      "transactionDate": "2026-11-19"
     }
   ],
   "byTicker": {
@@ -31837,6 +31837,36 @@
           "shares": 8332.0,
           "pricePerShare": 37.8576,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "KLXE": {
+      "issuerName": "KLX Energy Services Holdings, Inc.",
+      "trades": [
+        {
+          "ticker": "KLXE",
+          "issuerName": "KLX Energy Services Holdings, Inc.",
+          "insiderName": "Edmonds Franklin S. Jr.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 200000.0,
+          "pricePerShare": 0.83,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
+    "BRC": {
+      "issuerName": "BRADY CORP",
+      "trades": [
+        {
+          "ticker": "BRC",
+          "issuerName": "BRADY CORP",
+          "insiderName": "RICHARDSON BRADLEY C",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 78.57,
+          "transactionDate": "2026-12-15"
         }
       ]
     },
@@ -36930,6 +36960,31 @@
         }
       ]
     },
+    "MYE": {
+      "issuerName": "MYERS INDUSTRIES INC",
+      "trades": [
+        {
+          "ticker": "MYE",
+          "issuerName": "MYERS INDUSTRIES INC",
+          "insiderName": "Ludwig Helmuth",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 25.91,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "MYE",
+          "issuerName": "MYERS INDUSTRIES INC",
+          "insiderName": "LIEBAU FREDERIC JACK JR",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 10000.0,
+          "pricePerShare": 26.9389,
+          "transactionDate": "2026-12-09"
+        }
+      ]
+    },
     "BHRB": {
       "issuerName": "Burke & Herbert Financial Services Corp.",
       "trades": [
@@ -40346,16 +40401,6 @@
           "type": "Purchase",
           "shares": 100.0,
           "pricePerShare": 25.49,
-          "transactionDate": "2026-11-19"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 200.0,
-          "pricePerShare": 25.345,
           "transactionDate": "2026-11-19"
         }
       ]
@@ -46840,21 +46885,6 @@
         }
       ]
     },
-    "MYE": {
-      "issuerName": "MYERS INDUSTRIES INC",
-      "trades": [
-        {
-          "ticker": "MYE",
-          "issuerName": "MYERS INDUSTRIES INC",
-          "insiderName": "LIEBAU FREDERIC JACK JR",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 10000.0,
-          "pricePerShare": 26.9389,
-          "transactionDate": "2026-12-09"
-        }
-      ]
-    },
     "YPF": {
       "issuerName": "YPF SOCIEDAD ANONIMA",
       "trades": [
@@ -49422,16 +49452,6 @@
           "shares": 1199.0,
           "pricePerShare": 3.0,
           "transactionDate": "2026-11-20"
-        },
-        {
-          "ticker": "ELWT",
-          "issuerName": "Elauwit Connection, Inc.",
-          "insiderName": "McDonough Daniel JR",
-          "title": "Director, Executive Chairman, 10% Owner",
-          "type": "Purchase",
-          "shares": 400.0,
-          "pricePerShare": 3.12,
-          "transactionDate": "2026-11-19"
         }
       ]
     },
@@ -63849,21 +63869,6 @@
           "transactionDate": "2026-11-19"
         }
       ]
-    },
-    "VIRT": {
-      "issuerName": "Virtu Financial, Inc.",
-      "trades": [
-        {
-          "ticker": "VIRT",
-          "issuerName": "Virtu Financial, Inc.",
-          "insiderName": "Gambale Virginia",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3500.0,
-          "pricePerShare": 59.0,
-          "transactionDate": "2026-11-19"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64512,6 +64517,13 @@
       "0000079879-26-000346",
       "0000079879-26-000347",
       "0000079879-26-000348",
+      "0000079879-26-000363",
+      "0000079879-26-000364",
+      "0000079879-26-000365",
+      "0000079879-26-000366",
+      "0000079879-26-000367",
+      "0000079879-26-000368",
+      "0000079879-26-000369",
       "0000080019-26-000016",
       "0000080019-26-000018",
       "0000080420-26-000149",
@@ -65502,6 +65514,8 @@
       "0000851693-26-000183",
       "0000851693-26-000184",
       "0000851693-26-000185",
+      "0000851693-26-000187",
+      "0000851693-26-000189",
       "0000854241-26-000006",
       "0000854241-26-000007",
       "0000857005-26-000003",
@@ -66097,6 +66111,7 @@
       "0000905148-26-005349",
       "0000905148-26-005350",
       "0000905148-26-005351",
+      "0000905148-26-005352",
       "0000906107-26-000049",
       "0000906107-26-000050",
       "0000906107-26-000051",
@@ -71142,6 +71157,7 @@
       "0001104659-26-137547",
       "0001104659-26-137550",
       "0001104659-26-137670",
+      "0001104659-26-137731",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72590,6 +72606,7 @@
       "0001140361-26-048251",
       "0001140361-26-048254",
       "0001140361-26-048256",
+      "0001140361-26-048266",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79104,6 +79121,12 @@
       "0001193125-26-498602",
       "0001193125-26-498628",
       "0001193125-26-498649",
+      "0001193125-26-498703",
+      "0001193125-26-498828",
+      "0001193125-26-498842",
+      "0001193125-26-498844",
+      "0001193125-26-498848",
+      "0001193125-26-498888",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81672,6 +81695,8 @@
       "0001213900-26-129916",
       "0001213900-26-129931",
       "0001213900-26-129934",
+      "0001213900-26-129978",
+      "0001213900-26-129990",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82727,6 +82752,7 @@
       "0001231919-26-001712",
       "0001232142-26-000008",
       "0001232142-26-000013",
+      "0001232523-26-000004",
       "0001232602-26-000007",
       "0001232631-26-000002",
       "0001232819-26-000003",
@@ -86868,6 +86894,7 @@
       "0001542574-26-000506",
       "0001542574-26-000563",
       "0001542574-26-000565",
+      "0001542694-26-000002",
       "0001542765-26-000001",
       "0001543080-26-000004",
       "0001543262-26-000006",
@@ -95707,6 +95734,29 @@
       "0001839882-26-060439",
       "0001839882-26-060458",
       "0001839882-26-060460",
+      "0001839882-26-060466",
+      "0001839882-26-060468",
+      "0001839882-26-060470",
+      "0001839882-26-060472",
+      "0001839882-26-060474",
+      "0001839882-26-060476",
+      "0001839882-26-060479",
+      "0001839882-26-060480",
+      "0001839882-26-060483",
+      "0001839882-26-060484",
+      "0001839882-26-060485",
+      "0001839882-26-060486",
+      "0001839882-26-060487",
+      "0001839882-26-060488",
+      "0001839882-26-060489",
+      "0001839882-26-060490",
+      "0001839882-26-060491",
+      "0001839882-26-060492",
+      "0001839882-26-060493",
+      "0001839882-26-060494",
+      "0001839882-26-060495",
+      "0001839882-26-060496",
+      "0001839882-26-060497",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -95750,6 +95800,7 @@
       "0001845088-26-000006",
       "0001845088-26-000008",
       "0001845216-26-000007",
+      "0001845216-26-000012",
       "0001845574-26-000018",
       "0001845661-26-000003",
       "0001846069-26-000150",
@@ -101760,6 +101811,19 @@
       "0001918704-26-039344",
       "0001918704-26-039345",
       "0001918704-26-039346",
+      "0001918704-26-039347",
+      "0001918704-26-039348",
+      "0001918704-26-039349",
+      "0001918704-26-039350",
+      "0001918704-26-039351",
+      "0001918704-26-039352",
+      "0001918704-26-039353",
+      "0001918704-26-039354",
+      "0001918704-26-039355",
+      "0001918704-26-039356",
+      "0001918704-26-039357",
+      "0001918704-26-039358",
+      "0001918704-26-039359",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
