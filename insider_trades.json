@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:04:53.968634+00:00",
+  "generatedAt": "2026-12-16T03:01:07.328709+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -301,6 +301,16 @@
       "type": "Sale",
       "shares": 1376.0,
       "pricePerShare": 91.5851,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "CNTN",
+      "issuerName": "Canton Strategic Holdings, Inc.",
+      "insiderName": "Wendland Mark Paul",
+      "title": "Director, Chairman and CEO",
+      "type": "Purchase",
+      "shares": 23368.985,
+      "pricePerShare": 1.241,
       "transactionDate": "2026-12-15"
     },
     {
@@ -1291,6 +1301,36 @@
       "type": "Sale",
       "shares": 29951.0,
       "pricePerShare": 90.6802,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "U",
+      "issuerName": "Unity Software Inc.",
+      "insiderName": "Yahes Jarrod",
+      "title": "SVP, Chief Financial Officer",
+      "type": "Sale",
+      "shares": 47000.0,
+      "pricePerShare": 53.82,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "CNTN",
+      "issuerName": "Canton Strategic Holdings, Inc.",
+      "insiderName": "Wendland Mark Paul",
+      "title": "Director, Chairman and CEO",
+      "type": "Purchase",
+      "shares": 10000.0,
+      "pricePerShare": 1.175,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "CNTN",
+      "issuerName": "Canton Strategic Holdings, Inc.",
+      "insiderName": "Radkowski Angela Dominy",
+      "title": "Chief Operating Officer",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 1.1983,
       "transactionDate": "2026-12-14"
     },
     {
@@ -3471,6 +3511,26 @@
       "type": "Sale",
       "shares": 1500.0,
       "pricePerShare": 33.8,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "NMM",
+      "issuerName": "Navios Maritime Partners L.P.",
+      "insiderName": "Frangou Angeliki",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 17082.0,
+      "pricePerShare": 85.1229,
+      "transactionDate": "2026-12-11"
+    },
+    {
+      "ticker": "CNTN",
+      "issuerName": "Canton Strategic Holdings, Inc.",
+      "insiderName": "Wendland Mark Paul",
+      "title": "Director, Chairman and CEO",
+      "type": "Purchase",
+      "shares": 41437.0,
+      "pricePerShare": 1.15,
       "transactionDate": "2026-12-11"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 32.0,
       "pricePerShare": 13.8831,
       "transactionDate": "2026-10-20"
-    },
-    {
-      "ticker": "GDTC",
-      "issuerName": "CytoMed Therapeutics Ltd",
-      "insiderName": "Choo Chee Kong",
-      "title": "Director, 10% Owner",
-      "type": "Purchase",
-      "shares": 5000.0,
-      "pricePerShare": 0.8573,
-      "transactionDate": "2026-10-19"
-    },
-    {
-      "ticker": "GDTC",
-      "issuerName": "CytoMed Therapeutics Ltd",
-      "insiderName": "Choo Chee Kong",
-      "title": "Director, 10% Owner",
-      "type": "Purchase",
-      "shares": 3500.0,
-      "pricePerShare": 0.8766,
-      "transactionDate": "2026-10-16"
-    },
-    {
-      "ticker": "KWY",
-      "issuerName": "KINGSWAY Corp",
-      "insiderName": "Fitzgerald John Taylor Maloney",
-      "title": "Director, President and CEO",
-      "type": "Purchase",
-      "shares": 257.0,
-      "pricePerShare": 9.74,
-      "transactionDate": "2026-10-15"
-    },
-    {
-      "ticker": "CRESY",
-      "issuerName": "CRESUD INC",
-      "insiderName": "Elsztain Alejandro Gustavo",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 8925.0,
-      "pricePerShare": 11.18,
-      "transactionDate": "2026-10-15"
-    },
-    {
-      "ticker": "BVS",
-      "issuerName": "Bioventus Inc.",
-      "insiderName": "NEELS GUIDO J",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 39.0,
-      "pricePerShare": 13.9582,
-      "transactionDate": "2026-09-29"
-    },
-    {
-      "ticker": "NCT",
-      "issuerName": "Intercont (Cayman) Ltd",
-      "insiderName": "Zhu Muchun",
-      "title": "Director, CEO and Chairman",
-      "type": "Purchase",
-      "shares": 1625000.0,
-      "pricePerShare": 0.4,
-      "transactionDate": "2026-09-25"
     }
   ],
   "byTicker": {
@@ -30982,6 +30982,51 @@
           "shares": 21239.0,
           "pricePerShare": 89.6336,
           "transactionDate": "2026-11-25"
+        }
+      ]
+    },
+    "CNTN": {
+      "issuerName": "Canton Strategic Holdings, Inc.",
+      "trades": [
+        {
+          "ticker": "CNTN",
+          "issuerName": "Canton Strategic Holdings, Inc.",
+          "insiderName": "Wendland Mark Paul",
+          "title": "Director, Chairman and CEO",
+          "type": "Purchase",
+          "shares": 23368.985,
+          "pricePerShare": 1.241,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "CNTN",
+          "issuerName": "Canton Strategic Holdings, Inc.",
+          "insiderName": "Wendland Mark Paul",
+          "title": "Director, Chairman and CEO",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 1.175,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "CNTN",
+          "issuerName": "Canton Strategic Holdings, Inc.",
+          "insiderName": "Radkowski Angela Dominy",
+          "title": "Chief Operating Officer",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 1.1983,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "CNTN",
+          "issuerName": "Canton Strategic Holdings, Inc.",
+          "insiderName": "Wendland Mark Paul",
+          "title": "Director, Chairman and CEO",
+          "type": "Purchase",
+          "shares": 41437.0,
+          "pricePerShare": 1.15,
+          "transactionDate": "2026-12-11"
         }
       ]
     },
@@ -35342,6 +35387,281 @@
           "shares": 69853.0,
           "pricePerShare": 11.1883,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "U": {
+      "issuerName": "Unity Software Inc.",
+      "trades": [
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 47000.0,
+          "pricePerShare": 53.82,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 44955.0,
+          "pricePerShare": 50.84,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 7764.0,
+          "pricePerShare": 51.35,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 6114.0,
+          "pricePerShare": 45.56,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 18739.0,
+          "pricePerShare": 46.7,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 6800.0,
+          "pricePerShare": 47.32,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 6100.0,
+          "pricePerShare": 48.64,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 7400.0,
+          "pricePerShare": 49.53,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Blum Alexander",
+          "title": "SVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 1989.0,
+          "pricePerShare": 50.26,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Bromberg Matthew S",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 7500.0,
+          "pricePerShare": 45.55,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Bromberg Matthew S",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 22690.0,
+          "pricePerShare": 46.7,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Bromberg Matthew S",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 8701.0,
+          "pricePerShare": 47.3,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Bromberg Matthew S",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 7200.0,
+          "pricePerShare": 48.62,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Bromberg Matthew S",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 9100.0,
+          "pricePerShare": 49.5,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Bromberg Matthew S",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 2769.0,
+          "pricePerShare": 50.24,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 5700.0,
+          "pricePerShare": 45.55,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 17000.0,
+          "pricePerShare": 46.68,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 7110.0,
+          "pricePerShare": 47.29,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 5900.0,
+          "pricePerShare": 48.65,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 6700.0,
+          "pricePerShare": 49.53,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Yahes Jarrod",
+          "title": "SVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 1952.0,
+          "pricePerShare": 50.24,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Boyden Rebecca Berenice",
+          "title": "SVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 4300.0,
+          "pricePerShare": 45.54,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Boyden Rebecca Berenice",
+          "title": "SVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 13300.0,
+          "pricePerShare": 46.69,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Boyden Rebecca Berenice",
+          "title": "SVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 4800.0,
+          "pricePerShare": 47.3,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Boyden Rebecca Berenice",
+          "title": "SVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 4500.0,
+          "pricePerShare": 48.63,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Boyden Rebecca Berenice",
+          "title": "SVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 5230.0,
+          "pricePerShare": 49.54,
+          "transactionDate": "2026-11-25"
+        },
+        {
+          "ticker": "U",
+          "issuerName": "Unity Software Inc.",
+          "insiderName": "Boyden Rebecca Berenice",
+          "title": "SVP, Chief Legal Officer",
+          "type": "Sale",
+          "shares": 1339.0,
+          "pricePerShare": 50.27,
+          "transactionDate": "2026-11-25"
         }
       ]
     },
@@ -40090,6 +40410,31 @@
         }
       ]
     },
+    "NMM": {
+      "issuerName": "Navios Maritime Partners L.P.",
+      "trades": [
+        {
+          "ticker": "NMM",
+          "issuerName": "Navios Maritime Partners L.P.",
+          "insiderName": "Frangou Angeliki",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 17082.0,
+          "pricePerShare": 85.1229,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "NMM",
+          "issuerName": "Navios Maritime Partners L.P.",
+          "insiderName": "Frangou Angeliki",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 17082.0,
+          "pricePerShare": 86.7162,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
     "CLIK": {
       "issuerName": "Click Holdings Ltd.",
       "trades": [
@@ -43281,21 +43626,6 @@
           "type": "Sale",
           "shares": 833.0,
           "pricePerShare": 97.21,
-          "transactionDate": "2026-12-10"
-        }
-      ]
-    },
-    "NMM": {
-      "issuerName": "Navios Maritime Partners L.P.",
-      "trades": [
-        {
-          "ticker": "NMM",
-          "issuerName": "Navios Maritime Partners L.P.",
-          "insiderName": "Frangou Angeliki",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 17082.0,
-          "pricePerShare": 86.7162,
           "transactionDate": "2026-12-10"
         }
       ]
@@ -58147,16 +58477,6 @@
           "shares": 15000.0,
           "pricePerShare": 0.97,
           "transactionDate": "2026-11-13"
-        },
-        {
-          "ticker": "CRESY",
-          "issuerName": "CRESUD INC",
-          "insiderName": "Elsztain Alejandro Gustavo",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 8925.0,
-          "pricePerShare": 11.18,
-          "transactionDate": "2026-10-15"
         }
       ]
     },
@@ -61035,271 +61355,6 @@
         }
       ]
     },
-    "U": {
-      "issuerName": "Unity Software Inc.",
-      "trades": [
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 44955.0,
-          "pricePerShare": 50.84,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 7764.0,
-          "pricePerShare": 51.35,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 6114.0,
-          "pricePerShare": 45.56,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 18739.0,
-          "pricePerShare": 46.7,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 6800.0,
-          "pricePerShare": 47.32,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 6100.0,
-          "pricePerShare": 48.64,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 7400.0,
-          "pricePerShare": 49.53,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Blum Alexander",
-          "title": "SVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 1989.0,
-          "pricePerShare": 50.26,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Bromberg Matthew S",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 7500.0,
-          "pricePerShare": 45.55,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Bromberg Matthew S",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 22690.0,
-          "pricePerShare": 46.7,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Bromberg Matthew S",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 8701.0,
-          "pricePerShare": 47.3,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Bromberg Matthew S",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 7200.0,
-          "pricePerShare": 48.62,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Bromberg Matthew S",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 9100.0,
-          "pricePerShare": 49.5,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Bromberg Matthew S",
-          "title": "Director, President and CEO",
-          "type": "Sale",
-          "shares": 2769.0,
-          "pricePerShare": 50.24,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Yahes Jarrod",
-          "title": "SVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 5700.0,
-          "pricePerShare": 45.55,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Yahes Jarrod",
-          "title": "SVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 17000.0,
-          "pricePerShare": 46.68,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Yahes Jarrod",
-          "title": "SVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 7110.0,
-          "pricePerShare": 47.29,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Yahes Jarrod",
-          "title": "SVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 5900.0,
-          "pricePerShare": 48.65,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Yahes Jarrod",
-          "title": "SVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 6700.0,
-          "pricePerShare": 49.53,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Yahes Jarrod",
-          "title": "SVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 1952.0,
-          "pricePerShare": 50.24,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Boyden Rebecca Berenice",
-          "title": "SVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 4300.0,
-          "pricePerShare": 45.54,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Boyden Rebecca Berenice",
-          "title": "SVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 13300.0,
-          "pricePerShare": 46.69,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Boyden Rebecca Berenice",
-          "title": "SVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 4800.0,
-          "pricePerShare": 47.3,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Boyden Rebecca Berenice",
-          "title": "SVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 4500.0,
-          "pricePerShare": 48.63,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Boyden Rebecca Berenice",
-          "title": "SVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 5230.0,
-          "pricePerShare": 49.54,
-          "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "U",
-          "issuerName": "Unity Software Inc.",
-          "insiderName": "Boyden Rebecca Berenice",
-          "title": "SVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 1339.0,
-          "pricePerShare": 50.27,
-          "transactionDate": "2026-11-25"
-        }
-      ]
-    },
     "TRAX": {
       "issuerName": "First Tracks Biotherapeutics, Inc.",
       "trades": [
@@ -61622,16 +61677,6 @@
           "shares": 182.0,
           "pricePerShare": 8.58,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "KWY",
-          "issuerName": "KINGSWAY Corp",
-          "insiderName": "Fitzgerald John Taylor Maloney",
-          "title": "Director, President and CEO",
-          "type": "Purchase",
-          "shares": 257.0,
-          "pricePerShare": 9.74,
-          "transactionDate": "2026-10-15"
         }
       ]
     },
@@ -62277,26 +62322,6 @@
           "shares": 4000.0,
           "pricePerShare": 0.858,
           "transactionDate": "2026-10-20"
-        },
-        {
-          "ticker": "GDTC",
-          "issuerName": "CytoMed Therapeutics Ltd",
-          "insiderName": "Choo Chee Kong",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 0.8573,
-          "transactionDate": "2026-10-19"
-        },
-        {
-          "ticker": "GDTC",
-          "issuerName": "CytoMed Therapeutics Ltd",
-          "insiderName": "Choo Chee Kong",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 3500.0,
-          "pricePerShare": 0.8766,
-          "transactionDate": "2026-10-16"
         }
       ]
     },
@@ -63822,31 +63847,6 @@
           "shares": 32.0,
           "pricePerShare": 13.8831,
           "transactionDate": "2026-10-20"
-        },
-        {
-          "ticker": "BVS",
-          "issuerName": "Bioventus Inc.",
-          "insiderName": "NEELS GUIDO J",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 39.0,
-          "pricePerShare": 13.9582,
-          "transactionDate": "2026-09-29"
-        }
-      ]
-    },
-    "NCT": {
-      "issuerName": "Intercont (Cayman) Ltd",
-      "trades": [
-        {
-          "ticker": "NCT",
-          "issuerName": "Intercont (Cayman) Ltd",
-          "insiderName": "Zhu Muchun",
-          "title": "Director, CEO and Chairman",
-          "type": "Purchase",
-          "shares": 1625000.0,
-          "pricePerShare": 0.4,
-          "transactionDate": "2026-09-25"
         }
       ]
     }
@@ -71059,6 +71059,11 @@
       "0001104659-26-137460",
       "0001104659-26-137466",
       "0001104659-26-137467",
+      "0001104659-26-137487",
+      "0001104659-26-137488",
+      "0001104659-26-137489",
+      "0001104659-26-137490",
+      "0001104659-26-137491",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -78994,6 +78999,11 @@
       "0001193125-26-498044",
       "0001193125-26-498052",
       "0001193125-26-498081",
+      "0001193125-26-498089",
+      "0001193125-26-498092",
+      "0001193125-26-498098",
+      "0001193125-26-498118",
+      "0001193125-26-498120",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81553,6 +81563,7 @@
       "0001213900-26-129856",
       "0001213900-26-129857",
       "0001213900-26-129858",
+      "0001213900-26-129868",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82081,6 +82092,8 @@
       "0001214659-26-015472",
       "0001214659-26-015473",
       "0001214659-26-015474",
+      "0001214659-26-015488",
+      "0001214659-26-015489",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -83269,6 +83282,7 @@
       "0001364954-26-000101",
       "0001365833-26-000006",
       "0001365837-26-000014",
+      "0001366000-26-000003",
       "0001366050-26-000014",
       "0001366050-26-000017",
       "0001366268-26-000006",
@@ -84481,6 +84495,8 @@
       "0001437749-26-039949",
       "0001437749-26-039950",
       "0001437749-26-039954",
+      "0001437749-26-039958",
+      "0001437749-26-039959",
       "0001437906-26-000003",
       "0001438566-26-000007",
       "0001438584-26-000002",
@@ -86063,6 +86079,8 @@
       "0001493152-26-056922",
       "0001493152-26-056923",
       "0001493152-26-056929",
+      "0001493152-26-056932",
+      "0001493152-26-056933",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -90800,6 +90818,7 @@
       "0001796057-26-000010",
       "0001796635-26-000010",
       "0001796635-26-000012",
+      "0001796635-26-000014",
       "0001796825-26-000014",
       "0001796825-26-000016",
       "0001796825-26-000018",
@@ -101618,6 +101637,7 @@
       "0001924613-26-000041",
       "0001924613-26-000062",
       "0001924790-26-000006",
+      "0001924910-26-000002",
       "0001924953-26-000010",
       "0001924953-26-000011",
       "0001924953-26-000012",
