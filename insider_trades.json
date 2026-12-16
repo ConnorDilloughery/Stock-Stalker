@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:05:52.741618+00:00",
+  "generatedAt": "2026-12-16T19:03:33.004480+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -541,6 +541,46 @@
       "type": "Sale",
       "shares": 3400.0,
       "pricePerShare": 115.8676,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "LFMD",
+      "issuerName": "LifeMD, Inc.",
+      "insiderName": "Schreiber Justin",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 75000.0,
+      "pricePerShare": 1.5136,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "CAPL",
+      "issuerName": "CrossAmerica Partners LP",
+      "insiderName": "Gannon Justin A.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1000.0,
+      "pricePerShare": 15.28,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "FPF",
+      "issuerName": "First Trust Intermediate Duration Preferred & Income Fund",
+      "insiderName": "WOLF ROBERT A",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 3000.0,
+      "pricePerShare": 15.22,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "MCK",
+      "issuerName": "MCKESSON CORP",
+      "insiderName": "Smith LeAnn B",
+      "title": "EVP & Chief HR Officer",
+      "type": "Sale",
+      "shares": 1177.0,
+      "pricePerShare": 1054.04,
       "transactionDate": "2026-12-15"
     },
     {
@@ -1781,6 +1821,36 @@
       "type": "Purchase",
       "shares": 595851.774,
       "pricePerShare": 77.78,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "RBCAA",
+      "issuerName": "REPUBLIC BANCORP INC /KY/",
+      "insiderName": "TEEBANK FAMILY LTD PARTNERSHIP",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1015215.0,
+      "pricePerShare": 77.78,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "USCB",
+      "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
+      "insiderName": "Feinglass Howard",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 17.08,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "TM",
+      "issuerName": "TOYOTA MOTOR CORP/",
+      "insiderName": "Sato Koji",
+      "title": "Vice Chairman",
+      "type": "Sale",
+      "shares": 100000.0,
+      "pricePerShare": 21.2,
       "transactionDate": "2026-12-14"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 1500.0,
       "pricePerShare": 8.21,
       "transactionDate": "2026-11-24"
-    },
-    {
-      "ticker": "GDTC",
-      "issuerName": "CytoMed Therapeutics Ltd",
-      "insiderName": "Choo Chee Kong",
-      "title": "Director, 10% Owner",
-      "type": "Purchase",
-      "shares": 3350.0,
-      "pricePerShare": 0.8034,
-      "transactionDate": "2026-11-23"
-    },
-    {
-      "ticker": "TTMI",
-      "issuerName": "TTM TECHNOLOGIES INC",
-      "insiderName": "Walsh James P",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2500.0,
-      "pricePerShare": 67.94,
-      "transactionDate": "2026-11-23"
-    },
-    {
-      "ticker": "LOOP",
-      "issuerName": "Loop Industries, Inc.",
-      "insiderName": "Solomita Daniel",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 109848.0,
-      "pricePerShare": 0.215,
-      "transactionDate": "2026-11-23"
-    },
-    {
-      "ticker": "AUNA",
-      "issuerName": "AUNA S.A.",
-      "insiderName": "Heredia Ursula",
-      "title": "Chief Accounting Officer",
-      "type": "Purchase",
-      "shares": 2675.0,
-      "pricePerShare": 3.65,
-      "transactionDate": "2026-11-23"
-    },
-    {
-      "ticker": "NYC",
-      "issuerName": "American Strategic Investment Co.",
-      "insiderName": "SCHORSCH NICHOLAS S",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 630.0,
-      "pricePerShare": 4.906,
-      "transactionDate": "2026-11-23"
-    },
-    {
-      "ticker": "GDTC",
-      "issuerName": "CytoMed Therapeutics Ltd",
-      "insiderName": "Choo Chee Kong",
-      "title": "Director, 10% Owner",
-      "type": "Purchase",
-      "shares": 4350.0,
-      "pricePerShare": 0.7715,
-      "transactionDate": "2026-11-20"
-    },
-    {
-      "ticker": "IPWR",
-      "issuerName": "Ideal Power Inc.",
-      "insiderName": "SOMO DAVID M",
-      "title": "Director, President and CEO",
-      "type": "Purchase",
-      "shares": 35000.0,
-      "pricePerShare": 1.7,
-      "transactionDate": "2026-11-20"
     }
   ],
   "byTicker": {
@@ -32045,6 +32045,126 @@
         }
       ]
     },
+    "LFMD": {
+      "issuerName": "LifeMD, Inc.",
+      "trades": [
+        {
+          "ticker": "LFMD",
+          "issuerName": "LifeMD, Inc.",
+          "insiderName": "Schreiber Justin",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 75000.0,
+          "pricePerShare": 1.5136,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "LFMD",
+          "issuerName": "LifeMD, Inc.",
+          "insiderName": "MACRAE CALUM ARCHIBALD",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 1.46,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "LFMD",
+          "issuerName": "LifeMD, Inc.",
+          "insiderName": "DiTrolio Joseph",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 25000.0,
+          "pricePerShare": 1.4,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "LFMD",
+          "issuerName": "LifeMD, Inc.",
+          "insiderName": "Simon Roberto",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 25000.0,
+          "pricePerShare": 1.48,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "CAPL": {
+      "issuerName": "CrossAmerica Partners LP",
+      "trades": [
+        {
+          "ticker": "CAPL",
+          "issuerName": "CrossAmerica Partners LP",
+          "insiderName": "Gannon Justin A.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 15.28,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "CAPL",
+          "issuerName": "CrossAmerica Partners LP",
+          "insiderName": "Topper Joseph V. Jr.",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 12122.0,
+          "pricePerShare": 15.68,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "CAPL",
+          "issuerName": "CrossAmerica Partners LP",
+          "insiderName": "Kelso Thomas E",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 320.0,
+          "pricePerShare": 15.603,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "FPF": {
+      "issuerName": "First Trust Intermediate Duration Preferred & Income Fund",
+      "trades": [
+        {
+          "ticker": "FPF",
+          "issuerName": "First Trust Intermediate Duration Preferred & Income Fund",
+          "insiderName": "WOLF ROBERT A",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 3000.0,
+          "pricePerShare": 15.22,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "FPF",
+          "issuerName": "First Trust Intermediate Duration Preferred & Income Fund",
+          "insiderName": "WEAVER ERIC DAVID",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 1500.0,
+          "pricePerShare": 15.16,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
+    "MCK": {
+      "issuerName": "MCKESSON CORP",
+      "trades": [
+        {
+          "ticker": "MCK",
+          "issuerName": "MCKESSON CORP",
+          "insiderName": "Smith LeAnn B",
+          "title": "EVP & Chief HR Officer",
+          "type": "Sale",
+          "shares": 1177.0,
+          "pricePerShare": 1054.04,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
     "SCWO": {
       "issuerName": "374Water Inc.",
       "trades": [
@@ -33981,31 +34101,6 @@
           "type": "Sale",
           "shares": 29610.0,
           "pricePerShare": 7.95,
-          "transactionDate": "2026-12-11"
-        }
-      ]
-    },
-    "CAPL": {
-      "issuerName": "CrossAmerica Partners LP",
-      "trades": [
-        {
-          "ticker": "CAPL",
-          "issuerName": "CrossAmerica Partners LP",
-          "insiderName": "Topper Joseph V. Jr.",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 12122.0,
-          "pricePerShare": 15.68,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "CAPL",
-          "issuerName": "CrossAmerica Partners LP",
-          "insiderName": "Kelso Thomas E",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 320.0,
-          "pricePerShare": 15.603,
           "transactionDate": "2026-12-11"
         }
       ]
@@ -37172,6 +37267,66 @@
           "shares": 595851.774,
           "pricePerShare": 77.78,
           "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "RBCAA",
+          "issuerName": "REPUBLIC BANCORP INC /KY/",
+          "insiderName": "TEEBANK FAMILY LTD PARTNERSHIP",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1015215.0,
+          "pricePerShare": 77.78,
+          "transactionDate": "2026-12-14"
+        }
+      ]
+    },
+    "USCB": {
+      "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
+      "trades": [
+        {
+          "ticker": "USCB",
+          "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
+          "insiderName": "Feinglass Howard",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 17.08,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "USCB",
+          "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
+          "insiderName": "Feinglass Howard",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 17.87,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "USCB",
+          "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
+          "insiderName": "Rodriguez Ramon M.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2400.0,
+          "pricePerShare": 18.9,
+          "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "TM": {
+      "issuerName": "TOYOTA MOTOR CORP/",
+      "trades": [
+        {
+          "ticker": "TM",
+          "issuerName": "TOYOTA MOTOR CORP/",
+          "insiderName": "Sato Koji",
+          "title": "Vice Chairman",
+          "type": "Sale",
+          "shares": 100000.0,
+          "pricePerShare": 21.2,
+          "transactionDate": "2026-12-14"
         }
       ]
     },
@@ -40325,41 +40480,6 @@
         }
       ]
     },
-    "LFMD": {
-      "issuerName": "LifeMD, Inc.",
-      "trades": [
-        {
-          "ticker": "LFMD",
-          "issuerName": "LifeMD, Inc.",
-          "insiderName": "MACRAE CALUM ARCHIBALD",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 1.46,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "LFMD",
-          "issuerName": "LifeMD, Inc.",
-          "insiderName": "DiTrolio Joseph",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 25000.0,
-          "pricePerShare": 1.4,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "LFMD",
-          "issuerName": "LifeMD, Inc.",
-          "insiderName": "Simon Roberto",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 25000.0,
-          "pricePerShare": 1.48,
-          "transactionDate": "2026-12-11"
-        }
-      ]
-    },
     "FRME": {
       "issuerName": "FIRST MERCHANTS CORP",
       "trades": [
@@ -40451,21 +40571,6 @@
           "type": "Purchase",
           "shares": 3500.0,
           "pricePerShare": 26.285,
-          "transactionDate": "2026-12-11"
-        }
-      ]
-    },
-    "FPF": {
-      "issuerName": "First Trust Intermediate Duration Preferred & Income Fund",
-      "trades": [
-        {
-          "ticker": "FPF",
-          "issuerName": "First Trust Intermediate Duration Preferred & Income Fund",
-          "insiderName": "WEAVER ERIC DAVID",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 1500.0,
-          "pricePerShare": 15.16,
           "transactionDate": "2026-12-11"
         }
       ]
@@ -43692,31 +43797,6 @@
           "shares": 39240.0,
           "pricePerShare": 6.3781,
           "transactionDate": "2026-12-07"
-        }
-      ]
-    },
-    "USCB": {
-      "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
-      "trades": [
-        {
-          "ticker": "USCB",
-          "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
-          "insiderName": "Feinglass Howard",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 17.87,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "USCB",
-          "issuerName": "USCB FINANCIAL HOLDINGS, INC.",
-          "insiderName": "Rodriguez Ramon M.",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2400.0,
-          "pricePerShare": 18.9,
-          "transactionDate": "2026-12-04"
         }
       ]
     },
@@ -56032,16 +56112,6 @@
           "shares": 15882.0,
           "pricePerShare": 0.2531,
           "transactionDate": "2026-11-24"
-        },
-        {
-          "ticker": "LOOP",
-          "issuerName": "Loop Industries, Inc.",
-          "insiderName": "Solomita Daniel",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 109848.0,
-          "pricePerShare": 0.215,
-          "transactionDate": "2026-11-23"
         }
       ]
     },
@@ -60802,16 +60872,6 @@
           "shares": 600.0,
           "pricePerShare": 4.955,
           "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "NYC",
-          "issuerName": "American Strategic Investment Co.",
-          "insiderName": "SCHORSCH NICHOLAS S",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 630.0,
-          "pricePerShare": 4.906,
-          "transactionDate": "2026-11-23"
         }
       ]
     },
@@ -62477,26 +62537,6 @@
           "shares": 3150.0,
           "pricePerShare": 0.7819,
           "transactionDate": "2026-11-24"
-        },
-        {
-          "ticker": "GDTC",
-          "issuerName": "CytoMed Therapeutics Ltd",
-          "insiderName": "Choo Chee Kong",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 3350.0,
-          "pricePerShare": 0.8034,
-          "transactionDate": "2026-11-23"
-        },
-        {
-          "ticker": "GDTC",
-          "issuerName": "CytoMed Therapeutics Ltd",
-          "insiderName": "Choo Chee Kong",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 4350.0,
-          "pricePerShare": 0.7715,
-          "transactionDate": "2026-11-20"
         }
       ]
     },
@@ -63497,16 +63537,6 @@
           "shares": 2379.0,
           "pricePerShare": 58.01,
           "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "TTMI",
-          "issuerName": "TTM TECHNOLOGIES INC",
-          "insiderName": "Walsh James P",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2500.0,
-          "pricePerShare": 67.94,
-          "transactionDate": "2026-11-23"
         }
       ]
     },
@@ -63859,36 +63889,6 @@
           "transactionDate": "2026-11-24"
         }
       ]
-    },
-    "AUNA": {
-      "issuerName": "AUNA S.A.",
-      "trades": [
-        {
-          "ticker": "AUNA",
-          "issuerName": "AUNA S.A.",
-          "insiderName": "Heredia Ursula",
-          "title": "Chief Accounting Officer",
-          "type": "Purchase",
-          "shares": 2675.0,
-          "pricePerShare": 3.65,
-          "transactionDate": "2026-11-23"
-        }
-      ]
-    },
-    "IPWR": {
-      "issuerName": "Ideal Power Inc.",
-      "trades": [
-        {
-          "ticker": "IPWR",
-          "issuerName": "Ideal Power Inc.",
-          "insiderName": "SOMO DAVID M",
-          "title": "Director, President and CEO",
-          "type": "Purchase",
-          "shares": 35000.0,
-          "pricePerShare": 1.7,
-          "transactionDate": "2026-11-20"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64047,6 +64047,8 @@
       "0000025475-26-000100",
       "0000025475-26-000102",
       "0000025475-26-000104",
+      "0000025475-26-000108",
+      "0000025475-26-000110",
       "0000026058-26-000030",
       "0000027996-26-000119",
       "0000027996-26-000123",
@@ -64054,6 +64056,9 @@
       "0000027996-26-000125",
       "0000027996-26-000143",
       "0000027996-26-000145",
+      "0000027996-26-000149",
+      "0000027996-26-000150",
+      "0000027996-26-000151",
       "0000028540-26-000062",
       "0000029534-26-000082",
       "0000029534-26-000086",
@@ -64894,6 +64899,7 @@
       "0000320351-26-000369",
       "0000320351-26-000370",
       "0000350852-26-000068",
+      "0000350852-26-000080",
       "0000351569-26-000146",
       "0000351569-26-000147",
       "0000352736-26-000030",
@@ -65896,7 +65902,10 @@
       "0000894189-26-032636",
       "0000894189-26-032637",
       "0000894189-26-032666",
+      "0000894189-26-032688",
+      "0000894189-26-032689",
       "0000894671-26-000080",
+      "0000894671-26-000082",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -66294,6 +66303,7 @@
       "0000912282-26-001667",
       "0000912282-26-001669",
       "0000912282-26-001674",
+      "0000912282-26-001676",
       "0000912562-26-000149",
       "0000912593-26-000252",
       "0000912869-26-000064",
@@ -66516,6 +66526,7 @@
       "0000925999-26-000110",
       "0000925999-26-000111",
       "0000927653-26-000249",
+      "0000927653-26-000297",
       "0000927730-26-000532",
       "0000927730-26-000533",
       "0000927730-26-000534",
@@ -66857,6 +66868,7 @@
       "0000947871-26-001072",
       "0000947871-26-001073",
       "0000947871-26-001074",
+      "0000947871-26-001107",
       "0000948443-26-000013",
       "0000949512-26-000036",
       "0000950103-26-010819",
@@ -68670,6 +68682,9 @@
       "0000950103-26-019335",
       "0000950103-26-019336",
       "0000950103-26-019337",
+      "0000950103-26-019338",
+      "0000950103-26-019339",
+      "0000950103-26-019340",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -69324,6 +69339,7 @@
       "0001075736-26-000145",
       "0001078075-26-000119",
       "0001078075-26-000120",
+      "0001078585-26-000002",
       "0001078587-26-000002",
       "0001078942-26-000016",
       "0001079462-26-000008",
@@ -71208,6 +71224,9 @@
       "0001104659-26-137758",
       "0001104659-26-137770",
       "0001104659-26-137784",
+      "0001104659-26-137793",
+      "0001104659-26-137795",
+      "0001104659-26-137803",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72661,6 +72680,7 @@
       "0001140361-26-048273",
       "0001140361-26-048284",
       "0001140361-26-048285",
+      "0001140361-26-048287",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79192,6 +79212,8 @@
       "0001193125-26-499105",
       "0001193125-26-499108",
       "0001193125-26-499113",
+      "0001193125-26-499130",
+      "0001193125-26-499138",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -79218,6 +79240,7 @@
       "0001195052-26-000008",
       "0001195306-26-000003",
       "0001195340-26-000010",
+      "0001195802-26-000005",
       "0001196018-26-000004",
       "0001196024-26-000004",
       "0001196198-26-000003",
@@ -81769,6 +81792,12 @@
       "0001213900-26-130006",
       "0001213900-26-130024",
       "0001213900-26-130025",
+      "0001213900-26-130038",
+      "0001213900-26-130040",
+      "0001213900-26-130043",
+      "0001213900-26-130046",
+      "0001213900-26-130053",
+      "0001213900-26-130054",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84714,6 +84743,7 @@
       "0001437749-26-039958",
       "0001437749-26-039959",
       "0001437749-26-039984",
+      "0001437749-26-040000",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -85196,6 +85226,7 @@
       "0001445546-26-009481",
       "0001445546-26-009482",
       "0001445546-26-009483",
+      "0001445546-26-009485",
       "0001445826-26-000023",
       "0001445826-26-000024",
       "0001445832-26-000011",
@@ -86311,6 +86342,8 @@
       "0001493152-26-056956",
       "0001493152-26-056959",
       "0001493152-26-056969",
+      "0001493152-26-057001",
+      "0001493152-26-057003",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -87438,6 +87471,8 @@
       "0001580642-26-008362",
       "0001580642-26-008364",
       "0001580642-26-008388",
+      "0001580642-26-008408",
+      "0001580642-26-008409",
       "0001581001-26-000014",
       "0001581754-26-000006",
       "0001581760-26-000148",
@@ -87828,6 +87863,7 @@
       "0001620576-26-000012",
       "0001620586-26-000009",
       "0001620715-26-000010",
+      "0001620942-26-000002",
       "0001621346-26-000006",
       "0001621346-26-000016",
       "0001621346-26-000018",
@@ -95858,6 +95894,7 @@
       "0001839882-26-060510",
       "0001839882-26-060523",
       "0001839882-26-060524",
+      "0001839882-26-060526",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -96272,6 +96309,7 @@
       "0001891707-26-000001",
       "0001891792-26-000002",
       "0001892579-26-000006",
+      "0001893058-26-000002",
       "0001894030-26-000014",
       "0001894117-26-000006",
       "0001894425-26-000018",
@@ -101958,6 +101996,23 @@
       "0001918704-26-039391",
       "0001918704-26-039392",
       "0001918704-26-039393",
+      "0001918704-26-039397",
+      "0001918704-26-039398",
+      "0001918704-26-039399",
+      "0001918704-26-039400",
+      "0001918704-26-039401",
+      "0001918704-26-039402",
+      "0001918704-26-039403",
+      "0001918704-26-039404",
+      "0001918704-26-039405",
+      "0001918704-26-039406",
+      "0001918704-26-039407",
+      "0001918704-26-039408",
+      "0001918704-26-039409",
+      "0001918704-26-039410",
+      "0001918704-26-039411",
+      "0001918704-26-039412",
+      "0001918704-26-039415",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -103375,10 +103430,13 @@
       "0002013346-26-000004",
       "0002013812-26-000021",
       "0002013944-26-000003",
+      "0002014130-26-000005",
+      "0002014188-26-000005",
       "0002014208-26-000010",
       "0002014208-26-000014",
       "0002014215-26-000020",
       "0002014215-26-000028",
+      "0002014229-26-000005",
       "0002014240-26-000008",
       "0002014275-26-000020",
       "0002014275-26-000022",
