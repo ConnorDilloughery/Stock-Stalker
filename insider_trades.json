@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:03:33.004480+00:00",
+  "generatedAt": "2026-12-16T20:02:51.560968+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -581,6 +581,16 @@
       "type": "Sale",
       "shares": 1177.0,
       "pricePerShare": 1054.04,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "DE",
+      "issuerName": "DEERE & CO",
+      "insiderName": "Pryor Felecia J.",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 108.0,
+      "pricePerShare": 629.97,
       "transactionDate": "2026-12-15"
     },
     {
@@ -1851,6 +1861,46 @@
       "type": "Sale",
       "shares": 100000.0,
       "pricePerShare": 21.2,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "ORI",
+      "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+      "insiderName": "LANGE JEFFREY",
+      "title": "SVPUnderwriting & Distribution",
+      "type": "Sale",
+      "shares": 25184.0,
+      "pricePerShare": 38.15,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "ORI",
+      "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+      "insiderName": "Smiddy Craig R",
+      "title": "Director, President & CEO",
+      "type": "Sale",
+      "shares": 7790.0,
+      "pricePerShare": 38.14,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "ORI",
+      "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+      "insiderName": "Smiddy Craig R",
+      "title": "Director, President & CEO",
+      "type": "Sale",
+      "shares": 100.0,
+      "pricePerShare": 38.15,
+      "transactionDate": "2026-12-14"
+    },
+    {
+      "ticker": "ATO",
+      "issuerName": "ATMOS ENERGY CORP",
+      "insiderName": "Ale John C.",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 444.0,
+      "pricePerShare": 166.72,
       "transactionDate": "2026-12-14"
     },
     {
@@ -29952,56 +30002,6 @@
       "shares": 5.0,
       "pricePerShare": 0.57,
       "transactionDate": "2026-11-24"
-    },
-    {
-      "ticker": "XBIT",
-      "issuerName": "XBiotech Inc.",
-      "insiderName": "Kuendig Thomas Martin",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 20000.0,
-      "pricePerShare": 1.8761,
-      "transactionDate": "2026-11-24"
-    },
-    {
-      "ticker": "LOOP",
-      "issuerName": "Loop Industries, Inc.",
-      "insiderName": "Solomita Daniel",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 15882.0,
-      "pricePerShare": 0.2531,
-      "transactionDate": "2026-11-24"
-    },
-    {
-      "ticker": "ARTNA",
-      "issuerName": "ARTESIAN RESOURCES CORP",
-      "insiderName": "TAYLOR DIAN C",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 2000.0,
-      "pricePerShare": 31.777,
-      "transactionDate": "2026-11-24"
-    },
-    {
-      "ticker": "TISI",
-      "issuerName": "TEAM INC",
-      "insiderName": "Roeder Clinton William",
-      "title": "Chief Financial Officer",
-      "type": "Purchase",
-      "shares": 688.0,
-      "pricePerShare": 25.0,
-      "transactionDate": "2026-11-24"
-    },
-    {
-      "ticker": "FTH",
-      "issuerName": "Faeth Therapeutics, Inc.",
-      "insiderName": "Ramasastry Saira",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1500.0,
-      "pricePerShare": 8.21,
-      "transactionDate": "2026-11-24"
     }
   ],
   "byTicker": {
@@ -32165,6 +32165,41 @@
         }
       ]
     },
+    "DE": {
+      "issuerName": "DEERE & CO",
+      "trades": [
+        {
+          "ticker": "DE",
+          "issuerName": "DEERE & CO",
+          "insiderName": "Pryor Felecia J.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 108.0,
+          "pricePerShare": 629.97,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "DE",
+          "issuerName": "DEERE & CO",
+          "insiderName": "Pryor Felecia J.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 99.0,
+          "pricePerShare": 636.5,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "DE",
+          "issuerName": "DEERE & CO",
+          "insiderName": "Pryor Felecia J.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 137.0,
+          "pricePerShare": 636.06,
+          "transactionDate": "2026-12-11"
+        }
+      ]
+    },
     "SCWO": {
       "issuerName": "374Water Inc.",
       "trades": [
@@ -34052,31 +34087,6 @@
           "shares": 5000.0,
           "pricePerShare": 53.7,
           "transactionDate": "2026-12-02"
-        }
-      ]
-    },
-    "DE": {
-      "issuerName": "DEERE & CO",
-      "trades": [
-        {
-          "ticker": "DE",
-          "issuerName": "DEERE & CO",
-          "insiderName": "Pryor Felecia J.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 99.0,
-          "pricePerShare": 636.5,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "DE",
-          "issuerName": "DEERE & CO",
-          "insiderName": "Pryor Felecia J.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 137.0,
-          "pricePerShare": 636.06,
-          "transactionDate": "2026-12-11"
         }
       ]
     },
@@ -37326,6 +37336,56 @@
           "type": "Sale",
           "shares": 100000.0,
           "pricePerShare": 21.2,
+          "transactionDate": "2026-12-14"
+        }
+      ]
+    },
+    "ORI": {
+      "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+      "trades": [
+        {
+          "ticker": "ORI",
+          "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+          "insiderName": "LANGE JEFFREY",
+          "title": "SVPUnderwriting & Distribution",
+          "type": "Sale",
+          "shares": 25184.0,
+          "pricePerShare": 38.15,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "ORI",
+          "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+          "insiderName": "Smiddy Craig R",
+          "title": "Director, President & CEO",
+          "type": "Sale",
+          "shares": 7790.0,
+          "pricePerShare": 38.14,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "ORI",
+          "issuerName": "OLD REPUBLIC INTERNATIONAL CORP",
+          "insiderName": "Smiddy Craig R",
+          "title": "Director, President & CEO",
+          "type": "Sale",
+          "shares": 100.0,
+          "pricePerShare": 38.15,
+          "transactionDate": "2026-12-14"
+        }
+      ]
+    },
+    "ATO": {
+      "issuerName": "ATMOS ENERGY CORP",
+      "trades": [
+        {
+          "ticker": "ATO",
+          "issuerName": "ATMOS ENERGY CORP",
+          "insiderName": "Ale John C.",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 444.0,
+          "pricePerShare": 166.72,
           "transactionDate": "2026-12-14"
         }
       ]
@@ -40627,16 +40687,6 @@
           "shares": 6000.0,
           "pricePerShare": 24.83,
           "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "TISI",
-          "issuerName": "TEAM INC",
-          "insiderName": "Roeder Clinton William",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 688.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-11-24"
         }
       ]
     },
@@ -42477,16 +42527,6 @@
           "shares": 18964.0,
           "pricePerShare": 1.928,
           "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "XBIT",
-          "issuerName": "XBiotech Inc.",
-          "insiderName": "Kuendig Thomas Martin",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 20000.0,
-          "pricePerShare": 1.8761,
-          "transactionDate": "2026-11-24"
         }
       ]
     },
@@ -56102,16 +56142,6 @@
           "shares": 15893835.0,
           "pricePerShare": 0.203,
           "transactionDate": "2026-11-25"
-        },
-        {
-          "ticker": "LOOP",
-          "issuerName": "Loop Industries, Inc.",
-          "insiderName": "Solomita Daniel",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 15882.0,
-          "pricePerShare": 0.2531,
-          "transactionDate": "2026-11-24"
         }
       ]
     },
@@ -63859,36 +63889,6 @@
           "transactionDate": "2026-11-24"
         }
       ]
-    },
-    "ARTNA": {
-      "issuerName": "ARTESIAN RESOURCES CORP",
-      "trades": [
-        {
-          "ticker": "ARTNA",
-          "issuerName": "ARTESIAN RESOURCES CORP",
-          "insiderName": "TAYLOR DIAN C",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 31.777,
-          "transactionDate": "2026-11-24"
-        }
-      ]
-    },
-    "FTH": {
-      "issuerName": "Faeth Therapeutics, Inc.",
-      "trades": [
-        {
-          "ticker": "FTH",
-          "issuerName": "Faeth Therapeutics, Inc.",
-          "insiderName": "Ramasastry Saira",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1500.0,
-          "pricePerShare": 8.21,
-          "transactionDate": "2026-11-24"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64514,6 +64514,8 @@
       "0000073756-26-000142",
       "0000074260-26-000089",
       "0000074260-26-000098",
+      "0000074260-26-000112",
+      "0000074260-26-000114",
       "0000075288-26-000089",
       "0000077543-26-000200",
       "0000077543-26-000230",
@@ -65186,6 +65188,7 @@
       "0000731802-26-000104",
       "0000731802-26-000115",
       "0000731802-26-000153",
+      "0000731802-26-000163",
       "0000732726-26-000032",
       "0000739421-26-000068",
       "0000739421-26-000073",
@@ -68685,6 +68688,9 @@
       "0000950103-26-019338",
       "0000950103-26-019339",
       "0000950103-26-019340",
+      "0000950103-26-019350",
+      "0000950103-26-019351",
+      "0000950103-26-019352",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -71227,6 +71233,8 @@
       "0001104659-26-137793",
       "0001104659-26-137795",
       "0001104659-26-137803",
+      "0001104659-26-137819",
+      "0001104659-26-137821",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72681,6 +72689,7 @@
       "0001140361-26-048284",
       "0001140361-26-048285",
       "0001140361-26-048287",
+      "0001140361-26-048305",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79214,6 +79223,9 @@
       "0001193125-26-499113",
       "0001193125-26-499130",
       "0001193125-26-499138",
+      "0001193125-26-499216",
+      "0001193125-26-499226",
+      "0001193125-26-499227",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81798,6 +81810,9 @@
       "0001213900-26-130046",
       "0001213900-26-130053",
       "0001213900-26-130054",
+      "0001213900-26-130086",
+      "0001213900-26-130087",
+      "0001213900-26-130089",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82329,6 +82344,8 @@
       "0001214659-26-015488",
       "0001214659-26-015489",
       "0001214659-26-015498",
+      "0001214659-26-015511",
+      "0001214659-26-015512",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -89305,6 +89322,66 @@
       "0001628280-26-079522",
       "0001628280-26-079524",
       "0001628280-26-079526",
+      "0001628280-26-079564",
+      "0001628280-26-079565",
+      "0001628280-26-079566",
+      "0001628280-26-079567",
+      "0001628280-26-079568",
+      "0001628280-26-079569",
+      "0001628280-26-079570",
+      "0001628280-26-079571",
+      "0001628280-26-079573",
+      "0001628280-26-079574",
+      "0001628280-26-079575",
+      "0001628280-26-079576",
+      "0001628280-26-079577",
+      "0001628280-26-079578",
+      "0001628280-26-079579",
+      "0001628280-26-079580",
+      "0001628280-26-079581",
+      "0001628280-26-079582",
+      "0001628280-26-079583",
+      "0001628280-26-079584",
+      "0001628280-26-079585",
+      "0001628280-26-079586",
+      "0001628280-26-079588",
+      "0001628280-26-079589",
+      "0001628280-26-079590",
+      "0001628280-26-079591",
+      "0001628280-26-079592",
+      "0001628280-26-079593",
+      "0001628280-26-079595",
+      "0001628280-26-079596",
+      "0001628280-26-079597",
+      "0001628280-26-079598",
+      "0001628280-26-079599",
+      "0001628280-26-079600",
+      "0001628280-26-079601",
+      "0001628280-26-079602",
+      "0001628280-26-079603",
+      "0001628280-26-079604",
+      "0001628280-26-079605",
+      "0001628280-26-079606",
+      "0001628280-26-079607",
+      "0001628280-26-079608",
+      "0001628280-26-079610",
+      "0001628280-26-079611",
+      "0001628280-26-079612",
+      "0001628280-26-079613",
+      "0001628280-26-079614",
+      "0001628280-26-079615",
+      "0001628280-26-079616",
+      "0001628280-26-079618",
+      "0001628280-26-079619",
+      "0001628280-26-079620",
+      "0001628280-26-079621",
+      "0001628280-26-079622",
+      "0001628280-26-079623",
+      "0001628280-26-079624",
+      "0001628280-26-079625",
+      "0001628280-26-079626",
+      "0001628280-26-079627",
+      "0001628280-26-079628",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -90837,6 +90914,7 @@
       "0001772837-26-000009",
       "0001772874-26-000002",
       "0001772874-26-000006",
+      "0001772874-26-000008",
       "0001772921-26-000061",
       "0001772921-26-000070",
       "0001772921-26-000071",
@@ -90941,6 +91019,7 @@
       "0001779014-26-000011",
       "0001779624-26-000004",
       "0001779787-26-000007",
+      "0001779917-26-000006",
       "0001780074-26-000002",
       "0001780088-26-000019",
       "0001780227-26-000005",
@@ -95895,6 +95974,10 @@
       "0001839882-26-060523",
       "0001839882-26-060524",
       "0001839882-26-060526",
+      "0001839882-26-060542",
+      "0001839882-26-060543",
+      "0001839882-26-060544",
+      "0001839882-26-060545",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -102013,6 +102096,11 @@
       "0001918704-26-039411",
       "0001918704-26-039412",
       "0001918704-26-039415",
+      "0001918704-26-039422",
+      "0001918704-26-039423",
+      "0001918704-26-039424",
+      "0001918704-26-039425",
+      "0001918704-26-039426",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -103305,6 +103393,7 @@
       "0001999371-26-027724",
       "0001999371-26-027740",
       "0001999371-26-027746",
+      "0001999371-26-027761",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
