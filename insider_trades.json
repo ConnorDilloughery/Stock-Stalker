@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:01:32.809640+00:00",
+  "generatedAt": "2026-12-17T22:05:41.080009+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -501,6 +501,26 @@
       "type": "Sale",
       "shares": 14602.0,
       "pricePerShare": 34.77,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "SMBK",
+      "issuerName": "SMARTFINANCIAL INC.",
+      "insiderName": "Shomaker Kelli D",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 250.0,
+      "pricePerShare": 38.74,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "EVER",
+      "issuerName": "EverQuote, Inc.",
+      "insiderName": "Wilczek Mira",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 28200.0,
+      "pricePerShare": 27.78,
       "transactionDate": "2026-12-16"
     },
     {
@@ -2041,6 +2061,46 @@
       "type": "Sale",
       "shares": 2400.0,
       "pricePerShare": 62.71,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "NEPH",
+      "issuerName": "NEPHROS INC",
+      "insiderName": "Doft David B.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 5000.0,
+      "pricePerShare": 2.68,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "HTLM",
+      "issuerName": "HomesToLife Ltd",
+      "insiderName": "Phua Yong Tat",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 68000.0,
+      "pricePerShare": 0.88,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "EVER",
+      "issuerName": "EverQuote, Inc.",
+      "insiderName": "Wilczek Mira",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 40000.0,
+      "pricePerShare": 28.14,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "HTLM",
+      "issuerName": "HomesToLife Ltd",
+      "insiderName": "Phua Yong Pin",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 66500.0,
+      "pricePerShare": 0.88,
       "transactionDate": "2026-12-15"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 7884.0,
       "pricePerShare": 76.9257,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "ADM",
-      "issuerName": "Archer-Daniels-Midland Co",
-      "insiderName": "Jones Regina",
-      "title": "Senior Vice President",
-      "type": "Sale",
-      "shares": 1429.0,
-      "pricePerShare": 67.6547,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "ARQT",
-      "issuerName": "Arcutis Biotherapeutics, Inc.",
-      "insiderName": "Matsuda Masaru",
-      "title": "EVP, Chief Legal Officer",
-      "type": "Sale",
-      "shares": 8897.0,
-      "pricePerShare": 30.0,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "TMS",
-      "issuerName": "Teamshares Inc",
-      "insiderName": "Shiiba Kevin Rikio",
-      "title": "Chief Technology Officer",
-      "type": "Purchase",
-      "shares": 35000.0,
-      "pricePerShare": 4.17,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "TMS",
-      "issuerName": "Teamshares Inc",
-      "insiderName": "Shiiba Kevin Rikio",
-      "title": "Chief Technology Officer",
-      "type": "Purchase",
-      "shares": 9496.0,
-      "pricePerShare": 4.23,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "EXFY",
-      "issuerName": "Expensify, Inc.",
-      "insiderName": "McLaughlin Steven J.",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 163271.0,
-      "pricePerShare": 1.56,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "BANC",
-      "issuerName": "BANC OF CALIFORNIA, INC.",
-      "insiderName": "Kauder Joseph",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 4040.0,
-      "pricePerShare": 24.76,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -32487,6 +32487,86 @@
           "shares": 14602.0,
           "pricePerShare": 34.77,
           "transactionDate": "2026-12-16"
+        }
+      ]
+    },
+    "SMBK": {
+      "issuerName": "SMARTFINANCIAL INC.",
+      "trades": [
+        {
+          "ticker": "SMBK",
+          "issuerName": "SMARTFINANCIAL INC.",
+          "insiderName": "Shomaker Kelli D",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 250.0,
+          "pricePerShare": 38.74,
+          "transactionDate": "2026-12-16"
+        }
+      ]
+    },
+    "EVER": {
+      "issuerName": "EverQuote, Inc.",
+      "trades": [
+        {
+          "ticker": "EVER",
+          "issuerName": "EverQuote, Inc.",
+          "insiderName": "Wilczek Mira",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 28200.0,
+          "pricePerShare": 27.78,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "EVER",
+          "issuerName": "EverQuote, Inc.",
+          "insiderName": "Wilczek Mira",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 40000.0,
+          "pricePerShare": 28.14,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "EVER",
+          "issuerName": "EverQuote, Inc.",
+          "insiderName": "Sanborn Joseph",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20000.0,
+          "pricePerShare": 28.69,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "EVER",
+          "issuerName": "EverQuote, Inc.",
+          "insiderName": "Sanborn Joseph",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 15032.0,
+          "pricePerShare": 29.71,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "EVER",
+          "issuerName": "EverQuote, Inc.",
+          "insiderName": "Mendal Jayme",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20980.0,
+          "pricePerShare": 28.09,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "EVER",
+          "issuerName": "EverQuote, Inc.",
+          "insiderName": "Sanborn Joseph",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20000.0,
+          "pricePerShare": 27.81,
+          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -36490,6 +36570,46 @@
         }
       ]
     },
+    "NEPH": {
+      "issuerName": "NEPHROS INC",
+      "trades": [
+        {
+          "ticker": "NEPH",
+          "issuerName": "NEPHROS INC",
+          "insiderName": "Doft David B.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 2.68,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
+    "HTLM": {
+      "issuerName": "HomesToLife Ltd",
+      "trades": [
+        {
+          "ticker": "HTLM",
+          "issuerName": "HomesToLife Ltd",
+          "insiderName": "Phua Yong Tat",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 68000.0,
+          "pricePerShare": 0.88,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "HTLM",
+          "issuerName": "HomesToLife Ltd",
+          "insiderName": "Phua Yong Pin",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 66500.0,
+          "pricePerShare": 0.88,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
     "SCWO": {
       "issuerName": "374Water Inc.",
       "trades": [
@@ -40382,51 +40502,6 @@
           "shares": 1500.0,
           "pricePerShare": 8.38,
           "transactionDate": "2026-12-14"
-        }
-      ]
-    },
-    "EVER": {
-      "issuerName": "EverQuote, Inc.",
-      "trades": [
-        {
-          "ticker": "EVER",
-          "issuerName": "EverQuote, Inc.",
-          "insiderName": "Sanborn Joseph",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 28.69,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "EVER",
-          "issuerName": "EverQuote, Inc.",
-          "insiderName": "Sanborn Joseph",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 15032.0,
-          "pricePerShare": 29.71,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "EVER",
-          "issuerName": "EverQuote, Inc.",
-          "insiderName": "Mendal Jayme",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20980.0,
-          "pricePerShare": 28.09,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "EVER",
-          "issuerName": "EverQuote, Inc.",
-          "insiderName": "Sanborn Joseph",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 27.81,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -54857,26 +54932,6 @@
           "shares": 47000.0,
           "pricePerShare": 4.29,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "TMS",
-          "issuerName": "Teamshares Inc",
-          "insiderName": "Shiiba Kevin Rikio",
-          "title": "Chief Technology Officer",
-          "type": "Purchase",
-          "shares": 35000.0,
-          "pricePerShare": 4.17,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "TMS",
-          "issuerName": "Teamshares Inc",
-          "insiderName": "Shiiba Kevin Rikio",
-          "title": "Chief Technology Officer",
-          "type": "Purchase",
-          "shares": 9496.0,
-          "pricePerShare": 4.23,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -55672,16 +55727,6 @@
           "shares": 1213.0,
           "pricePerShare": 65.42,
           "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "ADM",
-          "issuerName": "Archer-Daniels-Midland Co",
-          "insiderName": "Jones Regina",
-          "title": "Senior Vice President",
-          "type": "Sale",
-          "shares": 1429.0,
-          "pricePerShare": 67.6547,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -58472,16 +58517,6 @@
           "shares": 3501.0,
           "pricePerShare": 30.0148,
           "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "ARQT",
-          "issuerName": "Arcutis Biotherapeutics, Inc.",
-          "insiderName": "Matsuda Masaru",
-          "title": "EVP, Chief Legal Officer",
-          "type": "Sale",
-          "shares": 8897.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63924,36 +63959,6 @@
           "transactionDate": "2026-11-27"
         }
       ]
-    },
-    "EXFY": {
-      "issuerName": "Expensify, Inc.",
-      "trades": [
-        {
-          "ticker": "EXFY",
-          "issuerName": "Expensify, Inc.",
-          "insiderName": "McLaughlin Steven J.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 163271.0,
-          "pricePerShare": 1.56,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "BANC": {
-      "issuerName": "BANC OF CALIFORNIA, INC.",
-      "trades": [
-        {
-          "ticker": "BANC",
-          "issuerName": "BANC OF CALIFORNIA, INC.",
-          "insiderName": "Kauder Joseph",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 4040.0,
-          "pricePerShare": 24.76,
-          "transactionDate": "2026-11-27"
-        }
-      ]
     }
   },
   "_meta": {
@@ -66205,6 +66210,7 @@
       "0000904454-26-000487",
       "0000904454-26-000490",
       "0000904454-26-000653",
+      "0000904454-26-000656",
       "0000904548-26-000013",
       "0000905148-26-003390",
       "0000905148-26-003409",
@@ -66536,6 +66542,7 @@
       "0000913131-26-000008",
       "0000914190-26-000108",
       "0000914190-26-000139",
+      "0000914190-26-000220",
       "0000916789-26-000116",
       "0000916789-26-000117",
       "0000916789-26-000118",
@@ -68862,6 +68869,7 @@
       "0000950103-26-019414",
       "0000950103-26-019421",
       "0000950103-26-019423",
+      "0000950103-26-019470",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -69085,6 +69093,9 @@
       "0001023731-26-000124",
       "0001023731-26-000134",
       "0001023731-26-000151",
+      "0001023731-26-000200",
+      "0001023731-26-000202",
+      "0001023731-26-000204",
       "0001024478-26-000051",
       "0001024478-26-000052",
       "0001024478-26-000053",
@@ -71447,6 +71458,8 @@
       "0001104659-26-138332",
       "0001104659-26-138341",
       "0001104659-26-138390",
+      "0001104659-26-138527",
+      "0001104659-26-138530",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -71737,6 +71750,14 @@
       "0001114446-26-008662",
       "0001114446-26-008734",
       "0001114446-26-008735",
+      "0001114446-26-008784",
+      "0001114446-26-008785",
+      "0001114446-26-008786",
+      "0001114446-26-008787",
+      "0001114446-26-008788",
+      "0001114446-26-008789",
+      "0001114446-26-008790",
+      "0001114446-26-008791",
       "0001116233-26-000003",
       "0001120545-26-000004",
       "0001122976-26-000150",
@@ -72938,6 +72959,7 @@
       "0001140361-26-048547",
       "0001140361-26-048551",
       "0001140361-26-048559",
+      "0001140361-26-048616",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79599,6 +79621,15 @@
       "0001193125-26-501214",
       "0001193125-26-501219",
       "0001193125-26-501262",
+      "0001193125-26-501510",
+      "0001193125-26-501511",
+      "0001193125-26-501512",
+      "0001193125-26-501515",
+      "0001193125-26-501517",
+      "0001193125-26-501521",
+      "0001193125-26-501523",
+      "0001193125-26-501526",
+      "0001193125-26-501528",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -82219,6 +82250,8 @@
       "0001213900-26-130488",
       "0001213900-26-130490",
       "0001213900-26-130492",
+      "0001213900-26-130564",
+      "0001213900-26-130565",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82766,6 +82799,7 @@
       "0001214659-26-015561",
       "0001214659-26-015565",
       "0001214659-26-015573",
+      "0001214659-26-015588",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -83247,6 +83281,10 @@
       "0001225208-26-009757",
       "0001225208-26-009758",
       "0001225208-26-009759",
+      "0001225208-26-009768",
+      "0001225208-26-009769",
+      "0001225208-26-009770",
+      "0001225208-26-009771",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -84143,6 +84181,7 @@
       "0001395188-26-000010",
       "0001395188-26-000012",
       "0001395277-26-000001",
+      "0001395281-26-000002",
       "0001396092-26-000422",
       "0001396673-26-000007",
       "0001396681-26-000004",
@@ -85992,6 +86031,7 @@
       "0001481963-26-000011",
       "0001482551-26-000004",
       "0001482981-26-000180",
+      "0001483009-26-000002",
       "0001483410-26-000005",
       "0001483558-26-000022",
       "0001483728-26-000002",
@@ -86862,6 +86902,9 @@
       "0001493152-26-057167",
       "0001493152-26-057200",
       "0001493152-26-057202",
+      "0001493152-26-057231",
+      "0001493152-26-057232",
+      "0001493152-26-057233",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -89970,6 +90013,7 @@
       "0001628280-26-079999",
       "0001628280-26-080022",
       "0001628280-26-080036",
+      "0001628280-26-080102",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -90151,6 +90195,7 @@
       "0001650164-26-000180",
       "0001650664-26-000076",
       "0001650988-26-000012",
+      "0001651688-26-000004",
       "0001651887-26-000003",
       "0001651981-26-000061",
       "0001651981-26-000062",
@@ -91098,6 +91143,7 @@
       "0001735761-26-000002",
       "0001735839-26-000004",
       "0001735839-26-000006",
+      "0001735945-26-000007",
       "0001736209-26-000009",
       "0001736431-26-000008",
       "0001736594-26-000021",
@@ -91913,6 +91959,7 @@
       "0001807571-26-000007",
       "0001807641-26-000007",
       "0001807988-26-000008",
+      "0001807988-26-000010",
       "0001808096-26-000006",
       "0001808096-26-000010",
       "0001808471-26-000013",
@@ -92026,6 +92073,7 @@
       "0001818383-26-000293",
       "0001818383-26-000294",
       "0001818599-26-000001",
+      "0001818776-26-000007",
       "0001819438-26-000075",
       "0001819718-26-000011",
       "0001819718-26-000015",
@@ -97259,6 +97307,7 @@
       "0001915414-26-000020",
       "0001915471-26-000004",
       "0001915814-26-000008",
+      "0001915814-26-000014",
       "0001916048-26-000009",
       "0001916048-26-000014",
       "0001916473-26-000034",
@@ -102898,6 +102947,7 @@
       "0001918704-26-039549",
       "0001918704-26-039550",
       "0001918704-26-039551",
+      "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -104213,6 +104263,9 @@
       "0001999371-26-027839",
       "0001999371-26-027852",
       "0001999371-26-027854",
+      "0001999371-26-027877",
+      "0001999371-26-027878",
+      "0001999371-26-027879",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
@@ -104670,6 +104723,9 @@
       "0002048467-26-000009",
       "0002048497-26-000016",
       "0002048497-26-000032",
+      "0002048497-26-000037",
+      "0002048497-26-000038",
+      "0002048497-26-000039",
       "0002048500-26-000018",
       "0002048588-26-000022",
       "0002048593-26-000013",
@@ -104795,6 +104851,7 @@
       "0002062182-26-000006",
       "0002062182-26-000008",
       "0002062367-26-000015",
+      "0002062403-26-000009",
       "0002062781-26-000018",
       "0002062781-26-000024",
       "0002063228-26-000013",
@@ -105251,6 +105308,7 @@
       "0002107369-26-000012",
       "0002107370-26-000012",
       "0002107497-26-000002",
+      "0002107603-26-000012",
       "0002108066-26-000008",
       "0002108207-26-000002",
       "0002108300-26-000002",
@@ -105641,6 +105699,7 @@
       "0002167276-26-000004",
       "0002167660-26-000003",
       "0002168130-26-000006",
+      "0002169281-26-000004",
       "0002170321-26-000004"
     ]
   }
