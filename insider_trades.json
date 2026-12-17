@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:03:46.982943+00:00",
+  "generatedAt": "2026-12-17T14:03:55.030819+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -401,6 +401,46 @@
       "type": "Sale",
       "shares": 620.0,
       "pricePerShare": 22.41,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "STK",
+      "issuerName": "Columbia Seligman Premium Technology Growth Fund, Inc.",
+      "insiderName": "Clarke Michael G",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 100.0,
+      "pricePerShare": 48.115,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "TY",
+      "issuerName": "TRI-CONTINENTAL Corp",
+      "insiderName": "Clarke Michael G",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 100.0,
+      "pricePerShare": 28.73,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "GLBE",
+      "issuerName": "Global-E Online Ltd.",
+      "insiderName": "Tamari Shahar",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 5889.0,
+      "pricePerShare": 36.6214,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "GLBE",
+      "issuerName": "Global-E Online Ltd.",
+      "insiderName": "Tamari Shahar",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 19110.0,
+      "pricePerShare": 37.4844,
       "transactionDate": "2026-12-16"
     },
     {
@@ -1851,6 +1891,36 @@
       "type": "Sale",
       "shares": 6000.0,
       "pricePerShare": 9.0,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "CIEN",
+      "issuerName": "CIENA CORP",
+      "insiderName": "Rothenstein David M",
+      "title": "EVP & Chief Strategy Officer",
+      "type": "Sale",
+      "shares": 2500.0,
+      "pricePerShare": 253.58,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "ACNB",
+      "issuerName": "ACNB CORP",
+      "insiderName": "ELSNER FRANK III",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 4.2575,
+      "pricePerShare": 58.72,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "MAIA",
+      "issuerName": "MAIA Biotechnology, Inc.",
+      "insiderName": "Guerrero Ramiro",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 93342.0,
+      "pricePerShare": 1.08,
       "transactionDate": "2026-12-15"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 2496.0,
       "pricePerShare": 89.0916,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 5493.0,
-      "pricePerShare": 89.9847,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 4416.0,
-      "pricePerShare": 89.9847,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 6793.0,
-      "pricePerShare": 90.8989,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 5461.0,
-      "pricePerShare": 90.8989,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3132.0,
-      "pricePerShare": 91.7572,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2517.0,
-      "pricePerShare": 91.7572,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 30965.0,
-      "pricePerShare": 93.0704,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -32250,6 +32250,131 @@
         }
       ]
     },
+    "STK": {
+      "issuerName": "Columbia Seligman Premium Technology Growth Fund, Inc.",
+      "trades": [
+        {
+          "ticker": "STK",
+          "issuerName": "Columbia Seligman Premium Technology Growth Fund, Inc.",
+          "insiderName": "Clarke Michael G",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 48.115,
+          "transactionDate": "2026-12-16"
+        }
+      ]
+    },
+    "TY": {
+      "issuerName": "TRI-CONTINENTAL Corp",
+      "trades": [
+        {
+          "ticker": "TY",
+          "issuerName": "TRI-CONTINENTAL Corp",
+          "insiderName": "Clarke Michael G",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 28.73,
+          "transactionDate": "2026-12-16"
+        }
+      ]
+    },
+    "GLBE": {
+      "issuerName": "Global-E Online Ltd.",
+      "trades": [
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Tamari Shahar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 5889.0,
+          "pricePerShare": 36.6214,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Tamari Shahar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 19110.0,
+          "pricePerShare": 37.4844,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Schlachet Amir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 9631.0,
+          "pricePerShare": 36.0884,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Schlachet Amir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 15368.0,
+          "pricePerShare": 36.5751,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Debbi Nir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6766.0,
+          "pricePerShare": 36.0343,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Debbi Nir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1566.0,
+          "pricePerShare": 36.8916,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Tamari Shahar",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 24999.0,
+          "pricePerShare": 37.1502,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Schlachet Amir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 24999.0,
+          "pricePerShare": 37.8055,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "GLBE",
+          "issuerName": "Global-E Online Ltd.",
+          "insiderName": "Debbi Nir",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8332.0,
+          "pricePerShare": 37.8576,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
     "VNRX": {
       "issuerName": "VOLITIONRX LTD",
       "trades": [
@@ -33922,81 +34047,6 @@
           "shares": 50000.0,
           "pricePerShare": 10.2175,
           "transactionDate": "2026-12-15"
-        }
-      ]
-    },
-    "GLBE": {
-      "issuerName": "Global-E Online Ltd.",
-      "trades": [
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Schlachet Amir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 9631.0,
-          "pricePerShare": 36.0884,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Schlachet Amir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 15368.0,
-          "pricePerShare": 36.5751,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6766.0,
-          "pricePerShare": 36.0343,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1566.0,
-          "pricePerShare": 36.8916,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Tamari Shahar",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 24999.0,
-          "pricePerShare": 37.1502,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Schlachet Amir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 24999.0,
-          "pricePerShare": 37.8055,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "GLBE",
-          "issuerName": "Global-E Online Ltd.",
-          "insiderName": "Debbi Nir",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8332.0,
-          "pricePerShare": 37.8576,
-          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -36102,6 +36152,61 @@
           "shares": 5600.0,
           "pricePerShare": 9.5387,
           "transactionDate": "2026-12-07"
+        }
+      ]
+    },
+    "CIEN": {
+      "issuerName": "CIENA CORP",
+      "trades": [
+        {
+          "ticker": "CIEN",
+          "issuerName": "CIENA CORP",
+          "insiderName": "Rothenstein David M",
+          "title": "EVP & Chief Strategy Officer",
+          "type": "Sale",
+          "shares": 2500.0,
+          "pricePerShare": 253.58,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "CIEN",
+          "issuerName": "CIENA CORP",
+          "insiderName": "SMITH GARY B",
+          "title": "Director, President & CEO",
+          "type": "Sale",
+          "shares": 2952.0,
+          "pricePerShare": 291.306,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "ACNB": {
+      "issuerName": "ACNB CORP",
+      "trades": [
+        {
+          "ticker": "ACNB",
+          "issuerName": "ACNB CORP",
+          "insiderName": "ELSNER FRANK III",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 4.2575,
+          "pricePerShare": 58.72,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
+    "MAIA": {
+      "issuerName": "MAIA Biotechnology, Inc.",
+      "trades": [
+        {
+          "ticker": "MAIA",
+          "issuerName": "MAIA Biotechnology, Inc.",
+          "insiderName": "Guerrero Ramiro",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 93342.0,
+          "pricePerShare": 1.08,
+          "transactionDate": "2026-12-15"
         }
       ]
     },
@@ -40571,76 +40676,6 @@
           "type": "Sale",
           "shares": 2496.0,
           "pricePerShare": 89.0916,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 5493.0,
-          "pricePerShare": 89.9847,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 4416.0,
-          "pricePerShare": 89.9847,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6793.0,
-          "pricePerShare": 90.8989,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 5461.0,
-          "pricePerShare": 90.8989,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3132.0,
-          "pricePerShare": 91.7572,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2517.0,
-          "pricePerShare": 91.7572,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 30965.0,
-          "pricePerShare": 93.0704,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -62095,21 +62130,6 @@
         }
       ]
     },
-    "CIEN": {
-      "issuerName": "CIENA CORP",
-      "trades": [
-        {
-          "ticker": "CIEN",
-          "issuerName": "CIENA CORP",
-          "insiderName": "SMITH GARY B",
-          "title": "Director, President & CEO",
-          "type": "Sale",
-          "shares": 2952.0,
-          "pricePerShare": 291.306,
-          "transactionDate": "2026-12-01"
-        }
-      ]
-    },
     "BELFB": {
       "issuerName": "BEL FUSE INC /NJ",
       "trades": [
@@ -66748,6 +66768,7 @@
       "0000933691-26-000560",
       "0000933691-26-000564",
       "0000933691-26-000568",
+      "0000933691-26-000570",
       "0000935596-26-000016",
       "0000935596-26-000017",
       "0000935596-26-000018",
@@ -68770,6 +68791,7 @@
       "0000950103-26-019368",
       "0000950103-26-019375",
       "0000950103-26-019376",
+      "0000950103-26-019384",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -71339,6 +71361,8 @@
       "0001104659-26-137968",
       "0001104659-26-137970",
       "0001104659-26-138010",
+      "0001104659-26-138106",
+      "0001104659-26-138113",
       "0001106578-26-000106",
       "0001106578-26-000107",
       "0001106578-26-000108",
@@ -72808,6 +72832,8 @@
       "0001140361-26-048383",
       "0001140361-26-048386",
       "0001140361-26-048421",
+      "0001140361-26-048428",
+      "0001140361-26-048431",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79415,6 +79441,7 @@
       "0001193125-26-500271",
       "0001193125-26-500273",
       "0001193125-26-500352",
+      "0001193125-26-500394",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -82012,6 +82039,7 @@
       "0001213900-26-130234",
       "0001213900-26-130243",
       "0001213900-26-130244",
+      "0001213900-26-130286",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -85005,6 +85033,7 @@
       "0001441890-26-000005",
       "0001442360-26-000002",
       "0001443483-26-000004",
+      "0001444157-26-000034",
       "0001444158-26-000018",
       "0001444158-26-000022",
       "0001444540-26-000002",
@@ -86603,6 +86632,7 @@
       "0001493152-26-057090",
       "0001493152-26-057100",
       "0001493152-26-057131",
+      "0001493152-26-057133",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -89692,6 +89722,18 @@
       "0001628280-26-079938",
       "0001628280-26-079943",
       "0001628280-26-079946",
+      "0001628280-26-079950",
+      "0001628280-26-079967",
+      "0001628280-26-079968",
+      "0001628280-26-079969",
+      "0001628280-26-079970",
+      "0001628280-26-079971",
+      "0001628280-26-079972",
+      "0001628280-26-079973",
+      "0001628280-26-079974",
+      "0001628280-26-079975",
+      "0001628280-26-079976",
+      "0001628280-26-079977",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -90582,6 +90624,7 @@
       "0001707990-26-000012",
       "0001708000-26-000012",
       "0001708035-26-000099",
+      "0001708055-26-000101",
       "0001708062-26-000010",
       "0001708519-26-000006",
       "0001708636-26-000004",
@@ -96697,6 +96740,7 @@
       "0001878313-26-000079",
       "0001878313-26-000084",
       "0001878313-26-000087",
+      "0001878313-26-000109",
       "0001878366-26-000026",
       "0001878376-26-000003",
       "0001878830-26-000002",
@@ -102491,6 +102535,8 @@
       "0001918704-26-039437",
       "0001918704-26-039452",
       "0001918704-26-039453",
+      "0001918704-26-039464",
+      "0001918704-26-039465",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -103789,6 +103835,8 @@
       "0001999371-26-027746",
       "0001999371-26-027761",
       "0001999371-26-027784",
+      "0001999371-26-027809",
+      "0001999371-26-027811",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
