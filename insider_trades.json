@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:05:38.244273+00:00",
+  "generatedAt": "2026-12-17T16:04:24.713211+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -451,6 +451,36 @@
       "type": "Purchase",
       "shares": 10000.0,
       "pricePerShare": 51.96,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "CMCL",
+      "issuerName": "Caledonia Mining Corp Plc",
+      "insiderName": "Gapare Victor",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 14494.0,
+      "pricePerShare": 17.2484,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "KEQU",
+      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "insiderName": "Phillips Elizabeth D",
+      "title": "SVP, People & Culture",
+      "type": "Sale",
+      "shares": 1001.0,
+      "pricePerShare": 36.0,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "KEQU",
+      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "insiderName": "Phillips Elizabeth D",
+      "title": "SVP, People & Culture",
+      "type": "Sale",
+      "shares": 2899.0,
+      "pricePerShare": 35.0,
       "transactionDate": "2026-12-16"
     },
     {
@@ -1931,6 +1961,26 @@
       "type": "Purchase",
       "shares": 93342.0,
       "pricePerShare": 1.08,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "NTB",
+      "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+      "insiderName": "Lynch Mark T",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1182.0,
+      "pricePerShare": 50.375,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "CMCL",
+      "issuerName": "Caledonia Mining Corp Plc",
+      "insiderName": "Chester Adam David Mark",
+      "title": "General Counsel",
+      "type": "Purchase",
+      "shares": 1719.0,
+      "pricePerShare": 18.2,
       "transactionDate": "2026-12-15"
     },
     {
@@ -29952,56 +30002,6 @@
       "shares": 96173.0,
       "pricePerShare": 5.298,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "FUBO",
-      "issuerName": "FuboTV Inc.",
-      "insiderName": "Janedis John",
-      "title": "Chief Financial Officer",
-      "type": "Sale",
-      "shares": 39884.0,
-      "pricePerShare": 5.298,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "ELUT",
-      "issuerName": "ELUTIA INC.",
-      "insiderName": "Colpman David",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 3098.0,
-      "pricePerShare": 0.85,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBLL",
-      "issuerName": "Ceribell, Inc.",
-      "insiderName": "Woo Raymond",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3827.0,
-      "pricePerShare": 30.0,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBLL",
-      "issuerName": "Ceribell, Inc.",
-      "insiderName": "Blumberg Scott",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1235.0,
-      "pricePerShare": 30.0,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CBRS",
-      "issuerName": "Cerebras Systems Inc.",
-      "insiderName": "Susan Lior",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3104.0,
-      "pricePerShare": 89.0916,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -32407,6 +32407,66 @@
           "shares": 5000.0,
           "pricePerShare": 55.5999,
           "transactionDate": "2026-12-08"
+        }
+      ]
+    },
+    "CMCL": {
+      "issuerName": "Caledonia Mining Corp Plc",
+      "trades": [
+        {
+          "ticker": "CMCL",
+          "issuerName": "Caledonia Mining Corp Plc",
+          "insiderName": "Gapare Victor",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 14494.0,
+          "pricePerShare": 17.2484,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "CMCL",
+          "issuerName": "Caledonia Mining Corp Plc",
+          "insiderName": "Chester Adam David Mark",
+          "title": "General Counsel",
+          "type": "Purchase",
+          "shares": 1719.0,
+          "pricePerShare": 18.2,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "CMCL",
+          "issuerName": "Caledonia Mining Corp Plc",
+          "insiderName": "Ndlovu July",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5500.0,
+          "pricePerShare": 18.91,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "KEQU": {
+      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "trades": [
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "Phillips Elizabeth D",
+          "title": "SVP, People & Culture",
+          "type": "Sale",
+          "shares": 1001.0,
+          "pricePerShare": 36.0,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "Phillips Elizabeth D",
+          "title": "SVP, People & Culture",
+          "type": "Sale",
+          "shares": 2899.0,
+          "pricePerShare": 35.0,
+          "transactionDate": "2026-12-16"
         }
       ]
     },
@@ -36245,6 +36305,61 @@
         }
       ]
     },
+    "NTB": {
+      "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+      "trades": [
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1182.0,
+          "pricePerShare": 50.375,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 51.0,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 3000.0,
+          "pricePerShare": 52.1,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 52.5,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 53.7,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
     "SCWO": {
       "issuerName": "374Water Inc.",
       "trades": [
@@ -37337,51 +37452,6 @@
           "shares": 2315.0,
           "pricePerShare": 32.12,
           "transactionDate": "2026-12-11"
-        }
-      ]
-    },
-    "NTB": {
-      "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-      "trades": [
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 51.0,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3000.0,
-          "pricePerShare": 52.1,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 52.5,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 53.7,
-          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -40692,16 +40762,6 @@
           "shares": 1738.0,
           "pricePerShare": 107.9418,
           "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "CBRS",
-          "issuerName": "Cerebras Systems Inc.",
-          "insiderName": "Susan Lior",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3104.0,
-          "pricePerShare": 89.0916,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -46701,21 +46761,6 @@
           "type": "Sale",
           "shares": 4695.0,
           "pricePerShare": 100.3282,
-          "transactionDate": "2026-12-10"
-        }
-      ]
-    },
-    "CMCL": {
-      "issuerName": "Caledonia Mining Corp Plc",
-      "trades": [
-        {
-          "ticker": "CMCL",
-          "issuerName": "Caledonia Mining Corp Plc",
-          "insiderName": "Ndlovu July",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5500.0,
-          "pricePerShare": 18.91,
           "transactionDate": "2026-12-10"
         }
       ]
@@ -60172,26 +60217,6 @@
           "shares": 21151.0,
           "pricePerShare": 29.45,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Woo Raymond",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3827.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CBLL",
-          "issuerName": "Ceribell, Inc.",
-          "insiderName": "Blumberg Scott",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1235.0,
-          "pricePerShare": 30.0,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63921,31 +63946,6 @@
           "type": "Sale",
           "shares": 96173.0,
           "pricePerShare": 5.298,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "FUBO",
-          "issuerName": "FuboTV Inc.",
-          "insiderName": "Janedis John",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 39884.0,
-          "pricePerShare": 5.298,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "ELUT": {
-      "issuerName": "ELUTIA INC.",
-      "trades": [
-        {
-          "ticker": "ELUT",
-          "issuerName": "ELUTIA INC.",
-          "insiderName": "Colpman David",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3098.0,
-          "pricePerShare": 0.85,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -68795,6 +68795,7 @@
       "0000950103-26-019376",
       "0000950103-26-019384",
       "0000950103-26-019387",
+      "0000950103-26-019388",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72847,6 +72848,9 @@
       "0001140361-26-048421",
       "0001140361-26-048428",
       "0001140361-26-048431",
+      "0001140361-26-048448",
+      "0001140361-26-048456",
+      "0001140361-26-048466",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79461,6 +79465,9 @@
       "0001193125-26-500488",
       "0001193125-26-500490",
       "0001193125-26-500492",
+      "0001193125-26-500502",
+      "0001193125-26-500534",
+      "0001193125-26-500557",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -82605,6 +82612,7 @@
       "0001214659-26-015553",
       "0001214659-26-015554",
       "0001214659-26-015560",
+      "0001214659-26-015561",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -83305,6 +83313,7 @@
       "0001261333-26-000101",
       "0001261333-26-000104",
       "0001261778-26-000007",
+      "0001261838-26-000007",
       "0001262290-26-000015",
       "0001262305-26-000007",
       "0001262742-26-000014",
@@ -83437,6 +83446,7 @@
       "0001287032-26-000338",
       "0001287032-26-000346",
       "0001287032-26-000347",
+      "0001287032-26-000360",
       "0001287040-26-000012",
       "0001287040-26-000016",
       "0001287510-26-000007",
@@ -84213,6 +84223,7 @@
       "0001398344-26-021880",
       "0001398344-26-021892",
       "0001398344-26-021894",
+      "0001398344-26-021896",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -85642,6 +85653,7 @@
       "0001466848-26-000007",
       "0001466869-26-000002",
       "0001467266-26-000008",
+      "0001467437-26-000007",
       "0001468308-26-000028",
       "0001468308-26-000030",
       "0001468327-26-000055",
@@ -86662,6 +86674,9 @@
       "0001493152-26-057131",
       "0001493152-26-057133",
       "0001493152-26-057159",
+      "0001493152-26-057161",
+      "0001493152-26-057164",
+      "0001493152-26-057167",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -89982,6 +89997,7 @@
       "0001653242-26-000186",
       "0001653242-26-000188",
       "0001653242-26-000189",
+      "0001653242-26-000190",
       "0001653340-26-000009",
       "0001653477-26-000041",
       "0001653482-26-000159",
@@ -91137,6 +91153,7 @@
       "0001767838-26-000003",
       "0001767838-26-000005",
       "0001768217-26-000011",
+      "0001768291-26-000010",
       "0001768476-26-000009",
       "0001768773-26-000010",
       "0001768860-26-000010",
@@ -92252,6 +92269,8 @@
       "0001829126-26-013458",
       "0001829126-26-013494",
       "0001829126-26-013495",
+      "0001829126-26-013537",
+      "0001829126-26-013539",
       "0001829962-26-000006",
       "0001830043-26-000094",
       "0001830165-26-000026",
@@ -96421,6 +96440,17 @@
       "0001839882-26-060573",
       "0001839882-26-060584",
       "0001839882-26-060587",
+      "0001839882-26-060590",
+      "0001839882-26-060591",
+      "0001839882-26-060592",
+      "0001839882-26-060593",
+      "0001839882-26-060597",
+      "0001839882-26-060603",
+      "0001839882-26-060604",
+      "0001839882-26-060605",
+      "0001839882-26-060606",
+      "0001839882-26-060607",
+      "0001839882-26-060608",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -102589,6 +102619,18 @@
       "0001918704-26-039485",
       "0001918704-26-039488",
       "0001918704-26-039489",
+      "0001918704-26-039490",
+      "0001918704-26-039491",
+      "0001918704-26-039492",
+      "0001918704-26-039493",
+      "0001918704-26-039494",
+      "0001918704-26-039495",
+      "0001918704-26-039496",
+      "0001918704-26-039497",
+      "0001918704-26-039498",
+      "0001918704-26-039499",
+      "0001918704-26-039500",
+      "0001918704-26-039503",
       "0001919348-26-000002",
       "0001920053-26-000026",
       "0001920053-26-000028",
@@ -102887,6 +102929,7 @@
       "0001969292-26-000007",
       "0001969292-26-000009",
       "0001969292-26-000010",
+      "0001969331-26-000009",
       "0001969701-26-000006",
       "0001970041-26-000002",
       "0001970613-26-000004",
@@ -103891,6 +103934,10 @@
       "0001999371-26-027809",
       "0001999371-26-027811",
       "0001999371-26-027823",
+      "0001999371-26-027827",
+      "0001999371-26-027831",
+      "0001999371-26-027833",
+      "0001999371-26-027835",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
@@ -104970,6 +105017,7 @@
       "0002111929-26-000016",
       "0002112397-26-000010",
       "0002112397-26-000014",
+      "0002112450-26-000003",
       "0002112700-26-000006",
       "0002112713-26-000008",
       "0002113424-26-000021",
@@ -105045,6 +105093,7 @@
       "0002118024-26-000002",
       "0002118769-26-000002",
       "0002118769-26-000003",
+      "0002118983-26-000003",
       "0002119220-26-000004",
       "0002119238-26-000005",
       "0002119238-26-000008",
