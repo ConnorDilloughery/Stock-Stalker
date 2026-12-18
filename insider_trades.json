@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:03:50.299494+00:00",
+  "generatedAt": "2026-12-18T03:03:24.835900+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -781,6 +781,26 @@
       "type": "Sale",
       "shares": 37461.0,
       "pricePerShare": 68.7867,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "CYPH",
+      "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+      "insiderName": "Oei Khing Djien",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 89500.0,
+      "pricePerShare": 8.83,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "CYPH",
+      "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+      "insiderName": "Oei Khing Djien",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 500.0,
+      "pricePerShare": 8.8,
       "transactionDate": "2026-12-16"
     },
     {
@@ -2521,6 +2541,46 @@
       "type": "Sale",
       "shares": 50000.0,
       "pricePerShare": 2.7531,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "LMB",
+      "issuerName": "Limbach Holdings, Inc.",
+      "insiderName": "Sharp Jay",
+      "title": "Executive Vice President",
+      "type": "Sale",
+      "shares": 4503.0,
+      "pricePerShare": 53.4079,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "LMB",
+      "issuerName": "Limbach Holdings, Inc.",
+      "insiderName": "Sharp Jay",
+      "title": "Executive Vice President",
+      "type": "Sale",
+      "shares": 493.0,
+      "pricePerShare": 54.1968,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "LMB",
+      "issuerName": "Limbach Holdings, Inc.",
+      "insiderName": "Sharp Jay",
+      "title": "Executive Vice President",
+      "type": "Sale",
+      "shares": 4.0,
+      "pricePerShare": 55.05,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "CYPH",
+      "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+      "insiderName": "Oei Khing Djien",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 17000.0,
+      "pricePerShare": 9.13,
       "transactionDate": "2026-12-15"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 1199.0,
       "pricePerShare": 215.91,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 650.0,
-      "pricePerShare": 216.55,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "WDC",
-      "issuerName": "WESTERN DIGITAL CORP",
-      "insiderName": "Tregillis Cynthia L",
-      "title": "Chief Legal Officer & Corp Sec",
-      "type": "Sale",
-      "shares": 728.0,
-      "pricePerShare": 286.38,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "GRX",
-      "issuerName": "Gabelli Healthcare & WellnessRx Trust",
-      "insiderName": "Saba Capital Management, L.P.",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 100.0,
-      "pricePerShare": 10.34,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "DIS",
-      "issuerName": "Walt Disney Co",
-      "insiderName": "WOODFORD BRENT",
-      "title": "EVP, Control, Fin Plan & Tax",
-      "type": "Sale",
-      "shares": 2400.0,
-      "pricePerShare": 126.95,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "DIS",
-      "issuerName": "Walt Disney Co",
-      "insiderName": "Coleman Sonia L",
-      "title": "Sr. EVP & Chief People Officer",
-      "type": "Sale",
-      "shares": 3759.0,
-      "pricePerShare": 125.88,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "API",
-      "issuerName": "Agora, Inc.",
-      "insiderName": "Zhao Bin",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 36732.0,
-      "pricePerShare": 3.4384,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -32847,6 +32847,41 @@
           "shares": 3534.0,
           "pricePerShare": 5.36,
           "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "CYPH": {
+      "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+      "trades": [
+        {
+          "ticker": "CYPH",
+          "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+          "insiderName": "Oei Khing Djien",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 89500.0,
+          "pricePerShare": 8.83,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "CYPH",
+          "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+          "insiderName": "Oei Khing Djien",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 500.0,
+          "pricePerShare": 8.8,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "CYPH",
+          "issuerName": "CYPHERPUNK TECHNOLOGIES INC.",
+          "insiderName": "Oei Khing Djien",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 17000.0,
+          "pricePerShare": 9.13,
+          "transactionDate": "2026-12-15"
         }
       ]
     },
@@ -36192,16 +36227,6 @@
           "shares": 39141.0,
           "pricePerShare": 3.4035,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "API",
-          "issuerName": "Agora, Inc.",
-          "insiderName": "Zhao Bin",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 36732.0,
-          "pricePerShare": 3.4384,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -37277,6 +37302,41 @@
           "shares": 36000.0,
           "pricePerShare": 2.785,
           "transactionDate": "2026-12-04"
+        }
+      ]
+    },
+    "LMB": {
+      "issuerName": "Limbach Holdings, Inc.",
+      "trades": [
+        {
+          "ticker": "LMB",
+          "issuerName": "Limbach Holdings, Inc.",
+          "insiderName": "Sharp Jay",
+          "title": "Executive Vice President",
+          "type": "Sale",
+          "shares": 4503.0,
+          "pricePerShare": 53.4079,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "LMB",
+          "issuerName": "Limbach Holdings, Inc.",
+          "insiderName": "Sharp Jay",
+          "title": "Executive Vice President",
+          "type": "Sale",
+          "shares": 493.0,
+          "pricePerShare": 54.1968,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "LMB",
+          "issuerName": "Limbach Holdings, Inc.",
+          "insiderName": "Sharp Jay",
+          "title": "Executive Vice President",
+          "type": "Sale",
+          "shares": 4.0,
+          "pricePerShare": 55.05,
+          "transactionDate": "2026-12-15"
         }
       ]
     },
@@ -40431,16 +40491,6 @@
           "type": "Sale",
           "shares": 1199.0,
           "pricePerShare": 215.91,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 650.0,
-          "pricePerShare": 216.55,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -55212,26 +55262,6 @@
           "shares": 2400.0,
           "pricePerShare": 132.3,
           "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "DIS",
-          "issuerName": "Walt Disney Co",
-          "insiderName": "WOODFORD BRENT",
-          "title": "EVP, Control, Fin Plan & Tax",
-          "type": "Sale",
-          "shares": 2400.0,
-          "pricePerShare": 126.95,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "DIS",
-          "issuerName": "Walt Disney Co",
-          "insiderName": "Coleman Sonia L",
-          "title": "Sr. EVP & Chief People Officer",
-          "type": "Sale",
-          "shares": 3759.0,
-          "pricePerShare": 125.88,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -57077,16 +57107,6 @@
           "shares": 1267.0,
           "pricePerShare": 10.29,
           "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "GRX",
-          "issuerName": "Gabelli Healthcare & WellnessRx Trust",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 100.0,
-          "pricePerShare": 10.34,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -57132,16 +57152,6 @@
           "shares": 432.0,
           "pricePerShare": 312.84,
           "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "WDC",
-          "issuerName": "WESTERN DIGITAL CORP",
-          "insiderName": "Tregillis Cynthia L",
-          "title": "Chief Legal Officer & Corp Sec",
-          "type": "Sale",
-          "shares": 728.0,
-          "pricePerShare": 286.38,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -71489,6 +71499,42 @@
       "0001104659-26-138638",
       "0001104659-26-138639",
       "0001104659-26-138660",
+      "0001104659-26-138684",
+      "0001104659-26-138685",
+      "0001104659-26-138686",
+      "0001104659-26-138687",
+      "0001104659-26-138688",
+      "0001104659-26-138689",
+      "0001104659-26-138691",
+      "0001104659-26-138692",
+      "0001104659-26-138694",
+      "0001104659-26-138698",
+      "0001104659-26-138699",
+      "0001104659-26-138700",
+      "0001104659-26-138710",
+      "0001104659-26-138711",
+      "0001104659-26-138712",
+      "0001104659-26-138713",
+      "0001104659-26-138714",
+      "0001104659-26-138715",
+      "0001104659-26-138716",
+      "0001104659-26-138717",
+      "0001104659-26-138718",
+      "0001104659-26-138719",
+      "0001104659-26-138720",
+      "0001104659-26-138721",
+      "0001104659-26-138723",
+      "0001104659-26-138724",
+      "0001104659-26-138725",
+      "0001104659-26-138726",
+      "0001104659-26-138727",
+      "0001104659-26-138728",
+      "0001104659-26-138729",
+      "0001104659-26-138730",
+      "0001104659-26-138750",
+      "0001104659-26-138751",
+      "0001104659-26-138752",
+      "0001104659-26-138753",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -79694,6 +79740,12 @@
       "0001193125-26-501817",
       "0001193125-26-501818",
       "0001193125-26-501819",
+      "0001193125-26-501828",
+      "0001193125-26-501842",
+      "0001193125-26-501844",
+      "0001193125-26-501845",
+      "0001193125-26-501849",
+      "0001193125-26-501851",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -88387,6 +88439,7 @@
       "0001599216-26-000003",
       "0001599394-26-000011",
       "0001599398-26-000002",
+      "0001599398-26-000004",
       "0001599725-26-000010",
       "0001599770-26-000006",
       "0001599770-26-000007",
@@ -88447,6 +88500,7 @@
       "0001607889-26-000044",
       "0001607969-26-000002",
       "0001607969-26-000004",
+      "0001607969-26-000006",
       "0001608311-26-000005",
       "0001608347-26-000013",
       "0001608347-26-000018",
@@ -90152,6 +90206,7 @@
       "0001628280-26-080209",
       "0001628280-26-080213",
       "0001628280-26-080215",
+      "0001628280-26-080219",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -90955,6 +91010,7 @@
       "0001694645-26-000006",
       "0001695028-26-000008",
       "0001695264-26-000002",
+      "0001695264-26-000004",
       "0001695396-26-000003",
       "0001695434-26-000010",
       "0001695434-26-000011",
@@ -96954,6 +97010,7 @@
       "0001846478-26-000015",
       "0001846718-26-000015",
       "0001846805-26-000002",
+      "0001846805-26-000004",
       "0001846877-26-000012",
       "0001846905-26-000006",
       "0001846911-26-000013",
@@ -104560,6 +104617,7 @@
       "0002011407-26-000015",
       "0002011525-26-000002",
       "0002011723-26-000003",
+      "0002011723-26-000005",
       "0002011929-26-000010",
       "0002012024-26-000008",
       "0002012024-26-000009",
@@ -105583,6 +105641,7 @@
       "0002115436-26-000052",
       "0002115436-26-000054",
       "0002115578-26-000003",
+      "0002115578-26-000005",
       "0002116135-26-000002",
       "0002116135-26-000004",
       "0002116333-26-000001",
@@ -105646,6 +105705,7 @@
       "0002121472-26-000003",
       "0002121472-26-000004",
       "0002121644-26-000003",
+      "0002121644-26-000005",
       "0002122040-26-000003",
       "0002122338-26-000005",
       "0002122338-26-000006",
