@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:03:12.290269+00:00",
+  "generatedAt": "2026-12-18T15:04:37.581029+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -51,6 +51,16 @@
       "type": "Sale",
       "shares": 131724.0,
       "pricePerShare": 147.33,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "AUGO",
+      "issuerName": "Aura Minerals Inc.",
+      "insiderName": "Sousa Mauad Bruno",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 14000.0,
+      "pricePerShare": 67.5817,
       "transactionDate": "2026-12-17"
     },
     {
@@ -29992,16 +30002,6 @@
       "shares": 2003.0,
       "pricePerShare": 211.58,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1550.0,
-      "pricePerShare": 212.61,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30192,6 +30192,81 @@
           "shares": 3040.0,
           "pricePerShare": 155.1708,
           "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "AUGO": {
+      "issuerName": "Aura Minerals Inc.",
+      "trades": [
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 14000.0,
+          "pricePerShare": 67.5817,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 50000.0,
+          "pricePerShare": 70.57,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 60000.0,
+          "pricePerShare": 71.3509,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 67798.0,
+          "pricePerShare": 72.8,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Fenn Richmond Lee",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1000.0,
+          "pricePerShare": 67.53,
+          "transactionDate": "2026-11-30"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 800.0,
+          "pricePerShare": 67.9888,
+          "transactionDate": "2026-11-27"
+        },
+        {
+          "ticker": "AUGO",
+          "issuerName": "Aura Minerals Inc.",
+          "insiderName": "Sousa Mauad Bruno",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 29200.0,
+          "pricePerShare": 67.4106,
+          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -40496,16 +40571,6 @@
           "type": "Sale",
           "shares": 2003.0,
           "pricePerShare": 211.58,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1550.0,
-          "pricePerShare": 212.61,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -54835,71 +54900,6 @@
         }
       ]
     },
-    "AUGO": {
-      "issuerName": "Aura Minerals Inc.",
-      "trades": [
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 50000.0,
-          "pricePerShare": 70.57,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 60000.0,
-          "pricePerShare": 71.3509,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 67798.0,
-          "pricePerShare": 72.8,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Fenn Richmond Lee",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 67.53,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 800.0,
-          "pricePerShare": 67.9888,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "AUGO",
-          "issuerName": "Aura Minerals Inc.",
-          "insiderName": "Sousa Mauad Bruno",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 29200.0,
-          "pricePerShare": 67.4106,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
     "AME": {
       "issuerName": "AMETEK INC/",
       "trades": [
@@ -65024,6 +65024,12 @@
       "0000352736-26-000043",
       "0000352736-26-000044",
       "0000354046-26-000089",
+      "0000354046-26-000096",
+      "0000354046-26-000097",
+      "0000354046-26-000098",
+      "0000354046-26-000099",
+      "0000354046-26-000100",
+      "0000354046-26-000101",
       "0000354190-26-000187",
       "0000354190-26-000195",
       "0000354190-26-000199",
@@ -66410,6 +66416,7 @@
       "0000912093-26-000122",
       "0000912093-26-000124",
       "0000912093-26-000126",
+      "0000912093-26-000128",
       "0000912282-26-000993",
       "0000912282-26-000995",
       "0000912282-26-000998",
@@ -66629,6 +66636,8 @@
       "0000919574-26-008368",
       "0000919574-26-008383",
       "0000919574-26-008421",
+      "0000919574-26-008499",
+      "0000919574-26-008500",
       "0000920148-26-000172",
       "0000920148-26-000176",
       "0000920148-26-000177",
@@ -71576,6 +71585,8 @@
       "0001104659-26-138867",
       "0001104659-26-138893",
       "0001104659-26-138898",
+      "0001104659-26-138921",
+      "0001104659-26-138937",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -73085,6 +73096,8 @@
       "0001140361-26-048671",
       "0001140361-26-048690",
       "0001140361-26-048692",
+      "0001140361-26-048730",
+      "0001140361-26-048731",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -79822,6 +79835,13 @@
       "0001193125-26-502178",
       "0001193125-26-502180",
       "0001193125-26-502183",
+      "0001193125-26-502200",
+      "0001193125-26-502203",
+      "0001193125-26-502204",
+      "0001193125-26-502205",
+      "0001193125-26-502206",
+      "0001193125-26-502207",
+      "0001193125-26-502208",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -82451,6 +82471,8 @@
       "0001213900-26-130682",
       "0001213900-26-130687",
       "0001213900-26-130694",
+      "0001213900-26-130705",
+      "0001213900-26-130715",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -82999,6 +83021,7 @@
       "0001214659-26-015565",
       "0001214659-26-015573",
       "0001214659-26-015588",
+      "0001214659-26-015604",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -83485,6 +83508,7 @@
       "0001225208-26-009770",
       "0001225208-26-009771",
       "0001225208-26-009774",
+      "0001225208-26-009775",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -90304,6 +90328,8 @@
       "0001628280-26-080233",
       "0001628280-26-080236",
       "0001628280-26-080239",
+      "0001628280-26-080254",
+      "0001628280-26-080257",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -92844,6 +92870,7 @@
       "0001829126-26-013556",
       "0001829126-26-013557",
       "0001829126-26-013558",
+      "0001829126-26-013594",
       "0001829962-26-000006",
       "0001830043-26-000094",
       "0001830165-26-000026",
@@ -97052,6 +97079,8 @@
       "0001839882-26-060677",
       "0001839882-26-060678",
       "0001839882-26-060715",
+      "0001839882-26-060717",
+      "0001839882-26-060718",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -97146,6 +97175,7 @@
       "0001850777-26-000018",
       "0001850777-26-000020",
       "0001850778-26-000003",
+      "0001850778-26-000004",
       "0001850971-26-000009",
       "0001851021-26-000022",
       "0001851081-26-000004",
@@ -97451,6 +97481,7 @@
       "0001883925-26-000010",
       "0001884757-26-000006",
       "0001884757-26-000010",
+      "0001884757-26-000014",
       "0001884996-26-000023",
       "0001885059-26-000006",
       "0001885246-26-000010",
@@ -103282,6 +103313,16 @@
       "0001918704-26-039561",
       "0001918704-26-039562",
       "0001918704-26-039563",
+      "0001918704-26-039564",
+      "0001918704-26-039565",
+      "0001918704-26-039566",
+      "0001918704-26-039567",
+      "0001918704-26-039568",
+      "0001918704-26-039569",
+      "0001918704-26-039570",
+      "0001918704-26-039573",
+      "0001918704-26-039574",
+      "0001918704-26-039575",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -105786,6 +105827,7 @@
       "0002117905-26-000061",
       "0002117905-26-000064",
       "0002117905-26-000065",
+      "0002117905-26-000066",
       "0002118015-26-000004",
       "0002118015-26-000010",
       "0002118024-26-000002",
