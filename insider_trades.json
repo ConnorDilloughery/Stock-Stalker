@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:04:58.217611+00:00",
+  "generatedAt": "2026-12-18T21:01:26.630878+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -71,6 +71,36 @@
       "type": "Sale",
       "shares": 14000.0,
       "pricePerShare": 67.5817,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "KEQU",
+      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "insiderName": "HULL THOMAS DAVID III",
+      "title": "Director, President & CEO",
+      "type": "Sale",
+      "shares": 1898.0,
+      "pricePerShare": 34.49,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "KEQU",
+      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "insiderName": "HULL THOMAS DAVID III",
+      "title": "Director, President & CEO",
+      "type": "Sale",
+      "shares": 102.0,
+      "pricePerShare": 35.51,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "OBT",
+      "issuerName": "Orange County Bancorp, Inc. /DE/",
+      "insiderName": "Dineen David P",
+      "title": "SVP, Dir. Wealth Services",
+      "type": "Sale",
+      "shares": 2400.0,
+      "pricePerShare": 34.0,
       "transactionDate": "2026-12-17"
     },
     {
@@ -29972,36 +30002,6 @@
       "shares": 353.0,
       "pricePerShare": 84.007,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 274.0,
-      "pricePerShare": 85.1842,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 996.0,
-      "pricePerShare": 207.28,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "CRWD",
-      "issuerName": "CrowdStrike Holdings, Inc.",
-      "insiderName": "Kurtz George",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 446.0,
-      "pricePerShare": 208.56,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30282,6 +30282,86 @@
           "shares": 29200.0,
           "pricePerShare": 67.4106,
           "transactionDate": "2026-11-27"
+        }
+      ]
+    },
+    "KEQU": {
+      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "trades": [
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "HULL THOMAS DAVID III",
+          "title": "Director, President & CEO",
+          "type": "Sale",
+          "shares": 1898.0,
+          "pricePerShare": 34.49,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "HULL THOMAS DAVID III",
+          "title": "Director, President & CEO",
+          "type": "Sale",
+          "shares": 102.0,
+          "pricePerShare": 35.51,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "Phillips Elizabeth D",
+          "title": "SVP, People & Culture",
+          "type": "Sale",
+          "shares": 1001.0,
+          "pricePerShare": 36.0,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "Phillips Elizabeth D",
+          "title": "SVP, People & Culture",
+          "type": "Sale",
+          "shares": 2899.0,
+          "pricePerShare": 35.0,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "Gardner Donald T. III",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 200.0,
+          "pricePerShare": 35.6,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "KEQU",
+          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
+          "insiderName": "Gardner Donald T. III",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 14602.0,
+          "pricePerShare": 34.77,
+          "transactionDate": "2026-12-16"
+        }
+      ]
+    },
+    "OBT": {
+      "issuerName": "Orange County Bancorp, Inc. /DE/",
+      "trades": [
+        {
+          "ticker": "OBT",
+          "issuerName": "Orange County Bancorp, Inc. /DE/",
+          "insiderName": "Dineen David P",
+          "title": "SVP, Dir. Wealth Services",
+          "type": "Sale",
+          "shares": 2400.0,
+          "pricePerShare": 34.0,
+          "transactionDate": "2026-12-17"
         }
       ]
     },
@@ -32577,51 +32657,6 @@
           "shares": 5500.0,
           "pricePerShare": 18.91,
           "transactionDate": "2026-12-10"
-        }
-      ]
-    },
-    "KEQU": {
-      "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
-      "trades": [
-        {
-          "ticker": "KEQU",
-          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
-          "insiderName": "Phillips Elizabeth D",
-          "title": "SVP, People & Culture",
-          "type": "Sale",
-          "shares": 1001.0,
-          "pricePerShare": 36.0,
-          "transactionDate": "2026-12-16"
-        },
-        {
-          "ticker": "KEQU",
-          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
-          "insiderName": "Phillips Elizabeth D",
-          "title": "SVP, People & Culture",
-          "type": "Sale",
-          "shares": 2899.0,
-          "pricePerShare": 35.0,
-          "transactionDate": "2026-12-16"
-        },
-        {
-          "ticker": "KEQU",
-          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
-          "insiderName": "Gardner Donald T. III",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 200.0,
-          "pricePerShare": 35.6,
-          "transactionDate": "2026-12-16"
-        },
-        {
-          "ticker": "KEQU",
-          "issuerName": "KEWAUNEE SCIENTIFIC CORP /DE/",
-          "insiderName": "Gardner Donald T. III",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 14602.0,
-          "pricePerShare": 34.77,
-          "transactionDate": "2026-12-16"
         }
       ]
     },
@@ -40557,26 +40592,6 @@
           "shares": 1038.0,
           "pricePerShare": 235.34,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 996.0,
-          "pricePerShare": 207.28,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "CRWD",
-          "issuerName": "CrowdStrike Holdings, Inc.",
-          "insiderName": "Kurtz George",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 446.0,
-          "pricePerShare": 208.56,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63972,16 +63987,6 @@
           "shares": 353.0,
           "pricePerShare": 84.007,
           "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 274.0,
-          "pricePerShare": 85.1842,
-          "transactionDate": "2026-11-27"
         }
       ]
     }
@@ -64790,6 +64795,8 @@
       "0000088053-26-000955",
       "0000088053-26-000961",
       "0000088053-26-000974",
+      "0000088053-26-000979",
+      "0000088053-26-000980",
       "0000088808-26-000029",
       "0000091419-26-000081",
       "0000091440-26-000146",
@@ -64985,6 +64992,7 @@
       "0000314489-26-000090",
       "0000314984-26-000032",
       "0000314984-26-000042",
+      "0000314984-26-000050",
       "0000315700-26-000068",
       "0000318154-26-000129",
       "0000318154-26-000130",
@@ -65312,6 +65320,7 @@
       "0000726958-26-000076",
       "0000726958-26-000078",
       "0000726958-26-000080",
+      "0000726958-26-000096",
       "0000730708-26-000120",
       "0000730708-26-000122",
       "0000730708-26-000124",
@@ -65599,6 +65608,11 @@
       "0000826734-26-000105",
       "0000826734-26-000106",
       "0000826734-26-000171",
+      "0000826734-26-000178",
+      "0000826734-26-000179",
+      "0000826734-26-000180",
+      "0000826734-26-000181",
+      "0000826734-26-000182",
       "0000827060-26-000029",
       "0000827060-26-000031",
       "0000827060-26-000033",
@@ -65766,6 +65780,11 @@
       "0000881453-26-000111",
       "0000881453-26-000112",
       "0000881453-26-000175",
+      "0000881453-26-000180",
+      "0000881453-26-000181",
+      "0000881453-26-000182",
+      "0000881453-26-000183",
+      "0000881453-26-000184",
       "0000882184-26-000104",
       "0000884546-26-000386",
       "0000884546-26-000388",
@@ -66496,6 +66515,7 @@
       "0000912282-26-001676",
       "0000912282-26-001684",
       "0000912282-26-001687",
+      "0000912282-26-001703",
       "0000912562-26-000149",
       "0000912593-26-000252",
       "0000912869-26-000064",
@@ -66728,6 +66748,7 @@
       "0000925999-26-000111",
       "0000927653-26-000249",
       "0000927653-26-000297",
+      "0000927653-26-000299",
       "0000927730-26-000532",
       "0000927730-26-000533",
       "0000927730-26-000534",
@@ -68967,6 +68988,9 @@
       "0000950103-26-019525",
       "0000950103-26-019526",
       "0000950103-26-019527",
+      "0000950103-26-019530",
+      "0000950103-26-019531",
+      "0000950103-26-019532",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -71655,6 +71679,9 @@
       "0001104659-26-139070",
       "0001104659-26-139074",
       "0001104659-26-139076",
+      "0001104659-26-139090",
+      "0001104659-26-139094",
+      "0001104659-26-139097",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -80060,6 +80087,14 @@
       "0001193125-26-503102",
       "0001193125-26-503104",
       "0001193125-26-503107",
+      "0001193125-26-503144",
+      "0001193125-26-503159",
+      "0001193125-26-503161",
+      "0001193125-26-503166",
+      "0001193125-26-503178",
+      "0001193125-26-503179",
+      "0001193125-26-503181",
+      "0001193125-26-503185",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -80209,6 +80244,7 @@
       "0001211558-26-000016",
       "0001211558-26-000018",
       "0001211558-26-000020",
+      "0001211558-26-000022",
       "0001212774-26-000004",
       "0001213051-26-000010",
       "0001213190-26-000021",
@@ -82698,6 +82734,11 @@
       "0001213900-26-130798",
       "0001213900-26-130854",
       "0001213900-26-130860",
+      "0001213900-26-130876",
+      "0001213900-26-130877",
+      "0001213900-26-130882",
+      "0001213900-26-130890",
+      "0001213900-26-130895",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -83250,6 +83291,8 @@
       "0001214659-26-015606",
       "0001214659-26-015613",
       "0001214659-26-015614",
+      "0001214659-26-015620",
+      "0001214659-26-015621",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -85772,6 +85815,8 @@
       "0001437749-26-040223",
       "0001437749-26-040231",
       "0001437749-26-040246",
+      "0001437749-26-040284",
+      "0001437749-26-040287",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -90988,6 +91033,7 @@
       "0001656326-26-000010",
       "0001656491-26-000006",
       "0001656846-26-000007",
+      "0001657070-26-000011",
       "0001657302-26-000003",
       "0001657309-26-000014",
       "0001657787-26-000002",
@@ -97370,6 +97416,27 @@
       "0001839882-26-060763",
       "0001839882-26-060764",
       "0001839882-26-060772",
+      "0001839882-26-060784",
+      "0001839882-26-060785",
+      "0001839882-26-060786",
+      "0001839882-26-060788",
+      "0001839882-26-060790",
+      "0001839882-26-060793",
+      "0001839882-26-060794",
+      "0001839882-26-060795",
+      "0001839882-26-060796",
+      "0001839882-26-060797",
+      "0001839882-26-060798",
+      "0001839882-26-060799",
+      "0001839882-26-060800",
+      "0001839882-26-060802",
+      "0001839882-26-060803",
+      "0001839882-26-060804",
+      "0001839882-26-060805",
+      "0001839882-26-060806",
+      "0001839882-26-060807",
+      "0001839882-26-060808",
+      "0001839882-26-060810",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -103651,6 +103718,9 @@
       "0001918704-26-039630",
       "0001918704-26-039631",
       "0001918704-26-039634",
+      "0001918704-26-039645",
+      "0001918704-26-039646",
+      "0001918704-26-039647",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
