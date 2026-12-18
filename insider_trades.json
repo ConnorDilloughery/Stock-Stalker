@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:03:07.779396+00:00",
+  "generatedAt": "2026-12-18T02:03:50.299494+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -2461,6 +2461,66 @@
       "type": "Sale",
       "shares": 4400.0,
       "pricePerShare": 112.49,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "AFRM",
+      "issuerName": "Affirm Holdings, Inc.",
+      "insiderName": "Watson Noel Bertram",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 3200.0,
+      "pricePerShare": 65.55,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "AFRM",
+      "issuerName": "Affirm Holdings, Inc.",
+      "insiderName": "Watson Noel Bertram",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 300.0,
+      "pricePerShare": 65.23,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "RH",
+      "issuerName": "RH",
+      "insiderName": "FRIEDMAN GARY G",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 417574.0,
+      "pricePerShare": 56.89,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "RH",
+      "issuerName": "RH",
+      "insiderName": "FRIEDMAN GARY G",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 30719.0,
+      "pricePerShare": 57.56,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "RH",
+      "issuerName": "RH",
+      "insiderName": "FRIEDMAN GARY G",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1707.0,
+      "pricePerShare": 58.61,
+      "transactionDate": "2026-12-15"
+    },
+    {
+      "ticker": "GRAB",
+      "issuerName": "Grab Holdings Ltd",
+      "insiderName": "Oey Peter Henry",
+      "title": "Chief Financial Officer",
+      "type": "Sale",
+      "shares": 50000.0,
+      "pricePerShare": 2.7531,
       "transactionDate": "2026-12-15"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 36732.0,
       "pricePerShare": 3.4384,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "WKHS",
-      "issuerName": "Workhorse Group Inc.",
-      "insiderName": "Savoie Paul Timothy",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 2500.0,
-      "pricePerShare": 2.05,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "WKHS",
-      "issuerName": "Workhorse Group Inc.",
-      "insiderName": "MAGNESS GARY D",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 26245.0,
-      "pricePerShare": 2.0486,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "WKHS",
-      "issuerName": "Workhorse Group Inc.",
-      "insiderName": "MAGNESS GARY D",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 1200.0,
-      "pricePerShare": 2.0483,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "WKHS",
-      "issuerName": "Workhorse Group Inc.",
-      "insiderName": "MAGNESS GARY D",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 5185.0,
-      "pricePerShare": 2.05,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "WKHS",
-      "issuerName": "Workhorse Group Inc.",
-      "insiderName": "MAGNESS GARY D",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 5030.0,
-      "pricePerShare": 2.05,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "FLGT",
-      "issuerName": "Fulgent Genetics, Inc.",
-      "insiderName": "Xie Jian",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1201.0,
-      "pricePerShare": 22.9193,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -37182,6 +37182,101 @@
           "shares": 280.0,
           "pricePerShare": 127.74,
           "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "AFRM": {
+      "issuerName": "Affirm Holdings, Inc.",
+      "trades": [
+        {
+          "ticker": "AFRM",
+          "issuerName": "Affirm Holdings, Inc.",
+          "insiderName": "Watson Noel Bertram",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3200.0,
+          "pricePerShare": 65.55,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "AFRM",
+          "issuerName": "Affirm Holdings, Inc.",
+          "insiderName": "Watson Noel Bertram",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 300.0,
+          "pricePerShare": 65.23,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
+    "RH": {
+      "issuerName": "RH",
+      "trades": [
+        {
+          "ticker": "RH",
+          "issuerName": "RH",
+          "insiderName": "FRIEDMAN GARY G",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 417574.0,
+          "pricePerShare": 56.89,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "RH",
+          "issuerName": "RH",
+          "insiderName": "FRIEDMAN GARY G",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 30719.0,
+          "pricePerShare": 57.56,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "RH",
+          "issuerName": "RH",
+          "insiderName": "FRIEDMAN GARY G",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1707.0,
+          "pricePerShare": 58.61,
+          "transactionDate": "2026-12-15"
+        }
+      ]
+    },
+    "GRAB": {
+      "issuerName": "Grab Holdings Ltd",
+      "trades": [
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "Oey Peter Henry",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 50000.0,
+          "pricePerShare": 2.7531,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "Ong Chin Yin",
+          "title": "Chief Org Capability Officer",
+          "type": "Sale",
+          "shares": 40000.0,
+          "pricePerShare": 2.8155,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "GRAB",
+          "issuerName": "Grab Holdings Ltd",
+          "insiderName": "TISHMAN STEVEN",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 36000.0,
+          "pricePerShare": 2.785,
+          "transactionDate": "2026-12-04"
         }
       ]
     },
@@ -55245,31 +55340,6 @@
         }
       ]
     },
-    "GRAB": {
-      "issuerName": "Grab Holdings Ltd",
-      "trades": [
-        {
-          "ticker": "GRAB",
-          "issuerName": "Grab Holdings Ltd",
-          "insiderName": "Ong Chin Yin",
-          "title": "Chief Org Capability Officer",
-          "type": "Sale",
-          "shares": 40000.0,
-          "pricePerShare": 2.8155,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "GRAB",
-          "issuerName": "Grab Holdings Ltd",
-          "insiderName": "TISHMAN STEVEN",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 36000.0,
-          "pricePerShare": 2.785,
-          "transactionDate": "2026-12-04"
-        }
-      ]
-    },
     "TSM": {
       "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "trades": [
@@ -60202,16 +60272,6 @@
           "shares": 2145.0,
           "pricePerShare": 24.6021,
           "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "FLGT",
-          "issuerName": "Fulgent Genetics, Inc.",
-          "insiderName": "Xie Jian",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1201.0,
-          "pricePerShare": 22.9193,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63906,61 +63966,6 @@
           "type": "Sale",
           "shares": 274.0,
           "pricePerShare": 85.1842,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "WKHS": {
-      "issuerName": "Workhorse Group Inc.",
-      "trades": [
-        {
-          "ticker": "WKHS",
-          "issuerName": "Workhorse Group Inc.",
-          "insiderName": "Savoie Paul Timothy",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2500.0,
-          "pricePerShare": 2.05,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "WKHS",
-          "issuerName": "Workhorse Group Inc.",
-          "insiderName": "MAGNESS GARY D",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 26245.0,
-          "pricePerShare": 2.0486,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "WKHS",
-          "issuerName": "Workhorse Group Inc.",
-          "insiderName": "MAGNESS GARY D",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 1200.0,
-          "pricePerShare": 2.0483,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "WKHS",
-          "issuerName": "Workhorse Group Inc.",
-          "insiderName": "MAGNESS GARY D",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 5185.0,
-          "pricePerShare": 2.05,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "WKHS",
-          "issuerName": "Workhorse Group Inc.",
-          "insiderName": "MAGNESS GARY D",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 5030.0,
-          "pricePerShare": 2.05,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -69481,6 +69486,7 @@
       "0001062993-26-006405",
       "0001062993-26-006416",
       "0001062993-26-006524",
+      "0001062993-26-006603",
       "0001063463-26-000004",
       "0001063946-26-000042",
       "0001065088-26-000188",
@@ -71482,6 +71488,7 @@
       "0001104659-26-138589",
       "0001104659-26-138638",
       "0001104659-26-138639",
+      "0001104659-26-138660",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -72007,6 +72014,7 @@
       "0001137360-26-001120",
       "0001137360-26-001123",
       "0001137360-26-001125",
+      "0001137443-26-000004",
       "0001137774-26-000193",
       "0001137774-26-000204",
       "0001137789-26-000173",
@@ -79672,6 +79680,20 @@
       "0001193125-26-501747",
       "0001193125-26-501748",
       "0001193125-26-501754",
+      "0001193125-26-501756",
+      "0001193125-26-501762",
+      "0001193125-26-501766",
+      "0001193125-26-501808",
+      "0001193125-26-501809",
+      "0001193125-26-501811",
+      "0001193125-26-501812",
+      "0001193125-26-501813",
+      "0001193125-26-501814",
+      "0001193125-26-501815",
+      "0001193125-26-501816",
+      "0001193125-26-501817",
+      "0001193125-26-501818",
+      "0001193125-26-501819",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83826,6 +83848,7 @@
       "0001300148-26-000006",
       "0001300148-26-000007",
       "0001300514-26-000090",
+      "0001300514-26-000126",
       "0001302110-26-000030",
       "0001302110-26-000032",
       "0001302261-26-000008",
@@ -84489,6 +84512,7 @@
       "0001398344-26-021894",
       "0001398344-26-021896",
       "0001398344-26-021945",
+      "0001398905-26-000021",
       "0001399967-26-000002",
       "0001400954-26-000009",
       "0001400954-26-000011",
@@ -85860,6 +85884,7 @@
       "0001453018-26-000007",
       "0001453524-26-000002",
       "0001453687-26-000114",
+      "0001454001-26-000005",
       "0001454309-26-000005",
       "0001454513-26-000004",
       "0001454708-26-000010",
@@ -87015,6 +87040,8 @@
       "0001498547-26-000097",
       "0001498547-26-000098",
       "0001498547-26-000099",
+      "0001498547-26-000104",
+      "0001498547-26-000105",
       "0001499076-26-000005",
       "0001499832-26-000035",
       "0001499832-26-000036",
@@ -87240,6 +87267,7 @@
       "0001515156-26-000125",
       "0001515156-26-000127",
       "0001515156-26-000129",
+      "0001515184-26-000049",
       "0001516062-26-000006",
       "0001517319-26-000003",
       "0001517413-26-000203",
@@ -87823,6 +87851,7 @@
       "0001565249-26-000008",
       "0001566083-26-000006",
       "0001566345-26-000012",
+      "0001566418-26-000014",
       "0001566571-26-000005",
       "0001566571-26-000006",
       "0001567366-26-000005",
@@ -88157,6 +88186,7 @@
       "0001584883-26-000012",
       "0001584883-26-000014",
       "0001585094-26-000002",
+      "0001585322-26-000014",
       "0001585364-26-000172",
       "0001585364-26-000173",
       "0001585364-26-000174",
@@ -88380,6 +88410,7 @@
       "0001602273-26-000013",
       "0001602273-26-000018",
       "0001602724-26-000004",
+      "0001603501-26-000004",
       "0001603923-26-000096",
       "0001604488-26-000079",
       "0001605077-26-000008",
@@ -90115,6 +90146,12 @@
       "0001628280-26-080199",
       "0001628280-26-080201",
       "0001628280-26-080202",
+      "0001628280-26-080204",
+      "0001628280-26-080207",
+      "0001628280-26-080208",
+      "0001628280-26-080209",
+      "0001628280-26-080213",
+      "0001628280-26-080215",
       "0001628873-26-000086",
       "0001629079-26-000002",
       "0001629111-26-000010",
@@ -91895,6 +91932,7 @@
       "0001784996-26-000084",
       "0001784996-26-000088",
       "0001784996-26-000117",
+      "0001784996-26-000125",
       "0001785467-26-000005",
       "0001785467-26-000006",
       "0001785549-26-000005",
@@ -97449,8 +97487,10 @@
       "0001917259-26-000003",
       "0001917389-26-000012",
       "0001917389-26-000016",
+      "0001917389-26-000030",
       "0001917933-26-000002",
       "0001917995-26-000011",
+      "0001917995-26-000022",
       "0001918084-26-000007",
       "0001918146-26-000006",
       "0001918704-26-020489",
@@ -103085,7 +103125,9 @@
       "0001920053-26-000026",
       "0001920053-26-000028",
       "0001920475-26-000014",
+      "0001920475-26-000027",
       "0001920481-26-000010",
+      "0001920481-26-000022",
       "0001920484-26-000007",
       "0001920634-26-000020",
       "0001921051-26-000012",
@@ -103095,6 +103137,7 @@
       "0001921602-26-000010",
       "0001921640-26-000011",
       "0001921640-26-000020",
+      "0001921640-26-000024",
       "0001922054-26-000001",
       "0001922054-26-000003",
       "0001922054-26-000005",
@@ -103218,6 +103261,7 @@
       "0001945228-26-000005",
       "0001945277-26-000006",
       "0001945691-26-000008",
+      "0001945948-26-000007",
       "0001946085-26-000008",
       "0001946262-26-000004",
       "0001946411-26-000006",
@@ -103555,6 +103599,7 @@
       "0001976684-26-000011",
       "0001976685-26-000017",
       "0001976685-26-000063",
+      "0001976718-26-000015",
       "0001977206-26-000013",
       "0001977249-26-000111",
       "0001977269-26-000002",
