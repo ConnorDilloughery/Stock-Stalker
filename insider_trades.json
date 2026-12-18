@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:01:26.630878+00:00",
+  "generatedAt": "2026-12-18T22:05:30.156159+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -11,6 +11,26 @@
       "type": "Purchase",
       "shares": 200.0,
       "pricePerShare": 64.08,
+      "transactionDate": "2026-12-18"
+    },
+    {
+      "ticker": "SRE",
+      "issuerName": "SEMPRA",
+      "insiderName": "Winn Caroline Ann",
+      "title": "Executive Vice President",
+      "type": "Sale",
+      "shares": 3710.0,
+      "pricePerShare": 79.0,
+      "transactionDate": "2026-12-18"
+    },
+    {
+      "ticker": "JILL",
+      "issuerName": "J.Jill, Inc.",
+      "insiderName": "TowerBrook Investors, Ltd.",
+      "title": "Director, 10% Owner",
+      "type": "Sale",
+      "shares": 31703.0,
+      "pricePerShare": 11.6393,
       "transactionDate": "2026-12-18"
     },
     {
@@ -101,6 +121,46 @@
       "type": "Sale",
       "shares": 2400.0,
       "pricePerShare": 34.0,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "JILL",
+      "issuerName": "J.Jill, Inc.",
+      "insiderName": "TowerBrook Investors, Ltd.",
+      "title": "Director, 10% Owner",
+      "type": "Sale",
+      "shares": 93645.0,
+      "pricePerShare": 11.4164,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "Sweetnam Jordan Douglas Bradley",
+      "title": "SVP, Chief Commercial Officer",
+      "type": "Sale",
+      "shares": 870.0,
+      "pricePerShare": 100.16,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "Rawashdeh Mazen",
+      "title": "SVP, Chief Technology Officer",
+      "type": "Sale",
+      "shares": 2100.0,
+      "pricePerShare": 99.77,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "Rawashdeh Mazen",
+      "title": "SVP, Chief Technology Officer",
+      "type": "Sale",
+      "shares": 333.0,
+      "pricePerShare": 100.25,
       "transactionDate": "2026-12-17"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 190.0,
       "pricePerShare": 78.0113,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 200.0,
-      "pricePerShare": 79.02,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 220.0,
-      "pricePerShare": 80.0997,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 160.0,
-      "pricePerShare": 80.9775,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 120.0,
-      "pricePerShare": 82.2033,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 1147.0,
-      "pricePerShare": 83.2147,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SNDK",
-      "issuerName": "Sandisk Corp",
-      "insiderName": "Ilkbahar Alper",
-      "title": "EVP & Chief Technology Officer",
-      "type": "Sale",
-      "shares": 353.0,
-      "pricePerShare": 84.007,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30017,6 +30017,46 @@
           "shares": 200.0,
           "pricePerShare": 64.08,
           "transactionDate": "2026-12-18"
+        }
+      ]
+    },
+    "SRE": {
+      "issuerName": "SEMPRA",
+      "trades": [
+        {
+          "ticker": "SRE",
+          "issuerName": "SEMPRA",
+          "insiderName": "Winn Caroline Ann",
+          "title": "Executive Vice President",
+          "type": "Sale",
+          "shares": 3710.0,
+          "pricePerShare": 79.0,
+          "transactionDate": "2026-12-18"
+        }
+      ]
+    },
+    "JILL": {
+      "issuerName": "J.Jill, Inc.",
+      "trades": [
+        {
+          "ticker": "JILL",
+          "issuerName": "J.Jill, Inc.",
+          "insiderName": "TowerBrook Investors, Ltd.",
+          "title": "Director, 10% Owner",
+          "type": "Sale",
+          "shares": 31703.0,
+          "pricePerShare": 11.6393,
+          "transactionDate": "2026-12-18"
+        },
+        {
+          "ticker": "JILL",
+          "issuerName": "J.Jill, Inc.",
+          "insiderName": "TowerBrook Investors, Ltd.",
+          "title": "Director, 10% Owner",
+          "type": "Sale",
+          "shares": 93645.0,
+          "pricePerShare": 11.4164,
+          "transactionDate": "2026-12-17"
         }
       ]
     },
@@ -30362,6 +30402,51 @@
           "shares": 2400.0,
           "pricePerShare": 34.0,
           "transactionDate": "2026-12-17"
+        }
+      ]
+    },
+    "EBAY": {
+      "issuerName": "EBAY INC",
+      "trades": [
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Sweetnam Jordan Douglas Bradley",
+          "title": "SVP, Chief Commercial Officer",
+          "type": "Sale",
+          "shares": 870.0,
+          "pricePerShare": 100.16,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Rawashdeh Mazen",
+          "title": "SVP, Chief Technology Officer",
+          "type": "Sale",
+          "shares": 2100.0,
+          "pricePerShare": 99.77,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Rawashdeh Mazen",
+          "title": "SVP, Chief Technology Officer",
+          "type": "Sale",
+          "shares": 333.0,
+          "pricePerShare": 100.25,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Sweetnam Jordan Douglas Bradley",
+          "title": "SVP, Chief Commercial Officer",
+          "type": "Sale",
+          "shares": 36113.0,
+          "pricePerShare": 109.16,
+          "transactionDate": "2026-12-07"
         }
       ]
     },
@@ -55800,21 +55885,6 @@
         }
       ]
     },
-    "EBAY": {
-      "issuerName": "EBAY INC",
-      "trades": [
-        {
-          "ticker": "EBAY",
-          "issuerName": "EBAY INC",
-          "insiderName": "Sweetnam Jordan Douglas Bradley",
-          "title": "SVP, Chief Commercial Officer",
-          "type": "Sale",
-          "shares": 36113.0,
-          "pricePerShare": 109.16,
-          "transactionDate": "2026-12-07"
-        }
-      ]
-    },
     "SRTS": {
       "issuerName": "Sensus Healthcare, Inc.",
       "trades": [
@@ -63927,66 +63997,6 @@
           "shares": 190.0,
           "pricePerShare": 78.0113,
           "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 200.0,
-          "pricePerShare": 79.02,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 220.0,
-          "pricePerShare": 80.0997,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 160.0,
-          "pricePerShare": 80.9775,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 120.0,
-          "pricePerShare": 82.2033,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 1147.0,
-          "pricePerShare": 83.2147,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "SNDK",
-          "issuerName": "Sandisk Corp",
-          "insiderName": "Ilkbahar Alper",
-          "title": "EVP & Chief Technology Officer",
-          "type": "Sale",
-          "shares": 353.0,
-          "pricePerShare": 84.007,
-          "transactionDate": "2026-11-27"
         }
       ]
     }
@@ -65066,6 +65076,7 @@
       "0000355437-26-000238",
       "0000355437-26-000245",
       "0000355437-26-000248",
+      "0000355437-26-000252",
       "0000356171-26-000106",
       "0000356171-26-000112",
       "0000700565-26-000053",
@@ -66276,6 +66287,7 @@
       "0000904454-26-000490",
       "0000904454-26-000653",
       "0000904454-26-000656",
+      "0000904454-26-000665",
       "0000904548-26-000013",
       "0000905148-26-003390",
       "0000905148-26-003409",
@@ -69037,6 +69049,7 @@
       "0000950142-26-003263",
       "0000950142-26-003295",
       "0000950142-26-003303",
+      "0000950142-26-003338",
       "0000950157-26-000824",
       "0000950157-26-000871",
       "0000950157-26-000873",
@@ -69613,6 +69626,8 @@
       "0001065088-26-000198",
       "0001065088-26-000241",
       "0001065088-26-000243",
+      "0001065088-26-000263",
+      "0001065088-26-000265",
       "0001065168-26-000008",
       "0001065280-26-000217",
       "0001065280-26-000219",
@@ -69657,6 +69672,7 @@
       "0001072613-26-000797",
       "0001072613-26-000947",
       "0001072613-26-000965",
+      "0001072613-26-000974",
       "0001072627-26-000053",
       "0001072627-26-000054",
       "0001072627-26-000064",
@@ -71682,6 +71698,8 @@
       "0001104659-26-139090",
       "0001104659-26-139094",
       "0001104659-26-139097",
+      "0001104659-26-139190",
+      "0001104659-26-139192",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -80095,6 +80113,11 @@
       "0001193125-26-503179",
       "0001193125-26-503181",
       "0001193125-26-503185",
+      "0001193125-26-503376",
+      "0001193125-26-503384",
+      "0001193125-26-503387",
+      "0001193125-26-503388",
+      "0001193125-26-503389",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -82739,6 +82762,17 @@
       "0001213900-26-130882",
       "0001213900-26-130890",
       "0001213900-26-130895",
+      "0001213900-26-130965",
+      "0001213900-26-130966",
+      "0001213900-26-130967",
+      "0001213900-26-130969",
+      "0001213900-26-130975",
+      "0001213900-26-130976",
+      "0001213900-26-130977",
+      "0001213900-26-130978",
+      "0001213900-26-130979",
+      "0001213900-26-130980",
+      "0001213900-26-130981",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84954,6 +84988,7 @@
       "0001398344-26-021894",
       "0001398344-26-021896",
       "0001398344-26-021945",
+      "0001398344-26-022021",
       "0001398905-26-000021",
       "0001399967-26-000002",
       "0001400954-26-000009",
@@ -85817,6 +85852,7 @@
       "0001437749-26-040246",
       "0001437749-26-040284",
       "0001437749-26-040287",
+      "0001437749-26-040315",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -87454,6 +87490,7 @@
       "0001493152-26-057310",
       "0001493152-26-057312",
       "0001493152-26-057376",
+      "0001493152-26-057466",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -88617,6 +88654,8 @@
       "0001580642-26-008433",
       "0001580642-26-008457",
       "0001580642-26-008461",
+      "0001580642-26-008467",
+      "0001580642-26-008469",
       "0001581001-26-000014",
       "0001581754-26-000006",
       "0001581760-26-000148",
@@ -88996,6 +89035,7 @@
       "0001614711-26-000016",
       "0001614749-26-000023",
       "0001614838-26-000020",
+      "0001614838-26-000028",
       "0001614890-26-000002",
       "0001614890-26-000004",
       "0001615302-26-000005",
@@ -89026,6 +89066,7 @@
       "0001621383-26-000006",
       "0001621383-26-000014",
       "0001621819-26-000030",
+      "0001621899-26-000004",
       "0001622769-26-000006",
       "0001623534-26-000006",
       "0001623632-26-001024",
@@ -90635,6 +90676,7 @@
       "0001628280-26-080330",
       "0001628280-26-080331",
       "0001628280-26-080332",
+      "0001628280-26-080469",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -97437,6 +97479,9 @@
       "0001839882-26-060807",
       "0001839882-26-060808",
       "0001839882-26-060810",
+      "0001839882-26-060821",
+      "0001839882-26-060822",
+      "0001839882-26-060823",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -97685,6 +97730,7 @@
       "0001865084-26-000008",
       "0001865084-26-000009",
       "0001865116-26-000015",
+      "0001865116-26-000019",
       "0001865125-26-000004",
       "0001865200-26-000075",
       "0001865200-26-000083",
@@ -97693,6 +97739,7 @@
       "0001865504-26-000016",
       "0001865525-26-000028",
       "0001865525-26-000034",
+      "0001865525-26-000036",
       "0001865965-26-000008",
       "0001866018-26-000017",
       "0001866018-26-000020",
@@ -97854,6 +97901,7 @@
       "0001887446-26-000010",
       "0001887601-26-000006",
       "0001888679-26-000003",
+      "0001888932-26-000015",
       "0001888935-26-000015",
       "0001888935-26-000021",
       "0001888935-26-000025",
@@ -103721,6 +103769,7 @@
       "0001918704-26-039645",
       "0001918704-26-039646",
       "0001918704-26-039647",
+      "0001918704-26-039654",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -103744,6 +103793,7 @@
       "0001922054-26-000005",
       "0001922054-26-000007",
       "0001922252-26-000003",
+      "0001922699-26-000015",
       "0001923149-26-000006",
       "0001923149-26-000008",
       "0001923149-26-000010",
@@ -105372,6 +105422,7 @@
       "0002033056-26-000016",
       "0002033153-26-000013",
       "0002033348-26-000014",
+      "0002033348-26-000016",
       "0002033484-26-000001",
       "0002033535-26-000008",
       "0002033633-26-000005",
@@ -105418,6 +105469,7 @@
       "0002036238-26-000005",
       "0002036380-26-000004",
       "0002036499-26-000008",
+      "0002036499-26-000010",
       "0002036536-26-000010",
       "0002037071-26-000001",
       "0002037071-26-000003",
@@ -105667,6 +105719,7 @@
       "0002064832-26-000322",
       "0002064832-26-000325",
       "0002064832-26-000377",
+      "0002065459-26-000008",
       "0002065757-26-000007",
       "0002066234-26-000002",
       "0002066736-26-000005",
@@ -105796,6 +105849,7 @@
       "0002071844-26-001991",
       "0002071844-26-002014",
       "0002071844-26-002023",
+      "0002071844-26-002055",
       "0002071948-26-000005",
       "0002071953-26-000007",
       "0002071959-26-000008",
@@ -105901,6 +105955,8 @@
       "0002078265-26-001826",
       "0002078265-26-001830",
       "0002078265-26-001833",
+      "0002078265-26-001842",
+      "0002078265-26-001843",
       "0002078339-26-000012",
       "0002078339-26-000024",
       "0002078374-26-000003",
@@ -106012,7 +106068,9 @@
       "0002089261-26-000009",
       "0002089263-26-000012",
       "0002089263-26-000014",
+      "0002089263-26-000024",
       "0002089362-26-000016",
+      "0002089362-26-000027",
       "0002089453-26-000004",
       "0002089844-26-000003",
       "0002089872-26-000002",
@@ -106394,6 +106452,7 @@
       "0002137182-26-000006",
       "0002137182-26-000007",
       "0002137804-26-000004",
+      "0002137919-26-000012",
       "0002137987-26-000003",
       "0002138148-26-000002",
       "0002138368-26-000007",
