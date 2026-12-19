@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:02:59.888600+00:00",
+  "generatedAt": "2026-12-19T01:02:43.493172+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -241,6 +241,26 @@
       "type": "Purchase",
       "shares": 217906.0,
       "pricePerShare": 5.25,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "CNXN",
+      "issuerName": "PC CONNECTION INC",
+      "insiderName": "GALLUP PATRICIA",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 6504.0,
+      "pricePerShare": 82.25,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "CNXN",
+      "issuerName": "PC CONNECTION INC",
+      "insiderName": "GALLUP PATRICIA",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1494.0,
+      "pricePerShare": 82.81,
       "transactionDate": "2026-12-17"
     },
     {
@@ -1121,6 +1141,26 @@
       "type": "Sale",
       "shares": 49098.0,
       "pricePerShare": 185.0,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "CNXN",
+      "issuerName": "PC CONNECTION INC",
+      "insiderName": "GALLUP PATRICIA",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1422.0,
+      "pricePerShare": 80.64,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "CNXN",
+      "issuerName": "PC CONNECTION INC",
+      "insiderName": "GALLUP PATRICIA",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 3818.0,
+      "pricePerShare": 81.72,
       "transactionDate": "2026-12-16"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 20000.0,
       "pricePerShare": 27.81,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "JLL",
-      "issuerName": "JONES LANG LASALLE INC",
-      "insiderName": "MCANENY DEBORAH H",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 852.0,
-      "pricePerShare": 375.0,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "QCOM",
-      "issuerName": "QUALCOMM INC/DE",
-      "insiderName": "Grech Patricia Y",
-      "title": "SVP, Chief Accounting Officer",
-      "type": "Sale",
-      "shares": 209.0,
-      "pricePerShare": 173.5,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "ZIP",
-      "issuerName": "ZIPRECRUITER, INC.",
-      "insiderName": "Bartolome Lora",
-      "title": "SVP, ACCOUNTING & CONTROLLER",
-      "type": "Sale",
-      "shares": 2615.0,
-      "pricePerShare": 6.3454,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "AGL",
-      "issuerName": "agilon health, inc.",
-      "insiderName": "Zamore Denise",
-      "title": "Chief Legal Officer",
-      "type": "Sale",
-      "shares": 1213.0,
-      "pricePerShare": 90.0,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30682,6 +30682,101 @@
           "shares": 3534.0,
           "pricePerShare": 5.36,
           "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "CNXN": {
+      "issuerName": "PC CONNECTION INC",
+      "trades": [
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6504.0,
+          "pricePerShare": 82.25,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1494.0,
+          "pricePerShare": 82.81,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1422.0,
+          "pricePerShare": 80.64,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 3818.0,
+          "pricePerShare": 81.72,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6589.0,
+          "pricePerShare": 79.24,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 553.0,
+          "pricePerShare": 79.71,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 5731.0,
+          "pricePerShare": 79.42,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 3516.0,
+          "pricePerShare": 80.12,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "CNXN",
+          "issuerName": "PC CONNECTION INC",
+          "insiderName": "GALLUP PATRICIA",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 23.0,
+          "pricePerShare": 80.83,
+          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -41932,16 +42027,6 @@
           "shares": 5100.0,
           "pricePerShare": 101.59,
           "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "AGL",
-          "issuerName": "agilon health, inc.",
-          "insiderName": "Zamore Denise",
-          "title": "Chief Legal Officer",
-          "type": "Sale",
-          "shares": 1213.0,
-          "pricePerShare": 90.0,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -60240,61 +60325,6 @@
         }
       ]
     },
-    "CNXN": {
-      "issuerName": "PC CONNECTION INC",
-      "trades": [
-        {
-          "ticker": "CNXN",
-          "issuerName": "PC CONNECTION INC",
-          "insiderName": "GALLUP PATRICIA",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6589.0,
-          "pricePerShare": 79.24,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "CNXN",
-          "issuerName": "PC CONNECTION INC",
-          "insiderName": "GALLUP PATRICIA",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 553.0,
-          "pricePerShare": 79.71,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "CNXN",
-          "issuerName": "PC CONNECTION INC",
-          "insiderName": "GALLUP PATRICIA",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 5731.0,
-          "pricePerShare": 79.42,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "CNXN",
-          "issuerName": "PC CONNECTION INC",
-          "insiderName": "GALLUP PATRICIA",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3516.0,
-          "pricePerShare": 80.12,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "CNXN",
-          "issuerName": "PC CONNECTION INC",
-          "insiderName": "GALLUP PATRICIA",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 23.0,
-          "pricePerShare": 80.83,
-          "transactionDate": "2026-12-01"
-        }
-      ]
-    },
     "AVLN": {
       "issuerName": "Avalyn Pharma Inc.",
       "trades": [
@@ -63959,51 +63989,6 @@
           "transactionDate": "2026-11-27"
         }
       ]
-    },
-    "JLL": {
-      "issuerName": "JONES LANG LASALLE INC",
-      "trades": [
-        {
-          "ticker": "JLL",
-          "issuerName": "JONES LANG LASALLE INC",
-          "insiderName": "MCANENY DEBORAH H",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 852.0,
-          "pricePerShare": 375.0,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "QCOM": {
-      "issuerName": "QUALCOMM INC/DE",
-      "trades": [
-        {
-          "ticker": "QCOM",
-          "issuerName": "QUALCOMM INC/DE",
-          "insiderName": "Grech Patricia Y",
-          "title": "SVP, Chief Accounting Officer",
-          "type": "Sale",
-          "shares": 209.0,
-          "pricePerShare": 173.5,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "ZIP": {
-      "issuerName": "ZIPRECRUITER, INC.",
-      "trades": [
-        {
-          "ticker": "ZIP",
-          "issuerName": "ZIPRECRUITER, INC.",
-          "insiderName": "Bartolome Lora",
-          "title": "SVP, ACCOUNTING & CONTROLLER",
-          "type": "Sale",
-          "shares": 2615.0,
-          "pricePerShare": 6.3454,
-          "transactionDate": "2026-11-27"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65847,6 +65832,7 @@
       "0000891103-26-000167",
       "0000891103-26-000168",
       "0000891103-26-000169",
+      "0000891166-26-000097",
       "0000891839-26-000359",
       "0000891839-26-000517",
       "0000891839-26-000518",
@@ -71716,6 +71702,17 @@
       "0001104659-26-139190",
       "0001104659-26-139192",
       "0001104659-26-139231",
+      "0001104659-26-139242",
+      "0001104659-26-139250",
+      "0001104659-26-139254",
+      "0001104659-26-139255",
+      "0001104659-26-139257",
+      "0001104659-26-139258",
+      "0001104659-26-139260",
+      "0001104659-26-139261",
+      "0001104659-26-139262",
+      "0001104659-26-139263",
+      "0001104659-26-139264",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -80158,6 +80155,10 @@
       "0001193125-26-503520",
       "0001193125-26-503531",
       "0001193125-26-503539",
+      "0001193125-26-503549",
+      "0001193125-26-503550",
+      "0001193125-26-503551",
+      "0001193125-26-503552",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83943,6 +83944,8 @@
       "0001231919-26-001712",
       "0001231919-26-001739",
       "0001231919-26-001741",
+      "0001231919-26-001744",
+      "0001231919-26-001746",
       "0001232142-26-000008",
       "0001232142-26-000013",
       "0001232523-26-000004",
@@ -84379,6 +84382,7 @@
       "0001304079-26-000014",
       "0001304079-26-000016",
       "0001304391-26-000005",
+      "0001304465-26-000002",
       "0001304755-26-000005",
       "0001305052-26-000009",
       "0001305532-26-000002",
@@ -85904,6 +85908,7 @@
       "0001437749-26-040287",
       "0001437749-26-040315",
       "0001437749-26-040330",
+      "0001437749-26-040348",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -87772,6 +87777,8 @@
       "0001510281-26-000553",
       "0001510281-26-000555",
       "0001510281-26-000556",
+      "0001510281-26-000557",
+      "0001510281-26-000558",
       "0001511110-26-000008",
       "0001511110-26-000010",
       "0001511110-26-000012",
@@ -88934,6 +88941,7 @@
       "0001596532-26-000326",
       "0001596532-26-000328",
       "0001596532-26-000332",
+      "0001596532-26-000336",
       "0001597133-26-000002",
       "0001597149-26-000006",
       "0001597870-26-000004",
@@ -90747,6 +90755,8 @@
       "0001628280-26-080494",
       "0001628280-26-080495",
       "0001628280-26-080497",
+      "0001628280-26-080501",
+      "0001628280-26-080502",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -90757,6 +90767,7 @@
       "0001630196-26-000002",
       "0001631325-26-000002",
       "0001631680-26-000002",
+      "0001631680-26-000003",
       "0001632468-26-000016",
       "0001632531-26-000002",
       "0001632674-26-000009",
@@ -90978,6 +90989,9 @@
       "0001653482-26-000165",
       "0001653482-26-000166",
       "0001653482-26-000190",
+      "0001653482-26-000194",
+      "0001653482-26-000195",
+      "0001653482-26-000196",
       "0001653558-26-000110",
       "0001653558-26-000112",
       "0001653558-26-000114",
@@ -103912,6 +103926,7 @@
       "0001929980-26-000436",
       "0001930044-26-000006",
       "0001930044-26-000013",
+      "0001930044-26-000015",
       "0001930862-26-000011",
       "0001931406-26-000011",
       "0001931824-26-000017",
@@ -104470,6 +104485,7 @@
       "0001994445-26-000006",
       "0001994445-26-000008",
       "0001994955-26-000007",
+      "0001994982-26-000002",
       "0001995218-26-000015",
       "0001995275-26-000016",
       "0001995346-26-000012",
@@ -106180,6 +106196,7 @@
       "0002091734-26-000006",
       "0002092210-26-000015",
       "0002092269-26-000002",
+      "0002092269-26-000004",
       "0002092575-26-000010",
       "0002092596-26-000002",
       "0002092805-26-000002",
@@ -106674,6 +106691,7 @@
       "0002167276-26-000004",
       "0002167660-26-000003",
       "0002168130-26-000006",
+      "0002168633-26-000007",
       "0002169281-26-000004",
       "0002170321-26-000004"
     ]
