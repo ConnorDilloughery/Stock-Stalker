@@ -94,6 +94,9 @@ CALL_DELAY_SECONDS = 1.1          # ~54 calls/min sustained pace
 PEER_SAMPLE_SIZE = 8              # tickers sampled per sector for P/E medians
 FINALIST_EXTRA_CALLS = True       # pull analyst ratings + earnings for passers only
 CHECKPOINT_EVERY_N = 1600         # push partial results every N tickers scanned (was 400; fewer pushes = fewer Vercel deploys)
+MIN_PASS_MINUTES = float(os.environ.get("MIN_PASS_MINUTES", "30"))  # floor between pass starts, so short passes can't spam pushes/deploys
+UNIVERSE_FETCH_ATTEMPTS = 3       # NASDAQ screener download retries before using the cached universe
+UNIVERSE_IS_LIVE = False          # set by fetch_active_universe(): True only when the live NASDAQ list was loaded
 
 # Fallback if the live download ever breaks — keeps the scanner running
 # on a smaller but still-diversified list rather than dying outright.
@@ -273,25 +276,44 @@ def fetch_active_universe():
         "User-Agent": USER_AGENT,
         "Accept": "application/json",
     }
-    try:
-        resp = requests.get(url, params=params, headers=headers, timeout=30)
-        resp.raise_for_status()
-        data = resp.json()
-        rows = (data.get("data") or {}).get("rows") or []
-        tickers = []
-        for row in rows:
-            t = (row.get("symbol") or "").strip()
-            # Skip warrants, units, preferreds, and other non-common-stock
-            # tickers, which usually contain a separator character.
-            if t and t.isalpha() and 1 <= len(t) <= 5:
-                tickers.append(t)
-        if len(tickers) < 500:
-            raise ValueError(f"Only parsed {len(tickers)} tickers — API response shape may have changed")
-        log.info(f"Loaded {len(tickers)} tickers from NASDAQ's screener API")
-        return sorted(set(tickers))
-    except Exception as e:
-        log.warning(f"Active-universe download failed ({e}); using fallback list of {len(FALLBACK_TICKERS)} tickers")
-        return FALLBACK_TICKERS
+    global UNIVERSE_IS_LIVE
+    last_err = None
+    for attempt in range(1, UNIVERSE_FETCH_ATTEMPTS + 1):
+        try:
+            resp = requests.get(url, params=params, headers=headers, timeout=30)
+            resp.raise_for_status()
+            data = resp.json()
+            rows = (data.get("data") or {}).get("rows") or []
+            tickers = []
+            for row in rows:
+                t = (row.get("symbol") or "").strip()
+                # Skip warrants, units, preferreds, and other non-common-stock
+                # tickers, which usually contain a separator character.
+                if t and t.isalpha() and 1 <= len(t) <= 5:
+                    tickers.append(t)
+            if len(tickers) < 500:
+                raise ValueError(f"Only parsed {len(tickers)} tickers — API response shape may have changed")
+            log.info(f"Loaded {len(tickers)} tickers from NASDAQ's screener API")
+            UNIVERSE_IS_LIVE = True
+            return sorted(set(tickers))
+        except Exception as e:
+            last_err = e
+            if attempt < UNIVERSE_FETCH_ATTEMPTS:
+                wait = 10 * attempt * attempt  # 10s, 40s
+                log.warning(f"Active-universe download failed (attempt {attempt}/{UNIVERSE_FETCH_ATTEMPTS}: {e}); retrying in {wait}s")
+                time.sleep(wait)
+
+    UNIVERSE_IS_LIVE = False
+    # Prefer the last universe we successfully published (universe.json,
+    # ~6,500 names) over the tiny built-in list, so an NASDAQ outage doesn't
+    # shrink every pass to ~100 tickers and make it push in a tight loop.
+    cached = sorted(t for t in load_existing_universe()
+                    if t and t.isalpha() and 1 <= len(t) <= 5)
+    if len(cached) >= 500:
+        log.warning(f"Active-universe download failed ({last_err}); using {len(cached)} cached tickers from universe.json")
+        return cached
+    log.warning(f"Active-universe download failed ({last_err}); no usable cache, using fallback list of {len(FALLBACK_TICKERS)} tickers")
+    return FALLBACK_TICKERS
 
 
 # Kept as an alias so any external references to the old name still work.
@@ -885,9 +907,17 @@ def main():
 
         elapsed = time.time() - started
         log.info(f"Pass #{pass_num} finished in {elapsed/60:.1f} minutes")
-        # Re-fetch the ticker list once a day in case constituents changed;
-        # otherwise just loop straight into the next pass.
-        if pass_num % 12 == 0:
+        # Never start passes closer together than MIN_PASS_MINUTES: every pass
+        # writes + pushes, and each push triggers a Vercel deploy.
+        remaining = MIN_PASS_MINUTES * 60 - elapsed
+        if remaining > 0:
+            log.info(f"Pass was short; sleeping {remaining/60:.1f} min before the next one")
+            time.sleep(remaining)
+        # Re-fetch the ticker list every 12 passes in case constituents
+        # changed — and on every pass while we're running on a cached or
+        # fallback list, so we pick the live list back up as soon as NASDAQ
+        # answers again.
+        if pass_num % 12 == 0 or not UNIVERSE_IS_LIVE:
             tickers = fetch_russell_3000()
 
 
