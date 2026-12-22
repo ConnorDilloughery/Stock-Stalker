@@ -93,7 +93,7 @@ USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 CALL_DELAY_SECONDS = 1.1          # ~54 calls/min sustained pace
 PEER_SAMPLE_SIZE = 8              # tickers sampled per sector for P/E medians
 FINALIST_EXTRA_CALLS = True       # pull analyst ratings + earnings for passers only
-CHECKPOINT_EVERY_N = 400          # push partial results every N tickers scanned
+CHECKPOINT_EVERY_N = 1600         # push partial results every N tickers scanned (was 400; fewer pushes = fewer Vercel deploys)
 
 # Fallback if the live download ever breaks — keeps the scanner running
 # on a smaller but still-diversified list rather than dying outright.
