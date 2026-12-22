@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:01:32.667473+00:00",
+  "generatedAt": "2026-12-22T19:03:21.781495+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -121,6 +121,16 @@
       "type": "Sale",
       "shares": 550.0,
       "pricePerShare": 114.89,
+      "transactionDate": "2026-12-18"
+    },
+    {
+      "ticker": "BVFL",
+      "issuerName": "BV Financial, Inc.",
+      "insiderName": "Crompton William B. III",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 500.0,
+      "pricePerShare": 19.93,
       "transactionDate": "2026-12-18"
     },
     {
@@ -1271,6 +1281,16 @@
       "type": "Purchase",
       "shares": 740290.0,
       "pricePerShare": 79.3953,
+      "transactionDate": "2026-12-16"
+    },
+    {
+      "ticker": "BVFL",
+      "issuerName": "BV Financial, Inc.",
+      "insiderName": "Crompton William B. III",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 597.0,
+      "pricePerShare": 19.65,
       "transactionDate": "2026-12-16"
     },
     {
@@ -29982,26 +30002,6 @@
       "shares": 2500.0,
       "pricePerShare": 180.66,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "PCTY",
-      "issuerName": "Paylocity Holding Corp",
-      "insiderName": "Sarowitz Steven I",
-      "title": "Director, 10% Owner",
-      "type": "Sale",
-      "shares": 2000.0,
-      "pricePerShare": 181.48,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "IMVT",
-      "issuerName": "Immunovant, Inc.",
-      "insiderName": "Pande Atul",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 1500.0,
-      "pricePerShare": 36.09,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30547,6 +30547,131 @@
           "shares": 280.0,
           "pricePerShare": 127.74,
           "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "BVFL": {
+      "issuerName": "BV Financial, Inc.",
+      "trades": [
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 500.0,
+          "pricePerShare": 19.93,
+          "transactionDate": "2026-12-18"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 597.0,
+          "pricePerShare": 19.65,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Galli Joseph S",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2099.0,
+          "pricePerShare": 20.03,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Galli Joseph S",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 201.0,
+          "pricePerShare": 20.05,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Galli Joseph S",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 10.0,
+          "pricePerShare": 20.1,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Galli Joseph S",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1200.0,
+          "pricePerShare": 20.1222,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 547.0,
+          "pricePerShare": 20.75,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 20.65,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 20.75,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 800.0,
+          "pricePerShare": 20.85,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 6.0,
+          "pricePerShare": 20.7,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "BVFL",
+          "issuerName": "BV Financial, Inc.",
+          "insiderName": "Crompton William B. III",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 20.8,
+          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -44731,111 +44856,6 @@
           "type": "Purchase",
           "shares": 79.0,
           "pricePerShare": 21.87,
-          "transactionDate": "2026-12-01"
-        }
-      ]
-    },
-    "BVFL": {
-      "issuerName": "BV Financial, Inc.",
-      "trades": [
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Galli Joseph S",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 2099.0,
-          "pricePerShare": 20.03,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Galli Joseph S",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 201.0,
-          "pricePerShare": 20.05,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Galli Joseph S",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 10.0,
-          "pricePerShare": 20.1,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Galli Joseph S",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1200.0,
-          "pricePerShare": 20.1222,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Crompton William B. III",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 547.0,
-          "pricePerShare": 20.75,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Crompton William B. III",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 20.65,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Crompton William B. III",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 20.75,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Crompton William B. III",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 800.0,
-          "pricePerShare": 20.85,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Crompton William B. III",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 6.0,
-          "pricePerShare": 20.7,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "BVFL",
-          "issuerName": "BV Financial, Inc.",
-          "insiderName": "Crompton William B. III",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 20.8,
           "transactionDate": "2026-12-01"
         }
       ]
@@ -61662,16 +61682,6 @@
           "shares": 363.0,
           "pricePerShare": 38.4,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "IMVT",
-          "issuerName": "Immunovant, Inc.",
-          "insiderName": "Pande Atul",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 1500.0,
-          "pricePerShare": 36.09,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63976,16 +63986,6 @@
           "type": "Sale",
           "shares": 2500.0,
           "pricePerShare": 180.66,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "PCTY",
-          "issuerName": "Paylocity Holding Corp",
-          "insiderName": "Sarowitz Steven I",
-          "title": "Director, 10% Owner",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 181.48,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -67008,6 +67008,7 @@
       "0000939057-26-000239",
       "0000939057-26-000241",
       "0000939057-26-000317",
+      "0000939057-26-000331",
       "0000939767-26-000101",
       "0000940420-26-000019",
       "0000940420-26-000021",
@@ -69016,6 +69017,11 @@
       "0000950103-26-019637",
       "0000950103-26-019638",
       "0000950103-26-019639",
+      "0000950103-26-019653",
+      "0000950103-26-019654",
+      "0000950103-26-019655",
+      "0000950103-26-019656",
+      "0000950103-26-019657",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -80208,6 +80214,13 @@
       "0001193125-26-506511",
       "0001193125-26-506514",
       "0001193125-26-506536",
+      "0001193125-26-506600",
+      "0001193125-26-506604",
+      "0001193125-26-506605",
+      "0001193125-26-506607",
+      "0001193125-26-506618",
+      "0001193125-26-506628",
+      "0001193125-26-506630",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -82881,6 +82894,8 @@
       "0001213900-26-131773",
       "0001213900-26-131774",
       "0001213900-26-131776",
+      "0001213900-26-131798",
+      "0001213900-26-131802",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84490,6 +84505,10 @@
       "0001314152-26-000172",
       "0001314152-26-000177",
       "0001314152-26-000249",
+      "0001314152-26-000264",
+      "0001314152-26-000265",
+      "0001314152-26-000266",
+      "0001314152-26-000267",
       "0001314830-26-000002",
       "0001315098-26-000153",
       "0001315098-26-000179",
@@ -85979,6 +85998,7 @@
       "0001437749-26-040352",
       "0001437749-26-040353",
       "0001437749-26-040354",
+      "0001437749-26-040560",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -88446,6 +88466,7 @@
       "0001561861-26-000063",
       "0001562229-26-000005",
       "0001562363-26-000002",
+      "0001562463-26-000121",
       "0001562565-26-000098",
       "0001562565-26-000099",
       "0001562565-26-000229",
@@ -91910,6 +91931,7 @@
       "0001727074-26-000252",
       "0001727074-26-000253",
       "0001727227-26-000004",
+      "0001727262-26-000015",
       "0001727396-26-000007",
       "0001727396-26-000009",
       "0001727440-26-000003",
@@ -97691,6 +97713,7 @@
       "0001839882-26-061129",
       "0001839882-26-061130",
       "0001839882-26-061132",
+      "0001839882-26-061137",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -104009,6 +104032,36 @@
       "0001918704-26-039866",
       "0001918704-26-039867",
       "0001918704-26-039868",
+      "0001918704-26-039885",
+      "0001918704-26-039886",
+      "0001918704-26-039887",
+      "0001918704-26-039888",
+      "0001918704-26-039889",
+      "0001918704-26-039890",
+      "0001918704-26-039891",
+      "0001918704-26-039892",
+      "0001918704-26-039893",
+      "0001918704-26-039894",
+      "0001918704-26-039895",
+      "0001918704-26-039896",
+      "0001918704-26-039897",
+      "0001918704-26-039898",
+      "0001918704-26-039899",
+      "0001918704-26-039900",
+      "0001918704-26-039901",
+      "0001918704-26-039902",
+      "0001918704-26-039903",
+      "0001918704-26-039904",
+      "0001918704-26-039905",
+      "0001918704-26-039906",
+      "0001918704-26-039907",
+      "0001918704-26-039908",
+      "0001918704-26-039909",
+      "0001918704-26-039910",
+      "0001918704-26-039911",
+      "0001918704-26-039912",
+      "0001918704-26-039913",
+      "0001918704-26-039914",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -105944,6 +105997,7 @@
       "0002061848-26-000005",
       "0002061851-26-000009",
       "0002061858-26-000009",
+      "0002062017-26-000010",
       "0002062044-26-000001",
       "0002062155-26-000002",
       "0002062182-26-000006",
@@ -106304,6 +106358,7 @@
       "0002087576-26-000002",
       "0002087850-26-000008",
       "0002087925-26-000006",
+      "0002087925-26-000009",
       "0002088410-26-000008",
       "0002088547-26-000010",
       "0002088549-26-000007",
