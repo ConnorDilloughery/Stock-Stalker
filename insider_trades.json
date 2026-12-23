@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:05:11.668302+00:00",
+  "generatedAt": "2026-12-23T00:01:52.538995+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -11,6 +11,36 @@
       "type": "Sale",
       "shares": 2839.0,
       "pricePerShare": 106.33,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "JACK",
+      "issuerName": "JACK IN THE BOX INC",
+      "insiderName": "Mckinney Shannon J",
+      "title": "EVP, Chief Operating Officer",
+      "type": "Sale",
+      "shares": 2999.0,
+      "pricePerShare": 14.02,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "JACK",
+      "issuerName": "JACK IN THE BOX INC",
+      "insiderName": "Mckinney Shannon J",
+      "title": "EVP, Chief Operating Officer",
+      "type": "Sale",
+      "shares": 2184.0,
+      "pricePerShare": 14.02,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "NXST",
+      "issuerName": "NEXSTAR MEDIA GROUP, INC.",
+      "insiderName": "Gliha Lee Ann",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 330.0,
+      "pricePerShare": 206.808,
       "transactionDate": "2026-12-22"
     },
     {
@@ -81,6 +111,16 @@
       "type": "Sale",
       "shares": 12515.0,
       "pricePerShare": 81.634,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "ANIP",
+      "issuerName": "ANI PHARMACEUTICALS INC",
+      "insiderName": "Leonard Matthew J",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 864.0,
+      "pricePerShare": 76.0,
       "transactionDate": "2026-12-21"
     },
     {
@@ -281,6 +321,26 @@
       "type": "Sale",
       "shares": 498.0,
       "pricePerShare": 173.82,
+      "transactionDate": "2026-12-18"
+    },
+    {
+      "ticker": "ANIP",
+      "issuerName": "ANI PHARMACEUTICALS INC",
+      "insiderName": "Leonard Matthew J",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 2000.0,
+      "pricePerShare": 75.0,
+      "transactionDate": "2026-12-18"
+    },
+    {
+      "ticker": "FICO",
+      "issuerName": "FAIR ISAAC CORP",
+      "insiderName": "Rey David A",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 3192.0,
+      "pricePerShare": 631.6301,
       "transactionDate": "2026-12-18"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 2200.0,
       "pricePerShare": 0.8167,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "GNL",
-      "issuerName": "Global Net Lease, Inc.",
-      "insiderName": "Monahan Michael J. U.",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 10000.0,
-      "pricePerShare": 6.499,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "RDCM",
-      "issuerName": "RADCOM LTD",
-      "insiderName": "Totah Sami",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1000.0,
-      "pricePerShare": 11.0261,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "UXIN",
-      "issuerName": "Uxin Ltd",
-      "insiderName": "Dai Kun",
-      "title": "Director, Chief Executive Officer",
-      "type": "Purchase",
-      "shares": 5700.0,
-      "pricePerShare": 0.707,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "ZIM",
-      "issuerName": "ZIM Integrated Shipping Services Ltd.",
-      "insiderName": "Elimelech Arik",
-      "title": "EVP HR & Organization",
-      "type": "Sale",
-      "shares": 416.0,
-      "pricePerShare": 31.0,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "RVP",
-      "issuerName": "RETRACTABLE TECHNOLOGIES INC",
-      "insiderName": "SHAW THOMAS J",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 7355.0,
-      "pricePerShare": 0.5777,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "SMWB",
-      "issuerName": "SIMILARWEB LTD.",
-      "insiderName": "Offer Or",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 20000.0,
-      "pricePerShare": 8.1808,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30067,6 +30067,236 @@
           "shares": 100.0,
           "pricePerShare": 117.74,
           "transactionDate": "2026-12-08"
+        }
+      ]
+    },
+    "JACK": {
+      "issuerName": "JACK IN THE BOX INC",
+      "trades": [
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "Mckinney Shannon J",
+          "title": "EVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 2999.0,
+          "pricePerShare": 14.02,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "Mckinney Shannon J",
+          "title": "EVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 2184.0,
+          "pricePerShare": 14.02,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "King Mark James",
+          "title": "Director, Exec Chairman & Interim CEO",
+          "type": "Sale",
+          "shares": 8313.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "Mckinney Shannon J",
+          "title": "EVP, Chief Operating Officer",
+          "type": "Sale",
+          "shares": 1812.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "COOK RICHARD D",
+          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
+          "type": "Sale",
+          "shares": 520.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "COOK RICHARD D",
+          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
+          "type": "Sale",
+          "shares": 1512.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "SUPER SARAH L",
+          "title": "EVP, Chief Legal&Admin Officer",
+          "type": "Sale",
+          "shares": 623.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "SUPER SARAH L",
+          "title": "EVP, Chief Legal&Admin Officer",
+          "type": "Sale",
+          "shares": 2717.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "Ingram Van",
+          "title": "SVP, CHF DEVELOPMENT OFFICER",
+          "type": "Sale",
+          "shares": 1475.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "HOOPER DAWN E",
+          "title": "EVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 250.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "HOOPER DAWN E",
+          "title": "EVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 2717.0,
+          "pricePerShare": 12.83,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "Ingram Van",
+          "title": "SVP, CHF DEVELOPMENT OFFICER",
+          "type": "Sale",
+          "shares": 154.0,
+          "pricePerShare": 13.8686,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "Ingram Van",
+          "title": "SVP, CHF DEVELOPMENT OFFICER",
+          "type": "Sale",
+          "shares": 220.0,
+          "pricePerShare": 13.868,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "SUPER SARAH L",
+          "title": "EVP, Chief Legal&Admin Officer",
+          "type": "Sale",
+          "shares": 472.0,
+          "pricePerShare": 13.8708,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "SUPER SARAH L",
+          "title": "EVP, Chief Legal&Admin Officer",
+          "type": "Sale",
+          "shares": 675.0,
+          "pricePerShare": 13.8674,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "HOOPER DAWN E",
+          "title": "EVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 540.0,
+          "pricePerShare": 13.8693,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "HOOPER DAWN E",
+          "title": "EVP, Chief Financial Officer",
+          "type": "Sale",
+          "shares": 189.0,
+          "pricePerShare": 13.8696,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "COOK RICHARD D",
+          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
+          "type": "Sale",
+          "shares": 564.0,
+          "pricePerShare": 13.8708,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "JACK",
+          "issuerName": "JACK IN THE BOX INC",
+          "insiderName": "COOK RICHARD D",
+          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
+          "type": "Sale",
+          "shares": 395.0,
+          "pricePerShare": 13.8685,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "NXST": {
+      "issuerName": "NEXSTAR MEDIA GROUP, INC.",
+      "trades": [
+        {
+          "ticker": "NXST",
+          "issuerName": "NEXSTAR MEDIA GROUP, INC.",
+          "insiderName": "Gliha Lee Ann",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 330.0,
+          "pricePerShare": 206.808,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "NXST",
+          "issuerName": "NEXSTAR MEDIA GROUP, INC.",
+          "insiderName": "Russell Blake",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2639.0,
+          "pricePerShare": 221.103,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "NXST",
+          "issuerName": "NEXSTAR MEDIA GROUP, INC.",
+          "insiderName": "Russell Blake",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1005.0,
+          "pricePerShare": 219.75,
+          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -30262,6 +30492,51 @@
           "shares": 12515.0,
           "pricePerShare": 81.634,
           "transactionDate": "2026-12-21"
+        }
+      ]
+    },
+    "ANIP": {
+      "issuerName": "ANI PHARMACEUTICALS INC",
+      "trades": [
+        {
+          "ticker": "ANIP",
+          "issuerName": "ANI PHARMACEUTICALS INC",
+          "insiderName": "Leonard Matthew J",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 864.0,
+          "pricePerShare": 76.0,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "ANIP",
+          "issuerName": "ANI PHARMACEUTICALS INC",
+          "insiderName": "Leonard Matthew J",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 75.0,
+          "transactionDate": "2026-12-18"
+        },
+        {
+          "ticker": "ANIP",
+          "issuerName": "ANI PHARMACEUTICALS INC",
+          "insiderName": "Leonard Matthew J",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 72.5,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "ANIP",
+          "issuerName": "ANI PHARMACEUTICALS INC",
+          "insiderName": "CAREY STEPHEN P.",
+          "title": "SVP & CFO",
+          "type": "Sale",
+          "shares": 2850.0,
+          "pricePerShare": 69.6,
+          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -31096,6 +31371,41 @@
           "type": "Sale",
           "shares": 2400.0,
           "pricePerShare": 189.0,
+          "transactionDate": "2026-12-02"
+        }
+      ]
+    },
+    "FICO": {
+      "issuerName": "FAIR ISAAC CORP",
+      "trades": [
+        {
+          "ticker": "FICO",
+          "issuerName": "FAIR ISAAC CORP",
+          "insiderName": "Rey David A",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 3192.0,
+          "pricePerShare": 631.6301,
+          "transactionDate": "2026-12-18"
+        },
+        {
+          "ticker": "FICO",
+          "issuerName": "FAIR ISAAC CORP",
+          "insiderName": "Scadina Mark R",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 8263.0,
+          "pricePerShare": 700.0,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "FICO",
+          "issuerName": "FAIR ISAAC CORP",
+          "insiderName": "Scadina Mark R",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 237.0,
+          "pricePerShare": 701.65,
           "transactionDate": "2026-12-02"
         }
       ]
@@ -33707,16 +34017,6 @@
           "shares": 2200.0,
           "pricePerShare": 0.7425,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "UXIN",
-          "issuerName": "Uxin Ltd",
-          "insiderName": "Dai Kun",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 5700.0,
-          "pricePerShare": 0.707,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -36832,181 +37132,6 @@
           "shares": 1000.0,
           "pricePerShare": 175.651,
           "transactionDate": "2026-12-01"
-        }
-      ]
-    },
-    "JACK": {
-      "issuerName": "JACK IN THE BOX INC",
-      "trades": [
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "King Mark James",
-          "title": "Director, Exec Chairman & Interim CEO",
-          "type": "Sale",
-          "shares": 8313.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "Mckinney Shannon J",
-          "title": "EVP, Chief Operating Officer",
-          "type": "Sale",
-          "shares": 1812.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "COOK RICHARD D",
-          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
-          "type": "Sale",
-          "shares": 520.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "COOK RICHARD D",
-          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
-          "type": "Sale",
-          "shares": 1512.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "SUPER SARAH L",
-          "title": "EVP, Chief Legal&Admin Officer",
-          "type": "Sale",
-          "shares": 623.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "SUPER SARAH L",
-          "title": "EVP, Chief Legal&Admin Officer",
-          "type": "Sale",
-          "shares": 2717.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "Ingram Van",
-          "title": "SVP, CHF DEVELOPMENT OFFICER",
-          "type": "Sale",
-          "shares": 1475.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "HOOPER DAWN E",
-          "title": "EVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 250.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "HOOPER DAWN E",
-          "title": "EVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 2717.0,
-          "pricePerShare": 12.83,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "Ingram Van",
-          "title": "SVP, CHF DEVELOPMENT OFFICER",
-          "type": "Sale",
-          "shares": 154.0,
-          "pricePerShare": 13.8686,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "Ingram Van",
-          "title": "SVP, CHF DEVELOPMENT OFFICER",
-          "type": "Sale",
-          "shares": 220.0,
-          "pricePerShare": 13.868,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "SUPER SARAH L",
-          "title": "EVP, Chief Legal&Admin Officer",
-          "type": "Sale",
-          "shares": 472.0,
-          "pricePerShare": 13.8708,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "SUPER SARAH L",
-          "title": "EVP, Chief Legal&Admin Officer",
-          "type": "Sale",
-          "shares": 675.0,
-          "pricePerShare": 13.8674,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "HOOPER DAWN E",
-          "title": "EVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 540.0,
-          "pricePerShare": 13.8693,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "HOOPER DAWN E",
-          "title": "EVP, Chief Financial Officer",
-          "type": "Sale",
-          "shares": 189.0,
-          "pricePerShare": 13.8696,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "COOK RICHARD D",
-          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
-          "type": "Sale",
-          "shares": 564.0,
-          "pricePerShare": 13.8708,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "JACK",
-          "issuerName": "JACK IN THE BOX INC",
-          "insiderName": "COOK RICHARD D",
-          "title": "SVP, CHIEF TECHNOLOGY OFFICER",
-          "type": "Sale",
-          "shares": 395.0,
-          "pricePerShare": 13.8685,
-          "transactionDate": "2026-12-03"
         }
       ]
     },
@@ -50667,16 +50792,6 @@
           "shares": 6000.0,
           "pricePerShare": 11.3,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "RDCM",
-          "issuerName": "RADCOM LTD",
-          "insiderName": "Totah Sami",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1000.0,
-          "pricePerShare": 11.0261,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -50792,16 +50907,6 @@
           "shares": 700.0,
           "pricePerShare": 3.6975,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "SMWB",
-          "issuerName": "SIMILARWEB LTD.",
-          "insiderName": "Offer Or",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 20000.0,
-          "pricePerShare": 8.1808,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -53932,31 +54037,6 @@
           "shares": 500.0,
           "pricePerShare": 3.08,
           "transactionDate": "2026-12-07"
-        }
-      ]
-    },
-    "NXST": {
-      "issuerName": "NEXSTAR MEDIA GROUP, INC.",
-      "trades": [
-        {
-          "ticker": "NXST",
-          "issuerName": "NEXSTAR MEDIA GROUP, INC.",
-          "insiderName": "Russell Blake",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2639.0,
-          "pricePerShare": 221.103,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "NXST",
-          "issuerName": "NEXSTAR MEDIA GROUP, INC.",
-          "insiderName": "Russell Blake",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1005.0,
-          "pricePerShare": 219.75,
-          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -57142,16 +57222,6 @@
           "shares": 10727.0,
           "pricePerShare": 30.8,
           "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "ZIM",
-          "issuerName": "ZIM Integrated Shipping Services Ltd.",
-          "insiderName": "Elimelech Arik",
-          "title": "EVP HR & Organization",
-          "type": "Sale",
-          "shares": 416.0,
-          "pricePerShare": 31.0,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -59027,16 +59097,6 @@
           "shares": 1717.0,
           "pricePerShare": 0.589,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "RVP",
-          "issuerName": "RETRACTABLE TECHNOLOGIES INC",
-          "insiderName": "SHAW THOMAS J",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 7355.0,
-          "pricePerShare": 0.5777,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -59202,31 +59262,6 @@
           "shares": 212.0,
           "pricePerShare": 356.9456,
           "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "ANIP": {
-      "issuerName": "ANI PHARMACEUTICALS INC",
-      "trades": [
-        {
-          "ticker": "ANIP",
-          "issuerName": "ANI PHARMACEUTICALS INC",
-          "insiderName": "Leonard Matthew J",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 2000.0,
-          "pricePerShare": 72.5,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "ANIP",
-          "issuerName": "ANI PHARMACEUTICALS INC",
-          "insiderName": "CAREY STEPHEN P.",
-          "title": "SVP & CFO",
-          "type": "Sale",
-          "shares": 2850.0,
-          "pricePerShare": 69.6,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -61131,31 +61166,6 @@
           "type": "Sale",
           "shares": 3460.0,
           "pricePerShare": 212.055,
-          "transactionDate": "2026-12-02"
-        }
-      ]
-    },
-    "FICO": {
-      "issuerName": "FAIR ISAAC CORP",
-      "trades": [
-        {
-          "ticker": "FICO",
-          "issuerName": "FAIR ISAAC CORP",
-          "insiderName": "Scadina Mark R",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8263.0,
-          "pricePerShare": 700.0,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "FICO",
-          "issuerName": "FAIR ISAAC CORP",
-          "insiderName": "Scadina Mark R",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 237.0,
-          "pricePerShare": 701.65,
           "transactionDate": "2026-12-02"
         }
       ]
@@ -63984,21 +63994,6 @@
           "transactionDate": "2026-11-27"
         }
       ]
-    },
-    "GNL": {
-      "issuerName": "Global Net Lease, Inc.",
-      "trades": [
-        {
-          "ticker": "GNL",
-          "issuerName": "Global Net Lease, Inc.",
-          "insiderName": "Monahan Michael J. U.",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 6.499,
-          "transactionDate": "2026-11-27"
-        }
-      ]
     }
   },
   "_meta": {
@@ -66712,6 +66707,7 @@
       "0000919574-26-008421",
       "0000919574-26-008499",
       "0000919574-26-008500",
+      "0000919574-26-008574",
       "0000920148-26-000172",
       "0000920148-26-000176",
       "0000920148-26-000177",
@@ -66753,6 +66749,7 @@
       "0000921895-26-003318",
       "0000921895-26-003323",
       "0000921895-26-003344",
+      "0000921895-26-003370",
       "0000922147-26-000010",
       "0000922147-26-000012",
       "0000922147-26-000016",
@@ -69601,6 +69598,7 @@
       "0001049521-26-000083",
       "0001049521-26-000105",
       "0001049521-26-000106",
+      "0001049521-26-000109",
       "0001050269-26-000011",
       "0001050269-26-000082",
       "0001050269-26-000086",
@@ -69609,6 +69607,8 @@
       "0001050797-26-000134",
       "0001050797-26-000138",
       "0001050797-26-000168",
+      "0001050797-26-000171",
+      "0001050797-26-000172",
       "0001052831-26-000023",
       "0001052831-26-000025",
       "0001056168-26-000004",
@@ -71777,6 +71777,10 @@
       "0001104659-26-140191",
       "0001104659-26-140194",
       "0001104659-26-140195",
+      "0001104659-26-140204",
+      "0001104659-26-140206",
+      "0001104659-26-140207",
+      "0001104659-26-140209",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -73346,6 +73350,7 @@
       "0001140361-26-049196",
       "0001140361-26-049203",
       "0001140361-26-049220",
+      "0001140361-26-049287",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -73369,6 +73374,7 @@
       "0001160077-26-000003",
       "0001160077-26-000008",
       "0001160077-26-000015",
+      "0001160077-26-000016",
       "0001161662-26-000005",
       "0001161697-26-000205",
       "0001161697-26-000206",
@@ -80313,6 +80319,8 @@
       "0001193125-26-507048",
       "0001193125-26-507065",
       "0001193125-26-507066",
+      "0001193125-26-507069",
+      "0001193125-26-507087",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83561,6 +83569,7 @@
       "0001214659-26-015688",
       "0001214659-26-015694",
       "0001214659-26-015710",
+      "0001214659-26-015732",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -86121,6 +86130,7 @@
       "0001437749-26-040607",
       "0001437749-26-040608",
       "0001437749-26-040609",
+      "0001437749-26-040617",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -86773,6 +86783,8 @@
       "0001474432-26-000117",
       "0001474432-26-000118",
       "0001474432-26-000119",
+      "0001474432-26-000120",
+      "0001474432-26-000121",
       "0001474627-26-000046",
       "0001474627-26-000054",
       "0001474627-26-000056",
@@ -87778,6 +87790,8 @@
       "0001493152-26-057529",
       "0001493152-26-057817",
       "0001493152-26-057855",
+      "0001493152-26-057945",
+      "0001493152-26-057947",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -88730,6 +88744,7 @@
       "0001577526-26-000134",
       "0001577526-26-000204",
       "0001577526-26-000206",
+      "0001577526-26-000208",
       "0001577544-26-000012",
       "0001578180-26-000005",
       "0001578490-26-000006",
@@ -91009,6 +91024,11 @@
       "0001628280-26-080979",
       "0001628280-26-080982",
       "0001628280-26-080983",
+      "0001628280-26-080987",
+      "0001628280-26-080989",
+      "0001628280-26-080991",
+      "0001628280-26-080993",
+      "0001628280-26-080994",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -92658,6 +92678,7 @@
       "0001772921-26-000077",
       "0001772921-26-000088",
       "0001773152-26-000008",
+      "0001773152-26-000010",
       "0001773399-26-000006",
       "0001773399-26-000009",
       "0001773718-26-000002",
@@ -98509,6 +98530,7 @@
       "0001917389-26-000012",
       "0001917389-26-000016",
       "0001917389-26-000030",
+      "0001917783-26-000009",
       "0001917933-26-000002",
       "0001917995-26-000011",
       "0001917995-26-000022",
@@ -106851,6 +106873,7 @@
       "0002119764-26-000049",
       "0002119764-26-000063",
       "0002119764-26-000069",
+      "0002119764-26-000071",
       "0002120008-26-000006",
       "0002120008-26-000016",
       "0002120298-26-000002",
@@ -106903,6 +106926,7 @@
       "0002126294-26-000010",
       "0002126576-26-000006",
       "0002126704-26-000007",
+      "0002126704-26-000009",
       "0002126940-26-000004",
       "0002127025-26-000006",
       "0002127025-26-000007",
@@ -107108,6 +107132,7 @@
       "0002162273-26-000006",
       "0002162891-26-000002",
       "0002163031-26-000005",
+      "0002163031-26-000007",
       "0002164705-26-000003",
       "0002165362-26-000002",
       "0002165369-26-000006",
