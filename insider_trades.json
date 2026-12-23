@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:05:59.709015+00:00",
+  "generatedAt": "2026-12-23T18:01:31.317552+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -224,6 +224,26 @@
       "transactionDate": "2026-12-21"
     },
     {
+      "ticker": "ESOA",
+      "issuerName": "Energy Services of America CORP",
+      "insiderName": "REYNOLDS DOUGLAS V",
+      "title": "Director, President, 10% Owner",
+      "type": "Purchase",
+      "shares": 1500.0,
+      "pricePerShare": 8.51,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "ESOA",
+      "issuerName": "Energy Services of America CORP",
+      "insiderName": "REYNOLDS MARSHALL T",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 100000.0,
+      "pricePerShare": 8.65,
+      "transactionDate": "2026-12-21"
+    },
+    {
       "ticker": "NEGG",
       "issuerName": "Newegg Commerce, Inc.",
       "insiderName": "CHANG FRED FACHING",
@@ -441,6 +461,16 @@
       "type": "Sale",
       "shares": 3192.0,
       "pricePerShare": 631.6301,
+      "transactionDate": "2026-12-18"
+    },
+    {
+      "ticker": "ESOA",
+      "issuerName": "Energy Services of America CORP",
+      "insiderName": "REYNOLDS DOUGLAS V",
+      "title": "Director, President, 10% Owner",
+      "type": "Purchase",
+      "shares": 10800.0,
+      "pricePerShare": 8.17,
       "transactionDate": "2026-12-18"
     },
     {
@@ -671,6 +701,16 @@
       "type": "Purchase",
       "shares": 377258.0,
       "pricePerShare": 79.9921,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "FRME",
+      "issuerName": "FIRST MERCHANTS CORP",
+      "insiderName": "KELLOGG CLARK C",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 450.0,
+      "pricePerShare": 32.84,
       "transactionDate": "2026-12-17"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 1000.0,
       "pricePerShare": 67.53,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "TPST",
-      "issuerName": "Tempest Therapeutics, Inc.",
-      "insiderName": "Angel Matthew",
-      "title": "Director, President and CEO, 10% Owner",
-      "type": "Purchase",
-      "shares": 3683241.0,
-      "pricePerShare": 0.2715,
-      "transactionDate": "2026-11-29"
-    },
-    {
-      "ticker": "STEX",
-      "issuerName": "Streamex Corp.",
-      "insiderName": "Williams Mitchell Young",
-      "title": "Director, Chief Investment Officer",
-      "type": "Sale",
-      "shares": 76048.0,
-      "pricePerShare": 0.2311,
-      "transactionDate": "2026-11-29"
-    },
-    {
-      "ticker": "BJRI",
-      "issuerName": "BJs RESTAURANTS INC",
-      "insiderName": "DAL POZZO JAMES",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 8805.0,
-      "pricePerShare": 62.0,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "OVLY",
-      "issuerName": "Oak Valley Bancorp",
-      "insiderName": "Barton Don",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 375.0,
-      "pricePerShare": 33.1,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30606,6 +30606,16 @@
         {
           "ticker": "FRME",
           "issuerName": "FIRST MERCHANTS CORP",
+          "insiderName": "KELLOGG CLARK C",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 450.0,
+          "pricePerShare": 32.84,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "FRME",
+          "issuerName": "FIRST MERCHANTS CORP",
           "insiderName": "Johnson Kevin D",
           "title": "Director",
           "type": "Sale",
@@ -31177,6 +31187,41 @@
           "shares": 280.0,
           "pricePerShare": 127.74,
           "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "ESOA": {
+      "issuerName": "Energy Services of America CORP",
+      "trades": [
+        {
+          "ticker": "ESOA",
+          "issuerName": "Energy Services of America CORP",
+          "insiderName": "REYNOLDS DOUGLAS V",
+          "title": "Director, President, 10% Owner",
+          "type": "Purchase",
+          "shares": 1500.0,
+          "pricePerShare": 8.51,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "ESOA",
+          "issuerName": "Energy Services of America CORP",
+          "insiderName": "REYNOLDS MARSHALL T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 100000.0,
+          "pricePerShare": 8.65,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "ESOA",
+          "issuerName": "Energy Services of America CORP",
+          "insiderName": "REYNOLDS DOUGLAS V",
+          "title": "Director, President, 10% Owner",
+          "type": "Purchase",
+          "shares": 10800.0,
+          "pricePerShare": 8.17,
+          "transactionDate": "2026-12-18"
         }
       ]
     },
@@ -52632,16 +52677,6 @@
           "shares": 170000.0,
           "pricePerShare": 0.21,
           "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "STEX",
-          "issuerName": "Streamex Corp.",
-          "insiderName": "Williams Mitchell Young",
-          "title": "Director, Chief Investment Officer",
-          "type": "Sale",
-          "shares": 76048.0,
-          "pricePerShare": 0.2311,
-          "transactionDate": "2026-11-29"
         }
       ]
     },
@@ -57257,16 +57292,6 @@
           "shares": 1662.0,
           "pricePerShare": 65.0,
           "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "BJRI",
-          "issuerName": "BJs RESTAURANTS INC",
-          "insiderName": "DAL POZZO JAMES",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 8805.0,
-          "pricePerShare": 62.0,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63492,16 +63517,6 @@
           "shares": 125.0,
           "pricePerShare": 33.59,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "OVLY",
-          "issuerName": "Oak Valley Bancorp",
-          "insiderName": "Barton Don",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 375.0,
-          "pricePerShare": 33.1,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -63972,21 +63987,6 @@
           "shares": 20000.0,
           "pricePerShare": 13.0033,
           "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "TPST": {
-      "issuerName": "Tempest Therapeutics, Inc.",
-      "trades": [
-        {
-          "ticker": "TPST",
-          "issuerName": "Tempest Therapeutics, Inc.",
-          "insiderName": "Angel Matthew",
-          "title": "Director, President and CEO, 10% Owner",
-          "type": "Purchase",
-          "shares": 3683241.0,
-          "pricePerShare": 0.2715,
-          "transactionDate": "2026-11-29"
         }
       ]
     }
@@ -69066,6 +69066,9 @@
       "0000950103-26-019712",
       "0000950103-26-019713",
       "0000950103-26-019714",
+      "0000950103-26-019716",
+      "0000950103-26-019717",
+      "0000950103-26-019718",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -71829,6 +71832,9 @@
       "0001104659-26-140343",
       "0001104659-26-140346",
       "0001104659-26-140464",
+      "0001104659-26-140484",
+      "0001104659-26-140490",
+      "0001104659-26-140492",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -72355,6 +72361,7 @@
       "0001133228-26-015619",
       "0001133228-26-015661",
       "0001133228-26-015663",
+      "0001133228-26-015680",
       "0001133416-26-000065",
       "0001133416-26-000067",
       "0001134261-26-000005",
@@ -73410,6 +73417,10 @@
       "0001140361-26-049390",
       "0001140361-26-049393",
       "0001140361-26-049394",
+      "0001140361-26-049399",
+      "0001140361-26-049402",
+      "0001140361-26-049404",
+      "0001140361-26-049407",
       "0001140842-26-000004",
       "0001142102-26-000003",
       "0001142618-26-000005",
@@ -80429,6 +80440,26 @@
       "0001193125-26-507905",
       "0001193125-26-507911",
       "0001193125-26-507913",
+      "0001193125-26-507962",
+      "0001193125-26-507963",
+      "0001193125-26-507964",
+      "0001193125-26-507965",
+      "0001193125-26-507966",
+      "0001193125-26-507968",
+      "0001193125-26-507970",
+      "0001193125-26-507972",
+      "0001193125-26-507973",
+      "0001193125-26-507975",
+      "0001193125-26-507977",
+      "0001193125-26-507981",
+      "0001193125-26-507982",
+      "0001193125-26-507987",
+      "0001193125-26-507990",
+      "0001193125-26-507991",
+      "0001193125-26-507993",
+      "0001193125-26-507994",
+      "0001193125-26-507995",
+      "0001193125-26-507998",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83135,6 +83166,15 @@
       "0001213900-26-132242",
       "0001213900-26-132243",
       "0001213900-26-132253",
+      "0001213900-26-132287",
+      "0001213900-26-132289",
+      "0001213900-26-132290",
+      "0001213900-26-132291",
+      "0001213900-26-132293",
+      "0001213900-26-132295",
+      "0001213900-26-132299",
+      "0001213900-26-132302",
+      "0001213900-26-132304",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -88167,6 +88207,7 @@
       "0001510281-26-000568",
       "0001510281-26-000569",
       "0001510281-26-000570",
+      "0001510281-26-000571",
       "0001511110-26-000008",
       "0001511110-26-000010",
       "0001511110-26-000012",
@@ -91611,6 +91652,8 @@
       "0001655589-26-001584",
       "0001655589-26-001588",
       "0001655589-26-001606",
+      "0001655589-26-001614",
+      "0001655589-26-001615",
       "0001655996-26-000016",
       "0001656109-26-000006",
       "0001656326-26-000006",
@@ -93046,6 +93089,7 @@
       "0001784996-26-000088",
       "0001784996-26-000117",
       "0001784996-26-000125",
+      "0001785329-26-000019",
       "0001785467-26-000005",
       "0001785467-26-000006",
       "0001785549-26-000005",
@@ -98136,6 +98180,9 @@
       "0001839882-26-061327",
       "0001839882-26-061331",
       "0001839882-26-061334",
+      "0001839882-26-061340",
+      "0001839882-26-061341",
+      "0001839882-26-061342",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840244-26-000015",
@@ -104541,6 +104588,21 @@
       "0001918704-26-040059",
       "0001918704-26-040062",
       "0001918704-26-040063",
+      "0001918704-26-040079",
+      "0001918704-26-040080",
+      "0001918704-26-040082",
+      "0001918704-26-040084",
+      "0001918704-26-040085",
+      "0001918704-26-040086",
+      "0001918704-26-040087",
+      "0001918704-26-040088",
+      "0001918704-26-040089",
+      "0001918704-26-040090",
+      "0001918704-26-040091",
+      "0001918704-26-040092",
+      "0001918704-26-040093",
+      "0001918704-26-040094",
+      "0001918704-26-040095",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
