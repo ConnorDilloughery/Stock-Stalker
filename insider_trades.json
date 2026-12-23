@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:01:52.538995+00:00",
+  "generatedAt": "2026-12-23T01:04:58.455700+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -41,6 +41,56 @@
       "type": "Sale",
       "shares": 330.0,
       "pricePerShare": 206.808,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "FTLF",
+      "issuerName": "FITLIFE BRANDS, INC.",
+      "insiderName": "Hansen Ryan P.",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 23678.0,
+      "pricePerShare": 6.36,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "PDEX",
+      "issuerName": "PRO DEX INC",
+      "insiderName": "Van Kirk Richard Lee Jr",
+      "title": "Director, Chief Executive Officer",
+      "type": "Sale",
+      "shares": 1814.0,
+      "pricePerShare": 69.92,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "PDEX",
+      "issuerName": "PRO DEX INC",
+      "insiderName": "Van Kirk Richard Lee Jr",
+      "title": "Director, Chief Executive Officer",
+      "type": "Sale",
+      "shares": 785.0,
+      "pricePerShare": 70.8,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "PDEX",
+      "issuerName": "PRO DEX INC",
+      "insiderName": "Van Kirk Richard Lee Jr",
+      "title": "Director, Chief Executive Officer",
+      "type": "Sale",
+      "shares": 611.0,
+      "pricePerShare": 71.94,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "PDEX",
+      "issuerName": "PRO DEX INC",
+      "insiderName": "Van Kirk Richard Lee Jr",
+      "title": "Director, Chief Executive Officer",
+      "type": "Sale",
+      "shares": 423.0,
+      "pricePerShare": 72.54,
       "transactionDate": "2026-12-22"
     },
     {
@@ -121,6 +171,26 @@
       "type": "Sale",
       "shares": 864.0,
       "pricePerShare": 76.0,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "DSM",
+      "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+      "insiderName": "Saba Capital Management, L.P.",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 1100.0,
+      "pricePerShare": 5.24,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "PDX",
+      "issuerName": "PIMCO Dynamic Income Strategy Fund",
+      "insiderName": "Saba Capital Management, L.P.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 13885.0,
+      "pricePerShare": 20.28,
       "transactionDate": "2026-12-21"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 9003.0,
       "pricePerShare": 63.563,
       "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "PCVX",
-      "issuerName": "Vaxcyte, Inc.",
-      "insiderName": "PICKERING GRANT",
-      "title": "Director, CHIEF EXECUTIVE OFFICER",
-      "type": "Sale",
-      "shares": 1597.0,
-      "pricePerShare": 63.028,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "PCVX",
-      "issuerName": "Vaxcyte, Inc.",
-      "insiderName": "PICKERING GRANT",
-      "title": "Director, CHIEF EXECUTIVE OFFICER",
-      "type": "Sale",
-      "shares": 403.0,
-      "pricePerShare": 63.765,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "PCVX",
-      "issuerName": "Vaxcyte, Inc.",
-      "insiderName": "PICKERING GRANT",
-      "title": "Director, CHIEF EXECUTIVE OFFICER",
-      "type": "Sale",
-      "shares": 1712.0,
-      "pricePerShare": 62.974,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "PCVX",
-      "issuerName": "Vaxcyte, Inc.",
-      "insiderName": "PICKERING GRANT",
-      "title": "Director, CHIEF EXECUTIVE OFFICER",
-      "type": "Sale",
-      "shares": 288.0,
-      "pricePerShare": 63.95,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "LAB",
-      "issuerName": "STANDARD BIOTOOLS INC.",
-      "insiderName": "Casdin Partners Master Fund, L.P.",
-      "title": "Director, 10% Owner",
-      "type": "Purchase",
-      "shares": 85000.0,
-      "pricePerShare": 0.6395,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "BETA",
-      "issuerName": "BETA Technologies, Inc.",
-      "insiderName": "Stone Michael Robert",
-      "title": "Reporting Person",
-      "type": "Purchase",
-      "shares": 20000.0,
-      "pricePerShare": 17.053,
-      "transactionDate": "2026-11-27"
-    },
-    {
-      "ticker": "GDTC",
-      "issuerName": "CytoMed Therapeutics Ltd",
-      "insiderName": "Choo Chee Kong",
-      "title": "Director, 10% Owner",
-      "type": "Purchase",
-      "shares": 2200.0,
-      "pricePerShare": 0.8167,
-      "transactionDate": "2026-11-27"
     }
   ],
   "byTicker": {
@@ -30300,6 +30300,86 @@
         }
       ]
     },
+    "FTLF": {
+      "issuerName": "FITLIFE BRANDS, INC.",
+      "trades": [
+        {
+          "ticker": "FTLF",
+          "issuerName": "FITLIFE BRANDS, INC.",
+          "insiderName": "Hansen Ryan P.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 23678.0,
+          "pricePerShare": 6.36,
+          "transactionDate": "2026-12-22"
+        }
+      ]
+    },
+    "PDEX": {
+      "issuerName": "PRO DEX INC",
+      "trades": [
+        {
+          "ticker": "PDEX",
+          "issuerName": "PRO DEX INC",
+          "insiderName": "Van Kirk Richard Lee Jr",
+          "title": "Director, Chief Executive Officer",
+          "type": "Sale",
+          "shares": 1814.0,
+          "pricePerShare": 69.92,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "PDEX",
+          "issuerName": "PRO DEX INC",
+          "insiderName": "Van Kirk Richard Lee Jr",
+          "title": "Director, Chief Executive Officer",
+          "type": "Sale",
+          "shares": 785.0,
+          "pricePerShare": 70.8,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "PDEX",
+          "issuerName": "PRO DEX INC",
+          "insiderName": "Van Kirk Richard Lee Jr",
+          "title": "Director, Chief Executive Officer",
+          "type": "Sale",
+          "shares": 611.0,
+          "pricePerShare": 71.94,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "PDEX",
+          "issuerName": "PRO DEX INC",
+          "insiderName": "Van Kirk Richard Lee Jr",
+          "title": "Director, Chief Executive Officer",
+          "type": "Sale",
+          "shares": 423.0,
+          "pricePerShare": 72.54,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "PDEX",
+          "issuerName": "PRO DEX INC",
+          "insiderName": "CABILLOT RAYMOND E",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 4640.0,
+          "pricePerShare": 70.0,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "PDEX",
+          "issuerName": "PRO DEX INC",
+          "insiderName": "CABILLOT RAYMOND E",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 3093.0,
+          "pricePerShare": 70.0291,
+          "transactionDate": "2026-12-08"
+        }
+      ]
+    },
     "NEGG": {
       "issuerName": "Newegg Commerce, Inc.",
       "trades": [
@@ -30536,6 +30616,136 @@
           "type": "Sale",
           "shares": 2850.0,
           "pricePerShare": 69.6,
+          "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "DSM": {
+      "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+      "trades": [
+        {
+          "ticker": "DSM",
+          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 1100.0,
+          "pricePerShare": 5.24,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "DSM",
+          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 217906.0,
+          "pricePerShare": 5.25,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "DSM",
+          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 22742.0,
+          "pricePerShare": 5.25,
+          "transactionDate": "2026-12-16"
+        },
+        {
+          "ticker": "DSM",
+          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 3534.0,
+          "pricePerShare": 5.36,
+          "transactionDate": "2026-12-10"
+        }
+      ]
+    },
+    "PDX": {
+      "issuerName": "PIMCO Dynamic Income Strategy Fund",
+      "trades": [
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 13885.0,
+          "pricePerShare": 20.28,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1853.0,
+          "pricePerShare": 20.44,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 67365.0,
+          "pricePerShare": 20.45,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 41042.0,
+          "pricePerShare": 20.36,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 49088.0,
+          "pricePerShare": 20.43,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 53380.0,
+          "pricePerShare": 20.39,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 73545.0,
+          "pricePerShare": 20.28,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "PDX",
+          "issuerName": "PIMCO Dynamic Income Strategy Fund",
+          "insiderName": "Saba Capital Management, L.P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 63009.0,
+          "pricePerShare": 20.34,
           "transactionDate": "2026-11-30"
         }
       ]
@@ -31882,41 +32092,6 @@
           "shares": 40094.0,
           "pricePerShare": 20.51,
           "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "DSM": {
-      "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
-      "trades": [
-        {
-          "ticker": "DSM",
-          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 217906.0,
-          "pricePerShare": 5.25,
-          "transactionDate": "2026-12-17"
-        },
-        {
-          "ticker": "DSM",
-          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 22742.0,
-          "pricePerShare": 5.25,
-          "transactionDate": "2026-12-16"
-        },
-        {
-          "ticker": "DSM",
-          "issuerName": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 3534.0,
-          "pricePerShare": 5.36,
-          "transactionDate": "2026-12-10"
         }
       ]
     },
@@ -42840,31 +43015,6 @@
         }
       ]
     },
-    "PDEX": {
-      "issuerName": "PRO DEX INC",
-      "trades": [
-        {
-          "ticker": "PDEX",
-          "issuerName": "PRO DEX INC",
-          "insiderName": "CABILLOT RAYMOND E",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 4640.0,
-          "pricePerShare": 70.0,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "PDEX",
-          "issuerName": "PRO DEX INC",
-          "insiderName": "CABILLOT RAYMOND E",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 3093.0,
-          "pricePerShare": 70.0291,
-          "transactionDate": "2026-12-08"
-        }
-      ]
-    },
     "INFU": {
       "issuerName": "InfuSystem Holdings, Inc",
       "trades": [
@@ -46142,16 +46292,6 @@
           "shares": 15000.0,
           "pricePerShare": 18.399,
           "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "BETA",
-          "issuerName": "BETA Technologies, Inc.",
-          "insiderName": "Stone Michael Robert",
-          "title": "Reporting Person",
-          "type": "Purchase",
-          "shares": 20000.0,
-          "pricePerShare": 17.053,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -48927,81 +49067,6 @@
           "shares": 14204.0,
           "pricePerShare": 15.45,
           "transactionDate": "2026-12-10"
-        }
-      ]
-    },
-    "PDX": {
-      "issuerName": "PIMCO Dynamic Income Strategy Fund",
-      "trades": [
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 1853.0,
-          "pricePerShare": 20.44,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 67365.0,
-          "pricePerShare": 20.45,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 41042.0,
-          "pricePerShare": 20.36,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 49088.0,
-          "pricePerShare": 20.43,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 53380.0,
-          "pricePerShare": 20.39,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 73545.0,
-          "pricePerShare": 20.28,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 63009.0,
-          "pricePerShare": 20.34,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -55262,16 +55327,6 @@
           "shares": 10000.0,
           "pricePerShare": 23.3721,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "LAB",
-          "issuerName": "STANDARD BIOTOOLS INC.",
-          "insiderName": "Casdin Partners Master Fund, L.P.",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 85000.0,
-          "pricePerShare": 0.6395,
-          "transactionDate": "2026-11-27"
         }
       ]
     },
@@ -58691,46 +58746,6 @@
           "type": "Sale",
           "shares": 9003.0,
           "pricePerShare": 63.563,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "PCVX",
-          "issuerName": "Vaxcyte, Inc.",
-          "insiderName": "PICKERING GRANT",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 1597.0,
-          "pricePerShare": 63.028,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "PCVX",
-          "issuerName": "Vaxcyte, Inc.",
-          "insiderName": "PICKERING GRANT",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 403.0,
-          "pricePerShare": 63.765,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "PCVX",
-          "issuerName": "Vaxcyte, Inc.",
-          "insiderName": "PICKERING GRANT",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 1712.0,
-          "pricePerShare": 62.974,
-          "transactionDate": "2026-11-27"
-        },
-        {
-          "ticker": "PCVX",
-          "issuerName": "Vaxcyte, Inc.",
-          "insiderName": "PICKERING GRANT",
-          "title": "Director, CHIEF EXECUTIVE OFFICER",
-          "type": "Sale",
-          "shares": 288.0,
-          "pricePerShare": 63.95,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -63976,21 +63991,6 @@
           "type": "Sale",
           "shares": 15000.0,
           "pricePerShare": 27.51,
-          "transactionDate": "2026-11-27"
-        }
-      ]
-    },
-    "GDTC": {
-      "issuerName": "CytoMed Therapeutics Ltd",
-      "trades": [
-        {
-          "ticker": "GDTC",
-          "issuerName": "CytoMed Therapeutics Ltd",
-          "insiderName": "Choo Chee Kong",
-          "title": "Director, 10% Owner",
-          "type": "Purchase",
-          "shares": 2200.0,
-          "pricePerShare": 0.8167,
           "transactionDate": "2026-11-27"
         }
       ]
@@ -69327,6 +69327,9 @@
       "0001034657-26-000019",
       "0001034957-26-000055",
       "0001034957-26-000087",
+      "0001034957-26-000097",
+      "0001034957-26-000099",
+      "0001034957-26-000101",
       "0001035145-26-000004",
       "0001035422-26-000001",
       "0001035422-26-000005",
@@ -69782,6 +69785,7 @@
       "0001079973-26-001624",
       "0001079973-26-001628",
       "0001079973-26-001633",
+      "0001079973-26-001652",
       "0001081400-26-000304",
       "0001081400-26-000307",
       "0001081400-26-000309",
@@ -71781,6 +71785,7 @@
       "0001104659-26-140206",
       "0001104659-26-140207",
       "0001104659-26-140209",
+      "0001104659-26-140210",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -80321,6 +80326,9 @@
       "0001193125-26-507066",
       "0001193125-26-507069",
       "0001193125-26-507087",
+      "0001193125-26-507099",
+      "0001193125-26-507111",
+      "0001193125-26-507113",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -84142,6 +84150,10 @@
       "0001231919-26-001741",
       "0001231919-26-001744",
       "0001231919-26-001746",
+      "0001231919-26-001766",
+      "0001231919-26-001768",
+      "0001231919-26-001770",
+      "0001231919-26-001772",
       "0001232142-26-000008",
       "0001232142-26-000013",
       "0001232523-26-000004",
@@ -84296,6 +84308,7 @@
       "0001258248-26-000014",
       "0001258248-26-000015",
       "0001258394-26-000014",
+      "0001258394-26-000024",
       "0001258554-26-000005",
       "0001258563-26-000002",
       "0001258693-26-000017",
@@ -88019,6 +88032,10 @@
       "0001510281-26-000556",
       "0001510281-26-000557",
       "0001510281-26-000558",
+      "0001510281-26-000563",
+      "0001510281-26-000564",
+      "0001510281-26-000565",
+      "0001510281-26-000566",
       "0001511110-26-000008",
       "0001511110-26-000010",
       "0001511110-26-000012",
@@ -88687,6 +88704,7 @@
       "0001571123-26-000145",
       "0001571166-26-000007",
       "0001571521-26-000004",
+      "0001571521-26-000007",
       "0001571601-26-000014",
       "0001571610-26-000013",
       "0001572661-26-000098",
@@ -91029,6 +91047,8 @@
       "0001628280-26-080991",
       "0001628280-26-080993",
       "0001628280-26-080994",
+      "0001628280-26-081007",
+      "0001628280-26-081008",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -92652,6 +92672,7 @@
       "0001771961-26-000006",
       "0001771961-26-000009",
       "0001771961-26-000016",
+      "0001771961-26-000018",
       "0001772144-26-000002",
       "0001772144-26-000004",
       "0001772144-26-000010",
@@ -105867,12 +105888,14 @@
       "0002022345-26-000002",
       "0002022345-26-000004",
       "0002022654-26-000002",
+      "0002022654-26-000006",
       "0002022936-26-000013",
       "0002022936-26-000016",
       "0002023157-26-000005",
       "0002023175-26-000007",
       "0002023255-26-000007",
       "0002023255-26-000011",
+      "0002023434-26-000002",
       "0002023454-26-000006",
       "0002023657-26-000005",
       "0002023732-26-000008",
@@ -106134,6 +106157,7 @@
       "0002050978-26-000010",
       "0002051008-26-000002",
       "0002051034-26-000008",
+      "0002051270-26-000015",
       "0002051460-26-000002",
       "0002051485-26-000008",
       "0002051514-26-000018",
@@ -106273,6 +106297,7 @@
       "0002067425-26-000002",
       "0002067544-26-000002",
       "0002067635-26-000002",
+      "0002067752-26-000004",
       "0002067754-26-000010",
       "0002068228-26-000010",
       "0002068229-26-000020",
@@ -106819,6 +106844,8 @@
       "0002115436-26-000054",
       "0002115578-26-000003",
       "0002115578-26-000005",
+      "0002115578-26-000007",
+      "0002115578-26-000009",
       "0002116135-26-000002",
       "0002116135-26-000004",
       "0002116333-26-000001",
