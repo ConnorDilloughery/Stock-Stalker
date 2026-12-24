@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:05:11.748050+00:00",
+  "generatedAt": "2026-12-24T00:05:46.287164+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -61,6 +61,26 @@
       "type": "Sale",
       "shares": 36.0,
       "pricePerShare": 131.0034,
+      "transactionDate": "2026-12-23"
+    },
+    {
+      "ticker": "MU",
+      "issuerName": "MICRON TECHNOLOGY INC",
+      "insiderName": "Wright MaryAnn",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1500.0,
+      "pricePerShare": 769.0,
+      "transactionDate": "2026-12-23"
+    },
+    {
+      "ticker": "RAVE",
+      "issuerName": "RAVE RESTAURANT GROUP, INC.",
+      "insiderName": "Rooney Jay",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 2.25,
       "transactionDate": "2026-12-23"
     },
     {
@@ -251,6 +271,26 @@
       "type": "Sale",
       "shares": 250000.0,
       "pricePerShare": 13.1,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "MU",
+      "issuerName": "MICRON TECHNOLOGY INC",
+      "insiderName": "Wright MaryAnn",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 1500.0,
+      "pricePerShare": 776.51,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "RAVE",
+      "issuerName": "RAVE RESTAURANT GROUP, INC.",
+      "insiderName": "Rooney Jay",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 20000.0,
+      "pricePerShare": 2.3,
       "transactionDate": "2026-12-22"
     },
     {
@@ -511,6 +551,26 @@
       "type": "Sale",
       "shares": 490899.0,
       "pricePerShare": 13.0,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "MU",
+      "issuerName": "MICRON TECHNOLOGY INC",
+      "insiderName": "Wright MaryAnn",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 2000.0,
+      "pricePerShare": 798.96,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "RAVE",
+      "issuerName": "RAVE RESTAURANT GROUP, INC.",
+      "insiderName": "Rooney Jay",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 10000.0,
+      "pricePerShare": 2.14,
       "transactionDate": "2026-12-21"
     },
     {
@@ -29942,66 +30002,6 @@
       "shares": 65000.0,
       "pricePerShare": 77.99,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "RNG",
-      "issuerName": "RingCentral, Inc.",
-      "insiderName": "Arora Tarun",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 3016.0,
-      "pricePerShare": 70.114,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "RNG",
-      "issuerName": "RingCentral, Inc.",
-      "insiderName": "Arora Tarun",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 600.0,
-      "pricePerShare": 71.225,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "MORN",
-      "issuerName": "Morningstar, Inc.",
-      "insiderName": "Mansueto Joseph D",
-      "title": "Director, Executive Chairman, 10% Owner",
-      "type": "Sale",
-      "shares": 96.0,
-      "pricePerShare": 234.75,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "NPWR",
-      "issuerName": "Net Power Inc.",
-      "insiderName": "NPEH, LLC",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 51290.0,
-      "pricePerShare": 0.8573,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "NPWR",
-      "issuerName": "Net Power Inc.",
-      "insiderName": "8 Rivers Capital, LLC",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 51290.0,
-      "pricePerShare": 0.8573,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "CPSS",
-      "issuerName": "CONSUMER PORTFOLIO SERVICES, INC.",
-      "insiderName": "Schween Steven",
-      "title": "Sr. Vice President",
-      "type": "Sale",
-      "shares": 3733.0,
-      "pricePerShare": 8.075,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30816,6 +30816,76 @@
           "type": "Sale",
           "shares": 8013.0,
           "pricePerShare": 128.3884,
+          "transactionDate": "2026-12-21"
+        }
+      ]
+    },
+    "MU": {
+      "issuerName": "MICRON TECHNOLOGY INC",
+      "trades": [
+        {
+          "ticker": "MU",
+          "issuerName": "MICRON TECHNOLOGY INC",
+          "insiderName": "Wright MaryAnn",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1500.0,
+          "pricePerShare": 769.0,
+          "transactionDate": "2026-12-23"
+        },
+        {
+          "ticker": "MU",
+          "issuerName": "MICRON TECHNOLOGY INC",
+          "insiderName": "Wright MaryAnn",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1500.0,
+          "pricePerShare": 776.51,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "MU",
+          "issuerName": "MICRON TECHNOLOGY INC",
+          "insiderName": "Wright MaryAnn",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2000.0,
+          "pricePerShare": 798.96,
+          "transactionDate": "2026-12-21"
+        }
+      ]
+    },
+    "RAVE": {
+      "issuerName": "RAVE RESTAURANT GROUP, INC.",
+      "trades": [
+        {
+          "ticker": "RAVE",
+          "issuerName": "RAVE RESTAURANT GROUP, INC.",
+          "insiderName": "Rooney Jay",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 2.25,
+          "transactionDate": "2026-12-23"
+        },
+        {
+          "ticker": "RAVE",
+          "issuerName": "RAVE RESTAURANT GROUP, INC.",
+          "insiderName": "Rooney Jay",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 20000.0,
+          "pricePerShare": 2.3,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "RAVE",
+          "issuerName": "RAVE RESTAURANT GROUP, INC.",
+          "insiderName": "Rooney Jay",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 10000.0,
+          "pricePerShare": 2.14,
           "transactionDate": "2026-12-21"
         }
       ]
@@ -60117,16 +60187,6 @@
           "shares": 542.0,
           "pricePerShare": 233.4242,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "MORN",
-          "issuerName": "Morningstar, Inc.",
-          "insiderName": "Mansueto Joseph D",
-          "title": "Director, Executive Chairman, 10% Owner",
-          "type": "Sale",
-          "shares": 96.0,
-          "pricePerShare": 234.75,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -60172,26 +60232,6 @@
           "shares": 150710.0,
           "pricePerShare": 0.8504,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "NPWR",
-          "issuerName": "Net Power Inc.",
-          "insiderName": "NPEH, LLC",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 51290.0,
-          "pricePerShare": 0.8573,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "NPWR",
-          "issuerName": "Net Power Inc.",
-          "insiderName": "8 Rivers Capital, LLC",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 51290.0,
-          "pricePerShare": 0.8573,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63959,46 +63999,6 @@
           "transactionDate": "2026-11-30"
         }
       ]
-    },
-    "RNG": {
-      "issuerName": "RingCentral, Inc.",
-      "trades": [
-        {
-          "ticker": "RNG",
-          "issuerName": "RingCentral, Inc.",
-          "insiderName": "Arora Tarun",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 3016.0,
-          "pricePerShare": 70.114,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "RNG",
-          "issuerName": "RingCentral, Inc.",
-          "insiderName": "Arora Tarun",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 600.0,
-          "pricePerShare": 71.225,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "CPSS": {
-      "issuerName": "CONSUMER PORTFOLIO SERVICES, INC.",
-      "trades": [
-        {
-          "ticker": "CPSS",
-          "issuerName": "CONSUMER PORTFOLIO SERVICES, INC.",
-          "insiderName": "Schween Steven",
-          "title": "Sr. Vice President",
-          "type": "Sale",
-          "shares": 3733.0,
-          "pricePerShare": 8.075,
-          "transactionDate": "2026-11-30"
-        }
-      ]
     }
   },
   "_meta": {
@@ -65177,6 +65177,7 @@
       "0000719955-26-000210",
       "0000719955-26-000214",
       "0000719955-26-000252",
+      "0000719955-26-000254",
       "0000721371-26-000027",
       "0000721371-26-000028",
       "0000721371-26-000029",
@@ -66481,6 +66482,7 @@
       "0000908834-26-000626",
       "0000908834-26-000628",
       "0000908834-26-000633",
+      "0000908834-26-000635",
       "0000909061-26-000002",
       "0000909759-26-000010",
       "0000909832-26-000161",
@@ -69117,6 +69119,8 @@
       "0000950103-26-019773",
       "0000950103-26-019774",
       "0000950103-26-019775",
+      "0000950103-26-019780",
+      "0000950103-26-019781",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -73525,6 +73529,8 @@
       "0001140361-26-049407",
       "0001140361-26-049420",
       "0001140361-26-049429",
+      "0001140361-26-049485",
+      "0001140361-26-049487",
       "0001140536-26-000275",
       "0001140536-26-000276",
       "0001140536-26-000277",
@@ -80607,6 +80613,12 @@
       "0001193125-26-508830",
       "0001193125-26-508833",
       "0001193125-26-508880",
+      "0001193125-26-508892",
+      "0001193125-26-508893",
+      "0001193125-26-508895",
+      "0001193125-26-508896",
+      "0001193125-26-508899",
+      "0001193125-26-508921",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -80620,6 +80632,11 @@
       "0001193805-26-001256",
       "0001193805-26-001548",
       "0001193805-26-001563",
+      "0001193805-26-001677",
+      "0001193805-26-001678",
+      "0001193805-26-001679",
+      "0001193805-26-001680",
+      "0001193805-26-001681",
       "0001193846-26-000015",
       "0001194016-26-000004",
       "0001194016-26-000008",
@@ -84404,6 +84421,7 @@
       "0001225208-26-009789",
       "0001225208-26-009790",
       "0001225208-26-009813",
+      "0001225208-26-009844",
       "0001225481-26-000006",
       "0001225817-26-000008",
       "0001227073-26-000001",
@@ -84604,6 +84622,7 @@
       "0001249072-26-000004",
       "0001249802-26-000008",
       "0001249802-26-000014",
+      "0001249802-26-000018",
       "0001249970-26-000009",
       "0001250195-26-000004",
       "0001250425-26-000007",
@@ -85150,6 +85169,7 @@
       "0001353531-26-000008",
       "0001353649-26-000004",
       "0001353649-26-000005",
+      "0001354116-26-000004",
       "0001354228-26-000007",
       "0001354756-26-000009",
       "0001354986-26-000012",
@@ -85211,6 +85231,7 @@
       "0001367688-26-000008",
       "0001367902-26-000004",
       "0001368618-26-000015",
+      "0001369423-26-000005",
       "0001370014-26-000005",
       "0001370014-26-000006",
       "0001370939-26-000015",
@@ -85604,6 +85625,7 @@
       "0001398344-26-022192",
       "0001398344-26-022213",
       "0001398344-26-022217",
+      "0001398344-26-022224",
       "0001398905-26-000021",
       "0001398905-26-000025",
       "0001399967-26-000002",
@@ -89600,6 +89622,7 @@
       "0001596532-26-000328",
       "0001596532-26-000332",
       "0001596532-26-000336",
+      "0001596532-26-000341",
       "0001597133-26-000002",
       "0001597149-26-000006",
       "0001597870-26-000004",
@@ -89607,6 +89630,7 @@
       "0001597870-26-000007",
       "0001597870-26-000013",
       "0001598091-26-000005",
+      "0001598424-26-000014",
       "0001598549-26-000002",
       "0001598549-26-000005",
       "0001598549-26-000007",
@@ -89686,6 +89710,7 @@
       "0001608347-26-000018",
       "0001608347-26-000020",
       "0001608347-26-000022",
+      "0001608425-26-000004",
       "0001608511-26-000015",
       "0001608511-26-000017",
       "0001608511-26-000019",
@@ -91505,6 +91530,8 @@
       "0001635088-26-000169",
       "0001635088-26-000170",
       "0001635088-26-000171",
+      "0001635088-26-000174",
+      "0001635088-26-000175",
       "0001635669-26-000005",
       "0001635669-26-000010",
       "0001635831-26-000008",
@@ -92512,6 +92539,7 @@
       "0001717861-26-000024",
       "0001718133-26-000004",
       "0001718156-26-000003",
+      "0001718218-26-000003",
       "0001719121-26-000014",
       "0001719121-26-000023",
       "0001719308-26-000009",
@@ -92548,6 +92576,7 @@
       "0001725181-26-000006",
       "0001725985-26-000004",
       "0001726283-26-000004",
+      "0001726402-26-000005",
       "0001726591-26-000011",
       "0001726955-26-000010",
       "0001727004-26-000010",
@@ -92589,6 +92618,9 @@
       "0001730131-26-000003",
       "0001730168-26-000084",
       "0001730168-26-000098",
+      "0001730168-26-000100",
+      "0001730168-26-000102",
+      "0001730168-26-000104",
       "0001730226-26-000006",
       "0001730380-26-000003",
       "0001730877-26-000006",
@@ -92611,6 +92643,17 @@
       "0001731122-26-001231",
       "0001731122-26-001242",
       "0001731122-26-001265",
+      "0001731122-26-001547",
+      "0001731122-26-001549",
+      "0001731122-26-001551",
+      "0001731122-26-001552",
+      "0001731122-26-001553",
+      "0001731122-26-001554",
+      "0001731122-26-001555",
+      "0001731122-26-001556",
+      "0001731122-26-001557",
+      "0001731122-26-001558",
+      "0001731122-26-001559",
       "0001731363-26-000007",
       "0001731365-26-000007",
       "0001731395-26-000007",
@@ -93239,10 +93282,12 @@
       "0001778564-26-000229",
       "0001778564-26-000232",
       "0001778564-26-000234",
+      "0001778564-26-000239",
       "0001778610-26-000020",
       "0001778610-26-000022",
       "0001778610-26-000024",
       "0001778610-26-000028",
+      "0001778610-26-000031",
       "0001779014-26-000011",
       "0001779624-26-000004",
       "0001779787-26-000007",
@@ -93470,6 +93515,7 @@
       "0001804354-26-000006",
       "0001804532-26-000003",
       "0001804532-26-000004",
+      "0001804565-26-000005",
       "0001804609-26-000007",
       "0001804674-26-000003",
       "0001805284-26-000097",
@@ -104904,6 +104950,7 @@
       "0001921069-26-000007",
       "0001921253-26-000004",
       "0001921602-26-000010",
+      "0001921602-26-000014",
       "0001921640-26-000011",
       "0001921640-26-000020",
       "0001921640-26-000024",
@@ -105163,6 +105210,7 @@
       "0001968243-26-000048",
       "0001968243-26-000060",
       "0001968270-26-000015",
+      "0001968270-26-000017",
       "0001968347-26-000007",
       "0001968347-26-000011",
       "0001968793-26-000006",
@@ -105208,6 +105256,7 @@
       "0001969331-26-000009",
       "0001969701-26-000006",
       "0001970041-26-000002",
+      "0001970041-26-000004",
       "0001970613-26-000004",
       "0001971511-26-000004",
       "0001971617-26-000010",
