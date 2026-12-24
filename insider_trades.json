@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:04:39.396817+00:00",
+  "generatedAt": "2026-12-24T02:03:06.009977+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -81,6 +81,26 @@
       "type": "Purchase",
       "shares": 20000.0,
       "pricePerShare": 2.25,
+      "transactionDate": "2026-12-23"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "IANNONE JAMIE",
+      "title": "Director, President and CEO",
+      "type": "Sale",
+      "shares": 8061.0,
+      "pricePerShare": 98.78,
+      "transactionDate": "2026-12-23"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "IANNONE JAMIE",
+      "title": "Director, President and CEO",
+      "type": "Sale",
+      "shares": 911.0,
+      "pricePerShare": 99.71,
       "transactionDate": "2026-12-23"
     },
     {
@@ -291,6 +311,26 @@
       "type": "Purchase",
       "shares": 20000.0,
       "pricePerShare": 2.3,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "IANNONE JAMIE",
+      "title": "Director, President and CEO",
+      "type": "Sale",
+      "shares": 10943.0,
+      "pricePerShare": 100.47,
+      "transactionDate": "2026-12-22"
+    },
+    {
+      "ticker": "EBAY",
+      "issuerName": "EBAY INC",
+      "insiderName": "IANNONE JAMIE",
+      "title": "Director, President and CEO",
+      "type": "Sale",
+      "shares": 6913.0,
+      "pricePerShare": 101.45,
       "transactionDate": "2026-12-22"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 82.0,
       "pricePerShare": 630.99,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 408.0,
-      "pricePerShare": 630.99,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "ENSG",
-      "issuerName": "ENSIGN GROUP, INC",
-      "insiderName": "Blouin Ann Scott",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 450.0,
-      "pricePerShare": 185.02,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "TOST",
-      "issuerName": "Toast, Inc.",
-      "insiderName": "Bennett Richard Kent",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 5256.0,
-      "pricePerShare": 34.08,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "LRN",
-      "issuerName": "Stride, Inc.",
-      "insiderName": "Haggart Dylan G.",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 65000.0,
-      "pricePerShare": 77.99,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30887,6 +30887,91 @@
           "shares": 10000.0,
           "pricePerShare": 2.14,
           "transactionDate": "2026-12-21"
+        }
+      ]
+    },
+    "EBAY": {
+      "issuerName": "EBAY INC",
+      "trades": [
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "IANNONE JAMIE",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 8061.0,
+          "pricePerShare": 98.78,
+          "transactionDate": "2026-12-23"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "IANNONE JAMIE",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 911.0,
+          "pricePerShare": 99.71,
+          "transactionDate": "2026-12-23"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "IANNONE JAMIE",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 10943.0,
+          "pricePerShare": 100.47,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "IANNONE JAMIE",
+          "title": "Director, President and CEO",
+          "type": "Sale",
+          "shares": 6913.0,
+          "pricePerShare": 101.45,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Sweetnam Jordan Douglas Bradley",
+          "title": "SVP, Chief Commercial Officer",
+          "type": "Sale",
+          "shares": 870.0,
+          "pricePerShare": 100.16,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Rawashdeh Mazen",
+          "title": "SVP, Chief Technology Officer",
+          "type": "Sale",
+          "shares": 2100.0,
+          "pricePerShare": 99.77,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Rawashdeh Mazen",
+          "title": "SVP, Chief Technology Officer",
+          "type": "Sale",
+          "shares": 333.0,
+          "pricePerShare": 100.25,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "EBAY",
+          "issuerName": "EBAY INC",
+          "insiderName": "Sweetnam Jordan Douglas Bradley",
+          "title": "SVP, Chief Commercial Officer",
+          "type": "Sale",
+          "shares": 36113.0,
+          "pricePerShare": 109.16,
+          "transactionDate": "2026-12-07"
         }
       ]
     },
@@ -33037,51 +33122,6 @@
           "shares": 2400.0,
           "pricePerShare": 34.0,
           "transactionDate": "2026-12-17"
-        }
-      ]
-    },
-    "EBAY": {
-      "issuerName": "EBAY INC",
-      "trades": [
-        {
-          "ticker": "EBAY",
-          "issuerName": "EBAY INC",
-          "insiderName": "Sweetnam Jordan Douglas Bradley",
-          "title": "SVP, Chief Commercial Officer",
-          "type": "Sale",
-          "shares": 870.0,
-          "pricePerShare": 100.16,
-          "transactionDate": "2026-12-17"
-        },
-        {
-          "ticker": "EBAY",
-          "issuerName": "EBAY INC",
-          "insiderName": "Rawashdeh Mazen",
-          "title": "SVP, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 2100.0,
-          "pricePerShare": 99.77,
-          "transactionDate": "2026-12-17"
-        },
-        {
-          "ticker": "EBAY",
-          "issuerName": "EBAY INC",
-          "insiderName": "Rawashdeh Mazen",
-          "title": "SVP, Chief Technology Officer",
-          "type": "Sale",
-          "shares": 333.0,
-          "pricePerShare": 100.25,
-          "transactionDate": "2026-12-17"
-        },
-        {
-          "ticker": "EBAY",
-          "issuerName": "EBAY INC",
-          "insiderName": "Sweetnam Jordan Douglas Bradley",
-          "title": "SVP, Chief Commercial Officer",
-          "type": "Sale",
-          "shares": 36113.0,
-          "pricePerShare": 109.16,
-          "transactionDate": "2026-12-07"
         }
       ]
     },
@@ -43090,16 +43130,6 @@
           "title": "Chief Operating Officer",
           "type": "Sale",
           "shares": 82.0,
-          "pricePerShare": 630.99,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 408.0,
           "pricePerShare": 630.99,
           "transactionDate": "2026-11-30"
         }
@@ -62602,16 +62632,6 @@
           "shares": 59911.0,
           "pricePerShare": 77.42,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "LRN",
-          "issuerName": "Stride, Inc.",
-          "insiderName": "Haggart Dylan G.",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 65000.0,
-          "pricePerShare": 77.99,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63966,36 +63986,6 @@
           "type": "Sale",
           "shares": 2400.0,
           "pricePerShare": 13.45,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "ENSG": {
-      "issuerName": "ENSIGN GROUP, INC",
-      "trades": [
-        {
-          "ticker": "ENSG",
-          "issuerName": "ENSIGN GROUP, INC",
-          "insiderName": "Blouin Ann Scott",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 450.0,
-          "pricePerShare": 185.02,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "TOST": {
-      "issuerName": "Toast, Inc.",
-      "trades": [
-        {
-          "ticker": "TOST",
-          "issuerName": "Toast, Inc.",
-          "insiderName": "Bennett Richard Kent",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 5256.0,
-          "pricePerShare": 34.08,
           "transactionDate": "2026-11-30"
         }
       ]
@@ -69757,6 +69747,7 @@
       "0001065088-26-000243",
       "0001065088-26-000263",
       "0001065088-26-000265",
+      "0001065088-26-000269",
       "0001065168-26-000008",
       "0001065280-26-000217",
       "0001065280-26-000219",
@@ -80621,6 +80612,7 @@
       "0001193125-26-508921",
       "0001193125-26-508939",
       "0001193125-26-508951",
+      "0001193125-26-508981",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -85159,6 +85151,7 @@
       "0001349983-26-000019",
       "0001349983-26-000021",
       "0001350103-26-000005",
+      "0001350220-26-000013",
       "0001350761-26-000002",
       "0001351119-26-000019",
       "0001351119-26-000021",
@@ -85822,6 +85815,7 @@
       "0001435109-26-000177",
       "0001435109-26-000178",
       "0001435430-26-000006",
+      "0001435618-26-000013",
       "0001435648-26-000031",
       "0001435648-26-000039",
       "0001436125-26-000007",
@@ -88208,6 +88202,8 @@
       "0001493152-26-058192",
       "0001493152-26-058198",
       "0001493152-26-058207",
+      "0001493152-26-058253",
+      "0001493152-26-058255",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -92552,6 +92548,7 @@
       "0001717861-26-000019",
       "0001717861-26-000021",
       "0001717861-26-000024",
+      "0001717861-26-000028",
       "0001718133-26-000004",
       "0001718156-26-000003",
       "0001718218-26-000003",
@@ -92806,6 +92803,7 @@
       "0001750705-26-000008",
       "0001750913-26-000003",
       "0001751719-26-000008",
+      "0001751719-26-000012",
       "0001751788-26-000185",
       "0001751804-26-000002",
       "0001751947-26-000002",
