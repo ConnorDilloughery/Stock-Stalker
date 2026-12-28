@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:04:32.013913+00:00",
+  "generatedAt": "2026-12-28T21:06:01.542117+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -11,6 +11,46 @@
       "type": "Purchase",
       "shares": 1051.0,
       "pricePerShare": 20.0,
+      "transactionDate": "2026-12-24"
+    },
+    {
+      "ticker": "HSY",
+      "issuerName": "HERSHEY CO",
+      "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 1597.0,
+      "pricePerShare": 171.5578,
+      "transactionDate": "2026-12-24"
+    },
+    {
+      "ticker": "HSY",
+      "issuerName": "HERSHEY CO",
+      "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 691.0,
+      "pricePerShare": 172.685,
+      "transactionDate": "2026-12-24"
+    },
+    {
+      "ticker": "HSY",
+      "issuerName": "HERSHEY CO",
+      "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 1430.0,
+      "pricePerShare": 173.4906,
+      "transactionDate": "2026-12-24"
+    },
+    {
+      "ticker": "HSY",
+      "issuerName": "HERSHEY CO",
+      "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 6282.0,
+      "pricePerShare": 174.4622,
       "transactionDate": "2026-12-24"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 2400.0,
       "pricePerShare": 13.45,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "SIBN",
-      "issuerName": "SI-BONE, Inc.",
-      "insiderName": "Maheshwari Anshul",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2023.0,
-      "pricePerShare": 24.8296,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "WVVI",
-      "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
-      "insiderName": "RICCARDI CHRIS",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 9959.0,
-      "pricePerShare": 1.6,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 837.0,
-      "pricePerShare": 630.99,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "META",
-      "issuerName": "Meta Platforms, Inc.",
-      "insiderName": "Olivan Javier",
-      "title": "Chief Operating Officer",
-      "type": "Sale",
-      "shares": 82.0,
-      "pricePerShare": 630.99,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30150,124 +30150,49 @@
         }
       ]
     },
-    "MAX": {
-      "issuerName": "MediaAlpha, Inc.",
-      "trades": [
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Yi Steven",
-          "title": "Director, See Remarks",
-          "type": "Sale",
-          "shares": 408.0,
-          "pricePerShare": 14.0392,
-          "transactionDate": "2026-12-23"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Yi Steven",
-          "title": "Director, See Remarks",
-          "type": "Sale",
-          "shares": 14144.0,
-          "pricePerShare": 14.1465,
-          "transactionDate": "2026-12-22"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Yi Steven",
-          "title": "Director, See Remarks",
-          "type": "Sale",
-          "shares": 30131.0,
-          "pricePerShare": 14.1481,
-          "transactionDate": "2026-12-21"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Cramer Keith",
-          "title": "Chief Revenue Officer",
-          "type": "Sale",
-          "shares": 12000.0,
-          "pricePerShare": 14.1121,
-          "transactionDate": "2026-12-21"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Yi Steven",
-          "title": "Director, See Remarks",
-          "type": "Sale",
-          "shares": 19946.0,
-          "pricePerShare": 14.0443,
-          "transactionDate": "2026-12-18"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Yi Steven",
-          "title": "Director, See Remarks",
-          "type": "Sale",
-          "shares": 21076.0,
-          "pricePerShare": 12.6533,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Yi Steven",
-          "title": "Director, See Remarks",
-          "type": "Sale",
-          "shares": 28924.0,
-          "pricePerShare": 13.3409,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Nonko Eugene",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 20016.0,
-          "pricePerShare": 12.6675,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Nonko Eugene",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 12285.0,
-          "pricePerShare": 13.403,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Nonko Eugene",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 35795.0,
-          "pricePerShare": 12.6682,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "MAX",
-          "issuerName": "MediaAlpha, Inc.",
-          "insiderName": "Nonko Eugene",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 15886.0,
-          "pricePerShare": 13.3556,
-          "transactionDate": "2026-12-11"
-        }
-      ]
-    },
     "HSY": {
       "issuerName": "HERSHEY CO",
       "trades": [
+        {
+          "ticker": "HSY",
+          "issuerName": "HERSHEY CO",
+          "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1597.0,
+          "pricePerShare": 171.5578,
+          "transactionDate": "2026-12-24"
+        },
+        {
+          "ticker": "HSY",
+          "issuerName": "HERSHEY CO",
+          "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 691.0,
+          "pricePerShare": 172.685,
+          "transactionDate": "2026-12-24"
+        },
+        {
+          "ticker": "HSY",
+          "issuerName": "HERSHEY CO",
+          "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1430.0,
+          "pricePerShare": 173.4906,
+          "transactionDate": "2026-12-24"
+        },
+        {
+          "ticker": "HSY",
+          "issuerName": "HERSHEY CO",
+          "insiderName": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 6282.0,
+          "pricePerShare": 174.4622,
+          "transactionDate": "2026-12-24"
+        },
         {
           "ticker": "HSY",
           "issuerName": "HERSHEY CO",
@@ -30887,6 +30812,121 @@
           "shares": 1034.0,
           "pricePerShare": 177.134,
           "transactionDate": "2026-12-03"
+        }
+      ]
+    },
+    "MAX": {
+      "issuerName": "MediaAlpha, Inc.",
+      "trades": [
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Yi Steven",
+          "title": "Director, See Remarks",
+          "type": "Sale",
+          "shares": 408.0,
+          "pricePerShare": 14.0392,
+          "transactionDate": "2026-12-23"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Yi Steven",
+          "title": "Director, See Remarks",
+          "type": "Sale",
+          "shares": 14144.0,
+          "pricePerShare": 14.1465,
+          "transactionDate": "2026-12-22"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Yi Steven",
+          "title": "Director, See Remarks",
+          "type": "Sale",
+          "shares": 30131.0,
+          "pricePerShare": 14.1481,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Cramer Keith",
+          "title": "Chief Revenue Officer",
+          "type": "Sale",
+          "shares": 12000.0,
+          "pricePerShare": 14.1121,
+          "transactionDate": "2026-12-21"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Yi Steven",
+          "title": "Director, See Remarks",
+          "type": "Sale",
+          "shares": 19946.0,
+          "pricePerShare": 14.0443,
+          "transactionDate": "2026-12-18"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Yi Steven",
+          "title": "Director, See Remarks",
+          "type": "Sale",
+          "shares": 21076.0,
+          "pricePerShare": 12.6533,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Yi Steven",
+          "title": "Director, See Remarks",
+          "type": "Sale",
+          "shares": 28924.0,
+          "pricePerShare": 13.3409,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Nonko Eugene",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 20016.0,
+          "pricePerShare": 12.6675,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Nonko Eugene",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 12285.0,
+          "pricePerShare": 13.403,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Nonko Eugene",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 35795.0,
+          "pricePerShare": 12.6682,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "MAX",
+          "issuerName": "MediaAlpha, Inc.",
+          "insiderName": "Nonko Eugene",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 15886.0,
+          "pricePerShare": 13.3556,
+          "transactionDate": "2026-12-11"
         }
       ]
     },
@@ -37172,16 +37212,6 @@
           "shares": 5000.0,
           "pricePerShare": 1.6279,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "WVVI",
-          "issuerName": "WILLAMETTE VALLEY VINEYARDS INC",
-          "insiderName": "RICCARDI CHRIS",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 9959.0,
-          "pricePerShare": 1.6,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -43112,26 +43142,6 @@
           "shares": 408.0,
           "pricePerShare": 638.48,
           "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 837.0,
-          "pricePerShare": 630.99,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "META",
-          "issuerName": "Meta Platforms, Inc.",
-          "insiderName": "Olivan Javier",
-          "title": "Chief Operating Officer",
-          "type": "Sale",
-          "shares": 82.0,
-          "pricePerShare": 630.99,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -62542,16 +62552,6 @@
           "shares": 20000.0,
           "pricePerShare": 25.2855,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SIBN",
-          "issuerName": "SI-BONE, Inc.",
-          "insiderName": "Maheshwari Anshul",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2023.0,
-          "pricePerShare": 24.8296,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -69187,6 +69187,14 @@
       "0000950103-26-019845",
       "0000950103-26-019846",
       "0000950103-26-019847",
+      "0000950103-26-019855",
+      "0000950103-26-019856",
+      "0000950103-26-019857",
+      "0000950103-26-019858",
+      "0000950103-26-019859",
+      "0000950103-26-019860",
+      "0000950103-26-019862",
+      "0000950103-26-019865",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -69235,6 +69243,7 @@
       "0000950142-26-003303",
       "0000950142-26-003338",
       "0000950142-26-003357",
+      "0000950142-26-003361",
       "0000950157-26-000824",
       "0000950157-26-000871",
       "0000950157-26-000873",
@@ -69495,6 +69504,7 @@
       "0001037646-26-000065",
       "0001037646-26-000067",
       "0001037868-26-000204",
+      "0001037868-26-000206",
       "0001037976-26-000154",
       "0001037976-26-000162",
       "0001037976-26-000164",
@@ -72026,6 +72036,10 @@
       "0001104659-26-140929",
       "0001104659-26-140940",
       "0001104659-26-140942",
+      "0001104659-26-140979",
+      "0001104659-26-140981",
+      "0001104659-26-140985",
+      "0001104659-26-140988",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -73657,6 +73671,7 @@
       "0001140361-26-049609",
       "0001140361-26-049610",
       "0001140361-26-049613",
+      "0001140361-26-049636",
       "0001140536-26-000275",
       "0001140536-26-000276",
       "0001140536-26-000277",
@@ -73707,6 +73722,7 @@
       "0001162044-26-001038",
       "0001162044-26-001043",
       "0001162044-26-001059",
+      "0001162044-26-001063",
       "0001162953-26-000006",
       "0001162953-26-000007",
       "0001163739-26-000056",
@@ -80813,6 +80829,10 @@
       "0001193125-26-510045",
       "0001193125-26-510271",
       "0001193125-26-510546",
+      "0001193125-26-510663",
+      "0001193125-26-510677",
+      "0001193125-26-510693",
+      "0001193125-26-510694",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83595,6 +83615,18 @@
       "0001213900-26-133026",
       "0001213900-26-133033",
       "0001213900-26-133038",
+      "0001213900-26-133057",
+      "0001213900-26-133059",
+      "0001213900-26-133061",
+      "0001213900-26-133066",
+      "0001213900-26-133069",
+      "0001213900-26-133070",
+      "0001213900-26-133073",
+      "0001213900-26-133077",
+      "0001213900-26-133078",
+      "0001213900-26-133080",
+      "0001213900-26-133082",
+      "0001213900-26-133087",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84167,6 +84199,16 @@
       "0001214659-26-015803",
       "0001214659-26-015804",
       "0001214659-26-015806",
+      "0001214659-26-015818",
+      "0001214659-26-015819",
+      "0001214659-26-015820",
+      "0001214659-26-015821",
+      "0001214659-26-015826",
+      "0001214659-26-015827",
+      "0001214659-26-015828",
+      "0001214659-26-015829",
+      "0001214659-26-015832",
+      "0001214659-26-015834",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -85056,6 +85098,8 @@
       "0001287032-26-000346",
       "0001287032-26-000347",
       "0001287032-26-000360",
+      "0001287032-26-000375",
+      "0001287032-26-000376",
       "0001287040-26-000012",
       "0001287040-26-000016",
       "0001287040-26-000019",
@@ -85877,6 +85921,8 @@
       "0001398344-26-022213",
       "0001398344-26-022217",
       "0001398344-26-022224",
+      "0001398344-26-022276",
+      "0001398344-26-022277",
       "0001398905-26-000021",
       "0001398905-26-000025",
       "0001399967-26-000002",
@@ -89694,6 +89740,7 @@
       "0001580642-26-008675",
       "0001580642-26-008685",
       "0001580642-26-008691",
+      "0001580642-26-008703",
       "0001581001-26-000014",
       "0001581754-26-000006",
       "0001581760-26-000148",
@@ -91806,6 +91853,9 @@
       "0001628280-26-081192",
       "0001628280-26-081193",
       "0001628280-26-081197",
+      "0001628280-26-081251",
+      "0001628280-26-081253",
+      "0001628280-26-081258",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -92575,6 +92625,7 @@
       "0001683168-26-009610",
       "0001683168-26-009683",
       "0001683168-26-009762",
+      "0001683168-26-009791",
       "0001683450-26-000004",
       "0001683618-26-000002",
       "0001684532-26-000009",
@@ -92762,6 +92813,7 @@
       "0001708643-26-000003",
       "0001708643-26-000004",
       "0001709048-26-000221",
+      "0001709048-26-000277",
       "0001709164-26-000161",
       "0001709164-26-000196",
       "0001709164-26-000198",
@@ -93484,6 +93536,7 @@
       "0001771146-26-002609",
       "0001771146-26-002611",
       "0001771146-26-002614",
+      "0001771146-26-002616",
       "0001771383-26-000003",
       "0001771814-26-000005",
       "0001771961-26-000006",
@@ -98898,6 +98951,12 @@
       "0001839882-26-061701",
       "0001839882-26-061702",
       "0001839882-26-061703",
+      "0001839882-26-061720",
+      "0001839882-26-061727",
+      "0001839882-26-061733",
+      "0001839882-26-061739",
+      "0001839882-26-061742",
+      "0001839882-26-061744",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840036-26-000004",
@@ -105464,6 +105523,10 @@
       "0001918704-26-040467",
       "0001918704-26-040468",
       "0001918704-26-040469",
+      "0001918704-26-040476",
+      "0001918704-26-040479",
+      "0001918704-26-040480",
+      "0001918704-26-040481",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -105950,6 +106013,7 @@
       "0001976408-26-001076",
       "0001976408-26-001077",
       "0001976408-26-001081",
+      "0001976408-26-001082",
       "0001976572-26-000005",
       "0001976672-26-000057",
       "0001976672-26-000059",
@@ -106892,6 +106956,7 @@
       "0001999371-26-028611",
       "0001999371-26-028612",
       "0001999371-26-028614",
+      "0001999371-26-028620",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
@@ -107190,6 +107255,7 @@
       "0002030650-26-000006",
       "0002030650-26-000008",
       "0002030738-26-000002",
+      "0002031061-26-000003",
       "0002031256-26-000002",
       "0002031312-26-000004",
       "0002031596-26-000006",
