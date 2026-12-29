@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:03:10.641849+00:00",
+  "generatedAt": "2026-12-29T17:01:10.938374+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -51,6 +51,16 @@
       "type": "Sale",
       "shares": 6772.0,
       "pricePerShare": 10.45,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "KR",
+      "issuerName": "KROGER CO",
+      "insiderName": "FIKE CARIN L",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 908.0,
+      "pricePerShare": 69.75,
       "transactionDate": "2026-12-28"
     },
     {
@@ -341,6 +351,16 @@
       "type": "Sale",
       "shares": 10280.0,
       "pricePerShare": 115.24,
+      "transactionDate": "2026-12-23"
+    },
+    {
+      "ticker": "NJR",
+      "issuerName": "NEW JERSEY RESOURCES CORP",
+      "insiderName": "Migliaccio Patrick J.",
+      "title": "Senior VP and COO, NJNG",
+      "type": "Sale",
+      "shares": 4421.0,
+      "pricePerShare": 51.8131,
       "transactionDate": "2026-12-23"
     },
     {
@@ -29982,26 +30002,6 @@
       "shares": 6800.0,
       "pricePerShare": 2.93,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "KEYS",
-      "issuerName": "Keysight Technologies, Inc.",
-      "insiderName": "NARAYANAN KAILASH",
-      "title": "SVP",
-      "type": "Sale",
-      "shares": 7056.0,
-      "pricePerShare": 285.0,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "EONR",
-      "issuerName": "EON Resources Inc.",
-      "insiderName": "Trotter Mitchell",
-      "title": "Director, Chief Financial Officer",
-      "type": "Purchase",
-      "shares": 35616.0,
-      "pricePerShare": 0.2349,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30072,6 +30072,71 @@
           "shares": 6772.0,
           "pricePerShare": 10.45,
           "transactionDate": "2026-12-28"
+        }
+      ]
+    },
+    "KR": {
+      "issuerName": "KROGER CO",
+      "trades": [
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "FIKE CARIN L",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 908.0,
+          "pricePerShare": 69.75,
+          "transactionDate": "2026-12-28"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "COSSET YAEL",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 83037.0,
+          "pricePerShare": 70.717,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "COSSET YAEL",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 46584.0,
+          "pricePerShare": 70.857,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "COSSET YAEL",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 42303.0,
+          "pricePerShare": 70.697,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "FIKE CARIN L",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6239.0,
+          "pricePerShare": 71.47,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "KR",
+          "issuerName": "KROGER CO",
+          "insiderName": "Nichols Brian W",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1080.0,
+          "pricePerShare": 69.98,
+          "transactionDate": "2026-12-04"
         }
       ]
     },
@@ -31801,6 +31866,21 @@
           "type": "Sale",
           "shares": 4994.0,
           "pricePerShare": 4.87,
+          "transactionDate": "2026-12-23"
+        }
+      ]
+    },
+    "NJR": {
+      "issuerName": "NEW JERSEY RESOURCES CORP",
+      "trades": [
+        {
+          "ticker": "NJR",
+          "issuerName": "NEW JERSEY RESOURCES CORP",
+          "insiderName": "Migliaccio Patrick J.",
+          "title": "Senior VP and COO, NJNG",
+          "type": "Sale",
+          "shares": 4421.0,
+          "pricePerShare": 51.8131,
           "transactionDate": "2026-12-23"
         }
       ]
@@ -55950,61 +56030,6 @@
         }
       ]
     },
-    "KR": {
-      "issuerName": "KROGER CO",
-      "trades": [
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "COSSET YAEL",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 83037.0,
-          "pricePerShare": 70.717,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "COSSET YAEL",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 46584.0,
-          "pricePerShare": 70.857,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "COSSET YAEL",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 42303.0,
-          "pricePerShare": 70.697,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "FIKE CARIN L",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 6239.0,
-          "pricePerShare": 71.47,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "KR",
-          "issuerName": "KROGER CO",
-          "insiderName": "Nichols Brian W",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1080.0,
-          "pricePerShare": 69.98,
-          "transactionDate": "2026-12-04"
-        }
-      ]
-    },
     "AME": {
       "issuerName": "AMETEK INC/",
       "trades": [
@@ -62972,16 +62997,6 @@
           "shares": 13066.0,
           "pricePerShare": 299.456,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "KEYS",
-          "issuerName": "Keysight Technologies, Inc.",
-          "insiderName": "NARAYANAN KAILASH",
-          "title": "SVP",
-          "type": "Sale",
-          "shares": 7056.0,
-          "pricePerShare": 285.0,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63966,16 +63981,6 @@
           "type": "Purchase",
           "shares": 186587.0,
           "pricePerShare": 0.2231,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "EONR",
-          "issuerName": "EON Resources Inc.",
-          "insiderName": "Trotter Mitchell",
-          "title": "Director, Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 35616.0,
-          "pricePerShare": 0.2349,
           "transactionDate": "2026-11-30"
         }
       ]
@@ -65099,6 +65104,7 @@
       "0000355437-26-000252",
       "0000356171-26-000106",
       "0000356171-26-000112",
+      "0000356309-26-000045",
       "0000700565-26-000053",
       "0000700565-26-000054",
       "0000700565-26-000055",
@@ -65917,6 +65923,8 @@
       "0000892251-26-000141",
       "0000892251-26-000143",
       "0000892251-26-000145",
+      "0000892712-26-000404",
+      "0000892712-26-000405",
       "0000893730-26-000137",
       "0000893730-26-000138",
       "0000893730-26-000139",
@@ -69273,6 +69281,13 @@
       "0000950103-26-019890",
       "0000950103-26-019891",
       "0000950103-26-019892",
+      "0000950103-26-019893",
+      "0000950103-26-019894",
+      "0000950103-26-019895",
+      "0000950103-26-019896",
+      "0000950103-26-019897",
+      "0000950103-26-019898",
+      "0000950103-26-019899",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72136,6 +72151,9 @@
       "0001104659-26-141169",
       "0001104659-26-141170",
       "0001104659-26-141235",
+      "0001104659-26-141248",
+      "0001104659-26-141249",
+      "0001104659-26-141250",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -73773,6 +73791,13 @@
       "0001140361-26-049636",
       "0001140361-26-049692",
       "0001140361-26-049694",
+      "0001140361-26-049698",
+      "0001140361-26-049699",
+      "0001140361-26-049703",
+      "0001140361-26-049704",
+      "0001140361-26-049705",
+      "0001140361-26-049707",
+      "0001140361-26-049711",
       "0001140536-26-000275",
       "0001140536-26-000276",
       "0001140536-26-000277",
@@ -81027,6 +81052,13 @@
       "0001193125-26-511621",
       "0001193125-26-511636",
       "0001193125-26-511645",
+      "0001193125-26-511713",
+      "0001193125-26-511728",
+      "0001193125-26-511733",
+      "0001193125-26-511777",
+      "0001193125-26-511801",
+      "0001193125-26-511802",
+      "0001193125-26-512178",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -84442,6 +84474,7 @@
       "0001214659-26-015849",
       "0001214659-26-015858",
       "0001214659-26-015859",
+      "0001214659-26-015860",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -87086,6 +87119,7 @@
       "0001437749-26-040789",
       "0001437749-26-040793",
       "0001437749-26-040795",
+      "0001437749-26-040802",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -90200,6 +90234,7 @@
       "0001595335-26-000006",
       "0001595602-26-000007",
       "0001596026-26-000002",
+      "0001596063-26-000011",
       "0001596532-26-000166",
       "0001596532-26-000183",
       "0001596532-26-000184",
@@ -93055,6 +93090,7 @@
       "0001702455-26-000010",
       "0001702713-26-000009",
       "0001703359-26-000008",
+      "0001703359-26-000012",
       "0001703388-26-000021",
       "0001703388-26-000022",
       "0001703485-26-000008",
@@ -99298,6 +99334,16 @@
       "0001839882-26-061821",
       "0001839882-26-061822",
       "0001839882-26-061823",
+      "0001839882-26-061828",
+      "0001839882-26-061829",
+      "0001839882-26-061830",
+      "0001839882-26-061833",
+      "0001839882-26-061834",
+      "0001839882-26-061836",
+      "0001839882-26-061838",
+      "0001839882-26-061840",
+      "0001839882-26-061845",
+      "0001839882-26-061852",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840036-26-000004",
@@ -105913,6 +105959,21 @@
       "0001918704-26-040556",
       "0001918704-26-040557",
       "0001918704-26-040558",
+      "0001918704-26-040561",
+      "0001918704-26-040563",
+      "0001918704-26-040564",
+      "0001918704-26-040565",
+      "0001918704-26-040566",
+      "0001918704-26-040567",
+      "0001918704-26-040570",
+      "0001918704-26-040571",
+      "0001918704-26-040572",
+      "0001918704-26-040573",
+      "0001918704-26-040576",
+      "0001918704-26-040577",
+      "0001918704-26-040579",
+      "0001918704-26-040580",
+      "0001918704-26-040585",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -106420,6 +106481,10 @@
       "0001976672-26-000118",
       "0001976672-26-000121",
       "0001976672-26-000122",
+      "0001976672-26-000127",
+      "0001976672-26-000128",
+      "0001976672-26-000129",
+      "0001976672-26-000130",
       "0001976684-26-000011",
       "0001976685-26-000017",
       "0001976685-26-000063",
