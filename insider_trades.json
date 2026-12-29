@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:05:45.644533+00:00",
+  "generatedAt": "2026-12-29T16:03:10.641849+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -181,6 +181,16 @@
       "type": "Sale",
       "shares": 900.0,
       "pricePerShare": 116.74,
+      "transactionDate": "2026-12-24"
+    },
+    {
+      "ticker": "QNBC",
+      "issuerName": "QNB CORP.",
+      "insiderName": "Bimes Randy S.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 241.371,
+      "pricePerShare": 41.43,
       "transactionDate": "2026-12-24"
     },
     {
@@ -1411,6 +1421,16 @@
       "type": "Purchase",
       "shares": 450.0,
       "pricePerShare": 32.84,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "NTB",
+      "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+      "insiderName": "Lynch Mark T",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1818.0,
+      "pricePerShare": 51.15,
       "transactionDate": "2026-12-17"
     },
     {
@@ -29982,26 +30002,6 @@
       "shares": 35616.0,
       "pricePerShare": 0.2349,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "EONR",
-      "issuerName": "EON Resources Inc.",
-      "insiderName": "Bulpitt Kyle",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 22680.0,
-      "pricePerShare": 0.2205,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "EONR",
-      "issuerName": "EON Resources Inc.",
-      "insiderName": "Williams Mark",
-      "title": "VP of Finance and Admin",
-      "type": "Purchase",
-      "shares": 10000.0,
-      "pricePerShare": 0.2119,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -31412,6 +31412,21 @@
           "shares": 200.0,
           "pricePerShare": 126.47,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "QNBC": {
+      "issuerName": "QNB CORP.",
+      "trades": [
+        {
+          "ticker": "QNBC",
+          "issuerName": "QNB CORP.",
+          "insiderName": "Bimes Randy S.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 241.371,
+          "pricePerShare": 41.43,
+          "transactionDate": "2026-12-24"
         }
       ]
     },
@@ -33737,6 +33752,71 @@
           "shares": 23.0,
           "pricePerShare": 80.83,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "NTB": {
+      "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+      "trades": [
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1818.0,
+          "pricePerShare": 51.15,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1182.0,
+          "pricePerShare": 50.375,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 51.0,
+          "transactionDate": "2026-12-14"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 3000.0,
+          "pricePerShare": 52.1,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 2000.0,
+          "pricePerShare": 52.5,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "NTB",
+          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
+          "insiderName": "Lynch Mark T",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 53.7,
+          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -39262,61 +39342,6 @@
           "shares": 93342.0,
           "pricePerShare": 1.08,
           "transactionDate": "2026-12-15"
-        }
-      ]
-    },
-    "NTB": {
-      "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-      "trades": [
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1182.0,
-          "pricePerShare": 50.375,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 51.0,
-          "transactionDate": "2026-12-14"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 3000.0,
-          "pricePerShare": 52.1,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2000.0,
-          "pricePerShare": 52.5,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "NTB",
-          "issuerName": "Bank of N.T. Butterfield & Son Ltd",
-          "insiderName": "Lynch Mark T",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 53.7,
-          "transactionDate": "2026-12-02"
         }
       ]
     },
@@ -63952,26 +63977,6 @@
           "shares": 35616.0,
           "pricePerShare": 0.2349,
           "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "EONR",
-          "issuerName": "EON Resources Inc.",
-          "insiderName": "Bulpitt Kyle",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 22680.0,
-          "pricePerShare": 0.2205,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "EONR",
-          "issuerName": "EON Resources Inc.",
-          "insiderName": "Williams Mark",
-          "title": "VP of Finance and Admin",
-          "type": "Purchase",
-          "shares": 10000.0,
-          "pricePerShare": 0.2119,
-          "transactionDate": "2026-11-30"
         }
       ]
     }
@@ -65170,6 +65175,7 @@
       "0000712515-26-000136",
       "0000712515-26-000138",
       "0000712515-26-000150",
+      "0000717316-26-000016",
       "0000717423-26-000084",
       "0000717423-26-000093",
       "0000717423-26-000095",
@@ -66165,6 +66171,9 @@
       "0000894189-26-034097",
       "0000894671-26-000080",
       "0000894671-26-000082",
+      "0000894671-26-000086",
+      "0000894671-26-000088",
+      "0000894671-26-000090",
       "0000895345-26-000353",
       "0000895345-26-000377",
       "0000895345-26-000382",
@@ -69260,6 +69269,10 @@
       "0000950103-26-019886",
       "0000950103-26-019887",
       "0000950103-26-019888",
+      "0000950103-26-019889",
+      "0000950103-26-019890",
+      "0000950103-26-019891",
+      "0000950103-26-019892",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72122,6 +72135,7 @@
       "0001104659-26-141144",
       "0001104659-26-141169",
       "0001104659-26-141170",
+      "0001104659-26-141235",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -73757,6 +73771,8 @@
       "0001140361-26-049610",
       "0001140361-26-049613",
       "0001140361-26-049636",
+      "0001140361-26-049692",
+      "0001140361-26-049694",
       "0001140536-26-000275",
       "0001140536-26-000276",
       "0001140536-26-000277",
@@ -81001,6 +81017,16 @@
       "0001193125-26-511486",
       "0001193125-26-511487",
       "0001193125-26-511536",
+      "0001193125-26-511583",
+      "0001193125-26-511586",
+      "0001193125-26-511590",
+      "0001193125-26-511596",
+      "0001193125-26-511600",
+      "0001193125-26-511610",
+      "0001193125-26-511615",
+      "0001193125-26-511621",
+      "0001193125-26-511636",
+      "0001193125-26-511645",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83830,6 +83856,7 @@
       "0001213900-26-133342",
       "0001213900-26-133349",
       "0001213900-26-133369",
+      "0001213900-26-133389",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -84413,6 +84440,8 @@
       "0001214659-26-015832",
       "0001214659-26-015834",
       "0001214659-26-015849",
+      "0001214659-26-015858",
+      "0001214659-26-015859",
       "0001214736-26-000002",
       "0001214993-26-000004",
       "0001215135-26-000012",
@@ -87549,6 +87578,7 @@
       "0001445546-26-009761",
       "0001445546-26-009762",
       "0001445546-26-009763",
+      "0001445546-26-009819",
       "0001445826-26-000023",
       "0001445826-26-000024",
       "0001445832-26-000011",
@@ -92345,6 +92375,7 @@
       "0001653242-26-000188",
       "0001653242-26-000189",
       "0001653242-26-000190",
+      "0001653242-26-000191",
       "0001653340-26-000009",
       "0001653477-26-000041",
       "0001653482-26-000159",
@@ -94274,6 +94305,7 @@
       "0001813798-26-000015",
       "0001813798-26-000017",
       "0001813798-26-000019",
+      "0001814053-26-000004",
       "0001814777-26-000023",
       "0001814777-26-000032",
       "0001815202-26-000002",
@@ -99252,6 +99284,20 @@
       "0001839882-26-061769",
       "0001839882-26-061788",
       "0001839882-26-061791",
+      "0001839882-26-061794",
+      "0001839882-26-061797",
+      "0001839882-26-061799",
+      "0001839882-26-061808",
+      "0001839882-26-061809",
+      "0001839882-26-061811",
+      "0001839882-26-061812",
+      "0001839882-26-061815",
+      "0001839882-26-061816",
+      "0001839882-26-061819",
+      "0001839882-26-061820",
+      "0001839882-26-061821",
+      "0001839882-26-061822",
+      "0001839882-26-061823",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840036-26-000004",
@@ -105855,6 +105901,18 @@
       "0001918704-26-040542",
       "0001918704-26-040543",
       "0001918704-26-040544",
+      "0001918704-26-040545",
+      "0001918704-26-040546",
+      "0001918704-26-040547",
+      "0001918704-26-040548",
+      "0001918704-26-040549",
+      "0001918704-26-040552",
+      "0001918704-26-040553",
+      "0001918704-26-040554",
+      "0001918704-26-040555",
+      "0001918704-26-040556",
+      "0001918704-26-040557",
+      "0001918704-26-040558",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -106343,6 +106401,11 @@
       "0001976408-26-001077",
       "0001976408-26-001081",
       "0001976408-26-001082",
+      "0001976408-26-001083",
+      "0001976408-26-001084",
+      "0001976408-26-001085",
+      "0001976408-26-001086",
+      "0001976408-26-001087",
       "0001976572-26-000005",
       "0001976672-26-000057",
       "0001976672-26-000059",
@@ -107292,6 +107355,11 @@
       "0001999371-26-028651",
       "0001999371-26-028664",
       "0001999371-26-028666",
+      "0001999371-26-028696",
+      "0001999371-26-028698",
+      "0001999371-26-028700",
+      "0001999371-26-028702",
+      "0001999371-26-028704",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
@@ -107964,6 +108032,7 @@
       "0002069822-26-000002",
       "0002069860-26-000010",
       "0002070264-26-000008",
+      "0002070264-26-000013",
       "0002070402-26-000005",
       "0002070403-26-000013",
       "0002070664-26-000006",
