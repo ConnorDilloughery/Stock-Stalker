@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:05:14.059604+00:00",
+  "generatedAt": "2026-12-29T03:04:10.078083+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -251,6 +251,16 @@
       "type": "Sale",
       "shares": 9870.0,
       "pricePerShare": 13.0588,
+      "transactionDate": "2026-12-23"
+    },
+    {
+      "ticker": "ONDS",
+      "issuerName": "Ondas Inc.",
+      "insiderName": "LAIRD NEIL J",
+      "title": "CFO and Treasurer",
+      "type": "Sale",
+      "shares": 4994.0,
+      "pricePerShare": 4.87,
       "transactionDate": "2026-12-23"
     },
     {
@@ -29992,16 +30002,6 @@
       "shares": 280.0,
       "pricePerShare": 127.74,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "WAB",
-      "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "insiderName": "DeNinno David L",
-      "title": "Exec VP, General Counsel, Sec.",
-      "type": "Sale",
-      "shares": 2100.0,
-      "pricePerShare": 295.295,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -31411,6 +31411,21 @@
           "type": "Sale",
           "shares": 9870.0,
           "pricePerShare": 13.0588,
+          "transactionDate": "2026-12-23"
+        }
+      ]
+    },
+    "ONDS": {
+      "issuerName": "Ondas Inc.",
+      "trades": [
+        {
+          "ticker": "ONDS",
+          "issuerName": "Ondas Inc.",
+          "insiderName": "LAIRD NEIL J",
+          "title": "CFO and Treasurer",
+          "type": "Sale",
+          "shares": 4994.0,
+          "pricePerShare": 4.87,
           "transactionDate": "2026-12-23"
         }
       ]
@@ -49147,16 +49162,6 @@
           "shares": 12.0,
           "pricePerShare": 299.535,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "WAB",
-          "issuerName": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-          "insiderName": "DeNinno David L",
-          "title": "Exec VP, General Counsel, Sec.",
-          "type": "Sale",
-          "shares": 2100.0,
-          "pricePerShare": 295.295,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -80876,6 +80881,7 @@
       "0001193125-26-511047",
       "0001193125-26-511057",
       "0001193125-26-511062",
+      "0001193125-26-511082",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -83694,6 +83700,8 @@
       "0001213900-26-133264",
       "0001213900-26-133265",
       "0001213900-26-133285",
+      "0001213900-26-133286",
+      "0001213900-26-133298",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -93140,6 +93148,7 @@
       "0001731122-26-001558",
       "0001731122-26-001559",
       "0001731122-26-001560",
+      "0001731122-26-001566",
       "0001731363-26-000007",
       "0001731365-26-000007",
       "0001731395-26-000007",
@@ -99668,6 +99677,7 @@
       "0001908422-26-000028",
       "0001908422-26-000030",
       "0001908561-26-000012",
+      "0001908561-26-000015",
       "0001909068-26-000018",
       "0001909068-26-000028",
       "0001909123-26-000005",
@@ -108667,6 +108677,7 @@
       "0002169281-26-000004",
       "0002169876-26-000004",
       "0002170321-26-000004",
+      "0002170750-26-000006",
       "0002170826-26-000004"
     ]
   }
