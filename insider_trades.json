@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:01:39.739204+00:00",
+  "generatedAt": "2026-12-29T12:05:42.594737+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -11,6 +11,46 @@
       "type": "Purchase",
       "shares": 125.0,
       "pricePerShare": 30.4,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "BABA",
+      "issuerName": "Alibaba Group Holding Ltd",
+      "insiderName": "Jiang Fan (FJ)",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 13579.0,
+      "pricePerShare": 10.45,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "BABA",
+      "issuerName": "Alibaba Group Holding Ltd",
+      "insiderName": "Xu Hong",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 13046.0,
+      "pricePerShare": 10.45,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "BABA",
+      "issuerName": "Alibaba Group Holding Ltd",
+      "insiderName": "Jiang Fang",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 4889.0,
+      "pricePerShare": 10.45,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "BABA",
+      "issuerName": "Alibaba Group Holding Ltd",
+      "insiderName": "Yu Siying",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 6772.0,
+      "pricePerShare": 10.45,
       "transactionDate": "2026-12-28"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 9841.0,
       "pricePerShare": 19.85,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "IDAI",
-      "issuerName": "T Stamp Inc",
-      "insiderName": "Wilson Lance Robert",
-      "title": "Chief Financial Officer",
-      "type": "Purchase",
-      "shares": 2688.0,
-      "pricePerShare": 1.81,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "ACCS",
-      "issuerName": "ACCESS Newswire Inc.",
-      "insiderName": "BALBIRNIE BRIAN R",
-      "title": "Director, Director, CEO, 10% Owner",
-      "type": "Purchase",
-      "shares": 12500.0,
-      "pricePerShare": 3.63,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "AFL",
-      "issuerName": "AFLAC INC",
-      "insiderName": "Japan Post Holdings Co., Ltd.",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 14220.0,
-      "pricePerShare": 126.44,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "AFL",
-      "issuerName": "AFLAC INC",
-      "insiderName": "Japan Post Holdings Co., Ltd.",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 280.0,
-      "pricePerShare": 127.74,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30027,6 +30027,51 @@
           "shares": 125.0,
           "pricePerShare": 33.59,
           "transactionDate": "2026-11-30"
+        }
+      ]
+    },
+    "BABA": {
+      "issuerName": "Alibaba Group Holding Ltd",
+      "trades": [
+        {
+          "ticker": "BABA",
+          "issuerName": "Alibaba Group Holding Ltd",
+          "insiderName": "Jiang Fan (FJ)",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 13579.0,
+          "pricePerShare": 10.45,
+          "transactionDate": "2026-12-28"
+        },
+        {
+          "ticker": "BABA",
+          "issuerName": "Alibaba Group Holding Ltd",
+          "insiderName": "Xu Hong",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 13046.0,
+          "pricePerShare": 10.45,
+          "transactionDate": "2026-12-28"
+        },
+        {
+          "ticker": "BABA",
+          "issuerName": "Alibaba Group Holding Ltd",
+          "insiderName": "Jiang Fang",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 4889.0,
+          "pricePerShare": 10.45,
+          "transactionDate": "2026-12-28"
+        },
+        {
+          "ticker": "BABA",
+          "issuerName": "Alibaba Group Holding Ltd",
+          "insiderName": "Yu Siying",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 6772.0,
+          "pricePerShare": 10.45,
+          "transactionDate": "2026-12-28"
         }
       ]
     },
@@ -32652,26 +32697,6 @@
           "shares": 200.0,
           "pricePerShare": 126.47,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 14220.0,
-          "pricePerShare": 126.44,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "AFL",
-          "issuerName": "AFLAC INC",
-          "insiderName": "Japan Post Holdings Co., Ltd.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 280.0,
-          "pricePerShare": 127.74,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63949,36 +63974,6 @@
           "transactionDate": "2026-11-30"
         }
       ]
-    },
-    "IDAI": {
-      "issuerName": "T Stamp Inc",
-      "trades": [
-        {
-          "ticker": "IDAI",
-          "issuerName": "T Stamp Inc",
-          "insiderName": "Wilson Lance Robert",
-          "title": "Chief Financial Officer",
-          "type": "Purchase",
-          "shares": 2688.0,
-          "pricePerShare": 1.81,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "ACCS": {
-      "issuerName": "ACCESS Newswire Inc.",
-      "trades": [
-        {
-          "ticker": "ACCS",
-          "issuerName": "ACCESS Newswire Inc.",
-          "insiderName": "BALBIRNIE BRIAN R",
-          "title": "Director, Director, CEO, 10% Owner",
-          "type": "Purchase",
-          "shares": 12500.0,
-          "pricePerShare": 3.63,
-          "transactionDate": "2026-11-30"
-        }
-      ]
     }
   },
   "_meta": {
@@ -69202,6 +69197,9 @@
       "0000950103-26-019874",
       "0000950103-26-019875",
       "0000950103-26-019876",
+      "0000950103-26-019882",
+      "0000950103-26-019883",
+      "0000950103-26-019884",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72061,6 +72059,7 @@
       "0001104659-26-141084",
       "0001104659-26-141085",
       "0001104659-26-141087",
+      "0001104659-26-141144",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -73944,6 +73943,7 @@
       "0001178913-26-005783",
       "0001178913-26-005854",
       "0001178913-26-005864",
+      "0001178913-26-005911",
       "0001179684-26-000013",
       "0001180008-26-000012",
       "0001180017-26-000016",
@@ -74047,6 +74047,8 @@
       "0001185185-26-006089",
       "0001185185-26-006203",
       "0001185185-26-006207",
+      "0001185185-26-006266",
+      "0001185185-26-006267",
       "0001185533-26-000013",
       "0001185533-26-000017",
       "0001185533-26-000019",
@@ -80882,6 +80884,10 @@
       "0001193125-26-511057",
       "0001193125-26-511062",
       "0001193125-26-511082",
+      "0001193125-26-511231",
+      "0001193125-26-511235",
+      "0001193125-26-511238",
+      "0001193125-26-511239",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81005,6 +81011,7 @@
       "0001206774-26-000509",
       "0001206774-26-000618",
       "0001206774-26-000626",
+      "0001206774-26-000650",
       "0001206878-26-000003",
       "0001206878-26-000005",
       "0001207002-26-000017",
@@ -83699,9 +83706,14 @@
       "0001213900-26-133263",
       "0001213900-26-133264",
       "0001213900-26-133265",
+      "0001213900-26-133280",
       "0001213900-26-133285",
       "0001213900-26-133286",
+      "0001213900-26-133291",
+      "0001213900-26-133294",
       "0001213900-26-133298",
+      "0001213900-26-133309",
+      "0001213900-26-133311",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -93347,6 +93359,7 @@
       "0001753926-26-002433",
       "0001753926-26-002481",
       "0001753926-26-002502",
+      "0001753926-26-002508",
       "0001753958-26-000002",
       "0001754154-26-000014",
       "0001754371-26-000004",
@@ -105687,6 +105700,7 @@
       "0001918704-26-040523",
       "0001918704-26-040524",
       "0001918704-26-040525",
+      "0001918704-26-040528",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -107120,6 +107134,8 @@
       "0001999371-26-028620",
       "0001999371-26-028628",
       "0001999371-26-028637",
+      "0001999371-26-028646",
+      "0001999371-26-028651",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
@@ -108265,6 +108281,7 @@
       "0002109337-26-000024",
       "0002109337-26-000025",
       "0002109337-26-000026",
+      "0002109337-26-000027",
       "0002109405-26-000007",
       "0002109629-26-000009",
       "0002109817-26-000012",
