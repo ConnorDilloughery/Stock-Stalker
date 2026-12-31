@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-31T01:01:11.443517+00:00",
+  "generatedAt": "2026-12-31T02:03:35.549421+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "FRNM",
+      "issuerName": "Freenome, Inc.",
+      "insiderName": "Elliott Aaron Matthew",
+      "title": "Chief Executive Officer",
+      "type": "Sale",
+      "shares": 13318.0,
+      "pricePerShare": 10.2993,
+      "transactionDate": "2026-12-30"
+    },
     {
       "ticker": "ESP",
       "issuerName": "ESPEY MFG & ELECTRONICS CORP",
@@ -181,6 +191,26 @@
       "type": "Sale",
       "shares": 10600.0,
       "pricePerShare": 116.98,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "ELMT",
+      "issuerName": "Elmet Group Co.",
+      "insiderName": "Schott George P.",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 1000000.0,
+      "pricePerShare": 20.0,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "OPTU",
+      "issuerName": "Optimum Communications, Inc.",
+      "insiderName": "SUBIN NEIL S",
+      "title": "10% Owner",
+      "type": "Sale",
+      "shares": 13744621.0,
+      "pricePerShare": 0.43,
       "transactionDate": "2026-12-28"
     },
     {
@@ -1161,6 +1191,16 @@
       "type": "Purchase",
       "shares": 10000.0,
       "pricePerShare": 2.14,
+      "transactionDate": "2026-12-21"
+    },
+    {
+      "ticker": "TLX",
+      "issuerName": "Telix Pharmaceuticals Ltd",
+      "insiderName": "Patti Darren Joel",
+      "title": "Group Chief Operating Officer",
+      "type": "Sale",
+      "shares": 2832.0,
+      "pricePerShare": 13.74,
       "transactionDate": "2026-12-21"
     },
     {
@@ -29962,49 +30002,24 @@
       "shares": 63009.0,
       "pricePerShare": 20.34,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "RMD",
-      "issuerName": "RESMED INC",
-      "insiderName": "Leong Justin",
-      "title": "Chief Product Officer",
-      "type": "Sale",
-      "shares": 2500.0,
-      "pricePerShare": 241.73,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "MIRM",
-      "issuerName": "Mirum Pharmaceuticals, Inc.",
-      "insiderName": "BJERKHOLT ERIC",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 2880.0,
-      "pricePerShare": 107.537,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "MIRM",
-      "issuerName": "Mirum Pharmaceuticals, Inc.",
-      "insiderName": "BJERKHOLT ERIC",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 1370.0,
-      "pricePerShare": 108.74,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "MIRM",
-      "issuerName": "Mirum Pharmaceuticals, Inc.",
-      "insiderName": "BJERKHOLT ERIC",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 750.0,
-      "pricePerShare": 110.21,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
+    "FRNM": {
+      "issuerName": "Freenome, Inc.",
+      "trades": [
+        {
+          "ticker": "FRNM",
+          "issuerName": "Freenome, Inc.",
+          "insiderName": "Elliott Aaron Matthew",
+          "title": "Chief Executive Officer",
+          "type": "Sale",
+          "shares": 13318.0,
+          "pricePerShare": 10.2993,
+          "transactionDate": "2026-12-30"
+        }
+      ]
+    },
     "ESP": {
       "issuerName": "ESPEY MFG & ELECTRONICS CORP",
       "trades": [
@@ -30912,6 +30927,146 @@
           "shares": 200.0,
           "pricePerShare": 126.47,
           "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "ELMT": {
+      "issuerName": "Elmet Group Co.",
+      "trades": [
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Schott George P.",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 1000000.0,
+          "pricePerShare": 20.0,
+          "transactionDate": "2026-12-28"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 30000.0,
+          "pricePerShare": 17.83,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 30000.0,
+          "pricePerShare": 17.88,
+          "transactionDate": "2026-12-09"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 42922.0,
+          "pricePerShare": 17.49,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 38600.0,
+          "pricePerShare": 17.57,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 1400.0,
+          "pricePerShare": 18.11,
+          "transactionDate": "2026-12-07"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 25000.0,
+          "pricePerShare": 18.77,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 15000.0,
+          "pricePerShare": 19.26,
+          "transactionDate": "2026-12-04"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 27641.0,
+          "pricePerShare": 19.64,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 70000.0,
+          "pricePerShare": 19.97,
+          "transactionDate": "2026-12-02"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 15302.0,
+          "pricePerShare": 19.34,
+          "transactionDate": "2026-12-01"
+        },
+        {
+          "ticker": "ELMT",
+          "issuerName": "Elmet Group Co.",
+          "insiderName": "Knoll Scott W.",
+          "title": "Director, Executive Vice President",
+          "type": "Sale",
+          "shares": 94698.0,
+          "pricePerShare": 19.92,
+          "transactionDate": "2026-12-01"
+        }
+      ]
+    },
+    "OPTU": {
+      "issuerName": "Optimum Communications, Inc.",
+      "trades": [
+        {
+          "ticker": "OPTU",
+          "issuerName": "Optimum Communications, Inc.",
+          "insiderName": "SUBIN NEIL S",
+          "title": "10% Owner",
+          "type": "Sale",
+          "shares": 13744621.0,
+          "pricePerShare": 0.43,
+          "transactionDate": "2026-12-28"
         }
       ]
     },
@@ -33236,6 +33391,21 @@
           "type": "Purchase",
           "shares": 1875.0,
           "pricePerShare": 16.0995,
+          "transactionDate": "2026-12-21"
+        }
+      ]
+    },
+    "TLX": {
+      "issuerName": "Telix Pharmaceuticals Ltd",
+      "trades": [
+        {
+          "ticker": "TLX",
+          "issuerName": "Telix Pharmaceuticals Ltd",
+          "insiderName": "Patti Darren Joel",
+          "title": "Group Chief Operating Officer",
+          "type": "Sale",
+          "shares": 2832.0,
+          "pricePerShare": 13.74,
           "transactionDate": "2026-12-21"
         }
       ]
@@ -50140,121 +50310,6 @@
         }
       ]
     },
-    "ELMT": {
-      "issuerName": "Elmet Group Co.",
-      "trades": [
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 30000.0,
-          "pricePerShare": 17.83,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 30000.0,
-          "pricePerShare": 17.88,
-          "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 42922.0,
-          "pricePerShare": 17.49,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 38600.0,
-          "pricePerShare": 17.57,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 1400.0,
-          "pricePerShare": 18.11,
-          "transactionDate": "2026-12-07"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 25000.0,
-          "pricePerShare": 18.77,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 15000.0,
-          "pricePerShare": 19.26,
-          "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 27641.0,
-          "pricePerShare": 19.64,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 70000.0,
-          "pricePerShare": 19.97,
-          "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 15302.0,
-          "pricePerShare": 19.34,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "ELMT",
-          "issuerName": "Elmet Group Co.",
-          "insiderName": "Knoll Scott W.",
-          "title": "Director, Executive Vice President",
-          "type": "Sale",
-          "shares": 94698.0,
-          "pricePerShare": 19.92,
-          "transactionDate": "2026-12-01"
-        }
-      ]
-    },
     "AIM": {
       "issuerName": "AIM ImmunoTech Inc.",
       "trades": [
@@ -63949,56 +64004,6 @@
           "transactionDate": "2026-11-30"
         }
       ]
-    },
-    "RMD": {
-      "issuerName": "RESMED INC",
-      "trades": [
-        {
-          "ticker": "RMD",
-          "issuerName": "RESMED INC",
-          "insiderName": "Leong Justin",
-          "title": "Chief Product Officer",
-          "type": "Sale",
-          "shares": 2500.0,
-          "pricePerShare": 241.73,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "MIRM": {
-      "issuerName": "Mirum Pharmaceuticals, Inc.",
-      "trades": [
-        {
-          "ticker": "MIRM",
-          "issuerName": "Mirum Pharmaceuticals, Inc.",
-          "insiderName": "BJERKHOLT ERIC",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2880.0,
-          "pricePerShare": 107.537,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "MIRM",
-          "issuerName": "Mirum Pharmaceuticals, Inc.",
-          "insiderName": "BJERKHOLT ERIC",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1370.0,
-          "pricePerShare": 108.74,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "MIRM",
-          "issuerName": "Mirum Pharmaceuticals, Inc.",
-          "insiderName": "BJERKHOLT ERIC",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 750.0,
-          "pricePerShare": 110.21,
-          "transactionDate": "2026-11-30"
-        }
-      ]
     }
   },
   "_meta": {
@@ -66689,6 +66694,7 @@
       "0000912282-26-001737",
       "0000912282-26-001738",
       "0000912282-26-001739",
+      "0000912282-26-001740",
       "0000912562-26-000149",
       "0000912593-26-000252",
       "0000912869-26-000064",
@@ -81546,6 +81552,9 @@
       "0001193125-26-515534",
       "0001193125-26-515586",
       "0001193125-26-515606",
+      "0001193125-26-515641",
+      "0001193125-26-515642",
+      "0001193125-26-515648",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -84453,6 +84462,8 @@
       "0001213900-26-134162",
       "0001213900-26-134163",
       "0001213900-26-134165",
+      "0001213900-26-134187",
+      "0001213900-26-134196",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -92860,6 +92871,7 @@
       "0001628280-26-081454",
       "0001628280-26-081493",
       "0001628280-26-081507",
+      "0001628280-26-081519",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -93047,6 +93059,7 @@
       "0001649989-26-000006",
       "0001649989-26-000007",
       "0001649989-26-000009",
+      "0001649989-26-000013",
       "0001650131-26-000012",
       "0001650164-26-000165",
       "0001650164-26-000166",
@@ -109831,6 +109844,7 @@
       "0002134641-26-000006",
       "0002134641-26-000007",
       "0002134882-26-000006",
+      "0002135005-26-000004",
       "0002135290-26-000005",
       "0002135314-26-000009",
       "0002135314-26-000012",
@@ -109892,6 +109906,7 @@
       "0002144566-26-000005",
       "0002144584-26-000004",
       "0002144594-26-000003",
+      "0002144747-26-000004",
       "0002144890-26-000006",
       "0002144890-26-000012",
       "0002145730-26-000003",
