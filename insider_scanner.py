@@ -125,18 +125,23 @@ def load_relevant_tickers(repo_dir):
         log.info(f"Loaded {len(tickers)} relevant tickers from NASDAQ's active-universe screener")
         return tickers
     except Exception as e:
-        log.warning(f"Couldn't fetch the active universe ({e}) — falling back to stocks.json's narrower passing list")
+        log.warning(f"Couldn't fetch the active universe ({e}) — falling back to the last saved ticker list")
 
-    path = os.path.join(repo_dir, "stocks.json") if repo_dir else "output/stocks.json"
-    try:
-        with open(path) as f:
-            data = json.load(f)
-        tickers = {s["ticker"] for s in data.get("stocks", []) if s.get("ticker")}
-        log.info(f"Loaded {len(tickers)} relevant tickers from {path} (fallback)")
-        return tickers
-    except Exception as e:
-        log.warning(f"Couldn't load stocks.json either ({e}) — insider scan will find nothing this run")
-        return set()
+    # universe.json is the last full ticker list; stocks.json is a much
+    # narrower list, used only if that can't be read.
+    for name in ("universe.json", "stocks.json"):
+        path = os.path.join(repo_dir or "output", name)
+        try:
+            with open(path) as f:
+                data = json.load(f)
+            tickers = {s["ticker"] for s in data.get("stocks", []) if s.get("ticker")}
+            if tickers:
+                log.info(f"Loaded {len(tickers)} relevant tickers from {path} (fallback)")
+                return tickers
+        except Exception as e:
+            log.warning(f"Couldn't load {name} ({e})")
+    log.warning("No ticker list available — insider scan will find nothing this run")
+    return set()
 
 
 def fetch_current_form4_accessions():

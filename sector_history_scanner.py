@@ -3,8 +3,8 @@
 Undercurrent Sector History Scanner — runs on the Pi once a day, pulls
 20+ years of daily price history for the 7 sector-representative ETFs,
 plus a handful of sub-industry ETFs within each sector (e.g. Technology
-→ Semiconductors, Software), from Nasdaq's public chart API (the same
-source market_scanner.py already uses for its ticker universe — no API
+→ Semiconductors, Software), from Yahoo Finance via price_feed.py (the same
+source market_scanner.py already uses for ETF distributions — no API
 key, no rate limits observed), and computes two things for each:
 
   1. Percent change over 1 day / 1 week / 1 month / 3 months / YTD /
@@ -39,7 +39,7 @@ HONEST LIMITATIONS
     (365 / 365*5), not calendar-exact anniversaries — close enough for
     a percent-change display, not appropriate for anything needing
     exact-date precision.
-  - If Nasdaq's chart API changes shape or drops historical range, this
+  - If Yahoo's chart API changes shape or drops historical range, this
     logs a warning and skips that sector rather than guessing.
 """
 
@@ -50,15 +50,11 @@ import time
 import logging
 import subprocess
 
+import price_feed
 import scanner_git
 from datetime import datetime, timezone, timedelta
 
-import requests
-
 REPO_DIR = os.environ.get("REPO_DIR", "").strip()
-NASDAQ_CHART_URL = "https://api.nasdaq.com/api/quote/{symbol}/chart"
-USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 # Same 7-bucket sector taxonomy already used for stock classification —
 # see SECTOR_KEYWORDS in market_scanner.py / UNIVERSE in index.html.
@@ -72,7 +68,7 @@ SECTOR_ETFS = {
     "Materials": "XLB",
 }
 
-# Sub-industry ETFs within each broad sector, same "no paid data" Nasdaq
+# Sub-industry ETFs within each broad sector, same "no paid data" Yahoo
 # chart API source — lets the Sectors tab show trends within a sector
 # (e.g. Semiconductors vs Software within Technology), not just the
 # broad sector itself.
@@ -126,29 +122,8 @@ log = logging.getLogger("sector_history")
 
 
 def fetch_history(ticker):
-    today = datetime.now(timezone.utc).date()
-    fromdate = today - timedelta(days=HISTORY_YEARS * 365)
-    url = NASDAQ_CHART_URL.format(symbol=ticker)
-    params = {"assetclass": "etf", "fromdate": fromdate.isoformat(), "todate": today.isoformat()}
-    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
-    resp = requests.get(url, params=params, headers=headers, timeout=30)
-    resp.raise_for_status()
-    data = resp.json()
-    chart = (data.get("data") or {}).get("chart") or []
-    points = []
-    for c in chart:
-        z = c.get("z") or {}
-        dt_str = z.get("dateTime")
-        close = z.get("close")
-        if not dt_str or close is None:
-            continue
-        try:
-            dt = datetime.strptime(dt_str, "%m/%d/%Y").date()
-            points.append((dt, float(str(close).replace(",", ""))))
-        except (ValueError, TypeError):
-            continue
-    points.sort(key=lambda p: p[0])
-    return points
+    bars = price_feed.fetch_daily(ticker, HISTORY_YEARS * 365).bars
+    return [(datetime.strptime(d, "%Y-%m-%d").date(), close) for d, close, _ in bars]
 
 
 def nearest_on_or_before(points, target_date):
@@ -223,12 +198,20 @@ def main():
         log.warning("REPO_DIR not set — writing to ./output instead of a git repo")
         os.makedirs("output", exist_ok=True)
 
+    try:
+        with open(out_path) as f:
+            previous = json.load(f).get("sectors") or {}
+    except Exception:
+        previous = {}
+
+    fetched = 0
     sectors = {}
     for sector, ticker in SECTOR_ETFS.items():
         try:
             entry = fetch_etf_entry(sector, ticker)
             if entry:
                 sectors[sector] = entry
+                fetched += 1
         except Exception as e:
             log.warning(f"Failed to fetch {sector} ({ticker}): {e}")
         time.sleep(1)  # be polite
@@ -242,12 +225,22 @@ def main():
             except Exception as e:
                 log.warning(f"Failed to fetch {sector} / {subname} ({subticker}): {e}")
             time.sleep(1)  # be polite
+        # Anything that failed keeps its last published numbers; latestDate
+        # still shows how old they are.
+        old = previous.get(sector) or {}
+        if sector not in sectors and old:
+            sectors[sector] = {k: v for k, v in old.items() if k != "subsectors"}
+        subsectors = {**(old.get("subsectors") or {}), **subsectors}
         if subsectors and sector in sectors:
             sectors[sector]["subsectors"] = subsectors
 
+    if not fetched:
+        log.error("No sector prices could be fetched — keeping the previous sector_history.json")
+        sys.exit(1)
+
     payload = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
-        "source": "Nasdaq public chart API (api.nasdaq.com) — sector-representative SPDR ETFs, plus sub-industry SPDR ETFs within each sector",
+        "source": f"{price_feed.SOURCE} — sector-representative SPDR ETFs, plus sub-industry SPDR ETFs within each sector",
         "sectors": sectors,
     }
     with open(out_path, "w") as f:

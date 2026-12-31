@@ -29,7 +29,7 @@ HOW THE MATH WORKS
     plus the raw average stock and SPY returns for context.
 
 DATA
-  Prices and the SPY benchmark come from Nasdaq's public daily chart API (same
+  Prices and the SPY benchmark come from Yahoo Finance via price_feed.py (same
   source the technicals and sector scanners use) — real closes, one free feed.
 """
 
@@ -38,21 +38,19 @@ import sys
 import json
 import time
 import bisect
+import math
 import logging
 from datetime import datetime, timezone, timedelta
 
-import requests
-
+import price_feed
 import scanner_git
 
 REPO_DIR = os.environ.get("REPO_DIR", "").strip()
-NASDAQ_CHART_URL = "https://api.nasdaq.com/api/quote/{symbol}/chart"
-USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 TRACKED_VALUE = {"BUY", "ACCUMULATE"}
 HORIZONS = [7, 30, 90, 180, 365]      # trading-forward days to measure at
 BENCHMARK = "SPY"
+MIN_HISTORY_DAYS = 420
 FETCH_DELAY = 0.35
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s",
@@ -94,31 +92,35 @@ def load_current_signals():
     return out
 
 
-def fetch_history(symbol, assetclass="stocks"):
-    """{isodate: close} of daily closes, or {} on failure."""
-    today = datetime.now(timezone.utc).date()
-    frm = today - timedelta(days=420)
-    try:
-        resp = requests.get(NASDAQ_CHART_URL.format(symbol=symbol),
-                            params={"assetclass": assetclass, "fromdate": frm.isoformat(), "todate": today.isoformat()},
-                            headers={"User-Agent": USER_AGENT, "Accept": "application/json"}, timeout=20)
-        resp.raise_for_status()
-        chart = (resp.json().get("data") or {}).get("chart") or []
-        out = {}
-        for pt in chart:
-            z = pt.get("z") or {}
-            c, d = z.get("close"), z.get("dateTime")
-            if c is None or not d:
-                continue
-            try:
-                iso = datetime.strptime(d, "%m/%d/%Y").date().isoformat()
-                out[iso] = float(str(c).replace(",", ""))
-            except (ValueError, TypeError):
-                continue
-        return out
-    except Exception as e:
-        log.warning(f"History fetch failed for {symbol} ({e})")
-        return {}
+def split_factor(raw_price, entry_date, by_date, sdates, splits):
+    """New shares per old share since entry_date, or 1.0 if the closes don't
+    actually reflect the listed splits (the feed sometimes lists a split it
+    hasn't applied, or one dated after the last trade)."""
+    f = 1.0
+    for day, ratio in splits:
+        if entry_date < day <= sdates[-1]:
+            f *= ratio
+    close = price_asof(by_date, sdates, entry_date)
+    if f != 1.0 and close:
+        if abs(math.log(raw_price / close)) <= abs(math.log(raw_price / f / close)):
+            return 1.0
+    return f
+
+
+def apply_splits(e, by_date, sdates, splits):
+    """Put an entry's price on today's share basis, so a split doesn't look
+    like a gain or loss. The logged price is kept in rawEntryPrice. If the
+    basis changed, measured horizons are cleared so they get re-measured."""
+    if not e.get("entryPrice"):
+        return False
+    f = split_factor(e.get("rawEntryPrice", e["entryPrice"]), e["entryDate"], by_date, sdates, splits)
+    if abs(f / e.get("splitFactor", 1.0) - 1) < 1e-9:
+        return False
+    raw = e.setdefault("rawEntryPrice", e["entryPrice"])
+    e["entryPrice"] = round(raw / f, 4)
+    e["splitFactor"] = f
+    e["horizons"] = {}
+    return True
 
 
 def price_asof(by_date, sorted_dates, target_iso):
@@ -174,7 +176,10 @@ def main():
     if not REPO_DIR:
         os.makedirs("output", exist_ok=True)
 
-    existing = _load("backtest.json") if REPO_DIR else {}
+    existing = _load("backtest.json")
+    if REPO_DIR and not existing.get("entries"):
+        log.error("backtest.json is missing or unreadable — not overwriting the record")
+        sys.exit(1)
     entries = existing.get("entries", [])
     active = set(existing.get("_meta", {}).get("activeKeys", []))
     # Back-compat: older entries had no signalType — they were the value signal.
@@ -182,8 +187,16 @@ def main():
         e.setdefault("signalType", "value")
         e.setdefault("horizons", {})
 
+    # Reach back past the oldest entry so every split and horizon is covered.
+    oldest = min((e["entryDate"] for e in entries), default=today_iso)
+    days = max(MIN_HISTORY_DAYS, (today - datetime.fromisoformat(oldest).date()).days + 15)
+
     # SPY benchmark history (one fetch).
-    spy = fetch_history(BENCHMARK, assetclass="etf")
+    try:
+        spy = {d: c for d, c, _ in price_feed.fetch_daily(BENCHMARK, days).bars}
+    except Exception as e:
+        log.warning(f"History fetch failed for {BENCHMARK} ({e})")
+        spy = {}
     spy_dates = sorted(spy.keys())
     _, spy_now = latest(spy, spy_dates)
     if not spy:
@@ -221,16 +234,23 @@ def main():
     for i, tk in enumerate(tickers):
         if i and i % 50 == 0:
             log.info(f"  {i}/{len(tickers)} histories fetched")
-        h = fetch_history(tk)
-        if h:
-            hist[tk] = (h, sorted(h.keys()))
+        try:
+            bars, splits = price_feed.fetch_daily(tk, days)
+            hist[tk] = ({d: c for d, c, _ in bars}, [d for d, _, _ in bars], splits)
+        except price_feed.PriceFeedDown as e:
+            log.error(f"Price feed is down ({e}) — the rest keep their last known prices")
+            break
+        except Exception as e:
+            log.warning(f"History fetch failed for {tk} ({e})")
         time.sleep(FETCH_DELAY)
 
     for e in entries:
         pack = hist.get(e["ticker"])
         if not pack:
             continue
-        by_date, sdates = pack
+        by_date, sdates, splits = pack
+        if apply_splits(e, by_date, sdates, splits):
+            log.info(f"{e['ticker']} {e['entryDate']}: adjusted entry price for a split (x{e['splitFactor']:g})")
         cur_date, cur_price = latest(by_date, sdates)
         if cur_price:
             e["currentPrice"] = cur_price

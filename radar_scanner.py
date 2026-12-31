@@ -25,7 +25,7 @@ WHAT IT DOES
      a recent window) and recent congressional buys.
   3. Scores every candidate by how many independent signals converge,
      ranks them, and for the top N fetches real 1-day / 1-week / 1-month
-     returns from Nasdaq's public chart API (same source the sector and
+     returns from Yahoo Finance via price_feed.py (same source the sector and
      backtest scanners already use).
   4. Publishes radar.json via the shared, self-healing scanner_git
      publisher.
@@ -36,7 +36,7 @@ HONEST LIMITATIONS
     the actual trade (up to ~45 days), so "recent" means recently
     disclosed, not necessarily recently traded.
   - Returns are point-to-point price changes (no dividends), from
-    Nasdaq daily closes — a quick read, not a backtest.
+    Yahoo daily closes — a quick read, not a backtest.
 """
 
 import os
@@ -49,12 +49,10 @@ from datetime import datetime, timezone, timedelta
 
 import requests
 
+import price_feed
 import scanner_git
 
 REPO_DIR = os.environ.get("REPO_DIR", "").strip()
-NASDAQ_CHART_URL = "https://api.nasdaq.com/api/quote/{symbol}/chart"
-USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 INSIDER_WINDOW_DAYS = 45   # Form 4 filings lag the trade; window for a "recent" cluster
 CONGRESS_WINDOW_DAYS = 60  # STOCK Act allows up to 45 days to file; a bit more slack
@@ -62,6 +60,7 @@ TOP_N = 40                 # how many top picks to fetch returns for + publish
 
 FINNHUB_KEY = os.environ.get("FINNHUB_API_KEY", "").strip()  # for the earnings calendar
 EARNINGS_WINDOW_DAYS = 21  # look this far ahead for an upcoming earnings catalyst
+MAX_TECHNICALS_AGE_DAYS = 3  # older than this and Early Movers would be stale
 EM_TOP_N = 30              # how many Early Movers to publish
 
 logging.basicConfig(
@@ -167,42 +166,25 @@ def build_congress_buys(congress, today):
 
 
 def fetch_returns(ticker):
-    """1-day / 1-week / 1-month price returns from Nasdaq daily closes.
+    """1-day / 1-week / 1-month price returns from daily closes.
     Returns None on failure rather than guessing."""
-    today = datetime.now(timezone.utc).date()
-    frm = today - timedelta(days=45)
     try:
-        resp = requests.get(
-            NASDAQ_CHART_URL.format(symbol=ticker),
-            params={"assetclass": "stocks", "fromdate": frm.isoformat(), "todate": today.isoformat()},
-            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
-            timeout=20,
-        )
-        resp.raise_for_status()
-        chart = (resp.json().get("data") or {}).get("chart") or []
-        closes = []
-        for pt in chart:
-            z = pt.get("z") or {}
-            c = z.get("close")
-            if c is None:
-                continue
-            try:
-                closes.append(float(str(c).replace(",", "")))
-            except (ValueError, TypeError):
-                pass
-        if len(closes) < 2:
-            return None
-        last = closes[-1]
-
-        def ret(n):
-            if len(closes) > n and closes[-1 - n]:
-                return round((last / closes[-1 - n] - 1) * 100, 2)
-            return None
-
-        return {"ret1d": ret(1), "ret1w": ret(5), "ret1m": ret(21), "returnsAsOf": today.isoformat()}
+        bars = price_feed.fetch_daily(ticker, 45, max_stale_days=10).bars
+    except price_feed.PriceFeedDown:
+        raise
     except Exception as e:
         log.warning(f"Returns fetch failed for {ticker} ({e})")
         return None
+    closes = [b[1] for b in bars]
+    if len(closes) < 2:
+        return None
+
+    def ret(n):
+        if len(closes) > n:
+            return round((closes[-1] / closes[-1 - n] - 1) * 100, 2)
+        return None
+
+    return {"ret1d": ret(1), "ret1w": ret(5), "ret1m": ret(21), "returnsAsOf": bars[-1][0]}
 
 
 def score_and_rank(stocks, universe, clusters, congress_buys):
@@ -476,6 +458,15 @@ def compute_early_movers(technicals, universe, stocks, clusters, congress_buys, 
     return movers[:EM_TOP_N]
 
 
+def technicals_fresh(technicals):
+    """True if technicals has names in it and was computed in the last few days."""
+    try:
+        age = datetime.now(timezone.utc) - datetime.fromisoformat(technicals["generatedAt"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    return bool(technicals.get("byTicker")) and age <= timedelta(days=MAX_TECHNICALS_AGE_DAYS)
+
+
 def main():
     if not REPO_DIR:
         log.warning("REPO_DIR not set — reading/writing ./output")
@@ -495,10 +486,14 @@ def main():
     top = picks[:TOP_N]
     log.info(f"Radar: {len(picks)} candidates; fetching returns for top {len(top)}")
     for p in top:
-        r = fetch_returns(p["ticker"])
+        try:
+            r = fetch_returns(p["ticker"])
+        except price_feed.PriceFeedDown as e:
+            log.error(f"Price feed is down ({e}) — publishing picks without the remaining returns")
+            break
         if r:
             p.update(r)
-        time.sleep(0.4)  # be polite to the free Nasdaq endpoint
+        time.sleep(0.4)  # be polite to the free endpoint
 
     payload = {"generatedAt": datetime.now(timezone.utc).isoformat(), "count": len(top), "picks": top}
     out_dir = REPO_DIR if REPO_DIR else "output"
@@ -508,17 +503,23 @@ def main():
     log.info(f"Wrote radar.json — {len(top)} picks")
 
     # --- Early Movers: momentum-emergence + catalyst + conviction ---
+    # Needs fresh technicals. Without them, leave the published list alone.
+    files = ["radar.json"]
     technicals = _load("technicals.json")
-    earnings_days = fetch_earnings_days(today)
-    movers = compute_early_movers(technicals, universe, stocks, clusters, congress_buys, earnings_days)
-    em_payload = {"generatedAt": datetime.now(timezone.utc).isoformat(),
-                  "count": len(movers), "earningsCatalog": len(earnings_days), "movers": movers}
-    _atomic_dump(os.path.join(out_dir, "early_movers.json"), em_payload, separators=(",", ":"))
-    log.info(f"Wrote early_movers.json — {len(movers)} early movers "
-             f"({sum(1 for m in movers if m['earningsInDays'] is not None)} with an upcoming earnings catalyst)")
+    if not technicals_fresh(technicals):
+        log.error("technicals.json is empty or stale — keeping the previous early_movers.json")
+    else:
+        earnings_days = fetch_earnings_days(today)
+        movers = compute_early_movers(technicals, universe, stocks, clusters, congress_buys, earnings_days)
+        em_payload = {"generatedAt": datetime.now(timezone.utc).isoformat(),
+                      "count": len(movers), "earningsCatalog": len(earnings_days), "movers": movers}
+        _atomic_dump(os.path.join(out_dir, "early_movers.json"), em_payload, separators=(",", ":"))
+        log.info(f"Wrote early_movers.json — {len(movers)} early movers "
+                 f"({sum(1 for m in movers if m['earningsInDays'] is not None)} with an upcoming earnings catalyst)")
+        files.append("early_movers.json")
 
     if REPO_DIR:
-        scanner_git.commit_and_push(REPO_DIR, ["radar.json", "early_movers.json"],
+        scanner_git.commit_and_push(REPO_DIR, files,
                                     f"radar + early movers update {datetime.now(timezone.utc).isoformat()}")
 
 

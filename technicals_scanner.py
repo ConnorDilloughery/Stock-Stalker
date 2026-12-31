@@ -7,7 +7,7 @@ WHY
   The Full Market scan (market_scanner.py) publishes fundamentals only, so the
   Legends technical checks — 50/200-day moving-average trend, RSI/MACD, volume
   confirmation, and true Relative Strength — had to show "—". This scanner
-  fetches ~1 year of daily OHLCV from Nasdaq's public chart API (the same
+  fetches ~1 year of daily OHLCV from Yahoo Finance via price_feed.py (the same
   source radar_scanner uses for returns), computes those indicators, and
   publishes technicals.json for the app to merge into the Legends by ticker.
 
@@ -19,7 +19,7 @@ SCOPE
 
 HONEST LIMITATIONS
   - Point-in-time daily closes from one free source; not survivorship-adjusted,
-    no intraday, no splits/dividends beyond what Nasdaq already reflects.
+    no intraday, no splits/dividends beyond the feed's split adjustment.
   - Relative Strength is a percentile rank of a blended 3/6/12-month return
     across the fetched set — a good IBD-style approximation, not the exact RS
     rating. Chart patterns and share float still aren't derivable here.
@@ -33,16 +33,13 @@ import tempfile
 import logging
 from datetime import datetime, timezone, timedelta
 
-import requests
-
+import price_feed
 import scanner_git
 
 REPO_DIR = os.environ.get("REPO_DIR", "").strip()
-NASDAQ_CHART_URL = "https://api.nasdaq.com/api/quote/{symbol}/chart"
-USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 MAX_TECH = int(os.environ.get("MAX_TECH", "800"))  # how many names to fetch history for
+MIN_COVERAGE = 0.5  # publish only if at least this share of candidates got data
 LARGE_CAP_ALWAYS = 250  # always cover the N largest-cap names, even if they're not near a high
 FETCH_DELAY = 0.4                                    # be polite to the free endpoint
 HISTORY_DAYS = 420                                   # calendar days requested (~280 trading days)
@@ -147,38 +144,19 @@ def vol_trend_up(vols):
 # Fetch
 # ---------------------------------------------------------------------------
 
-def fetch_history(symbol, assetclass="stocks"):
-    """Chronological (closes, volumes) from Nasdaq daily candles, or None.
-    ETFs (e.g. the SPY market proxy) need assetclass="etf"."""
-    today = datetime.now(timezone.utc).date()
-    frm = today - timedelta(days=HISTORY_DAYS)
+def fetch_history(symbol):
+    """Chronological (closes, volumes), or None if this symbol has no usable
+    history. PriceFeedDown propagates so an outage ends the run early."""
     try:
-        resp = requests.get(
-            NASDAQ_CHART_URL.format(symbol=symbol),
-            params={"assetclass": assetclass, "fromdate": frm.isoformat(), "todate": today.isoformat()},
-            headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
-            timeout=20,
-        )
-        resp.raise_for_status()
-        chart = (resp.json().get("data") or {}).get("chart") or []
-        closes, vols = [], []
-        for pt in chart:
-            z = pt.get("z") or {}
-            c, v = z.get("close"), z.get("volume")
-            try:
-                cf = float(str(c).replace(",", ""))
-            except (ValueError, TypeError):
-                continue
-            try:
-                vf = float(str(v).replace(",", ""))
-            except (ValueError, TypeError):
-                vf = 0.0
-            closes.append(cf)
-            vols.append(vf)
-        return (closes, vols) if len(closes) >= 30 else None
+        bars = price_feed.fetch_daily(symbol, HISTORY_DAYS, max_stale_days=10).bars
+    except price_feed.PriceFeedDown:
+        raise
     except Exception as e:
         log.warning(f"History fetch failed for {symbol} ({e})")
         return None
+    if len(bars) < 30:
+        return None
+    return [b[1] for b in bars], [b[2] for b in bars]
 
 
 def indicators_for(closes, vols):
@@ -251,7 +229,7 @@ def main():
 
     # Overall market trend from SPY — answers O'Neil's "M" (market in uptrend).
     market = {}
-    spy = fetch_history("SPY", assetclass="etf")
+    spy = fetch_history("SPY")
     if spy and len(spy[0]) >= 200:
         c = spy[0]
         s50, s200 = sma(c, 50), sma(c, 200)
@@ -272,6 +250,12 @@ def main():
             if rs_raw is not None:
                 rs_inputs[tk] = rs_raw
         time.sleep(FETCH_DELAY)
+
+    # Never replace good published data with an empty or half-empty run.
+    if not market or len(by_ticker) < MIN_COVERAGE * max(1, len(candidates)):
+        log.error(f"Only {len(by_ticker)}/{len(candidates)} names got data (SPY ok: {bool(market)}) "
+                  "— keeping the previous technicals.json")
+        sys.exit(1)
 
     # Relative Strength: percentile rank (1..99) of the blended return across
     # everyone we fetched — a market-relative "leader vs laggard" score.
@@ -295,4 +279,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except price_feed.PriceFeedDown as e:
+        log.error(f"Price feed is down ({e}) — keeping the previous technicals.json")
+        sys.exit(1)
