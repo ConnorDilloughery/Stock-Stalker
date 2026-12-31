@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:03:51.022979+00:00",
+  "generatedAt": "2026-12-31T00:17:53.086083+00:00",
   "source": "U.S. Senate (efdsearch.senate.gov) + U.S. House (disclosures-clerk.house.gov) + President Trump's PTRs (whitehouse.gov)",
   "count": 5000,
   "trades": [
@@ -564,20 +564,6 @@
       "source": "senate"
     },
     {
-      "politician": "Rand Paul",
-      "office": "Paul, Rand (Senator)",
-      "transactionDate": "11/05/2026",
-      "filedDate": "11/25/2026",
-      "owner": "Self",
-      "ticker": "NVDA",
-      "assetName": "NVIDIA Corporation - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
-      "source": "senate"
-    },
-    {
       "politician": "John Boozman",
       "office": "Boozman, John (Senator)",
       "transactionDate": "11/05/2026",
@@ -743,6 +729,20 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "50c9381a-112f-41da-85d0-3ec7d3e1ef80",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/",
+      "source": "senate"
+    },
+    {
+      "politician": "Rand Paul",
+      "office": "Paul, Rand (Senator)",
+      "transactionDate": "11/05/2026",
+      "filedDate": "11/25/2026",
+      "owner": "Self",
+      "ticker": "NVDA",
+      "assetName": "NVIDIA Corporation - Common Stock",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
       "source": "senate"
     },
     {
@@ -1437,12 +1437,12 @@
       "transactionDate": "08/27/2026",
       "filedDate": "09/11/2026",
       "owner": "Joint",
-      "ticker": "OTIS",
-      "assetName": "Otis Worldwide Corporation Common Stock",
+      "ticker": "IVV",
+      "assetName": "iShares Core S&P 500 ETF",
       "type": "Stock",
       "amountRange": "$1,001 - $15,000",
-      "sourceId": "0632f542-7ac2-46e4-bd9c-603e3673f0cd",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/",
+      "sourceId": "6298991b-e48f-4b11-9bbb-dfc94a7e1b32",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
       "source": "senate"
     },
     {
@@ -1465,12 +1465,12 @@
       "transactionDate": "08/20/2026",
       "filedDate": "09/11/2026",
       "owner": "Joint",
-      "ticker": "SPYM",
-      "assetName": "Tradr 2X Long SPY Monthly ETF",
+      "ticker": "JNJ",
+      "assetName": "Johnson & Johnson Common Stock",
       "type": "Stock",
       "amountRange": "$1,001 - $15,000",
-      "sourceId": "0632f542-7ac2-46e4-bd9c-603e3673f0cd",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/",
+      "sourceId": "6298991b-e48f-4b11-9bbb-dfc94a7e1b32",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
       "source": "senate"
     },
     {
@@ -1493,96 +1493,26 @@
       "transactionDate": "08/19/2026",
       "filedDate": "09/11/2026",
       "owner": "Joint",
-      "ticker": "IJR",
-      "assetName": "iShares Core S&P Small-Cap ETF",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "0632f542-7ac2-46e4-bd9c-603e3673f0cd",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/",
-      "source": "senate"
-    },
-    {
-      "politician": "John Boozman",
-      "office": "Boozman, John (Senator)",
-      "transactionDate": "08/19/2026",
-      "filedDate": "09/11/2026",
-      "owner": "Joint",
-      "ticker": "AVUV",
-      "assetName": "Avantis U.S. Small Cap Value ETF",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "0632f542-7ac2-46e4-bd9c-603e3673f0cd",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/",
-      "source": "senate"
-    },
-    {
-      "politician": "John Boozman",
-      "office": "Boozman, John (Senator)",
-      "transactionDate": "08/13/2026",
-      "filedDate": "09/11/2026",
-      "owner": "Joint",
-      "ticker": "FSLR",
-      "assetName": "First Solar, Inc. - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "0632f542-7ac2-46e4-bd9c-603e3673f0cd",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0632f542-7ac2-46e4-bd9c-603e3673f0cd/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "08/13/2026",
-      "filedDate": "09/02/2026",
-      "owner": "Self",
-      "ticker": "NVDA",
-      "assetName": "NVIDIA Corporation - Common Stock",
+      "ticker": "WWSYX",
+      "assetName": "Westwood Quality SmallCap Fund - Westwood Quality SmallCap Fund Ultra Shares",
       "type": "Stock",
       "amountRange": "$15,001 - $50,000",
-      "sourceId": "f8d003c0-ca1e-4c39-9d66-632d220180e1",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/",
+      "sourceId": "6298991b-e48f-4b11-9bbb-dfc94a7e1b32",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
       "source": "senate"
     },
     {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
+      "politician": "John Boozman",
+      "office": "Boozman, John (Senator)",
       "transactionDate": "08/13/2026",
-      "filedDate": "09/02/2026",
-      "owner": "Spouse",
-      "ticker": "NVDA",
-      "assetName": "NVIDIA Corporation - Common Stock",
+      "filedDate": "09/11/2026",
+      "owner": "Joint",
+      "ticker": "CEG",
+      "assetName": "Constellation Energy Corporation - Common Stock When-Issued",
       "type": "Stock",
       "amountRange": "$1,001 - $15,000",
-      "sourceId": "f8d003c0-ca1e-4c39-9d66-632d220180e1",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "08/13/2026",
-      "filedDate": "09/02/2026",
-      "owner": "Spouse",
-      "ticker": "LRCX",
-      "assetName": "Lam Research Corporation - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "f8d003c0-ca1e-4c39-9d66-632d220180e1",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "08/12/2026",
-      "filedDate": "09/02/2026",
-      "owner": "Spouse",
-      "ticker": "AMGN",
-      "assetName": "Amgen Inc. - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "f8d003c0-ca1e-4c39-9d66-632d220180e1",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/",
+      "sourceId": "6298991b-e48f-4b11-9bbb-dfc94a7e1b32",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/6298991b-e48f-4b11-9bbb-dfc94a7e1b32/",
       "source": "senate"
     },
     {
@@ -3294,6 +3224,34 @@
       "source": "senate"
     },
     {
+      "politician": "Shelley M Capito",
+      "office": "Capito, Shelley Moore (Senator)",
+      "transactionDate": "04/17/2026",
+      "filedDate": "05/07/2026",
+      "owner": "Spouse",
+      "ticker": "CEG",
+      "assetName": "Constellation Energy Corporation - Common Stock When-Issued",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "029f67f3-121a-406c-bddf-a9a7e7d6267b",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/029f67f3-121a-406c-bddf-a9a7e7d6267b/",
+      "source": "senate"
+    },
+    {
+      "politician": "Shelley M Capito",
+      "office": "Capito, Shelley Moore (Senator)",
+      "transactionDate": "04/17/2026",
+      "filedDate": "05/07/2026",
+      "owner": "Spouse",
+      "ticker": "AAPL",
+      "assetName": "Apple Inc. - Common Stock",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "029f67f3-121a-406c-bddf-a9a7e7d6267b",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/029f67f3-121a-406c-bddf-a9a7e7d6267b/",
+      "source": "senate"
+    },
+    {
       "politician": "James Banks",
       "office": "Banks, James E. (Senator)",
       "transactionDate": "04/15/2026",
@@ -3305,6 +3263,20 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "680da3d8-5f81-43a3-a658-0493c0070378",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/680da3d8-5f81-43a3-a658-0493c0070378/",
+      "source": "senate"
+    },
+    {
+      "politician": "Shelley M Capito",
+      "office": "Capito, Shelley Moore (Senator)",
+      "transactionDate": "04/13/2026",
+      "filedDate": "05/07/2026",
+      "owner": "Spouse",
+      "ticker": "AVGO",
+      "assetName": "Broadcom Inc. - Common Stock",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "029f67f3-121a-406c-bddf-a9a7e7d6267b",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/029f67f3-121a-406c-bddf-a9a7e7d6267b/",
       "source": "senate"
     },
     {
@@ -8838,20 +8810,6 @@
       "source": "senate"
     },
     {
-      "politician": "A. Mitchell McConnell, Jr.",
-      "office": "McConnell, A. Mitchell Jr. (Senator)",
-      "transactionDate": "03/01/2026",
-      "filedDate": "03/19/2026",
-      "owner": "Spouse",
-      "ticker": "WFC",
-      "assetName": "Wells Fargo & Company Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "8ee57a8c-076d-4e8b-bf04-061edaf0724e",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8ee57a8c-076d-4e8b-bf04-061edaf0724e/",
-      "source": "senate"
-    },
-    {
       "politician": "John Boozman",
       "office": "Boozman, John (Senator)",
       "transactionDate": "02/27/2026",
@@ -11638,76 +11596,6 @@
       "source": "senate"
     },
     {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "12/17/2025",
-      "filedDate": "01/15/2026",
-      "owner": "Self",
-      "ticker": "XLU",
-      "assetName": "SPDR Select Sector Fund - Utilities",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b2bdf363-af39-43c8-ae93-13ed14aa3752",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "12/17/2025",
-      "filedDate": "01/15/2026",
-      "owner": "Self",
-      "ticker": "XLP",
-      "assetName": "SPDR Select Sector Fund - Consumer Staples",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b2bdf363-af39-43c8-ae93-13ed14aa3752",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "12/17/2025",
-      "filedDate": "01/15/2026",
-      "owner": "Self",
-      "ticker": "XLV",
-      "assetName": "SPDR Select Sector Fund - Health Care",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b2bdf363-af39-43c8-ae93-13ed14aa3752",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "12/17/2025",
-      "filedDate": "01/15/2026",
-      "owner": "Self",
-      "ticker": "AAPL",
-      "assetName": "Apple Inc",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "b2bdf363-af39-43c8-ae93-13ed14aa3752",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "12/17/2025",
-      "filedDate": "01/15/2026",
-      "owner": "Self",
-      "ticker": "GOOGL",
-      "assetName": "Alphabet Cl A",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "b2bdf363-af39-43c8-ae93-13ed14aa3752",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b2bdf363-af39-43c8-ae93-13ed14aa3752/",
-      "source": "senate"
-    },
-    {
       "politician": "Markwayne Mullin",
       "office": "Mullin, Markwayne (Senator)",
       "transactionDate": "12/17/2025",
@@ -14368,6 +14256,20 @@
       "source": "senate"
     },
     {
+      "politician": "Shelley M Capito",
+      "office": "Capito, Shelley Moore (Senator)",
+      "transactionDate": "08/04/2025",
+      "filedDate": "09/03/2025",
+      "owner": "Spouse",
+      "ticker": "BLK",
+      "assetName": "Blackrock Inc",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "0132a900-988f-466c-919d-73dfb4238889",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0132a900-988f-466c-919d-73dfb4238889/",
+      "source": "senate"
+    },
+    {
       "politician": "John Boozman",
       "office": "Boozman, John (Senator)",
       "transactionDate": "08/01/2025",
@@ -14743,6 +14645,34 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "59bccfcc-9400-4d3d-917f-ce22a0fd2feb",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/59bccfcc-9400-4d3d-917f-ce22a0fd2feb/",
+      "source": "senate"
+    },
+    {
+      "politician": "Shelley M Capito",
+      "office": "Capito, Shelley Moore (Senator)",
+      "transactionDate": "08/01/2025",
+      "filedDate": "09/03/2025",
+      "owner": "Spouse",
+      "ticker": "SHW",
+      "assetName": "Sherwin-Williams Company",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "0132a900-988f-466c-919d-73dfb4238889",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0132a900-988f-466c-919d-73dfb4238889/",
+      "source": "senate"
+    },
+    {
+      "politician": "Shelley M Capito",
+      "office": "Capito, Shelley Moore (Senator)",
+      "transactionDate": "08/01/2025",
+      "filedDate": "09/03/2025",
+      "owner": "Spouse",
+      "ticker": "PLD",
+      "assetName": "Prologis Inc",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "0132a900-988f-466c-919d-73dfb4238889",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0132a900-988f-466c-919d-73dfb4238889/",
       "source": "senate"
     },
     {
@@ -16342,6 +16272,62 @@
       "source": "senate"
     },
     {
+      "politician": "Jerry Moran,",
+      "office": "Moran, Jerry (Senator)",
+      "transactionDate": "05/08/2025",
+      "filedDate": "06/18/2025",
+      "owner": "Spouse",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Cl C",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "56ecce5e-12a2-43db-916c-52cd3ba3a375",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/",
+      "source": "senate"
+    },
+    {
+      "politician": "Jerry Moran,",
+      "office": "Moran, Jerry (Senator)",
+      "transactionDate": "05/08/2025",
+      "filedDate": "06/18/2025",
+      "owner": "Spouse",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Cl C",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "56ecce5e-12a2-43db-916c-52cd3ba3a375",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/",
+      "source": "senate"
+    },
+    {
+      "politician": "Jerry Moran,",
+      "office": "Moran, Jerry (Senator)",
+      "transactionDate": "05/08/2025",
+      "filedDate": "06/18/2025",
+      "owner": "Self",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Cl C",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "56ecce5e-12a2-43db-916c-52cd3ba3a375",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/",
+      "source": "senate"
+    },
+    {
+      "politician": "Jerry Moran,",
+      "office": "Moran, Jerry (Senator)",
+      "transactionDate": "05/08/2025",
+      "filedDate": "06/18/2025",
+      "owner": "Self",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Cl C",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "56ecce5e-12a2-43db-916c-52cd3ba3a375",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/",
+      "source": "senate"
+    },
+    {
       "politician": "Shelley M Capito",
       "office": "Capito, Shelley Moore (Senator)",
       "transactionDate": "05/08/2025",
@@ -16451,20 +16437,6 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "28e79480-3dcb-4793-86ed-48e7fd214587",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/28e79480-3dcb-4793-86ed-48e7fd214587/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/29/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Self",
-      "ticker": "EL",
-      "assetName": "Estee Lauder Companies",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
       "source": "senate"
     },
     {
@@ -16916,216 +16888,6 @@
       "source": "senate"
     },
     {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Self",
-      "ticker": "BMY",
-      "assetName": "Bristol-Myers Squibb Company",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Self",
-      "ticker": "PYPL",
-      "assetName": "Paypal Holdings",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Self",
-      "ticker": "USIG",
-      "assetName": "iShares Broad USD Investment Grade Corporate Bond",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "JPM",
-      "assetName": "JP Morgan Chase & Company",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "GOOGL",
-      "assetName": "Alphabet Cl A",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "AMGN",
-      "assetName": "Amgen Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "AAPL",
-      "assetName": "Apple Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "ADM",
-      "assetName": "Archer Daniels Midland",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "CSX",
-      "assetName": "CSX Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "STZ",
-      "assetName": "Constellation Brands Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "DUK",
-      "assetName": "Duke Energy Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "GS",
-      "assetName": "Goldman Sachs Group",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "LLY",
-      "assetName": "Eli Lilly and Company",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "MA",
-      "assetName": "Mastercard Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "04/15/2025",
-      "filedDate": "05/15/2025",
-      "owner": "Joint",
-      "ticker": "MSFT",
-      "assetName": "Microsoft Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "63e4a2b1-5bfc-43b6-b952-ba54e377212c",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/63e4a2b1-5bfc-43b6-b952-ba54e377212c/",
-      "source": "senate"
-    },
-    {
       "politician": "John Boozman",
       "office": "Boozman, John (Senator)",
       "transactionDate": "04/15/2025",
@@ -17305,76 +17067,6 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "28e79480-3dcb-4793-86ed-48e7fd214587",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/28e79480-3dcb-4793-86ed-48e7fd214587/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/14/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Spouse",
-      "ticker": "NVDA",
-      "assetName": "Nvidia Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/14/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Self",
-      "ticker": "AAPL",
-      "assetName": "Apple Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/14/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Self",
-      "ticker": "SBUX",
-      "assetName": "Starbucks Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/11/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Spouse",
-      "ticker": "SBUX",
-      "assetName": "Starbucks Corporation - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/11/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Self",
-      "ticker": "SBUX",
-      "assetName": "Starbucks Corp",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
       "source": "senate"
     },
     {
@@ -17574,146 +17266,6 @@
       "source": "senate"
     },
     {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "COP",
-      "assetName": "Conocophillips",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "TMO",
-      "assetName": "Thermo Fisher Scientific Inc",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "TXN",
-      "assetName": "Texas Instruments",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "VLO",
-      "assetName": "Valero Energy Corp",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "ZTS",
-      "assetName": "Zoetis Inc Cl A",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "CVX",
-      "assetName": "Chevron Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "LRCX",
-      "assetName": "Lam Research Corp",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "ADBE",
-      "assetName": "Adobe Systems Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "AMAT",
-      "assetName": "Applied Materials",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
-      "politician": "Markwayne Mullin",
-      "office": "Mullin, Markwayne (Senator)",
-      "transactionDate": "04/08/2025",
-      "filedDate": "05/12/2025",
-      "owner": "Joint",
-      "ticker": "CSX",
-      "assetName": "CSX Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "c658a976-635f-4d9d-9254-8594ae0ad310",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c658a976-635f-4d9d-9254-8594ae0ad310/",
-      "source": "senate"
-    },
-    {
       "politician": "David H McCormick",
       "office": "McCormick, David H. (Senator)",
       "transactionDate": "04/07/2025",
@@ -17725,20 +17277,6 @@
       "amountRange": "$15,001 - $50,000",
       "sourceId": "05a652a7-5402-47c6-85ad-04c1c978815b",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/05a652a7-5402-47c6-85ad-04c1c978815b/",
-      "source": "senate"
-    },
-    {
-      "politician": "Sheldon Whitehouse",
-      "office": "Whitehouse, Sheldon (Senator)",
-      "transactionDate": "04/03/2025",
-      "filedDate": "05/13/2025",
-      "owner": "Spouse",
-      "ticker": "HON",
-      "assetName": "Honeywell International Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
       "source": "senate"
     },
     {
@@ -18134,20 +17672,6 @@
       "source": "senate"
     },
     {
-      "politician": "David H McCormick",
-      "office": "McCormick, David H. (Senator)",
-      "transactionDate": "02/26/2025",
-      "filedDate": "03/19/2025",
-      "owner": "Self",
-      "ticker": "BITB",
-      "assetName": "Bitwise Bitcoin ETF",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "ac293f74-570f-4c11-9224-79686a7500a9",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/ac293f74-570f-4c11-9224-79686a7500a9/",
-      "source": "senate"
-    },
-    {
       "politician": "John Boozman",
       "office": "Boozman, John (Senator)",
       "transactionDate": "02/26/2025",
@@ -18299,20 +17823,6 @@
       "amountRange": "$15,001 - $50,000",
       "sourceId": "87e8ffc9-b032-4706-a4d1-8769a6eca634",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/87e8ffc9-b032-4706-a4d1-8769a6eca634/",
-      "source": "senate"
-    },
-    {
-      "politician": "David H McCormick",
-      "office": "McCormick, David H. (Senator)",
-      "transactionDate": "02/25/2025",
-      "filedDate": "03/19/2025",
-      "owner": "Self",
-      "ticker": "BITB",
-      "assetName": "Bitwise Bitcoin ETF",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "ac293f74-570f-4c11-9224-79686a7500a9",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/ac293f74-570f-4c11-9224-79686a7500a9/",
       "source": "senate"
     },
     {
@@ -19520,90 +19030,6 @@
       "source": "senate"
     },
     {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "01/10/2025",
-      "filedDate": "02/14/2025",
-      "owner": "Joint",
-      "ticker": "TSCO",
-      "assetName": "Tractor Supply Company",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b52d72ba-b052-42c7-9ced-2d0b392a1691",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "01/10/2025",
-      "filedDate": "02/14/2025",
-      "owner": "Joint",
-      "ticker": "CARR",
-      "assetName": "Carrier Global Corp",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "b52d72ba-b052-42c7-9ced-2d0b392a1691",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "01/10/2025",
-      "filedDate": "02/14/2025",
-      "owner": "Joint",
-      "ticker": "TXN",
-      "assetName": "Texas Instruments Incorporated - Common Stock",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b52d72ba-b052-42c7-9ced-2d0b392a1691",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "01/10/2025",
-      "filedDate": "02/14/2025",
-      "owner": "Joint",
-      "ticker": "DEO",
-      "assetName": "Diageo Plc ADR",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b52d72ba-b052-42c7-9ced-2d0b392a1691",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "01/10/2025",
-      "filedDate": "02/14/2025",
-      "owner": "Joint",
-      "ticker": "MSFT",
-      "assetName": "Microsoft Corp",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b52d72ba-b052-42c7-9ced-2d0b392a1691",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "01/10/2025",
-      "filedDate": "02/14/2025",
-      "owner": "Joint",
-      "ticker": "AAPL",
-      "assetName": "Apple Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "b52d72ba-b052-42c7-9ced-2d0b392a1691",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b52d72ba-b052-42c7-9ced-2d0b392a1691/",
-      "source": "senate"
-    },
-    {
       "politician": "Markwayne Mullin",
       "office": "Mullin, Markwayne (Senator)",
       "transactionDate": "01/08/2025",
@@ -20427,20 +19853,6 @@
       "amountRange": "$15,001 - $50,000",
       "sourceId": "502805c9-fddf-417d-a07a-21e01f76767f",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/502805c9-fddf-417d-a07a-21e01f76767f/",
-      "source": "senate"
-    },
-    {
-      "politician": "Jerry Moran,",
-      "office": "Moran, Jerry (Senator)",
-      "transactionDate": "12/16/2024",
-      "filedDate": "01/18/2025",
-      "owner": "Self",
-      "ticker": "BRK.B",
-      "assetName": "Berkshire Hathaway Cl B",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "e37322e3-0829-4e3c-9faf-7a4a1a957e09",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e37322e3-0829-4e3c-9faf-7a4a1a957e09/",
       "source": "senate"
     },
     {
@@ -27136,34 +26548,6 @@
       "source": "senate"
     },
     {
-      "politician": "Tina Smith",
-      "office": "Smith, Tina (Senator)",
-      "transactionDate": "04/04/2024",
-      "filedDate": "04/19/2024",
-      "owner": "Spouse",
-      "ticker": "PODD",
-      "assetName": "Insulet Corporation - Common Stock",
-      "type": "Stock",
-      "amountRange": "$50,001 - $100,000",
-      "sourceId": "cf08c60c-6c0f-45ac-b8e9-3ca4c088e705",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/cf08c60c-6c0f-45ac-b8e9-3ca4c088e705/",
-      "source": "senate"
-    },
-    {
-      "politician": "Tina Smith",
-      "office": "Smith, Tina (Senator)",
-      "transactionDate": "04/04/2024",
-      "filedDate": "04/19/2024",
-      "owner": "Spouse",
-      "ticker": "NEE",
-      "assetName": "Nextera Energy",
-      "type": "Stock",
-      "amountRange": "$100,001 - $250,000",
-      "sourceId": "cf08c60c-6c0f-45ac-b8e9-3ca4c088e705",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/cf08c60c-6c0f-45ac-b8e9-3ca4c088e705/",
-      "source": "senate"
-    },
-    {
       "politician": "Markwayne Mullin",
       "office": "Mullin, Markwayne (Senator)",
       "transactionDate": "04/03/2024",
@@ -27517,76 +26901,6 @@
       "politician": "Thomas H Tuberville",
       "office": "Tuberville, Tommy (Senator)",
       "transactionDate": "03/21/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "WBA",
-      "assetName": "Walgreens Boots Alliance, Inc. - Common Stock",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/21/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "PARA",
-      "assetName": "Paramount Global - Class B Common Stock",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/21/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "HUMA",
-      "assetName": "Humacyte Inc",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/21/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "HUMA",
-      "assetName": "Humacyte, Inc. - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/21/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "HUMA",
-      "assetName": "Humacyte, Inc. - Common Stock",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/21/2024",
       "filedDate": "04/15/2024",
       "owner": "Joint",
       "ticker": "WBA",
@@ -27693,76 +27007,6 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "cef7e9b3-a592-4044-80bc-4c2100a0e5cc",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/cef7e9b3-a592-4044-80bc-4c2100a0e5cc/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/13/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "QCOM",
-      "assetName": "QUALCOMM Incorporated - Common Stock Option Type: Put Strike price: $155.00 Expires: 12/20/2024",
-      "type": "Stock Option",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/13/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "ADBE",
-      "assetName": "Adobe Systems Inc Option Type: Put Strike price: $500.00 Expires: 12/20/2024",
-      "type": "Stock Option",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/13/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "ADBE",
-      "assetName": "Adobe Systems Inc Option Type: Put Strike price: $500.00 Expires: 12/20/2024",
-      "type": "Stock Option",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/13/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "ADBE",
-      "assetName": "Adobe Systems Inc Option Type: Put Strike price: $500.00 Expires: 12/20/2024",
-      "type": "Stock Option",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/13/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "ADBE",
-      "assetName": "Adobe Systems Inc Option Type: Put Strike price: $500.00 Expires: 12/20/2024",
-      "type": "Stock Option",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
       "source": "senate"
     },
     {
@@ -27923,76 +27167,6 @@
       "politician": "Thomas H Tuberville",
       "office": "Tuberville, Tommy (Senator)",
       "transactionDate": "03/12/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Self",
-      "ticker": "AAPL",
-      "assetName": "Apple Inc",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/12/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "ACN",
-      "assetName": "Accenture Plc",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/12/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "CSX",
-      "assetName": "CSX Corporation - Common Stock",
-      "type": "Stock",
-      "amountRange": "$15,001 - $50,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/12/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "JPM",
-      "assetName": "JP Morgan Chase & Co. Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/12/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "TXN",
-      "assetName": "Texas Instruments Incorporated - Common Stock",
-      "type": "Stock",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/12/2024",
       "filedDate": "04/15/2024",
       "owner": "Self",
       "ticker": "AAPL",
@@ -28085,20 +27259,6 @@
       "amountRange": "$1,001 - $15,000",
       "sourceId": "cef7e9b3-a592-4044-80bc-4c2100a0e5cc",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/cef7e9b3-a592-4044-80bc-4c2100a0e5cc/",
-      "source": "senate"
-    },
-    {
-      "politician": "Thomas H Tuberville",
-      "office": "Tuberville, Tommy (Senator)",
-      "transactionDate": "03/08/2024",
-      "filedDate": "08/05/2026",
-      "owner": "Joint",
-      "ticker": "AMAT",
-      "assetName": "Applied Materials, Inc. - Common Stock Option Type: Put Strike price: $175.00 Expires: 01/17/2025",
-      "type": "Stock Option",
-      "amountRange": "$1,001 - $15,000",
-      "sourceId": "548cacbf-7cf2-42cb-9f23-71250938caae",
-      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/548cacbf-7cf2-42cb-9f23-71250938caae/",
       "source": "senate"
     },
     {
@@ -70002,6 +69162,846 @@
       "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
       "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
       "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/23/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "AVGO",
+      "assetName": "Broadcom Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/23/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "COUP",
+      "assetName": "Coupa Software Incorporated",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/23/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "MMM",
+      "assetName": "3M Company",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/23/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "MSFT",
+      "assetName": "Microsoft Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/17/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "AMAT",
+      "assetName": "Applied Materials, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/17/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "COUP",
+      "assetName": "Coupa Software Incorporated",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/17/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "INTC",
+      "assetName": "Intel Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/17/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "KLAC",
+      "assetName": "KLA Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/17/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "MSFT",
+      "assetName": "Microsoft Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Daniel S Sullivan",
+      "office": "Sullivan, Dan (Senator)",
+      "transactionDate": "06/16/2020",
+      "filedDate": "07/14/2020",
+      "owner": "Joint",
+      "ticker": "RPM",
+      "assetName": "RPM International Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "21f72e24-9365-46e8-8cfc-c5a5a2a4ca99",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/21f72e24-9365-46e8-8cfc-c5a5a2a4ca99/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/12/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "NVDA",
+      "assetName": "NVIDIA Corporation",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/12/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "DIS",
+      "assetName": "The Walt Disney Company",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/12/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Child",
+      "ticker": "DIS",
+      "assetName": "The Walt Disney Company",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/12/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Child",
+      "ticker": "DIS",
+      "assetName": "The Walt Disney Company",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/12/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Child",
+      "ticker": "DIS",
+      "assetName": "The Walt Disney Company",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/06/2020",
+      "owner": "Spouse",
+      "ticker": "BA",
+      "assetName": "The Boeing Company",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "8be9d29a-c980-494e-b719-64794f213978",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8be9d29a-c980-494e-b719-64794f213978/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "VMC",
+      "assetName": "Vulcan Materials Company",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "TRIP",
+      "assetName": "TripAdvisor, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "MAR",
+      "assetName": "Marriott International, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "FB",
+      "assetName": "Facebook, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "CAT",
+      "assetName": "Caterpillar Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "AMZN",
+      "assetName": "Amazon.com, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/05/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "AMAT",
+      "assetName": "Applied Materials, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/06/2020",
+      "owner": "Spouse",
+      "ticker": "AAL",
+      "assetName": "American Airlines Group Inc.",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "8be9d29a-c980-494e-b719-64794f213978",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8be9d29a-c980-494e-b719-64794f213978/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/06/2020",
+      "owner": "Spouse",
+      "ticker": "AAL",
+      "assetName": "American Airlines Group Inc.",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "8be9d29a-c980-494e-b719-64794f213978",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8be9d29a-c980-494e-b719-64794f213978/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "VMC",
+      "assetName": "Vulcan Materials Company",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "STZ",
+      "assetName": "Constellation Brands, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "RDS-B",
+      "assetName": "Royal Dutch Shell plc",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "PYPL",
+      "assetName": "PayPal Holdings, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "MAR",
+      "assetName": "Marriott International, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "KLAC",
+      "assetName": "KLA Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "FB",
+      "assetName": "Facebook, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/04/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "AVGO",
+      "assetName": "Broadcom Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/03/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "NFLX",
+      "assetName": "Netflix, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "A. Mitchell McConnell, Jr.",
+      "office": "McConnell, A. Mitchell Jr. (Senator)",
+      "transactionDate": "06/03/2020",
+      "filedDate": "06/23/2020",
+      "owner": "Spouse",
+      "ticker": "WFC",
+      "assetName": "Wells Fargo & Company",
+      "type": "Stock",
+      "amountRange": "$1,001 - $15,000",
+      "sourceId": "615e7c3a-1999-46d3-abd5-182bc78ca66c",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/615e7c3a-1999-46d3-abd5-182bc78ca66c/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/02/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "AMZN",
+      "assetName": "Amazon.com, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "06/02/2020",
+      "filedDate": "07/02/2020",
+      "owner": "Spouse",
+      "ticker": "BERY",
+      "assetName": "Berry Global Group, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "f4826329-8802-464c-b502-66165bc501c5",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4826329-8802-464c-b502-66165bc501c5/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "05/29/2020",
+      "filedDate": "07/08/2020",
+      "owner": "Spouse",
+      "ticker": "NVDA",
+      "assetName": "NVIDIA Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "272165ed-f8a4-4fc5-a160-faf91ddb4f35",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/272165ed-f8a4-4fc5-a160-faf91ddb4f35/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "05/29/2020",
+      "filedDate": "07/08/2020",
+      "owner": "Spouse",
+      "ticker": "AAPL",
+      "assetName": "Apple Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "272165ed-f8a4-4fc5-a160-faf91ddb4f35",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/272165ed-f8a4-4fc5-a160-faf91ddb4f35/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "05/29/2020",
+      "filedDate": "07/08/2020",
+      "owner": "Spouse",
+      "ticker": "NOC",
+      "assetName": "Northrop Grumman Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "272165ed-f8a4-4fc5-a160-faf91ddb4f35",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/272165ed-f8a4-4fc5-a160-faf91ddb4f35/",
+      "source": "senate"
+    },
+    {
+      "politician": "Pat Roberts",
+      "office": "Roberts, Pat (Senator)",
+      "transactionDate": "05/29/2020",
+      "filedDate": "07/08/2020",
+      "owner": "Spouse",
+      "ticker": "NVDA",
+      "assetName": "NVIDIA Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "272165ed-f8a4-4fc5-a160-faf91ddb4f35",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/272165ed-f8a4-4fc5-a160-faf91ddb4f35/",
+      "source": "senate"
+    },
+    {
+      "politician": "Thomas R Carper",
+      "office": "Carper, Thomas R. (Senator)",
+      "transactionDate": "05/28/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "XCAPX",
+      "assetName": "ACAP Strategic Fund",
+      "type": "Other",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "338d0e16-a616-4e08-9302-dc37b941aa64",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/338d0e16-a616-4e08-9302-dc37b941aa64/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/27/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "TRIP",
+      "assetName": "TripAdvisor, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/27/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "MAR",
+      "assetName": "Marriott International, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/27/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "VAC",
+      "assetName": "Marriott Vacations Worldwide Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/27/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "TRIP",
+      "assetName": "TripAdvisor, Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/27/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "MAR",
+      "assetName": "Marriott International, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/27/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "VAC",
+      "assetName": "Marriott Vacations Worldwide Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/26/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "NVDA",
+      "assetName": "NVIDIA Corporation",
+      "type": "Stock",
+      "amountRange": "$100,001 - $250,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/26/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "VAC",
+      "assetName": "Marriott Vacations Worldwide Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/26/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "NVDA",
+      "assetName": "NVIDIA Corporation",
+      "type": "Stock",
+      "amountRange": "$100,001 - $250,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/26/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "VAC",
+      "assetName": "Marriott Vacations Worldwide Corporation",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/21/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/21/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "GOOG",
+      "assetName": "Alphabet Inc.",
+      "type": "Stock",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Thomas R Carper",
+      "office": "Carper, Thomas R. (Senator)",
+      "transactionDate": "05/21/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "PRJAX",
+      "assetName": "PGIM Jennison Global Opportunities Fund-Class A",
+      "type": "Other",
+      "amountRange": "$15,001 - $50,000",
+      "sourceId": "338d0e16-a616-4e08-9302-dc37b941aa64",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/338d0e16-a616-4e08-9302-dc37b941aa64/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/20/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "PYPL",
+      "assetName": "PayPal Holdings, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/20/2020",
+      "filedDate": "06/04/2020",
+      "owner": "Spouse",
+      "ticker": "FB",
+      "assetName": "Facebook, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "42688977-19a1-49ce-8286-d3ad06e68187",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42688977-19a1-49ce-8286-d3ad06e68187/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/20/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "PYPL",
+      "assetName": "PayPal Holdings, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
+    },
+    {
+      "politician": "Ron L Wyden",
+      "office": "Wyden, Ron (Senator)",
+      "transactionDate": "05/20/2020",
+      "filedDate": "06/01/2020",
+      "owner": "Spouse",
+      "ticker": "FB",
+      "assetName": "Facebook, Inc.",
+      "type": "Stock",
+      "amountRange": "$50,001 - $100,000",
+      "sourceId": "1ce2fd56-5a76-4de8-ba9f-a1cf840172be",
+      "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1ce2fd56-5a76-4de8-ba9f-a1cf840172be/",
+      "source": "senate"
     }
   ],
   "politicians": {
@@ -70027,13 +70027,6 @@
             {
               "transactionDate": "06/01/2026",
               "filedDate": "06/30/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "03/01/2026",
-              "filedDate": "03/19/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
@@ -70184,6 +70177,13 @@
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/03/2020",
+              "filedDate": "06/23/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -70328,13 +70328,6 @@
             {
               "transactionDate": "09/09/2026",
               "filedDate": "10/21/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "08/20/2026",
-              "filedDate": "09/11/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
@@ -70583,6 +70576,13 @@
             {
               "transactionDate": "11/06/2026",
               "filedDate": "12/22/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Joint"
+            },
+            {
+              "transactionDate": "08/27/2026",
+              "filedDate": "09/11/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
@@ -72232,45 +72232,53 @@
           "lastAction": "Stock",
           "lastDate": "09/09/2026"
         },
-        "OTIS": {
+        "JNJ": {
           "trades": [
             {
-              "transactionDate": "08/27/2026",
-              "filedDate": "09/11/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "08/27/2026"
-        },
-        "IJR": {
-          "trades": [
-            {
-              "transactionDate": "08/19/2026",
+              "transactionDate": "08/20/2026",
               "filedDate": "09/11/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
             },
             {
-              "transactionDate": "12/26/2025",
-              "filedDate": "01/13/2026",
+              "transactionDate": "03/19/2026",
+              "filedDate": "04/14/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
             }
           ],
           "lastAction": "Stock",
-          "lastDate": "08/19/2026"
+          "lastDate": "08/20/2026"
         },
-        "AVUV": {
+        "WWSYX": {
           "trades": [
             {
               "transactionDate": "08/19/2026",
               "filedDate": "09/11/2026",
               "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Joint"
+            },
+            {
+              "transactionDate": "11/20/2025",
+              "filedDate": "12/08/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Joint"
+            },
+            {
+              "transactionDate": "08/01/2025",
+              "filedDate": "09/12/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Joint"
+            },
+            {
+              "transactionDate": "09/06/2024",
+              "filedDate": "10/18/2024",
+              "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
             }
@@ -72278,11 +72286,18 @@
           "lastAction": "Stock",
           "lastDate": "08/19/2026"
         },
-        "FSLR": {
+        "CEG": {
           "trades": [
             {
               "transactionDate": "08/13/2026",
               "filedDate": "09/11/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Joint"
+            },
+            {
+              "transactionDate": "04/02/2026",
+              "filedDate": "05/08/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
@@ -73191,32 +73206,6 @@
           "lastAction": "Stock",
           "lastDate": "04/02/2026"
         },
-        "CEG": {
-          "trades": [
-            {
-              "transactionDate": "04/02/2026",
-              "filedDate": "05/08/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "04/02/2026"
-        },
-        "JNJ": {
-          "trades": [
-            {
-              "transactionDate": "03/19/2026",
-              "filedDate": "04/14/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "03/19/2026"
-        },
         "BBEU": {
           "trades": [
             {
@@ -73856,6 +73845,19 @@
           "lastAction": "Stock",
           "lastDate": "12/26/2025"
         },
+        "IJR": {
+          "trades": [
+            {
+              "transactionDate": "12/26/2025",
+              "filedDate": "01/13/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Joint"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "12/26/2025"
+        },
         "ANET": {
           "trades": [
             {
@@ -73915,33 +73917,6 @@
             {
               "transactionDate": "11/20/2025",
               "filedDate": "12/08/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "11/20/2025"
-        },
-        "WWSYX": {
-          "trades": [
-            {
-              "transactionDate": "11/20/2025",
-              "filedDate": "12/08/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "08/01/2025",
-              "filedDate": "09/12/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "09/06/2024",
-              "filedDate": "10/18/2024",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
@@ -74840,7 +74815,7 @@
           "lastDate": "08/29/2023"
         }
       },
-      "tradeCount": 537
+      "tradeCount": 536
     },
     "Rafael E Cruz": {
       "office": "Cruz, Ted (Senator)",
@@ -76470,6 +76445,13 @@
               "owner": "Spouse"
             },
             {
+              "transactionDate": "04/17/2026",
+              "filedDate": "05/07/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
               "transactionDate": "12/16/2025",
               "filedDate": "01/06/2026",
               "type": "Stock",
@@ -76680,6 +76662,81 @@
           "lastAction": "Stock",
           "lastDate": "07/21/2026"
         },
+        "CEG": {
+          "trades": [
+            {
+              "transactionDate": "04/17/2026",
+              "filedDate": "05/07/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "03/26/2025",
+              "filedDate": "04/10/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "02/04/2025",
+              "filedDate": "03/06/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "04/17/2026"
+        },
+        "AVGO": {
+          "trades": [
+            {
+              "transactionDate": "04/13/2026",
+              "filedDate": "05/07/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "02/09/2026",
+              "filedDate": "03/04/2026",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "07/18/2025",
+              "filedDate": "08/04/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "12/12/2024",
+              "filedDate": "01/06/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "08/27/2024",
+              "filedDate": "09/05/2024",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "07/01/2024",
+              "filedDate": "08/11/2024",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "04/13/2026"
+        },
         "FDS": {
           "trades": [
             {
@@ -76817,6 +76874,13 @@
               "owner": "Spouse"
             },
             {
+              "transactionDate": "08/04/2025",
+              "filedDate": "09/03/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
               "transactionDate": "01/17/2025",
               "filedDate": "02/13/2025",
               "type": "Stock",
@@ -76874,47 +76938,6 @@
           ],
           "lastAction": "Stock",
           "lastDate": "02/10/2026"
-        },
-        "AVGO": {
-          "trades": [
-            {
-              "transactionDate": "02/09/2026",
-              "filedDate": "03/04/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "07/18/2025",
-              "filedDate": "08/04/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "12/12/2024",
-              "filedDate": "01/06/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "08/27/2024",
-              "filedDate": "09/05/2024",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "07/01/2024",
-              "filedDate": "08/11/2024",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "02/09/2026"
         },
         "SBUX": {
           "trades": [
@@ -77138,6 +77161,32 @@
           ],
           "lastAction": "Stock",
           "lastDate": "10/17/2025"
+        },
+        "SHW": {
+          "trades": [
+            {
+              "transactionDate": "08/01/2025",
+              "filedDate": "09/03/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "08/01/2025"
+        },
+        "PLD": {
+          "trades": [
+            {
+              "transactionDate": "08/01/2025",
+              "filedDate": "09/03/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "08/01/2025"
         },
         "CL": {
           "trades": [
@@ -77567,26 +77616,6 @@
           ],
           "lastAction": "Stock",
           "lastDate": "04/10/2025"
-        },
-        "CEG": {
-          "trades": [
-            {
-              "transactionDate": "03/26/2025",
-              "filedDate": "04/10/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "02/04/2025",
-              "filedDate": "03/06/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "03/26/2025"
         },
         "CMCSA": {
           "trades": [
@@ -78367,7 +78396,7 @@
           "lastDate": "12/31/2020"
         }
       },
-      "tradeCount": 239
+      "tradeCount": 245
     },
     "Sheldon Whitehouse": {
       "office": "Whitehouse, Sheldon (Senator)",
@@ -78406,13 +78435,6 @@
               "filedDate": "11/02/2026",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "08/12/2026",
-              "filedDate": "09/02/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
             },
             {
@@ -78500,22 +78522,21 @@
           "lastAction": "Stock",
           "lastDate": "09/04/2026"
         },
-        "NVDA": {
+        "LOW": {
           "trades": [
             {
-              "transactionDate": "08/13/2026",
-              "filedDate": "09/02/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "08/13/2026",
-              "filedDate": "09/02/2026",
+              "transactionDate": "07/20/2026",
+              "filedDate": "08/03/2026",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "07/20/2026"
+        },
+        "NVDA": {
+          "trades": [
             {
               "transactionDate": "06/30/2026",
               "filedDate": "07/08/2026",
@@ -78573,13 +78594,6 @@
               "owner": "Spouse"
             },
             {
-              "transactionDate": "04/14/2025",
-              "filedDate": "05/13/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
               "transactionDate": "01/06/2025",
               "filedDate": "01/08/2025",
               "type": "Stock",
@@ -78588,47 +78602,7 @@
             }
           ],
           "lastAction": "Stock",
-          "lastDate": "08/13/2026"
-        },
-        "LRCX": {
-          "trades": [
-            {
-              "transactionDate": "08/13/2026",
-              "filedDate": "09/02/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "08/28/2025",
-              "filedDate": "09/03/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "12/19/2024",
-              "filedDate": "01/08/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "08/13/2026"
-        },
-        "LOW": {
-          "trades": [
-            {
-              "transactionDate": "07/20/2026",
-              "filedDate": "08/03/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "07/20/2026"
+          "lastDate": "06/30/2026"
         },
         "CCI": {
           "trades": [
@@ -78695,13 +78669,6 @@
             {
               "transactionDate": "09/04/2025",
               "filedDate": "10/03/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "04/14/2025",
-              "filedDate": "05/13/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Self"
@@ -78869,27 +78836,6 @@
               "owner": "Spouse"
             },
             {
-              "transactionDate": "04/14/2025",
-              "filedDate": "05/13/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "04/11/2025",
-              "filedDate": "05/13/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "04/11/2025",
-              "filedDate": "05/13/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Self"
-            },
-            {
               "transactionDate": "10/29/2024",
               "filedDate": "11/07/2024",
               "type": "Stock",
@@ -79023,13 +78969,6 @@
               "owner": "Self"
             },
             {
-              "transactionDate": "04/03/2025",
-              "filedDate": "05/13/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Spouse"
-            },
-            {
               "transactionDate": "10/29/2024",
               "filedDate": "11/07/2024",
               "type": "Stock",
@@ -79039,6 +78978,26 @@
           ],
           "lastAction": "Stock",
           "lastDate": "09/04/2025"
+        },
+        "LRCX": {
+          "trades": [
+            {
+              "transactionDate": "08/28/2025",
+              "filedDate": "09/03/2025",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "12/19/2024",
+              "filedDate": "01/08/2025",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Self"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "08/28/2025"
         },
         "KVUE": {
           "trades": [
@@ -79086,19 +79045,6 @@
           ],
           "lastAction": "Stock",
           "lastDate": "08/28/2025"
-        },
-        "EL": {
-          "trades": [
-            {
-              "transactionDate": "04/29/2025",
-              "filedDate": "05/13/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Self"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "04/29/2025"
         },
         "MET": {
           "trades": [
@@ -79759,7 +79705,7 @@
           "lastDate": "09/09/2020"
         }
       },
-      "tradeCount": 144
+      "tradeCount": 133
     },
     "Alan Armstrong": {
       "office": "Armstrong, Alan (Senator)",
@@ -85015,6 +84961,34 @@
               "owner": "Self"
             },
             {
+              "transactionDate": "05/08/2025",
+              "filedDate": "06/18/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/08/2025",
+              "filedDate": "06/18/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/08/2025",
+              "filedDate": "06/18/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Self"
+            },
+            {
+              "transactionDate": "05/08/2025",
+              "filedDate": "06/18/2025",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Self"
+            },
+            {
               "transactionDate": "12/14/2023",
               "filedDate": "01/17/2024",
               "type": "Stock",
@@ -85079,13 +85053,6 @@
             {
               "transactionDate": "09/23/2025",
               "filedDate": "10/27/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "12/16/2024",
-              "filedDate": "01/18/2025",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Self"
@@ -86136,7 +86103,7 @@
           "lastDate": "08/21/2020"
         }
       },
-      "tradeCount": 131
+      "tradeCount": 134
     },
     "Thomas H Tuberville": {
       "office": "Tuberville, Tommy (Senator)",
@@ -86191,20 +86158,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/12/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "03/12/2024",
               "filedDate": "04/15/2024",
               "type": "Stock",
@@ -86253,13 +86206,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "01/21/2022",
               "filedDate": "02/14/2022",
               "type": "Stock",
@@ -86302,13 +86248,6 @@
             {
               "transactionDate": "04/15/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -86520,13 +86459,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "01/10/2025",
-              "filedDate": "02/14/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "08/01/2022",
               "filedDate": "09/15/2022",
               "type": "Stock",
@@ -86545,13 +86477,6 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Self"
-            },
-            {
-              "transactionDate": "12/17/2025",
-              "filedDate": "01/15/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
             }
           ],
           "lastAction": "Stock",
@@ -86562,13 +86487,6 @@
             {
               "transactionDate": "12/17/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "12/17/2025",
-              "filedDate": "01/15/2026",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Self"
@@ -86585,13 +86503,6 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Self"
-            },
-            {
-              "transactionDate": "12/17/2025",
-              "filedDate": "01/15/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
             }
           ],
           "lastAction": "Stock",
@@ -86602,13 +86513,6 @@
             {
               "transactionDate": "12/17/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "12/17/2025",
-              "filedDate": "01/15/2026",
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Self"
@@ -86635,22 +86539,8 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "01/10/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "01/10/2025",
-              "filedDate": "02/14/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -86686,13 +86576,6 @@
             {
               "transactionDate": "08/26/2024",
               "filedDate": "09/13/2024",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "03/12/2024",
-              "filedDate": "08/05/2026",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Self"
@@ -86788,13 +86671,6 @@
               "owner": "Self"
             },
             {
-              "transactionDate": "12/17/2025",
-              "filedDate": "01/15/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Self"
-            },
-            {
               "transactionDate": "10/07/2025",
               "filedDate": "08/05/2026",
               "type": "Stock",
@@ -86811,13 +86687,6 @@
             {
               "transactionDate": "04/15/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -86967,22 +86836,8 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "01/10/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "01/10/2025",
-              "filedDate": "02/14/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -87217,13 +87072,6 @@
               "owner": "Self"
             },
             {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Self"
-            },
-            {
               "transactionDate": "04/03/2024",
               "filedDate": "05/15/2024",
               "type": "Stock Option",
@@ -87267,13 +87115,6 @@
             {
               "transactionDate": "04/15/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Self"
@@ -87626,13 +87467,6 @@
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Self"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Self"
             }
           ],
           "lastAction": "Stock",
@@ -87645,20 +87479,6 @@
               "filedDate": "08/05/2026",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/12/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
             },
             {
@@ -87677,13 +87497,6 @@
             {
               "transactionDate": "04/15/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -87721,13 +87534,6 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
             }
           ],
           "lastAction": "Stock",
@@ -87738,13 +87544,6 @@
             {
               "transactionDate": "04/15/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -87761,13 +87560,6 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
             }
           ],
           "lastAction": "Stock",
@@ -87778,13 +87570,6 @@
             {
               "transactionDate": "04/15/2025",
               "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/15/2025",
-              "filedDate": "05/15/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
@@ -87829,13 +87614,6 @@
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
-            },
-            {
-              "transactionDate": "01/10/2025",
-              "filedDate": "02/14/2025",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
             }
           ],
           "lastAction": "Stock",
@@ -87848,20 +87626,6 @@
               "filedDate": "08/05/2026",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "01/10/2025",
-              "filedDate": "02/14/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/12/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
             },
             {
@@ -88025,13 +87789,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "01/10/2025",
-              "filedDate": "02/14/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "03/30/2022",
               "filedDate": "04/08/2022",
               "type": "Stock",
@@ -88084,34 +87841,6 @@
               "filedDate": "06/14/2024",
               "type": "Stock Option",
               "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/13/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock Option",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/13/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock Option",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/13/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock Option",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/13/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock Option",
-              "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
             },
             {
@@ -89864,13 +89593,6 @@
             },
             {
               "transactionDate": "03/21/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/21/2024",
               "filedDate": "04/15/2024",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
@@ -91335,27 +91057,6 @@
             },
             {
               "transactionDate": "03/21/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/21/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/21/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/21/2024",
               "filedDate": "04/15/2024",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
@@ -91955,13 +91656,6 @@
             },
             {
               "transactionDate": "03/21/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/21/2024",
               "filedDate": "04/15/2024",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
@@ -92507,13 +92201,6 @@
             },
             {
               "transactionDate": "03/13/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock Option",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/13/2024",
               "filedDate": "04/15/2024",
               "type": "Stock Option",
               "amountRange": "$15,001 - $50,000",
@@ -92958,13 +92645,6 @@
             {
               "transactionDate": "04/04/2024",
               "filedDate": "05/15/2024",
-              "type": "Stock Option",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "03/08/2024",
-              "filedDate": "08/05/2026",
               "type": "Stock Option",
               "amountRange": "$1,001 - $15,000",
               "owner": "Joint"
@@ -93485,13 +93165,6 @@
         },
         "ACN": {
           "trades": [
-            {
-              "transactionDate": "03/12/2024",
-              "filedDate": "08/05/2026",
-              "type": "Stock",
-              "amountRange": "$1,001 - $15,000",
-              "owner": "Joint"
-            },
             {
               "transactionDate": "03/12/2024",
               "filedDate": "04/15/2024",
@@ -98041,7 +97714,7 @@
           "lastDate": "01/04/2021"
         }
       },
-      "tradeCount": 1453
+      "tradeCount": 1411
     },
     "James Banks": {
       "office": "Banks, James E. (Senator)",
@@ -98105,13 +97778,6 @@
               "filedDate": "05/10/2026",
               "type": "Stock",
               "amountRange": "$100,001 - $250,000",
-              "owner": "Spouse"
-            },
-            {
-              "transactionDate": "04/04/2024",
-              "filedDate": "04/19/2024",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
             }
           ],
@@ -98230,19 +97896,6 @@
           "lastAction": "Stock",
           "lastDate": "11/12/2024"
         },
-        "NEE": {
-          "trades": [
-            {
-              "transactionDate": "04/04/2024",
-              "filedDate": "04/19/2024",
-              "type": "Stock",
-              "amountRange": "$100,001 - $250,000",
-              "owner": "Spouse"
-            }
-          ],
-          "lastAction": "Stock",
-          "lastDate": "04/04/2024"
-        },
         "AORT": {
           "trades": [
             {
@@ -98317,7 +97970,7 @@
           "lastDate": "06/09/2021"
         }
       },
-      "tradeCount": 21
+      "tradeCount": 19
     },
     "Bernie Moreno": {
       "office": "Moreno, Bernardo (Senator)",
@@ -99338,13 +98991,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "01/02/2024",
               "filedDate": "08/12/2025",
               "type": "Stock",
@@ -99684,13 +99330,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "01/02/2024",
               "filedDate": "08/12/2025",
               "type": "Stock",
@@ -99949,13 +99588,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "10/03/2023",
               "filedDate": "11/01/2023",
               "type": "Stock",
@@ -100126,13 +99758,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "12/11/2024",
               "filedDate": "12/31/2024",
               "type": "Stock",
@@ -100282,13 +99907,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "10/03/2023",
               "filedDate": "11/01/2023",
               "type": "Stock",
@@ -100371,13 +99989,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "10/03/2023",
               "filedDate": "11/01/2023",
               "type": "Stock",
@@ -100409,13 +100020,6 @@
               "filedDate": "06/11/2025",
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
               "owner": "Joint"
             },
             {
@@ -100636,13 +100240,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "10/03/2023",
               "filedDate": "11/01/2023",
               "type": "Stock",
@@ -100784,13 +100381,6 @@
               "owner": "Joint"
             },
             {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Joint"
-            },
-            {
               "transactionDate": "10/03/2023",
               "filedDate": "11/01/2023",
               "type": "Stock",
@@ -100813,13 +100403,6 @@
             {
               "transactionDate": "05/13/2025",
               "filedDate": "06/11/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
-              "owner": "Joint"
-            },
-            {
-              "transactionDate": "04/08/2025",
-              "filedDate": "05/12/2025",
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Joint"
@@ -102261,7 +101844,7 @@
           "lastDate": "09/13/2023"
         }
       },
-      "tradeCount": 440
+      "tradeCount": 430
     },
     "Angus S King, Jr.": {
       "office": "King, Angus (Senator)",
@@ -103222,23 +102805,9 @@
             },
             {
               "transactionDate": "02/26/2025",
-              "filedDate": "03/19/2025",
-              "type": "Stock",
-              "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "02/26/2025",
               "filedDate": "03/05/2025",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
-              "owner": "Self"
-            },
-            {
-              "transactionDate": "02/25/2025",
-              "filedDate": "03/19/2025",
-              "type": "Stock",
-              "amountRange": "$50,001 - $100,000",
               "owner": "Self"
             },
             {
@@ -103279,7 +102848,7 @@
           "lastDate": "01/16/2025"
         }
       },
-      "tradeCount": 28
+      "tradeCount": 26
     },
     "Lindsey Graham": {
       "office": "Graham, Lindsey (Senator)",
@@ -103751,6 +103320,20 @@
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/23/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/17/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -103806,6 +103389,34 @@
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/12/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/12/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Child"
+            },
+            {
+              "transactionDate": "06/12/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Child"
+            },
+            {
+              "transactionDate": "06/12/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Child"
             }
           ],
           "lastAction": "Stock",
@@ -103977,6 +103588,13 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/03/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104003,6 +103621,27 @@
               "filedDate": "07/02/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/20/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/20/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
             }
           ],
@@ -104057,6 +103696,13 @@
               "filedDate": "12/11/2022",
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/23/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
             }
           ],
@@ -104272,6 +103918,20 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/17/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104355,6 +104015,20 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/17/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104367,6 +104041,13 @@
               "filedDate": "04/09/2021",
               "type": "Stock",
               "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
             }
           ],
@@ -104395,6 +104076,20 @@
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/23/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104412,6 +104107,13 @@
             {
               "transactionDate": "08/03/2020",
               "filedDate": "08/29/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/17/2020",
+              "filedDate": "07/02/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
@@ -104518,6 +104220,27 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/12/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/26/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/26/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$100,001 - $250,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104575,6 +104298,20 @@
             },
             {
               "transactionDate": "06/26/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/02/2020",
               "filedDate": "07/02/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
@@ -104786,6 +104523,34 @@
               "type": "Stock",
               "amountRange": "$100,001 - $250,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/27/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/27/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104796,6 +104561,34 @@
             {
               "transactionDate": "08/03/2020",
               "filedDate": "08/29/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/27/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/27/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/26/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/26/2020",
+              "filedDate": "06/01/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
@@ -104836,6 +104629,20 @@
             },
             {
               "transactionDate": "06/24/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/23/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/17/2020",
               "filedDate": "07/02/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
@@ -104887,6 +104694,27 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/21/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/21/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104907,6 +104735,34 @@
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/20/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/20/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -104919,6 +104775,13 @@
               "filedDate": "07/31/2020",
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
             }
           ],
@@ -104953,13 +104816,80 @@
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/27/2020",
+              "filedDate": "06/04/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/27/2020",
+              "filedDate": "06/01/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
           "lastDate": "07/07/2020"
+        },
+        "VMC": {
+          "trades": [
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "06/05/2020"
+        },
+        "RDS-B": {
+          "trades": [
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "06/04/2020"
+        },
+        "BERY": {
+          "trades": [
+            {
+              "transactionDate": "06/02/2020",
+              "filedDate": "07/02/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Stock",
+          "lastDate": "06/02/2020"
         }
       },
-      "tradeCount": 170
+      "tradeCount": 219
     },
     "John N Kennedy": {
       "office": "Kennedy, John (Senator)",
@@ -111293,6 +111223,13 @@
               "type": "Other",
               "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/28/2020",
+              "filedDate": "06/01/2020",
+              "type": "Other",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Other",
@@ -112014,9 +111951,22 @@
           ],
           "lastAction": "Other",
           "lastDate": "07/07/2020"
+        },
+        "PRJAX": {
+          "trades": [
+            {
+              "transactionDate": "05/21/2020",
+              "filedDate": "06/01/2020",
+              "type": "Other",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            }
+          ],
+          "lastAction": "Other",
+          "lastDate": "05/21/2020"
         }
       },
-      "tradeCount": 741
+      "tradeCount": 743
     },
     "Susan M Collins": {
       "office": "Collins, Susan M. (Senator)",
@@ -112251,6 +112201,13 @@
               "filedDate": "04/13/2021",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
+              "owner": "Joint"
+            },
+            {
+              "transactionDate": "06/16/2020",
+              "filedDate": "07/14/2020",
+              "type": "Stock",
+              "amountRange": "$50,001 - $100,000",
               "owner": "Joint"
             }
           ],
@@ -113499,7 +113456,7 @@
           "lastDate": "08/30/2022"
         }
       },
-      "tradeCount": 143
+      "tradeCount": 144
     },
     "Rick Scott": {
       "office": "Scott, Rick (Senator)",
@@ -114718,6 +114675,13 @@
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/05/2020",
+              "filedDate": "07/06/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -114882,6 +114846,13 @@
               "type": "Stock",
               "amountRange": "$50,001 - $100,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/29/2020",
+              "filedDate": "07/08/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -114941,6 +114912,20 @@
             {
               "transactionDate": "09/04/2020",
               "filedDate": "09/30/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/29/2020",
+              "filedDate": "07/08/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/29/2020",
+              "filedDate": "07/08/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
@@ -115339,6 +115324,20 @@
               "type": "Stock",
               "amountRange": "$1,001 - $15,000",
               "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/06/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "06/04/2020",
+              "filedDate": "07/06/2020",
+              "type": "Stock",
+              "amountRange": "$1,001 - $15,000",
+              "owner": "Spouse"
             }
           ],
           "lastAction": "Stock",
@@ -115362,6 +115361,13 @@
             {
               "transactionDate": "07/02/2020",
               "filedDate": "08/05/2020",
+              "type": "Stock",
+              "amountRange": "$15,001 - $50,000",
+              "owner": "Spouse"
+            },
+            {
+              "transactionDate": "05/29/2020",
+              "filedDate": "07/08/2020",
               "type": "Stock",
               "amountRange": "$15,001 - $50,000",
               "owner": "Spouse"
@@ -115423,7 +115429,7 @@
           "lastDate": "06/26/2020"
         }
       },
-      "tradeCount": 88
+      "tradeCount": 95
     },
     "William Cassidy": {
       "office": "Cassidy, Bill (Senator)",
@@ -116107,6 +116113,7 @@
       "2fe6b2b0-a472-428d-bbe7-e20d2d1d2d48",
       "3000341a-63cf-4512-876d-9bf80a74eaf7",
       "300d9599-4ab7-4403-a615-c08a033aa6f4",
+      "3018731b-fdd3-4f8a-9646-62d4a653b979",
       "3073357f-338e-4f4f-b3eb-5c0feabcfa74",
       "3091f74a-6d05-49da-b260-8c6866ce7fa5",
       "30986bcb-c94b-406a-8c4c-2927590e1d22",
