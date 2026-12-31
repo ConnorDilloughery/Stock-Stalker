@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-31T18:01:52.789431+00:00",
+  "generatedAt": "2026-12-31T19:04:02.959255+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
+    {
+      "ticker": "BBSI",
+      "issuerName": "BARRETT BUSINESS SERVICES INC",
+      "insiderName": "Finn Mark Steven",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 27.25,
+      "transactionDate": "2026-12-31"
+    },
     {
       "ticker": "FRNM",
       "issuerName": "Freenome, Inc.",
@@ -71,6 +81,26 @@
       "type": "Purchase",
       "shares": 491159.0,
       "pricePerShare": 10.18,
+      "transactionDate": "2026-12-30"
+    },
+    {
+      "ticker": "BBSI",
+      "issuerName": "BARRETT BUSINESS SERVICES INC",
+      "insiderName": "Finn Mark Steven",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 500.0,
+      "pricePerShare": 27.59,
+      "transactionDate": "2026-12-30"
+    },
+    {
+      "ticker": "BMR",
+      "issuerName": "Beamr Imaging Ltd.",
+      "insiderName": "Carmel Sharon",
+      "title": "Director, Chief Executive Officer, 10% Owner",
+      "type": "Purchase",
+      "shares": 25000.0,
+      "pricePerShare": 0.7,
       "transactionDate": "2026-12-30"
     },
     {
@@ -29972,39 +30002,54 @@
       "shares": 25000.0,
       "pricePerShare": 5.27,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "CDRE",
-      "issuerName": "Cadre Holdings, Inc.",
-      "insiderName": "KANDERS WARREN B",
-      "title": "Director, CEO AND CHAIRMAN, 10% Owner",
-      "type": "Sale",
-      "shares": 1167039.0,
-      "pricePerShare": 30.4,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "INFQ",
-      "issuerName": "Infleqtion, Inc.",
-      "insiderName": "MAVERICK CAPITAL LTD",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 45904.0,
-      "pricePerShare": 7.3067,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "TRMD",
-      "issuerName": "TORM plc",
-      "insiderName": "Smith Simon Mackenzie",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 2891.0,
-      "pricePerShare": 34.76,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
+    "BBSI": {
+      "issuerName": "BARRETT BUSINESS SERVICES INC",
+      "trades": [
+        {
+          "ticker": "BBSI",
+          "issuerName": "BARRETT BUSINESS SERVICES INC",
+          "insiderName": "Finn Mark Steven",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 27.25,
+          "transactionDate": "2026-12-31"
+        },
+        {
+          "ticker": "BBSI",
+          "issuerName": "BARRETT BUSINESS SERVICES INC",
+          "insiderName": "Finn Mark Steven",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 500.0,
+          "pricePerShare": 27.59,
+          "transactionDate": "2026-12-30"
+        },
+        {
+          "ticker": "BBSI",
+          "issuerName": "BARRETT BUSINESS SERVICES INC",
+          "insiderName": "Kramer Gary",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 69523.0,
+          "pricePerShare": 27.5191,
+          "transactionDate": "2026-12-15"
+        },
+        {
+          "ticker": "BBSI",
+          "issuerName": "BARRETT BUSINESS SERVICES INC",
+          "insiderName": "Kramer Gary",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 1983.0,
+          "pricePerShare": 28.1151,
+          "transactionDate": "2026-12-14"
+        }
+      ]
+    },
     "FRNM": {
       "issuerName": "Freenome, Inc.",
       "trades": [
@@ -30317,6 +30362,21 @@
           "shares": 398090.0,
           "pricePerShare": 9.909,
           "transactionDate": "2026-12-15"
+        }
+      ]
+    },
+    "BMR": {
+      "issuerName": "Beamr Imaging Ltd.",
+      "trades": [
+        {
+          "ticker": "BMR",
+          "issuerName": "Beamr Imaging Ltd.",
+          "insiderName": "Carmel Sharon",
+          "title": "Director, Chief Executive Officer, 10% Owner",
+          "type": "Purchase",
+          "shares": 25000.0,
+          "pricePerShare": 0.7,
+          "transactionDate": "2026-12-30"
         }
       ]
     },
@@ -39257,31 +39317,6 @@
           "shares": 6400.0,
           "pricePerShare": 5.74,
           "transactionDate": "2026-12-07"
-        }
-      ]
-    },
-    "BBSI": {
-      "issuerName": "BARRETT BUSINESS SERVICES INC",
-      "trades": [
-        {
-          "ticker": "BBSI",
-          "issuerName": "BARRETT BUSINESS SERVICES INC",
-          "insiderName": "Kramer Gary",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 69523.0,
-          "pricePerShare": 27.5191,
-          "transactionDate": "2026-12-15"
-        },
-        {
-          "ticker": "BBSI",
-          "issuerName": "BARRETT BUSINESS SERVICES INC",
-          "insiderName": "Kramer Gary",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 1983.0,
-          "pricePerShare": 28.1151,
-          "transactionDate": "2026-12-14"
         }
       ]
     },
@@ -62257,16 +62292,6 @@
           "shares": 250000.0,
           "pricePerShare": 30.403,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "CDRE",
-          "issuerName": "Cadre Holdings, Inc.",
-          "insiderName": "KANDERS WARREN B",
-          "title": "Director, CEO AND CHAIRMAN, 10% Owner",
-          "type": "Sale",
-          "shares": 1167039.0,
-          "pricePerShare": 30.4,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -62282,16 +62307,6 @@
           "shares": 18625.0,
           "pricePerShare": 7.96,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "INFQ",
-          "issuerName": "Infleqtion, Inc.",
-          "insiderName": "MAVERICK CAPITAL LTD",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 45904.0,
-          "pricePerShare": 7.3067,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63999,21 +64014,6 @@
           "transactionDate": "2026-11-30"
         }
       ]
-    },
-    "TRMD": {
-      "issuerName": "TORM plc",
-      "trades": [
-        {
-          "ticker": "TRMD",
-          "issuerName": "TORM plc",
-          "insiderName": "Smith Simon Mackenzie",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 2891.0,
-          "pricePerShare": 34.76,
-          "transactionDate": "2026-11-30"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64297,6 +64297,9 @@
       "0000030146-26-000580",
       "0000030146-26-000581",
       "0000030146-26-000582",
+      "0000030146-26-000584",
+      "0000030146-26-000585",
+      "0000030146-26-000586",
       "0000030697-26-000117",
       "0000030697-26-000118",
       "0000030697-26-000119",
@@ -66285,6 +66288,9 @@
       "0000894189-26-036139",
       "0000894189-26-036147",
       "0000894189-26-036148",
+      "0000894189-26-036152",
+      "0000894189-26-036153",
+      "0000894189-26-036154",
       "0000894671-26-000080",
       "0000894671-26-000082",
       "0000894671-26-000086",
@@ -69482,6 +69488,11 @@
       "0000950103-26-020049",
       "0000950103-26-020051",
       "0000950103-26-020052",
+      "0000950103-26-020053",
+      "0000950103-26-020054",
+      "0000950103-26-020055",
+      "0000950103-26-020056",
+      "0000950103-26-020057",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72409,6 +72420,8 @@
       "0001104659-26-141881",
       "0001104659-26-141896",
       "0001104659-26-141917",
+      "0001104659-26-141930",
+      "0001104659-26-141935",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -74125,6 +74138,9 @@
       "0001140361-26-049979",
       "0001140361-26-049987",
       "0001140361-26-049992",
+      "0001140361-26-050003",
+      "0001140361-26-050005",
+      "0001140361-26-050007",
       "0001140536-26-000275",
       "0001140536-26-000276",
       "0001140536-26-000277",
@@ -81681,6 +81697,15 @@
       "0001193125-26-516145",
       "0001193125-26-516146",
       "0001193125-26-516149",
+      "0001193125-26-516175",
+      "0001193125-26-516176",
+      "0001193125-26-516180",
+      "0001193125-26-516181",
+      "0001193125-26-516184",
+      "0001193125-26-516185",
+      "0001193125-26-516191",
+      "0001193125-26-516196",
+      "0001193125-26-516199",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -84617,6 +84642,8 @@
       "0001213900-26-134405",
       "0001213900-26-134407",
       "0001213900-26-134411",
+      "0001213900-26-134426",
+      "0001213900-26-134427",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -86998,6 +87025,8 @@
       "0001398344-26-022611",
       "0001398344-26-022614",
       "0001398344-26-022615",
+      "0001398344-26-022633",
+      "0001398344-26-022635",
       "0001398905-26-000021",
       "0001398905-26-000025",
       "0001399967-26-000002",
@@ -93098,6 +93127,7 @@
       "0001628280-26-081521",
       "0001628280-26-081523",
       "0001628280-26-081531",
+      "0001628280-26-081547",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -95458,6 +95488,7 @@
       "0001822928-26-000074",
       "0001822928-26-000075",
       "0001822991-26-000003",
+      "0001822993-26-000215",
       "0001823013-26-000006",
       "0001823013-26-000011",
       "0001823197-26-000001",
@@ -100481,6 +100512,12 @@
       "0001839882-26-062375",
       "0001839882-26-062376",
       "0001839882-26-062377",
+      "0001839882-26-062396",
+      "0001839882-26-062399",
+      "0001839882-26-062403",
+      "0001839882-26-062413",
+      "0001839882-26-062425",
+      "0001839882-26-062426",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840036-26-000004",
@@ -107311,6 +107348,27 @@
       "0001918704-26-040898",
       "0001918704-26-040899",
       "0001918704-26-040900",
+      "0001918704-26-040904",
+      "0001918704-26-040905",
+      "0001918704-26-040906",
+      "0001918704-26-040907",
+      "0001918704-26-040908",
+      "0001918704-26-040909",
+      "0001918704-26-040912",
+      "0001918704-26-040913",
+      "0001918704-26-040914",
+      "0001918704-26-040915",
+      "0001918704-26-040918",
+      "0001918704-26-040919",
+      "0001918704-26-040920",
+      "0001918704-26-040921",
+      "0001918704-26-040922",
+      "0001918704-26-040923",
+      "0001918704-26-040924",
+      "0001918704-26-040927",
+      "0001918704-26-040928",
+      "0001918704-26-040929",
+      "0001918704-26-040930",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -109444,6 +109502,7 @@
       "0002063900-26-000014",
       "0002063900-26-000016",
       "0002063923-26-000004",
+      "0002064118-26-000006",
       "0002064348-26-000003",
       "0002064832-26-000274",
       "0002064832-26-000310",
