@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:03:35.549421+00:00",
+  "generatedAt": "2026-12-31T03:04:34.223860+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -11,6 +11,16 @@
       "type": "Sale",
       "shares": 13318.0,
       "pricePerShare": 10.2993,
+      "transactionDate": "2026-12-30"
+    },
+    {
+      "ticker": "COP",
+      "issuerName": "CONOCOPHILLIPS",
+      "insiderName": "LEACH TIMOTHY A",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 23132.0,
+      "pricePerShare": 139.3113,
       "transactionDate": "2026-12-30"
     },
     {
@@ -211,6 +221,16 @@
       "type": "Sale",
       "shares": 13744621.0,
       "pricePerShare": 0.43,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "FTH",
+      "issuerName": "Faeth Therapeutics, Inc.",
+      "insiderName": "Khosla Ventures VI, L.P.",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 161816.0,
+      "pricePerShare": 7.46,
       "transactionDate": "2026-12-28"
     },
     {
@@ -29982,26 +30002,6 @@
       "shares": 7067.0,
       "pricePerShare": 24.62,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "MXF",
-      "issuerName": "MEXICO FUND INC",
-      "insiderName": "Saba Capital Management, L.P.",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 40094.0,
-      "pricePerShare": 20.51,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "PDX",
-      "issuerName": "PIMCO Dynamic Income Strategy Fund",
-      "insiderName": "Saba Capital Management, L.P.",
-      "title": "10% Owner",
-      "type": "Sale",
-      "shares": 63009.0,
-      "pricePerShare": 20.34,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30016,6 +30016,21 @@
           "type": "Sale",
           "shares": 13318.0,
           "pricePerShare": 10.2993,
+          "transactionDate": "2026-12-30"
+        }
+      ]
+    },
+    "COP": {
+      "issuerName": "CONOCOPHILLIPS",
+      "trades": [
+        {
+          "ticker": "COP",
+          "issuerName": "CONOCOPHILLIPS",
+          "insiderName": "LEACH TIMOTHY A",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 23132.0,
+          "pricePerShare": 139.3113,
           "transactionDate": "2026-12-30"
         }
       ]
@@ -30552,16 +30567,6 @@
           "shares": 30624.0,
           "pricePerShare": 20.53,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "MXF",
-          "issuerName": "MEXICO FUND INC",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 40094.0,
-          "pricePerShare": 20.51,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -31066,6 +31071,21 @@
           "type": "Sale",
           "shares": 13744621.0,
           "pricePerShare": 0.43,
+          "transactionDate": "2026-12-28"
+        }
+      ]
+    },
+    "FTH": {
+      "issuerName": "Faeth Therapeutics, Inc.",
+      "trades": [
+        {
+          "ticker": "FTH",
+          "issuerName": "Faeth Therapeutics, Inc.",
+          "insiderName": "Khosla Ventures VI, L.P.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 161816.0,
+          "pricePerShare": 7.46,
           "transactionDate": "2026-12-28"
         }
       ]
@@ -33332,16 +33352,6 @@
           "shares": 73545.0,
           "pricePerShare": 20.28,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "PDX",
-          "issuerName": "PIMCO Dynamic Income Strategy Fund",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Sale",
-          "shares": 63009.0,
-          "pricePerShare": 20.34,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -72335,6 +72345,7 @@
       "0001104659-26-141736",
       "0001104659-26-141751",
       "0001104659-26-141753",
+      "0001104659-26-141783",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -81555,6 +81566,8 @@
       "0001193125-26-515641",
       "0001193125-26-515642",
       "0001193125-26-515648",
+      "0001193125-26-515675",
+      "0001193125-26-515680",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -93060,6 +93073,9 @@
       "0001649989-26-000007",
       "0001649989-26-000009",
       "0001649989-26-000013",
+      "0001649989-26-000014",
+      "0001649989-26-000015",
+      "0001649989-26-000016",
       "0001650131-26-000012",
       "0001650164-26-000165",
       "0001650164-26-000166",
@@ -95165,6 +95181,7 @@
       "0001818383-26-000294",
       "0001818383-26-000302",
       "0001818383-26-000303",
+      "0001818383-26-000306",
       "0001818599-26-000001",
       "0001818776-26-000007",
       "0001819438-26-000075",
