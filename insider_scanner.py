@@ -22,16 +22,16 @@ only stocks.json's current passing list (~1,000 tickers) — but that
 made real matches rare enough (that list is a small slice of the
 market, and it changes) that the tab would sit empty for long
 stretches. It now uses the full NASDAQ/NYSE/AMEX active-trading
-universe (thousands of tickers, the same free screener endpoint
+universe (thousands of tickers, the same free symbol file
 market_scanner.py already uses for its own ticker list) — still not
 literally every filer on EDGAR (foreign private issuers, OTC/pink
-sheets, and thinly-traded names are excluded by that screener), but
+sheets, and thinly-traded names are excluded by that list), but
 broad enough that matches show up regularly instead of only when a
 signal-passing stock happens to have insider activity too.
 
 WHAT IT DOES
 1. Loads the current relevant-ticker set — the full active-trading
-   universe from NASDAQ's screener, falling back to stocks.json's
+   universe from Nasdaq Trader's symbol file, falling back to our saved
    narrower passing list only if that fetch ever fails.
 2. Polls SEC EDGAR's "current filings" Atom feed for Form 4s (each
    filing appears twice in the feed — once tagged Issuer, once tagged
@@ -49,7 +49,7 @@ HONEST LIMITATIONS
     M, F, G, and others) are real Form 4 events but don't represent a
     discretionary market decision the way a P or S does, so they're
     left out rather than diluting the signal.
-  - Scoped to NASDAQ's active-trading screener universe — foreign
+  - Scoped to Nasdaq Trader's active-trading list — foreign
     private issuers, OTC/pink sheets, and very thinly-traded names it
     excludes won't show up here even if they file a Form 4. That's an
     intentional, honest boundary (see above), not a bug.
@@ -70,6 +70,7 @@ import logging
 import subprocess
 
 import scanner_git
+import ticker_universe
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from xml.etree import ElementTree
@@ -93,36 +94,10 @@ logging.basicConfig(
 log = logging.getLogger("insider_scanner")
 
 
-NASDAQ_SCREENER_URL = "https://api.nasdaq.com/api/screener/stocks"
-
-
-def fetch_active_universe():
-    """The full actively-traded US common stock universe (NYSE + NASDAQ
-    + AMEX, thousands of tickers) — same free, no-auth NASDAQ screener
-    endpoint market_scanner.py already uses reliably for its own ticker
-    universe. This is the primary relevant-ticker source now (broader
-    than just stocks.json's current passing list, so matches show up
-    far more often), with stocks.json as a fallback if this ever fails."""
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-        "Accept": "application/json",
-    }
-    resp = requests.get(NASDAQ_SCREENER_URL, params={"tableonly": "true", "limit": "10000", "download": "true"},
-                         headers=headers, timeout=30)
-    resp.raise_for_status()
-    rows = (resp.json().get("data") or {}).get("rows") or []
-    tickers = {(row.get("symbol") or "").strip() for row in rows}
-    tickers = {t for t in tickers if t and t.isalpha() and 1 <= len(t) <= 5}
-    if len(tickers) < 500:
-        raise ValueError(f"Only parsed {len(tickers)} tickers — API response shape may have changed")
-    return tickers
-
-
 def load_relevant_tickers(repo_dir):
     try:
-        tickers = fetch_active_universe()
-        log.info(f"Loaded {len(tickers)} relevant tickers from NASDAQ's active-universe screener")
+        tickers = ticker_universe.fetch()
+        log.info(f"Loaded {len(tickers)} relevant tickers from Nasdaq Trader's symbol file")
         return tickers
     except Exception as e:
         log.warning(f"Couldn't fetch the active universe ({e}) — falling back to the last saved ticker list")

@@ -9,7 +9,7 @@ Zero subscriptions, zero paid APIs. Everything here respects Finnhub's free
 
 WHAT IT DOES
 1. Pulls the list of actively-traded US common stocks (NYSE + NASDAQ +
-   AMEX) from NASDAQ's free public screener API, with a fallback to a
+   AMEX) from Nasdaq Trader's free symbol file, with a fallback to a
    smaller built-in list if that download ever fails or moves.
 2. Loops through every ticker at a safe, rate-limited pace, computing the
    exact same metrics and formulas as the web app: P/E, discount from
@@ -51,7 +51,7 @@ HONEST LIMITATIONS
     too new to have a year of distribution history, or that pays no
     dividend at all, shows n/a rather than an incomplete/misleading
     partial-year number.
-  - The active-universe list comes from NASDAQ's public screener API.
+  - The active-universe list comes from Nasdaq Trader's public symbol file.
     It's a stabler source than a fund provider's bulk holdings download
     (no session/cookie requirements), but any free public API can still
     change shape over time. If it starts failing, the script logs a
@@ -72,6 +72,7 @@ import subprocess
 import tempfile
 
 import scanner_git
+import ticker_universe
 import logging
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlencode
@@ -95,8 +96,9 @@ PEER_SAMPLE_SIZE = 8              # tickers sampled per sector for P/E medians
 FINALIST_EXTRA_CALLS = True       # pull analyst ratings + earnings for passers only
 CHECKPOINT_EVERY_N = 1600         # push partial results every N tickers scanned (was 400; fewer pushes = fewer Vercel deploys)
 MIN_PASS_MINUTES = float(os.environ.get("MIN_PASS_MINUTES", "30"))  # floor between pass starts, so short passes can't spam pushes/deploys
-UNIVERSE_FETCH_ATTEMPTS = 3       # NASDAQ screener download retries before using the cached universe
-UNIVERSE_IS_LIVE = False          # set by fetch_active_universe(): True only when the live NASDAQ list was loaded
+UNIVERSE_FETCH_ATTEMPTS = 3       # symbol file download retries before using the cached universe
+MAX_DROP_SHARE = 0.25             # never drop more than this share of saved names at once
+UNIVERSE_IS_LIVE = False          # set by fetch_active_universe(): True only when the live list was loaded
 
 # Fallback if the live download ever breaks — keeps the scanner running
 # on a smaller but still-diversified list rather than dying outright.
@@ -257,45 +259,17 @@ def sanitize_yield(y):
 # ----------------------------------------------------------------------
 
 def fetch_active_universe():
-    """Downloads the list of actively-traded US common stocks from NASDAQ's
-    public screener API (nasdaq.com), which returns real JSON with no login
-    or session cookie required — unlike iShares' holdings CSV, which now
-    serves an HTML disclaimer page instead of the raw file to plain
-    requests. Falls back to a smaller built-in list on failure.
-
-    This pulls NYSE + NASDAQ + AMEX common stock listings and filters out
-    ETFs, warrants, units, and other non-common-stock tickers, which is
-    roughly equivalent in spirit to "the Russell 3000" — the standard
-    actively-traded universe — without depending on a fund provider's
-    fragile bulk-holdings download.
-    """
-    url = "https://api.nasdaq.com/api/screener/stocks"
-    params = {"tableonly": "true", "limit": "10000", "download": "true"}
-    headers = {
-        # NASDAQ's API rejects requests without a browser-like User-Agent
-        "User-Agent": USER_AGENT,
-        "Accept": "application/json",
-    }
+    """Actively traded US common stocks (NYSE, Nasdaq, AMEX and the rest),
+    from Nasdaq Trader's public symbol file — see ticker_universe.py for what
+    is filtered out. Falls back to the last published universe on failure."""
     global UNIVERSE_IS_LIVE
     last_err = None
     for attempt in range(1, UNIVERSE_FETCH_ATTEMPTS + 1):
         try:
-            resp = requests.get(url, params=params, headers=headers, timeout=30)
-            resp.raise_for_status()
-            data = resp.json()
-            rows = (data.get("data") or {}).get("rows") or []
-            tickers = []
-            for row in rows:
-                t = (row.get("symbol") or "").strip()
-                # Skip warrants, units, preferreds, and other non-common-stock
-                # tickers, which usually contain a separator character.
-                if t and t.isalpha() and 1 <= len(t) <= 5:
-                    tickers.append(t)
-            if len(tickers) < 500:
-                raise ValueError(f"Only parsed {len(tickers)} tickers — API response shape may have changed")
-            log.info(f"Loaded {len(tickers)} tickers from NASDAQ's screener API")
+            tickers = sorted(ticker_universe.fetch())
+            log.info(f"Loaded {len(tickers)} tickers from Nasdaq Trader's symbol file")
             UNIVERSE_IS_LIVE = True
-            return sorted(set(tickers))
+            return tickers
         except Exception as e:
             last_err = e
             if attempt < UNIVERSE_FETCH_ATTEMPTS:
@@ -305,7 +279,7 @@ def fetch_active_universe():
 
     UNIVERSE_IS_LIVE = False
     # Prefer the last universe we successfully published (universe.json,
-    # ~6,500 names) over the tiny built-in list, so an NASDAQ outage doesn't
+    # ~6,500 names) over the tiny built-in list, so an outage doesn't
     # shrink every pass to ~100 tickers and make it push in a tight loop.
     cached = sorted(t for t in load_existing_universe()
                     if t and t.isalpha() and 1 <= len(t) <= 5)
@@ -314,6 +288,24 @@ def fetch_active_universe():
         return cached
     log.warning(f"Active-universe download failed ({last_err}); no usable cache, using fallback list of {len(FALLBACK_TICKERS)} tickers")
     return FALLBACK_TICKERS
+
+
+def drop_unlisted(tickers, *pools):
+    """Remove names that are no longer on the live list. They never get
+    re-scanned, so their last price would otherwise stay published forever.
+    Skipped on a cached list, or if it would remove a suspicious share."""
+    if not UNIVERSE_IS_LIVE:
+        return
+    listed = set(tickers)
+    for pool in pools:
+        gone = [t for t in pool if t not in listed]
+        if len(gone) > MAX_DROP_SHARE * len(pool):
+            log.warning(f"{len(gone)} of {len(pool)} names aren't on the live list — too many to trust, keeping them")
+            continue
+        for t in gone:
+            del pool[t]
+        if gone:
+            log.info(f"Dropped {len(gone)} names no longer listed as common stock")
 
 
 # Kept as an alias so any external references to the old name still work.
@@ -879,6 +871,7 @@ def main():
     known = load_existing_stocks()  # seed from whatever's already published, so a
                                      # restart updates in place instead of wiping
     universe = load_existing_universe()  # unfiltered full-market pool for Legends
+    drop_unlisted(tickers, known, universe)
     pass_num = 0
     while True:
         pass_num += 1
@@ -915,10 +908,11 @@ def main():
             time.sleep(remaining)
         # Re-fetch the ticker list every 12 passes in case constituents
         # changed — and on every pass while we're running on a cached or
-        # fallback list, so we pick the live list back up as soon as NASDAQ
+        # fallback list, so we pick the live list back up as soon as it
         # answers again.
         if pass_num % 12 == 0 or not UNIVERSE_IS_LIVE:
             tickers = fetch_russell_3000()
+            drop_unlisted(tickers, known, universe)
 
 
 if __name__ == "__main__":
