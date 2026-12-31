@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:02:59.134218+00:00",
+  "generatedAt": "2026-12-31T22:01:57.857110+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -21,6 +21,16 @@
       "type": "Sale",
       "shares": 900.0,
       "pricePerShare": 43.66,
+      "transactionDate": "2026-12-31"
+    },
+    {
+      "ticker": "LENZ",
+      "issuerName": "LENZ Therapeutics, Inc.",
+      "insiderName": "Leonard Braden Michael",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 100746.0,
+      "pricePerShare": 2.6927,
       "transactionDate": "2026-12-31"
     },
     {
@@ -174,6 +184,26 @@
       "transactionDate": "2026-12-30"
     },
     {
+      "ticker": "VITL",
+      "issuerName": "Vital Farms, Inc.",
+      "insiderName": "OHAYER MATTHEW",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 23250.0,
+      "pricePerShare": 9.61,
+      "transactionDate": "2026-12-30"
+    },
+    {
+      "ticker": "LENZ",
+      "issuerName": "LENZ Therapeutics, Inc.",
+      "insiderName": "Leonard Braden Michael",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 17000.0,
+      "pricePerShare": 2.678,
+      "transactionDate": "2026-12-30"
+    },
+    {
       "ticker": "ESP",
       "issuerName": "ESPEY MFG & ELECTRONICS CORP",
       "insiderName": "WOOL MICHAEL W",
@@ -281,6 +311,46 @@
       "type": "Sale",
       "shares": 5000.0,
       "pricePerShare": 8.91,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "VITL",
+      "issuerName": "Vital Farms, Inc.",
+      "insiderName": "OHAYER MATTHEW",
+      "title": "Reporting Person",
+      "type": "Sale",
+      "shares": 20550.0,
+      "pricePerShare": 9.53,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "MTZ",
+      "issuerName": "MASTEC INC",
+      "insiderName": "Love Timothy Michael",
+      "title": "CAO",
+      "type": "Sale",
+      "shares": 1000.0,
+      "pricePerShare": 188.756,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "LENZ",
+      "issuerName": "LENZ Therapeutics, Inc.",
+      "insiderName": "Leonard Braden Michael",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 93645.0,
+      "pricePerShare": 2.7696,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "SSII",
+      "issuerName": "SS Innovations International, Inc.",
+      "insiderName": "Adams Timothy P.",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 1291.0,
+      "pricePerShare": 1.25,
       "transactionDate": "2026-12-29"
     },
     {
@@ -29932,76 +30002,6 @@
       "shares": 1701.0,
       "pricePerShare": 3.75,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "ARCO",
-      "issuerName": "Arcos Dorados Holdings Inc.",
-      "insiderName": "Velez Cadavid Jose Alberto",
-      "title": "Director",
-      "type": "Sale",
-      "shares": 4677.0,
-      "pricePerShare": 7.09,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "YPF",
-      "issuerName": "YPF SOCIEDAD ANONIMA",
-      "insiderName": "Alvarez Jose Daniel",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 1000.0,
-      "pricePerShare": 3.55,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "CRML",
-      "issuerName": "Critical Metals Corp.",
-      "insiderName": "Sage Antony William Paul",
-      "title": "Director, Chief Executive Officer",
-      "type": "Purchase",
-      "shares": 134907.0,
-      "pricePerShare": 2.9,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "PGC",
-      "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
-      "insiderName": "KENNEDY DOUGLAS L",
-      "title": "Reporting Person",
-      "type": "Sale",
-      "shares": 0.3848,
-      "pricePerShare": 44.35,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "WTRG",
-      "issuerName": "Essential Utilities, Inc.",
-      "insiderName": "Arnold Colleen",
-      "title": "President - Aqua",
-      "type": "Sale",
-      "shares": 3250.0,
-      "pricePerShare": 46.4,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "FSTR",
-      "issuerName": "FOSTER L B CO",
-      "insiderName": "LIPPARD GREGORY W",
-      "title": "SVP -Special Rail Projects",
-      "type": "Sale",
-      "shares": 11807.0,
-      "pricePerShare": 38.8,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "FSTR",
-      "issuerName": "FOSTER L B CO",
-      "insiderName": "LIPPARD GREGORY W",
-      "title": "SVP -Special Rail Projects",
-      "type": "Sale",
-      "shares": 210.0,
-      "pricePerShare": 40.03,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -30062,6 +30062,41 @@
           "shares": 900.0,
           "pricePerShare": 43.66,
           "transactionDate": "2026-12-31"
+        }
+      ]
+    },
+    "LENZ": {
+      "issuerName": "LENZ Therapeutics, Inc.",
+      "trades": [
+        {
+          "ticker": "LENZ",
+          "issuerName": "LENZ Therapeutics, Inc.",
+          "insiderName": "Leonard Braden Michael",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 100746.0,
+          "pricePerShare": 2.6927,
+          "transactionDate": "2026-12-31"
+        },
+        {
+          "ticker": "LENZ",
+          "issuerName": "LENZ Therapeutics, Inc.",
+          "insiderName": "Leonard Braden Michael",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 17000.0,
+          "pricePerShare": 2.678,
+          "transactionDate": "2026-12-30"
+        },
+        {
+          "ticker": "LENZ",
+          "issuerName": "LENZ Therapeutics, Inc.",
+          "insiderName": "Leonard Braden Michael",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 93645.0,
+          "pricePerShare": 2.7696,
+          "transactionDate": "2026-12-29"
         }
       ]
     },
@@ -30585,6 +30620,71 @@
         }
       ]
     },
+    "VITL": {
+      "issuerName": "Vital Farms, Inc.",
+      "trades": [
+        {
+          "ticker": "VITL",
+          "issuerName": "Vital Farms, Inc.",
+          "insiderName": "OHAYER MATTHEW",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 23250.0,
+          "pricePerShare": 9.61,
+          "transactionDate": "2026-12-30"
+        },
+        {
+          "ticker": "VITL",
+          "issuerName": "Vital Farms, Inc.",
+          "insiderName": "OHAYER MATTHEW",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 20550.0,
+          "pricePerShare": 9.53,
+          "transactionDate": "2026-12-29"
+        },
+        {
+          "ticker": "VITL",
+          "issuerName": "Vital Farms, Inc.",
+          "insiderName": "OHAYER MATTHEW",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 600.0,
+          "pricePerShare": 9.52,
+          "transactionDate": "2026-12-24"
+        },
+        {
+          "ticker": "VITL",
+          "issuerName": "Vital Farms, Inc.",
+          "insiderName": "OHAYER MATTHEW",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 2100.0,
+          "pricePerShare": 9.52,
+          "transactionDate": "2026-12-23"
+        },
+        {
+          "ticker": "VITL",
+          "issuerName": "Vital Farms, Inc.",
+          "insiderName": "OHAYER MATTHEW",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 46500.0,
+          "pricePerShare": 9.61,
+          "transactionDate": "2026-12-18"
+        },
+        {
+          "ticker": "VITL",
+          "issuerName": "Vital Farms, Inc.",
+          "insiderName": "OHAYER MATTHEW",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 46500.0,
+          "pricePerShare": 9.6,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
     "ESP": {
       "issuerName": "ESPEY MFG & ELECTRONICS CORP",
       "trades": [
@@ -31062,6 +31162,46 @@
           "shares": 95000.0,
           "pricePerShare": 2.0969,
           "transactionDate": "2026-12-29"
+        }
+      ]
+    },
+    "MTZ": {
+      "issuerName": "MASTEC INC",
+      "trades": [
+        {
+          "ticker": "MTZ",
+          "issuerName": "MASTEC INC",
+          "insiderName": "Love Timothy Michael",
+          "title": "CAO",
+          "type": "Sale",
+          "shares": 1000.0,
+          "pricePerShare": 188.756,
+          "transactionDate": "2026-12-29"
+        }
+      ]
+    },
+    "SSII": {
+      "issuerName": "SS Innovations International, Inc.",
+      "trades": [
+        {
+          "ticker": "SSII",
+          "issuerName": "SS Innovations International, Inc.",
+          "insiderName": "Adams Timothy P.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 1291.0,
+          "pricePerShare": 1.25,
+          "transactionDate": "2026-12-29"
+        },
+        {
+          "ticker": "SSII",
+          "issuerName": "SS Innovations International, Inc.",
+          "insiderName": "Adams Timothy P.",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 1.35,
+          "transactionDate": "2026-12-07"
         }
       ]
     },
@@ -32431,51 +32571,6 @@
           "type": "Sale",
           "shares": 1034.0,
           "pricePerShare": 177.134,
-          "transactionDate": "2026-12-03"
-        }
-      ]
-    },
-    "VITL": {
-      "issuerName": "Vital Farms, Inc.",
-      "trades": [
-        {
-          "ticker": "VITL",
-          "issuerName": "Vital Farms, Inc.",
-          "insiderName": "OHAYER MATTHEW",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 600.0,
-          "pricePerShare": 9.52,
-          "transactionDate": "2026-12-24"
-        },
-        {
-          "ticker": "VITL",
-          "issuerName": "Vital Farms, Inc.",
-          "insiderName": "OHAYER MATTHEW",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 2100.0,
-          "pricePerShare": 9.52,
-          "transactionDate": "2026-12-23"
-        },
-        {
-          "ticker": "VITL",
-          "issuerName": "Vital Farms, Inc.",
-          "insiderName": "OHAYER MATTHEW",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 46500.0,
-          "pricePerShare": 9.61,
-          "transactionDate": "2026-12-18"
-        },
-        {
-          "ticker": "VITL",
-          "issuerName": "Vital Farms, Inc.",
-          "insiderName": "OHAYER MATTHEW",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 46500.0,
-          "pricePerShare": 9.6,
           "transactionDate": "2026-12-03"
         }
       ]
@@ -50082,26 +50177,6 @@
           "shares": 2775.0,
           "pricePerShare": 39.23,
           "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "FSTR",
-          "issuerName": "FOSTER L B CO",
-          "insiderName": "LIPPARD GREGORY W",
-          "title": "SVP -Special Rail Projects",
-          "type": "Sale",
-          "shares": 11807.0,
-          "pricePerShare": 38.8,
-          "transactionDate": "2026-11-30"
-        },
-        {
-          "ticker": "FSTR",
-          "issuerName": "FOSTER L B CO",
-          "insiderName": "LIPPARD GREGORY W",
-          "title": "SVP -Special Rail Projects",
-          "type": "Sale",
-          "shares": 210.0,
-          "pricePerShare": 40.03,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -53152,16 +53227,6 @@
           "shares": 25950.0,
           "pricePerShare": 3.5,
           "transactionDate": "2026-12-09"
-        },
-        {
-          "ticker": "YPF",
-          "issuerName": "YPF SOCIEDAD ANONIMA",
-          "insiderName": "Alvarez Jose Daniel",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 1000.0,
-          "pricePerShare": 3.55,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -57525,21 +57590,6 @@
         }
       ]
     },
-    "SSII": {
-      "issuerName": "SS Innovations International, Inc.",
-      "trades": [
-        {
-          "ticker": "SSII",
-          "issuerName": "SS Innovations International, Inc.",
-          "insiderName": "Adams Timothy P.",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 1.35,
-          "transactionDate": "2026-12-07"
-        }
-      ]
-    },
     "ROK": {
       "issuerName": "ROCKWELL AUTOMATION, INC",
       "trades": [
@@ -58902,16 +58952,6 @@
           "shares": 247.0,
           "pricePerShare": 47.67,
           "transactionDate": "2026-12-04"
-        },
-        {
-          "ticker": "WTRG",
-          "issuerName": "Essential Utilities, Inc.",
-          "insiderName": "Arnold Colleen",
-          "title": "President - Aqua",
-          "type": "Sale",
-          "shares": 3250.0,
-          "pricePerShare": 46.4,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63969,51 +64009,6 @@
           "transactionDate": "2026-11-30"
         }
       ]
-    },
-    "ARCO": {
-      "issuerName": "Arcos Dorados Holdings Inc.",
-      "trades": [
-        {
-          "ticker": "ARCO",
-          "issuerName": "Arcos Dorados Holdings Inc.",
-          "insiderName": "Velez Cadavid Jose Alberto",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 4677.0,
-          "pricePerShare": 7.09,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "CRML": {
-      "issuerName": "Critical Metals Corp.",
-      "trades": [
-        {
-          "ticker": "CRML",
-          "issuerName": "Critical Metals Corp.",
-          "insiderName": "Sage Antony William Paul",
-          "title": "Director, Chief Executive Officer",
-          "type": "Purchase",
-          "shares": 134907.0,
-          "pricePerShare": 2.9,
-          "transactionDate": "2026-11-30"
-        }
-      ]
-    },
-    "PGC": {
-      "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
-      "trades": [
-        {
-          "ticker": "PGC",
-          "issuerName": "PEAPACK GLADSTONE FINANCIAL CORP",
-          "insiderName": "KENNEDY DOUGLAS L",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 0.3848,
-          "pricePerShare": 44.35,
-          "transactionDate": "2026-11-30"
-        }
-      ]
     }
   },
   "_meta": {
@@ -64145,6 +64140,7 @@
       "0000014930-26-000104",
       "0000014930-26-000105",
       "0000014930-26-000106",
+      "0000015615-26-000154",
       "0000017313-26-000140",
       "0000018926-26-000080",
       "0000018926-26-000082",
@@ -69506,6 +69502,7 @@
       "0000950103-26-020063",
       "0000950103-26-020073",
       "0000950103-26-020075",
+      "0000950103-26-020086",
       "0000950130-26-000195",
       "0000950130-26-000223",
       "0000950130-26-000299",
@@ -72439,6 +72436,10 @@
       "0001104659-26-141940",
       "0001104659-26-141956",
       "0001104659-26-141962",
+      "0001104659-26-141995",
+      "0001104659-26-141998",
+      "0001104659-26-141999",
+      "0001104659-26-142001",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -72775,6 +72776,14 @@
       "0001114446-26-009002",
       "0001114446-26-009023",
       "0001114446-26-009024",
+      "0001114446-26-009025",
+      "0001114446-26-009026",
+      "0001114446-26-009027",
+      "0001114446-26-009028",
+      "0001114446-26-009029",
+      "0001114446-26-009030",
+      "0001114446-26-009031",
+      "0001114446-26-009032",
       "0001116233-26-000003",
       "0001119639-26-000005",
       "0001120545-26-000004",
@@ -74162,6 +74171,8 @@
       "0001140361-26-050012",
       "0001140361-26-050016",
       "0001140361-26-050035",
+      "0001140361-26-050061",
+      "0001140361-26-050066",
       "0001140536-26-000275",
       "0001140536-26-000276",
       "0001140536-26-000277",
@@ -74276,6 +74287,7 @@
       "0001171843-26-008249",
       "0001171843-26-008250",
       "0001171843-26-008314",
+      "0001171843-26-008325",
       "0001173514-26-000271",
       "0001173514-26-000272",
       "0001173514-26-000273",
@@ -81751,6 +81763,13 @@
       "0001193125-26-516346",
       "0001193125-26-516348",
       "0001193125-26-516350",
+      "0001193125-26-516418",
+      "0001193125-26-516428",
+      "0001193125-26-516433",
+      "0001193125-26-516434",
+      "0001193125-26-516435",
+      "0001193125-26-516437",
+      "0001193125-26-516444",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -84705,6 +84724,13 @@
       "0001213900-26-134566",
       "0001213900-26-134569",
       "0001213900-26-134570",
+      "0001213900-26-134634",
+      "0001213900-26-134637",
+      "0001213900-26-134641",
+      "0001213900-26-134642",
+      "0001213900-26-134643",
+      "0001213900-26-134644",
+      "0001213900-26-134645",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -85872,6 +85898,7 @@
       "0001227384-26-000017",
       "0001227654-26-000042",
       "0001227654-26-000062",
+      "0001227882-26-000010",
       "0001228393-26-000016",
       "0001228393-26-000020",
       "0001228621-26-000003",
@@ -86726,6 +86753,7 @@
       "0001372397-26-000001",
       "0001372514-26-000085",
       "0001373161-26-000008",
+      "0001373604-26-000097",
       "0001373794-26-000002",
       "0001373817-26-000004",
       "0001374339-26-000012",
@@ -86827,6 +86855,7 @@
       "0001395188-26-000012",
       "0001395277-26-000001",
       "0001395281-26-000002",
+      "0001395643-26-000020",
       "0001396092-26-000422",
       "0001396673-26-000007",
       "0001396681-26-000004",
@@ -87134,6 +87163,7 @@
       "0001398344-26-022660",
       "0001398344-26-022703",
       "0001398344-26-022706",
+      "0001398344-26-022717",
       "0001398905-26-000021",
       "0001398905-26-000025",
       "0001399967-26-000002",
@@ -88066,6 +88096,7 @@
       "0001437749-26-040933",
       "0001437749-26-040969",
       "0001437749-26-040976",
+      "0001437749-26-040985",
       "0001437906-26-000003",
       "0001438327-26-000005",
       "0001438566-26-000007",
@@ -88627,6 +88658,7 @@
       "0001456412-26-000004",
       "0001456777-26-000007",
       "0001456817-26-000013",
+      "0001456823-26-000014",
       "0001456921-26-000007",
       "0001457289-26-000003",
       "0001457301-26-000005",
@@ -89828,6 +89860,7 @@
       "0001493152-26-058985",
       "0001493152-26-058986",
       "0001493152-26-059012",
+      "0001493152-26-059114",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -90738,6 +90771,7 @@
       "0001564954-26-000012",
       "0001564954-26-000014",
       "0001565249-26-000008",
+      "0001565392-26-000007",
       "0001566083-26-000006",
       "0001566345-26-000012",
       "0001566418-26-000014",
@@ -91087,6 +91121,7 @@
       "0001580642-26-008788",
       "0001580642-26-008789",
       "0001580642-26-008790",
+      "0001580642-26-008795",
       "0001581001-26-000014",
       "0001581754-26-000006",
       "0001581760-26-000148",
@@ -93243,6 +93278,19 @@
       "0001628280-26-081547",
       "0001628280-26-081553",
       "0001628280-26-081563",
+      "0001628280-26-081581",
+      "0001628280-26-081584",
+      "0001628280-26-081587",
+      "0001628280-26-081589",
+      "0001628280-26-081591",
+      "0001628280-26-081593",
+      "0001628280-26-081595",
+      "0001628280-26-081596",
+      "0001628280-26-081598",
+      "0001628280-26-081600",
+      "0001628280-26-081602",
+      "0001628280-26-081604",
+      "0001628280-26-081607",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -94582,6 +94630,7 @@
       "0001741576-26-000006",
       "0001741576-26-000008",
       "0001741750-26-000016",
+      "0001741768-26-000007",
       "0001741927-26-000006",
       "0001741955-26-000008",
       "0001742046-26-000004",
@@ -95286,6 +95335,7 @@
       "0001790219-26-000008",
       "0001790330-26-000007",
       "0001790461-26-000001",
+      "0001790695-26-000018",
       "0001790756-26-000021",
       "0001790756-26-000025",
       "0001791187-26-000008",
@@ -100637,6 +100687,8 @@
       "0001839882-26-062434",
       "0001839882-26-062436",
       "0001839882-26-062437",
+      "0001839882-26-062471",
+      "0001839882-26-062472",
       "0001839931-26-000002",
       "0001840036-26-000003",
       "0001840036-26-000004",
@@ -101083,6 +101135,7 @@
       "0001887616-26-000028",
       "0001887623-26-000027",
       "0001887627-26-000016",
+      "0001888654-26-000004",
       "0001888679-26-000003",
       "0001888932-26-000015",
       "0001888935-26-000015",
@@ -101190,6 +101243,7 @@
       "0001901355-26-000007",
       "0001901357-26-000002",
       "0001901366-26-000007",
+      "0001901420-26-000010",
       "0001902119-26-000003",
       "0001902145-26-000003",
       "0001902145-26-000004",
@@ -107505,6 +107559,7 @@
       "0001918704-26-040966",
       "0001918704-26-040967",
       "0001918704-26-040968",
+      "0001918704-26-040970",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -109903,6 +109958,7 @@
       "0002078265-26-001843",
       "0002078265-26-001847",
       "0002078265-26-001851",
+      "0002078265-26-001858",
       "0002078339-26-000012",
       "0002078339-26-000024",
       "0002078374-26-000003",
