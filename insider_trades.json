@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:00:40.135694+00:00",
+  "generatedAt": "2026-12-31T13:03:38.194212+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -231,6 +231,16 @@
       "type": "Sale",
       "shares": 161816.0,
       "pricePerShare": 7.46,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "AGMB",
+      "issuerName": "AgomAb Therapeutics NV",
+      "insiderName": "Epstein David R",
+      "title": "Director",
+      "type": "Purchase",
+      "shares": 5000.0,
+      "pricePerShare": 5.1,
       "transactionDate": "2026-12-28"
     },
     {
@@ -1718,6 +1728,16 @@
       "issuerName": "FST Corp.",
       "insiderName": "Chao Marie Wen-Chi",
       "title": "Director, EVP & General Administration",
+      "type": "Purchase",
+      "shares": 100.0,
+      "pricePerShare": 1.22,
+      "transactionDate": "2026-12-17"
+    },
+    {
+      "ticker": "KBSX",
+      "issuerName": "FST Corp.",
+      "insiderName": "Chao Marie Wen-Chi",
+      "title": "EVP & General Administration",
       "type": "Purchase",
       "shares": 100.0,
       "pricePerShare": 1.22,
@@ -29982,26 +30002,6 @@
       "shares": 2850.0,
       "pricePerShare": 69.6,
       "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "KWY",
-      "issuerName": "KINGSWAY Corp",
-      "insiderName": "Hansen Kent A",
-      "title": "CFO & EVP",
-      "type": "Purchase",
-      "shares": 182.0,
-      "pricePerShare": 8.58,
-      "transactionDate": "2026-11-30"
-    },
-    {
-      "ticker": "DXYZ",
-      "issuerName": "Destiny Tech100 Inc.",
-      "insiderName": "Saba Capital Management, L.P.",
-      "title": "10% Owner",
-      "type": "Purchase",
-      "shares": 7067.0,
-      "pricePerShare": 24.62,
-      "transactionDate": "2026-11-30"
     }
   ],
   "byTicker": {
@@ -31087,6 +31087,71 @@
           "shares": 161816.0,
           "pricePerShare": 7.46,
           "transactionDate": "2026-12-28"
+        }
+      ]
+    },
+    "AGMB": {
+      "issuerName": "AgomAb Therapeutics NV",
+      "trades": [
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 5.1,
+          "transactionDate": "2026-12-28"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 593.0,
+          "pricePerShare": 4.96,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 77.0,
+          "pricePerShare": 4.95,
+          "transactionDate": "2026-12-11"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 4472.0,
+          "pricePerShare": 5.13,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 528.0,
+          "pricePerShare": 5.12,
+          "transactionDate": "2026-12-10"
+        },
+        {
+          "ticker": "AGMB",
+          "issuerName": "AgomAb Therapeutics NV",
+          "insiderName": "Epstein David R",
+          "title": "Director",
+          "type": "Purchase",
+          "shares": 5000.0,
+          "pricePerShare": 5.4,
+          "transactionDate": "2026-12-09"
         }
       ]
     },
@@ -34453,6 +34518,16 @@
           "issuerName": "FST Corp.",
           "insiderName": "Chao Marie Wen-Chi",
           "title": "Director, EVP & General Administration",
+          "type": "Purchase",
+          "shares": 100.0,
+          "pricePerShare": 1.22,
+          "transactionDate": "2026-12-17"
+        },
+        {
+          "ticker": "KBSX",
+          "issuerName": "FST Corp.",
+          "insiderName": "Chao Marie Wen-Chi",
+          "title": "EVP & General Administration",
           "type": "Purchase",
           "shares": 100.0,
           "pricePerShare": 1.22,
@@ -46102,61 +46177,6 @@
           "shares": 189.0,
           "pricePerShare": 107.935,
           "transactionDate": "2026-12-08"
-        }
-      ]
-    },
-    "AGMB": {
-      "issuerName": "AgomAb Therapeutics NV",
-      "trades": [
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 593.0,
-          "pricePerShare": 4.96,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 77.0,
-          "pricePerShare": 4.95,
-          "transactionDate": "2026-12-11"
-        },
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 4472.0,
-          "pricePerShare": 5.13,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 528.0,
-          "pricePerShare": 5.12,
-          "transactionDate": "2026-12-10"
-        },
-        {
-          "ticker": "AGMB",
-          "issuerName": "AgomAb Therapeutics NV",
-          "insiderName": "Epstein David R",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 5000.0,
-          "pricePerShare": 5.4,
-          "transactionDate": "2026-12-09"
         }
       ]
     },
@@ -58377,16 +58397,6 @@
           "shares": 71638.0,
           "pricePerShare": 25.98,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "DXYZ",
-          "issuerName": "Destiny Tech100 Inc.",
-          "insiderName": "Saba Capital Management, L.P.",
-          "title": "10% Owner",
-          "type": "Purchase",
-          "shares": 7067.0,
-          "pricePerShare": 24.62,
-          "transactionDate": "2026-11-30"
         }
       ]
     },
@@ -63999,21 +64009,6 @@
           "transactionDate": "2026-11-30"
         }
       ]
-    },
-    "KWY": {
-      "issuerName": "KINGSWAY Corp",
-      "trades": [
-        {
-          "ticker": "KWY",
-          "issuerName": "KINGSWAY Corp",
-          "insiderName": "Hansen Kent A",
-          "title": "CFO & EVP",
-          "type": "Purchase",
-          "shares": 182.0,
-          "pricePerShare": 8.58,
-          "transactionDate": "2026-11-30"
-        }
-      ]
     }
   },
   "_meta": {
@@ -66244,6 +66239,8 @@
       "0000894189-26-036137",
       "0000894189-26-036138",
       "0000894189-26-036139",
+      "0000894189-26-036147",
+      "0000894189-26-036148",
       "0000894671-26-000080",
       "0000894671-26-000082",
       "0000894671-26-000086",
@@ -84495,6 +84492,10 @@
       "0001213900-26-134211",
       "0001213900-26-134217",
       "0001213900-26-134229",
+      "0001213900-26-134245",
+      "0001213900-26-134246",
+      "0001213900-26-134250",
+      "0001213900-26-134252",
       "0001214607-26-000017",
       "0001214659-26-008709",
       "0001214659-26-008711",
@@ -88278,6 +88279,7 @@
       "0001445546-26-009853",
       "0001445826-26-000023",
       "0001445826-26-000024",
+      "0001445826-26-000025",
       "0001445832-26-000011",
       "0001445832-26-000013",
       "0001446066-26-000008",
@@ -92917,6 +92919,7 @@
       "0001628280-26-081493",
       "0001628280-26-081507",
       "0001628280-26-081519",
+      "0001628280-26-081521",
       "0001628873-26-000086",
       "0001628873-26-000117",
       "0001629079-26-000002",
@@ -93108,6 +93111,7 @@
       "0001649989-26-000014",
       "0001649989-26-000015",
       "0001649989-26-000016",
+      "0001649989-26-000017",
       "0001650131-26-000012",
       "0001650164-26-000165",
       "0001650164-26-000166",
@@ -107008,6 +107012,7 @@
       "0001918704-26-040827",
       "0001918704-26-040828",
       "0001918704-26-040829",
+      "0001918704-26-040834",
       "0001919198-26-000013",
       "0001919348-26-000002",
       "0001920053-26-000026",
@@ -108475,6 +108480,12 @@
       "0001999371-26-028894",
       "0001999371-26-028896",
       "0001999371-26-028918",
+      "0001999371-26-028922",
+      "0001999371-26-028923",
+      "0001999371-26-028924",
+      "0001999371-26-028925",
+      "0001999371-26-028926",
+      "0001999371-26-028927",
       "0001999488-26-000013",
       "0001999488-26-000019",
       "0001999525-26-000002",
