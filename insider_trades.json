@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:04:51.722080+00:00",
+  "generatedAt": "2027-01-01T01:01:26.484403+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -161,6 +161,16 @@
       "type": "Sale",
       "shares": 42835.0,
       "pricePerShare": 30.88,
+      "transactionDate": "2026-12-31"
+    },
+    {
+      "ticker": "SNES",
+      "issuerName": "SenesTech, Inc.",
+      "insiderName": "GLENBROOK CAPITAL MANAGEMENT",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 27206.0,
+      "pricePerShare": 0.7266,
       "transactionDate": "2026-12-31"
     },
     {
@@ -571,6 +581,16 @@
       "type": "Purchase",
       "shares": 4246.0,
       "pricePerShare": 10.09,
+      "transactionDate": "2026-12-30"
+    },
+    {
+      "ticker": "SNES",
+      "issuerName": "SenesTech, Inc.",
+      "insiderName": "GLENBROOK CAPITAL MANAGEMENT",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 26185.0,
+      "pricePerShare": 0.6564,
       "transactionDate": "2026-12-30"
     },
     {
@@ -1004,6 +1024,16 @@
       "transactionDate": "2026-12-29"
     },
     {
+      "ticker": "SNES",
+      "issuerName": "SenesTech, Inc.",
+      "insiderName": "GLENBROOK CAPITAL MANAGEMENT",
+      "title": "10% Owner",
+      "type": "Purchase",
+      "shares": 6030.0,
+      "pricePerShare": 0.7461,
+      "transactionDate": "2026-12-29"
+    },
+    {
       "ticker": "NEGG",
       "issuerName": "Newegg Commerce, Inc.",
       "insiderName": "CHANG FRED FACHING",
@@ -1191,6 +1221,16 @@
       "type": "Purchase",
       "shares": 5000.0,
       "pricePerShare": 5.1,
+      "transactionDate": "2026-12-28"
+    },
+    {
+      "ticker": "SRXH",
+      "issuerName": "SRX Global Inc.",
+      "insiderName": "Bastola Nirmal",
+      "title": "Reporting Person",
+      "type": "Purchase",
+      "shares": 57040.0,
+      "pricePerShare": 0.3506,
       "transactionDate": "2026-12-28"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 8100.0,
       "pricePerShare": 104.87,
       "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "SYRE",
-      "issuerName": "Spyre Therapeutics, Inc.",
-      "insiderName": "King-Jones Heidy",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 200.0,
-      "pricePerShare": 105.7,
-      "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "ACEL",
-      "issuerName": "Accel Entertainment, Inc.",
-      "insiderName": "Phelan Mark T.",
-      "title": "President and CEO",
-      "type": "Sale",
-      "shares": 25000.0,
-      "pricePerShare": 13.59,
-      "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "ACEL",
-      "issuerName": "Accel Entertainment, Inc.",
-      "insiderName": "Rubenstein Andrew H.",
-      "title": "Director, 10% Owner",
-      "type": "Sale",
-      "shares": 32060.0,
-      "pricePerShare": 13.3865,
-      "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "JBS",
-      "issuerName": "JBS N.V.",
-      "insiderName": "Batista Wesley Mendonca",
-      "title": "Director",
-      "type": "Purchase",
-      "shares": 384300.0,
-      "pricePerShare": 12.35,
-      "transactionDate": "2026-12-01"
     }
   ],
   "byTicker": {
@@ -30792,6 +30792,41 @@
           "shares": 2504.0,
           "pricePerShare": 32.12,
           "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "SNES": {
+      "issuerName": "SenesTech, Inc.",
+      "trades": [
+        {
+          "ticker": "SNES",
+          "issuerName": "SenesTech, Inc.",
+          "insiderName": "GLENBROOK CAPITAL MANAGEMENT",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 27206.0,
+          "pricePerShare": 0.7266,
+          "transactionDate": "2026-12-31"
+        },
+        {
+          "ticker": "SNES",
+          "issuerName": "SenesTech, Inc.",
+          "insiderName": "GLENBROOK CAPITAL MANAGEMENT",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 26185.0,
+          "pricePerShare": 0.6564,
+          "transactionDate": "2026-12-30"
+        },
+        {
+          "ticker": "SNES",
+          "issuerName": "SenesTech, Inc.",
+          "insiderName": "GLENBROOK CAPITAL MANAGEMENT",
+          "title": "10% Owner",
+          "type": "Purchase",
+          "shares": 6030.0,
+          "pricePerShare": 0.7461,
+          "transactionDate": "2026-12-29"
         }
       ]
     },
@@ -33337,6 +33372,21 @@
           "shares": 5000.0,
           "pricePerShare": 5.4,
           "transactionDate": "2026-12-09"
+        }
+      ]
+    },
+    "SRXH": {
+      "issuerName": "SRX Global Inc.",
+      "trades": [
+        {
+          "ticker": "SRXH",
+          "issuerName": "SRX Global Inc.",
+          "insiderName": "Bastola Nirmal",
+          "title": "Reporting Person",
+          "type": "Purchase",
+          "shares": 57040.0,
+          "pricePerShare": 0.3506,
+          "transactionDate": "2026-12-28"
         }
       ]
     },
@@ -55082,26 +55132,6 @@
           "shares": 12940.0,
           "pricePerShare": 13.246,
           "transactionDate": "2026-12-02"
-        },
-        {
-          "ticker": "ACEL",
-          "issuerName": "Accel Entertainment, Inc.",
-          "insiderName": "Phelan Mark T.",
-          "title": "President and CEO",
-          "type": "Sale",
-          "shares": 25000.0,
-          "pricePerShare": 13.59,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "ACEL",
-          "issuerName": "Accel Entertainment, Inc.",
-          "insiderName": "Rubenstein Andrew H.",
-          "title": "Director, 10% Owner",
-          "type": "Sale",
-          "shares": 32060.0,
-          "pricePerShare": 13.3865,
-          "transactionDate": "2026-12-01"
         }
       ]
     },
@@ -63942,31 +63972,6 @@
           "shares": 8100.0,
           "pricePerShare": 104.87,
           "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SYRE",
-          "issuerName": "Spyre Therapeutics, Inc.",
-          "insiderName": "King-Jones Heidy",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 200.0,
-          "pricePerShare": 105.7,
-          "transactionDate": "2026-12-01"
-        }
-      ]
-    },
-    "JBS": {
-      "issuerName": "JBS N.V.",
-      "trades": [
-        {
-          "ticker": "JBS",
-          "issuerName": "JBS N.V.",
-          "insiderName": "Batista Wesley Mendonca",
-          "title": "Director",
-          "type": "Purchase",
-          "shares": 384300.0,
-          "pricePerShare": 12.35,
-          "transactionDate": "2026-12-01"
         }
       ]
     }
@@ -72415,6 +72420,8 @@
       "0001104659-26-142022",
       "0001104659-26-142032",
       "0001104659-26-142036",
+      "0001104659-26-142064",
+      "0001104659-26-142066",
       "0001105838-26-000014",
       "0001106578-26-000106",
       "0001106578-26-000107",
@@ -72805,6 +72812,7 @@
       "0001123292-26-001696",
       "0001123292-26-001705",
       "0001123292-26-001711",
+      "0001123292-26-001734",
       "0001123360-26-000088",
       "0001124959-26-000028",
       "0001125376-26-000052",
@@ -81780,6 +81788,7 @@
       "0001193125-26-516553",
       "0001193125-26-516557",
       "0001193125-26-516559",
+      "0001193125-26-516572",
       "0001193202-26-000013",
       "0001193210-26-000020",
       "0001193532-26-000008",
@@ -81798,6 +81807,7 @@
       "0001193805-26-001679",
       "0001193805-26-001680",
       "0001193805-26-001681",
+      "0001193805-26-001701",
       "0001193846-26-000015",
       "0001194016-26-000004",
       "0001194016-26-000008",
@@ -87262,6 +87272,7 @@
       "0001410636-26-000144",
       "0001411690-26-000072",
       "0001411724-26-000006",
+      "0001411741-26-000002",
       "0001411833-26-000016",
       "0001411951-26-000004",
       "0001412408-26-000205",
@@ -94585,6 +94596,7 @@
       "0001731122-26-001559",
       "0001731122-26-001560",
       "0001731122-26-001566",
+      "0001731122-26-001611",
       "0001731363-26-000007",
       "0001731365-26-000007",
       "0001731395-26-000007",
@@ -95482,6 +95494,7 @@
       "0001803925-26-000008",
       "0001804353-26-000015",
       "0001804354-26-000006",
+      "0001804365-26-000002",
       "0001804532-26-000003",
       "0001804532-26-000004",
       "0001804565-26-000005",
@@ -100805,6 +100818,7 @@
       "0001847079-26-000011",
       "0001847202-26-000004",
       "0001847776-26-000010",
+      "0001848169-26-000002",
       "0001848174-26-000004",
       "0001848228-26-000004",
       "0001848475-26-000008",
