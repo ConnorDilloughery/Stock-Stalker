@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:05:08.452052+00:00",
+  "generatedAt": "2027-01-01T03:02:45.706228+00:00",
   "source": "SEC EDGAR Form 4 filings (sec.gov) \u2014 scoped to tickers currently passing Undercurrent's Full Market screen",
   "count": 3000,
   "trades": [
@@ -594,6 +594,16 @@
       "transactionDate": "2026-12-30"
     },
     {
+      "ticker": "SAIL",
+      "issuerName": "SailPoint, Inc.",
+      "insiderName": "HAGAN JAMES MALCOLM",
+      "title": "Director",
+      "type": "Sale",
+      "shares": 12615.0,
+      "pricePerShare": 30.0,
+      "transactionDate": "2026-12-30"
+    },
+    {
       "ticker": "NEGG",
       "issuerName": "Newegg Commerce, Inc.",
       "insiderName": "CHANG FRED FACHING",
@@ -1031,6 +1041,36 @@
       "type": "Purchase",
       "shares": 6030.0,
       "pricePerShare": 0.7461,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "WMT",
+      "issuerName": "Walmart Inc.",
+      "insiderName": "Dallaire Seth",
+      "title": "Executive Vice President",
+      "type": "Sale",
+      "shares": 1150.0,
+      "pricePerShare": 124.0,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "DSS",
+      "issuerName": "DSS, INC.",
+      "insiderName": "Chan Heng Fai Ambrose",
+      "title": "Director, 10% Owner",
+      "type": "Purchase",
+      "shares": 2300.0,
+      "pricePerShare": 0.2567,
+      "transactionDate": "2026-12-29"
+    },
+    {
+      "ticker": "DSS",
+      "issuerName": "DSS, INC.",
+      "insiderName": "Chan Heng Fai Ambrose",
+      "title": "Director, 10% Owner",
+      "type": "Sale",
+      "shares": 2300.0,
+      "pricePerShare": 0.2463,
       "transactionDate": "2026-12-29"
     },
     {
@@ -29962,46 +30002,6 @@
       "shares": 600.0,
       "pricePerShare": 105.31,
       "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "SYRE",
-      "issuerName": "Spyre Therapeutics, Inc.",
-      "insiderName": "King-Jones Heidy",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 1200.0,
-      "pricePerShare": 101.78,
-      "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "SYRE",
-      "issuerName": "Spyre Therapeutics, Inc.",
-      "insiderName": "King-Jones Heidy",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 1200.0,
-      "pricePerShare": 102.68,
-      "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "SYRE",
-      "issuerName": "Spyre Therapeutics, Inc.",
-      "insiderName": "King-Jones Heidy",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 7968.0,
-      "pricePerShare": 104.24,
-      "transactionDate": "2026-12-01"
-    },
-    {
-      "ticker": "SYRE",
-      "issuerName": "Spyre Therapeutics, Inc.",
-      "insiderName": "King-Jones Heidy",
-      "title": "See Remarks",
-      "type": "Sale",
-      "shares": 8100.0,
-      "pricePerShare": 104.87,
-      "transactionDate": "2026-12-01"
     }
   ],
   "byTicker": {
@@ -32060,6 +32060,81 @@
         }
       ]
     },
+    "SAIL": {
+      "issuerName": "SailPoint, Inc.",
+      "trades": [
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "HAGAN JAMES MALCOLM",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 12615.0,
+          "pricePerShare": 30.0,
+          "transactionDate": "2026-12-30"
+        },
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "THOMA BRAVO CO-INVEST OPPORTUNITIES XV-3, L.P.",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 25985978.0,
+          "pricePerShare": 24.49,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "THOMA BRAVO UGP, LLC",
+          "title": "Reporting Person",
+          "type": "Sale",
+          "shares": 25985978.0,
+          "pricePerShare": 24.49,
+          "transactionDate": "2026-12-08"
+        },
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "CAROLAN BRIAN",
+          "title": "Chief Financial Officer",
+          "type": "Sale",
+          "shares": 60000.0,
+          "pricePerShare": 24.9216,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "HAGAN JAMES MALCOLM",
+          "title": "Director",
+          "type": "Sale",
+          "shares": 8410.0,
+          "pricePerShare": 25.0,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "Mills Matt",
+          "title": "President",
+          "type": "Sale",
+          "shares": 120000.0,
+          "pricePerShare": 25.4243,
+          "transactionDate": "2026-12-03"
+        },
+        {
+          "ticker": "SAIL",
+          "issuerName": "SailPoint, Inc.",
+          "insiderName": "Mills Matt",
+          "title": "President",
+          "type": "Sale",
+          "shares": 120000.0,
+          "pricePerShare": 27.0001,
+          "transactionDate": "2026-12-03"
+        }
+      ]
+    },
     "ESP": {
       "issuerName": "ESPEY MFG & ELECTRONICS CORP",
       "trades": [
@@ -32856,6 +32931,46 @@
           "type": "Purchase",
           "shares": 2.0,
           "pricePerShare": 6.42,
+          "transactionDate": "2026-12-29"
+        }
+      ]
+    },
+    "WMT": {
+      "issuerName": "Walmart Inc.",
+      "trades": [
+        {
+          "ticker": "WMT",
+          "issuerName": "Walmart Inc.",
+          "insiderName": "Dallaire Seth",
+          "title": "Executive Vice President",
+          "type": "Sale",
+          "shares": 1150.0,
+          "pricePerShare": 124.0,
+          "transactionDate": "2026-12-29"
+        }
+      ]
+    },
+    "DSS": {
+      "issuerName": "DSS, INC.",
+      "trades": [
+        {
+          "ticker": "DSS",
+          "issuerName": "DSS, INC.",
+          "insiderName": "Chan Heng Fai Ambrose",
+          "title": "Director, 10% Owner",
+          "type": "Purchase",
+          "shares": 2300.0,
+          "pricePerShare": 0.2567,
+          "transactionDate": "2026-12-29"
+        },
+        {
+          "ticker": "DSS",
+          "issuerName": "DSS, INC.",
+          "insiderName": "Chan Heng Fai Ambrose",
+          "title": "Director, 10% Owner",
+          "type": "Sale",
+          "shares": 2300.0,
+          "pricePerShare": 0.2463,
           "transactionDate": "2026-12-29"
         }
       ]
@@ -56420,71 +56535,6 @@
         }
       ]
     },
-    "SAIL": {
-      "issuerName": "SailPoint, Inc.",
-      "trades": [
-        {
-          "ticker": "SAIL",
-          "issuerName": "SailPoint, Inc.",
-          "insiderName": "THOMA BRAVO CO-INVEST OPPORTUNITIES XV-3, L.P.",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 25985978.0,
-          "pricePerShare": 24.49,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "SAIL",
-          "issuerName": "SailPoint, Inc.",
-          "insiderName": "THOMA BRAVO UGP, LLC",
-          "title": "Reporting Person",
-          "type": "Sale",
-          "shares": 25985978.0,
-          "pricePerShare": 24.49,
-          "transactionDate": "2026-12-08"
-        },
-        {
-          "ticker": "SAIL",
-          "issuerName": "SailPoint, Inc.",
-          "insiderName": "CAROLAN BRIAN",
-          "title": "Chief Financial Officer",
-          "type": "Sale",
-          "shares": 60000.0,
-          "pricePerShare": 24.9216,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "SAIL",
-          "issuerName": "SailPoint, Inc.",
-          "insiderName": "HAGAN JAMES MALCOLM",
-          "title": "Director",
-          "type": "Sale",
-          "shares": 8410.0,
-          "pricePerShare": 25.0,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "SAIL",
-          "issuerName": "SailPoint, Inc.",
-          "insiderName": "Mills Matt",
-          "title": "President",
-          "type": "Sale",
-          "shares": 120000.0,
-          "pricePerShare": 25.4243,
-          "transactionDate": "2026-12-03"
-        },
-        {
-          "ticker": "SAIL",
-          "issuerName": "SailPoint, Inc.",
-          "insiderName": "Mills Matt",
-          "title": "President",
-          "type": "Sale",
-          "shares": 120000.0,
-          "pricePerShare": 27.0001,
-          "transactionDate": "2026-12-03"
-        }
-      ]
-    },
     "ABEV": {
       "issuerName": "AMBEV S.A.",
       "trades": [
@@ -63931,46 +63981,6 @@
           "type": "Sale",
           "shares": 600.0,
           "pricePerShare": 105.31,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SYRE",
-          "issuerName": "Spyre Therapeutics, Inc.",
-          "insiderName": "King-Jones Heidy",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 1200.0,
-          "pricePerShare": 101.78,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SYRE",
-          "issuerName": "Spyre Therapeutics, Inc.",
-          "insiderName": "King-Jones Heidy",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 1200.0,
-          "pricePerShare": 102.68,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SYRE",
-          "issuerName": "Spyre Therapeutics, Inc.",
-          "insiderName": "King-Jones Heidy",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 7968.0,
-          "pricePerShare": 104.24,
-          "transactionDate": "2026-12-01"
-        },
-        {
-          "ticker": "SYRE",
-          "issuerName": "Spyre Therapeutics, Inc.",
-          "insiderName": "King-Jones Heidy",
-          "title": "See Remarks",
-          "type": "Sale",
-          "shares": 8100.0,
-          "pricePerShare": 104.87,
           "transactionDate": "2026-12-01"
         }
       ]
@@ -89912,6 +89922,10 @@
       "0001493152-26-059126",
       "0001493152-26-059127",
       "0001493152-26-059144",
+      "0001493152-26-059145",
+      "0001493152-26-059146",
+      "0001493152-26-059148",
+      "0001493152-26-059150",
       "0001493225-26-000076",
       "0001493225-26-000077",
       "0001493225-26-000078",
@@ -101137,6 +101151,7 @@
       "0001876361-26-000011",
       "0001876526-26-000001",
       "0001877170-26-000008",
+      "0001877170-26-000015",
       "0001877286-26-000006",
       "0001877305-26-000002",
       "0001877346-26-000021",
@@ -107709,6 +107724,7 @@
       "0001932848-26-000017",
       "0001932848-26-000019",
       "0001932848-26-000024",
+      "0001932848-26-000026",
       "0001932878-26-000002",
       "0001932967-26-000007",
       "0001933414-26-000118",
@@ -107725,6 +107741,7 @@
       "0001935668-26-000004",
       "0001935686-26-000016",
       "0001935707-26-000007",
+      "0001935707-26-000010",
       "0001935979-26-000100",
       "0001936006-26-000022",
       "0001936132-26-000001",
@@ -107772,6 +107789,7 @@
       "0001943361-26-000010",
       "0001943435-26-000006",
       "0001943565-26-000010",
+      "0001943565-26-000013",
       "0001943789-26-000001",
       "0001943789-26-000002",
       "0001944234-26-000002",
@@ -109698,6 +109716,7 @@
       "0002058080-26-000014",
       "0002058231-26-000008",
       "0002058309-26-000016",
+      "0002058309-26-000025",
       "0002058353-26-000011",
       "0002058648-26-000006",
       "0002058648-26-000008",
